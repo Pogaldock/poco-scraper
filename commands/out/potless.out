@@ -1,0 +1,6 @@
+# 2026-12-20T22:14:37Z  potless
+=== A) formats=missing_pot ===
+ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-formats for a list of available formats
+A_NO
+=== B) list what formats ARE offered ===
+# exit=0
