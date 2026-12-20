@@ -1,0 +1,7 @@
+# 2026-12-20T23:52:16Z  probe
+=== PO-token server ===
+{"server_uptime":5400.06676794,"version":"2.0.2"} <-- POT UP
+=== one verbose attempt (cheap single format, no subs) ===
+/data/data/com.termux/files/home/poco-scraper/commands/probe.sh: line 6: syntax error near unexpected token `('
+/data/data/com.termux/files/home/poco-scraper/commands/probe.sh: line 6: `  -f 'b[height<=720]/b' -o /tmp/probe.%(ext)s \'
+# exit=2
