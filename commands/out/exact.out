@@ -1,0 +1,14 @@
+# 2026-12-20T22:39:39Z  exact
+=== runner's EXACT command, verbose ===
+[debug] [youtube] [pot] PO Token Providers: bgutil:http-2.0.2 (external), bgutil:script-node-2.0.2 (external, unavailable), bgutil:script-deno-2.0.2 (external, unavailable)
+[download] Destination: q.en.vtt
+[download]    1.00KiB at  603.15KiB/s (00:00:00)[download]    3.00KiB at  677.67KiB/s (00:00:00)[download]    7.00KiB at  998.27KiB/s (00:00:00)[download]   14.46KiB at    1.46MiB/s (00:00:00)[download] 100% of   14.46KiB in 00:00:00 at 196.68KiB/s
+[download] Destination: q.en-en.vtt
+[download]    1.00KiB at  646.57KiB/s (00:00:00)[download]    3.00KiB at  727.38KiB/s (00:00:00)[download]    4.16KiB at  614.62KiB/s (00:00:00)[download] 100% of    4.16KiB in 00:00:00 at 58.91KiB/s
+[download] Destination: q.en-orig.vtt
+[download]    1.00KiB at  317.94KiB/s (00:00:00)[download]    3.00KiB at  274.60KiB/s (00:00:00)[download]    7.00KiB at  371.60KiB/s (00:00:00)[download]   14.46KiB at  563.17KiB/s (00:00:00)[download] 100% of   14.46KiB in 00:00:00 at 161.90KiB/s
+ERROR: Unable to download video subtitles for 'en-de-DE': HTTP Error 429: Too Many Requests
+yt_dlp.networking.exceptions.HTTPError: HTTP Error 429: Too Many Requests
+yt_dlp.utils.DownloadError: Unable to download video subtitles for 'en-de-DE': HTTP Error 429: Too Many Requests
+EXACT_NO
+# exit=0
