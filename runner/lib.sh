@@ -70,7 +70,6 @@ selftest() {
   local probe="skipped" perr=""
   if command -v yt-dlp >/dev/null 2>&1; then
     if yt-dlp --no-warnings --skip-download $(cookies_arg) \
-         --extractor-args "youtube:player_client=android,web_safari" \
          --print "%(id)s" "https://www.youtube.com/watch?v=jNQXAC9IVRw" \
          >/tmp/poco_probe 2>/tmp/poco_probe_err; then
       probe="ok"
