@@ -1,7 +1,3 @@
-[22:24:47] running command: check_pot
-[22:26:28] running command: dltest
-[22:29:30] runner code updated; reloading
-[22:29:30] runner starting (v1)
 [22:29:31] selftest: deps_ok=1 youtube=error cookies=yes
 [22:29:37] download start
 [22:29:45] rate-limited (429) on download
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [23:35:09] 429/bot-check; gap->60s, downloads paused 600s (job stays queued)
 [23:45:20] runner code updated; reloading
 [23:45:21] runner starting (v1)
+[23:45:22] selftest: deps_ok=1 youtube=error cookies=yes
+[23:45:28] download start
+[23:45:38] rate-limited (429): no video produced, backing off
+[23:45:38] 429/bot-check; gap->120s, downloads paused 600s (job stays queued)
