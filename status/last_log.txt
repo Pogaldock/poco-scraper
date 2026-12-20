@@ -1,7 +1,3 @@
-ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-formats for a list of available formats
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[22:07:49] rebase hit a snag; aborting rebase, will retry next cycle
-[22:08:34] running command: upd
 [22:14:37] running command: potless
 [22:20:21] running command: setup_pot
 [22:24:47] running command: check_pot
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [23:22:17] running command: deepframes
 [23:34:52] runner code updated; reloading
 [23:34:52] runner starting (v1)
+[23:34:53] selftest: deps_ok=1 youtube=error cookies=yes
+[23:34:59] download start
+[23:35:09] rate-limited (429): no video produced, backing off
+[23:35:09] 429/bot-check; gap->60s, downloads paused 600s (job stays queued)
