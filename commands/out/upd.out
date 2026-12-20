@@ -1,0 +1,15 @@
+# 2026-12-20T22:08:34Z  upd
+=== updating yt-dlp to nightly ===
+  WARNING: Connection interrupted while downloading.
+  WARNING: Attempting to resume incomplete download (524 kB/5.0 MB, attempt 1)
+new version:
+2026.12.18.232715
+=== download test (modern, real selector) ===
+[youtube] dQw4w9WgXcQ: Downloading webpage
+[youtube] dQw4w9WgXcQ: Downloading tv downgraded client config
+[youtube] dQw4w9WgXcQ: Downloading player 32ecd6ef-tcl
+[youtube] dQw4w9WgXcQ: Downloading tv downgraded player API JSON
+ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-formats for a list of available formats
+=== result ===
+NO_FILE
+# exit=0
