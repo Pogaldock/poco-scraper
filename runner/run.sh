@@ -11,6 +11,12 @@ log "runner starting (v1)"
 heartbeat "starting"
 LAST_DL=0
 
+# Self-update: checksum the runner's own code. After each sync, if the code
+# changed on disk (I pushed a fix), re-exec so the new version takes over.
+# This is why no future fix needs a manual restart.
+code_sum() { cat "$RUNNER"/run.sh "$RUNNER"/lib.sh "$RUNNER"/process_video.sh 2>/dev/null | cksum | awk '{print $1}'; }
+SELF_SUM="$(code_sum)"
+
 run_commands() {
   # I (remote) drop commands/<name>.sh; phone runs it, writes sanitized output
   # to commands/out/<name>.out, deletes the command. Never touches the loop.
@@ -46,6 +52,12 @@ expand_channel() {
 
 while true; do
   sync_repo
+  # Auto-update: if I pushed new runner code, reload into it (no manual restart).
+  if [ "$(code_sum)" != "$SELF_SUM" ]; then
+    log "runner code updated; reloading"
+    heartbeat "reloading"
+    exec bash "$RUNNER/run.sh"
+  fi
   run_commands
 
   JOB="$(next_job)"
@@ -61,7 +73,7 @@ while true; do
       mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
     elif [ -n "$URL" ]; then
       heartbeat "downloading" "$(basename "$JOB" .json)"
-      process_video.sh "$URL"; rc=$?
+      bash "$RUNNER/process_video.sh" "$URL"; rc=$?
       if [ "$rc" -eq 10 ]; then
         log "backing off ${BACKOFF_SECONDS:-3600}s after 429"
         heartbeat "backoff-429" "" "rate limited; sleeping"
