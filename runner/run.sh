@@ -19,6 +19,14 @@ COOLDOWN_UNTIL=0   # after a 429 we pause DOWNLOADS until this time, but the
 code_sum() { cat "$RUNNER"/run.sh "$RUNNER"/lib.sh "$RUNNER"/process_video.sh 2>/dev/null | cksum | awk '{print $1}'; }
 SELF_SUM="$(code_sum)"
 
+# Predictable-failure guards, set once at startup:
+# 1) git identity, so a commit can never fail on "unknown committer".
+git -C "$ROOT" config user.email "${GIT_USER_EMAIL:-poco-runner@users.noreply.github.com}" 2>/dev/null
+git -C "$ROOT" config user.name  "${GIT_USER_NAME:-poco-runner}" 2>/dev/null
+# 2) run the self-test and publish the verdict before entering the loop.
+selftest
+sync_repo
+
 run_commands() {
   # I (remote) drop commands/<name>.sh; phone runs it, writes sanitized output
   # to commands/out/<name>.out, deletes the command. Never touches the loop.
@@ -64,6 +72,13 @@ while true; do
 
   JOB="$(next_job)"
   NOW=$(date +%s)
+  # Disk guard: never fill the phone. Pause downloads if free space is low.
+  FREE_MB=$(df -Pk "$ROOT" 2>/dev/null | awk 'NR==2{print int($4/1024)}')
+  if [ -n "$JOB" ] && [ "${FREE_MB:-999999}" -lt "${MIN_FREE_MB:-1500}" ]; then
+    heartbeat "low-disk" "" "only ${FREE_MB}MB free; downloads paused"
+    log "low disk (${FREE_MB}MB free); pausing downloads"
+    sleep "${POLL_SECONDS:-30}"; continue
+  fi
   if [ -n "$JOB" ] && [ "$NOW" -ge "$COOLDOWN_UNTIL" ] && [ $((NOW - LAST_DL)) -ge "${DOWNLOAD_GAP_SECONDS:-90}" ]; then
     URL="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("url",""))' "$JOB" 2>/dev/null)"
     CHAN="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("channel",""))' "$JOB" 2>/dev/null)"

@@ -23,6 +23,7 @@ if ! yt-dlp \
       --no-playlist \
       --no-warnings \
       --retries 10 --fragment-retries 10 \
+      $(cookies_arg) \
       --extractor-args "youtube:player_client=android,web_safari" \
       --sleep-requests 2 --min-sleep-interval 2 --max-sleep-interval 6 \
       --write-info-json \

@@ -12,6 +12,8 @@ tailscaled.state
 *.pem
 # Local-only mapping of video id -> your Drive path (keeps Drive private):
 runner/drive_index.local.json
+# Optional YouTube cookies for beating the bot-check (sensitive, never public):
+runner/cookies.txt
 # Live-appended run log: NEVER track it (constant writes = perpetually dirty
 # tree = git pull --rebase fails). A tail snapshot is published as
 # status/last_log.txt instead.

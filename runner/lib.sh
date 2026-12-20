@@ -56,6 +56,45 @@ ntfy() {
   curl -s -m 10 -d "$1" "${NTFY_SERVER:-https://ntfy.sh}/${NTFY_TOPIC}" >/dev/null 2>&1 || true
 }
 
+# Optional cookies (beats YouTube's bot-check reliably). Gitignored, local only.
+cookies_arg() { [ -f "$RUNNER/cookies.txt" ] && printf -- '--cookies %s' "$RUNNER/cookies.txt"; }
+
+# Startup self-test: checks deps + probes YouTube reachability (metadata only,
+# no download) and writes a plain verdict to status/selftest.json so health is
+# knowable from the repo without reading logs.
+selftest() {
+  local deps_ok=1 missing=""
+  for b in git ffmpeg montage python rclone yt-dlp; do
+    command -v "$b" >/dev/null 2>&1 || { deps_ok=0; missing="$missing $b"; }
+  done
+  local probe="skipped" perr=""
+  if command -v yt-dlp >/dev/null 2>&1; then
+    if yt-dlp --no-warnings --skip-download $(cookies_arg) \
+         --extractor-args "youtube:player_client=android,web_safari" \
+         --print "%(id)s" "https://www.youtube.com/watch?v=jNQXAC9IVRw" \
+         >/tmp/poco_probe 2>/tmp/poco_probe_err; then
+      probe="ok"
+    elif grep -qiE '429|too many requests|sign in to confirm|not a bot' /tmp/poco_probe_err; then
+      probe="bot_check_429"
+    else
+      probe="error"
+    fi
+    perr="$(tail -3 /tmp/poco_probe_err 2>/dev/null | tr '\n' ' ' | sed 's/[A-Za-z0-9_-]\{24,\}/[REDACTED]/g')"
+  fi
+  local cookies="no"; [ -f "$RUNNER/cookies.txt" ] && cookies="yes"
+  cat > "$ROOT/status/selftest.json" <<EOF
+{
+  "ts": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
+  "deps_ok": $deps_ok,
+  "missing_deps": "$(echo "$missing" | sed 's/^ *//')",
+  "youtube_probe": "$probe",
+  "probe_detail": $(printf '%s' "$perr" | python3 -c 'import json,sys;print(json.dumps(sys.stdin.read()))' 2>/dev/null || echo '""'),
+  "cookies_present": "$cookies"
+}
+EOF
+  log "selftest: deps_ok=$deps_ok youtube=$probe cookies=$cookies"
+}
+
 # Stage ONLY explicit safe paths, then commit. This whitelist is the leak guard:
 # we never `git add -A` across the tree, so a stray secret file can't be swept in.
 stage_and_commit() {
