@@ -18,3 +18,10 @@ fatal: unable to auto-detect email address (got 'u0_a296@localhost.(none)')
 [21:37:48] rate-limited (429) on download
 [21:37:48] backing off 3600s after 429
 [21:45:18] runner starting (v1)
+[21:45:22] download start
+[21:45:32] download failed (non-429); see today's log
+[youtube] jNQXAC9IVRw: Downloading web safari client config
+[youtube] Sleeping 2.0 seconds ...
+[youtube] jNQXAC9IVRw: Downloading web safari player API JSON
+[info] jNQXAC9IVRw: Downloading subtitles: en-en, en-de
+ERROR: [youtube] jNQXAC9IVRw: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
