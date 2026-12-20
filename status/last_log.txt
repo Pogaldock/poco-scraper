@@ -1,5 +1,3 @@
-[22:02:40] download failed (non-429); see today's log
-[youtube] jNQXAC9IVRw: Downloading player 32ecd6ef-tcl
 [youtube] Sleeping 2.0 seconds ...
 [youtube] jNQXAC9IVRw: Downloading tv downgraded player API JSON
 [info] jNQXAC9IVRw: Downloading subtitles: en-en, en-de
@@ -58,3 +56,5 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [22:52:11] push failed (will retry next cycle)
+[22:52:45] runner code updated; reloading
+[22:52:46] runner starting (v1)
