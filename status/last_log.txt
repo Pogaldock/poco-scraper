@@ -1,5 +1,3 @@
-[22:05:38] download start
-[22:05:49] download failed (non-429); see today's log
 [youtube] dQw4w9WgXcQ: Downloading player 32ecd6ef-tcl
 [youtube] Sleeping 2.0 seconds ...
 [youtube] dQw4w9WgXcQ: Downloading tv downgraded player API JSON
@@ -58,3 +56,5 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [23:17:33] runner starting (v1)
 [23:17:34] selftest: deps_ok=1 youtube=error cookies=yes
 [23:17:39] running command: densitytest
+[23:22:11] runner code updated; reloading
+[23:22:11] runner starting (v1)
