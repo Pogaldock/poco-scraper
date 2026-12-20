@@ -1,1 +1,16 @@
 [21:32:38] runner starting (v1)
+Committer identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'u0_a296@localhost.(none)')
+[21:37:07] rebase hit a snag; aborting rebase, will retry next cycle
+[21:37:35] runner starting (v1)
