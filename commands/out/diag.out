@@ -1,0 +1,26 @@
+# 2026-12-20T22:05:29Z  diag
+=== yt-dlp version ===
+2026.12.12
+=== cookies lines ===
+31 /data/data/com.termux/files/home/poco-scraper/runner/cookies.txt
+=== MODERN video formats (Rick Astley) ===
+[youtube] Extracting URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+[youtube] dQw4w9WgXcQ: Downloading webpage
+[youtube] dQw4w9WgXcQ: Downloading tv downgraded client config
+[youtube] dQw4w9WgXcQ: Downloading player 32ecd6ef-tcl
+[youtube] dQw4w9WgXcQ: Downloading tv downgraded player API JSON
+[info] Available formats for dQw4w9WgXcQ:
+ID  EXT   RESOLUTION FPS | PROTO | VCODEC MORE INFO
+[REDACTED]
+sb3 mhtml 48x27        0 | mhtml | images storyboard
+sb2 mhtml 80x45        1 | mhtml | images storyboard
+sb1 mhtml 160x90       1 | mhtml | images storyboard
+sb0 mhtml 320x180      1 | mhtml | images storyboard
+=== OLD video formats (me at the zoo) ===
+[youtube] Extracting URL: https://www.youtube.com/watch?v=jNQXAC9IVRw
+[youtube] jNQXAC9IVRw: Downloading webpage
+[youtube] jNQXAC9IVRw: Downloading tv downgraded client config
+[youtube] jNQXAC9IVRw: Downloading player 32ecd6ef-tcl
+[youtube] jNQXAC9IVRw: Downloading tv downgraded player API JSON
+ERROR: [youtube] jNQXAC9IVRw: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+# exit=0
