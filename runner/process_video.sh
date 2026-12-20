@@ -128,7 +128,12 @@ import shutil,sys,os
 j=sys.argv[1]; shutil.make_archive(os.path.join(j,"pack"),"zip",root_dir=j,base_dir="pack")
 PZ
   FRAMES_URL="$(upload_release_asset "$JOBDIR/pack.zip" "$FRAMES_ASSET")" || FRAMES_URL=""
-  [ -z "$FRAMES_URL" ] && log "frames: release upload failed for $VID_ID"
+  if [ -z "$FRAMES_URL" ]; then
+    # Upload failed: keep the zip on the phone so a later retry re-uploads it
+    # WITHOUT re-rendering. Nothing is ever lost.
+    mkdir -p "$ROOT/packs_pending"; cp -f "$JOBDIR/pack.zip" "$ROOT/packs_pending/$FRAMES_ASSET" 2>>"$LOGFILE"
+    log "frames: release upload failed for $VID_ID; pack kept in packs_pending/"
+  fi
 fi
 
 # --- 4. Audio for transcription (small), picked up by the Actions worker. ---
@@ -136,9 +141,9 @@ ffmpeg -loglevel error -i "$VID_FILE" -vn -ac 1 -ar 16000 -c:a libopus -b:a 24k 
   "$LIBDIR/audio.opus" 2>>"$LOGFILE" || log "audio extract failed"
 
 # --- 5. Record what we produced in the public meta (no personal data). ---
-python3 - "$LIBDIR/meta.json" "$FPS" "$NF" "$NC" "$FRAMES_ASSET" "$FRAMES_URL" <<'PM'
+python3 - "$LIBDIR/meta.json" "$FPS" "$NF" "$NC" "$FRAMES_ASSET" "$FRAMES_URL" "$INFO_JSON" <<'PM'
 import json,sys
-p,fps,nf,nc,asset,url=sys.argv[1:7]
+p,fps,nf,nc,asset,url,info=sys.argv[1:8]
 try: d=json.load(open(p))
 except Exception: d={}
 d["frames_fps"]=int(fps); d["n_frames"]=int(nf); d["n_cuts"]=int(nc)
@@ -146,6 +151,14 @@ d["frames_asset"]=asset
 d["frames_url"]=url          # public Release download url ("" if upload failed)
 d["video_kept_on_phone"]=True
 d["transcript_status"]="pending"
+# perishable public signals for hook/structure analysis (not in the video file)
+try:
+    ij=json.load(open(info))
+    d["most_replayed"]=ij.get("heatmap")
+    d["has_heatmap"]=bool(ij.get("heatmap"))
+    d["chapters"]=ij.get("chapters")
+    d["channel_follower_count"]=ij.get("channel_follower_count")
+except Exception: pass
 json.dump(d,open(p,"w"),ensure_ascii=False,indent=2)
 PM
 

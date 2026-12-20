@@ -38,3 +38,9 @@ runner/state/
 
 # Master source videos kept on the phone (never committed; re-render source):
 videos/
+
+# Frame zips whose Release upload failed, kept for retry (never committed):
+packs_pending/
+
+# Local working candidate list (not for the public repo):
+candidates.staged.jsonl
