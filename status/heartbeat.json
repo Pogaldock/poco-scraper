@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-20T22:29:30Z",
-  "state": "starting",
+  "ts": "2026-12-20T22:29:46Z",
+  "state": "cooldown-429",
   "current_video_id": "",
   "queue_depth": 1,
-  "last_error": "",
+  "last_error": "rate limited; downloads paused",
   "disk_free_mb": 92141,
   "runner_version": "1"
 }
