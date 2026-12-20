@@ -75,70 +75,79 @@ LIBDIR="$ROOT/library/$VID_ID"; mkdir -p "$LIBDIR"
 SUB="$(ls v*.vtt 2>/dev/null | head -1)"
 [ -n "$SUB" ] && cp "$SUB" "$LIBDIR/captions.vtt"
 
-log "building contact sheets for $VID_ID"
-# --- 3. Contact sheets. Two timestamped grids, cells SHEET_THUMB_W wide:
-#   (a) sheet_*  steady grid, 1 frame / SECS_PER_FRAME (default 1s) for rhythm/pacing
-#   (b) cuts_*   one frame at every hard cut (scene change) so no transition is
-#               missed whatever the cadence -- the real tool for editing analysis.
-mkdir -p frames cuts
+log "building frames for $VID_ID"
+# --- 3. Frames, both timestamped:
+#   (a) dense pack: fps DENSE_FPS with mpdecimate (drops near-identical frames so
+#       a static shot is not 100 copies) -> individual JPGs at PACK_W wide.
+#   (b) cuts: one frame per hard cut (scene change).
+#   The dense pack is zipped and pushed to a GitHub Release (OFF the git tree, so
+#   the repo stays small and clones stay fast). The repo keeps only a small cuts
+#   montage as a browsable index. The source video is kept on the phone as the
+#   master, so any density can be re-rendered later without re-downloading.
 FONT="$PREFIX/share/fonts/TTF/DejaVuSans.ttf"; [ -f "$FONT" ] || FONT=""
-DRAW="drawtext=text='%{pts\\:hms}':x=8:y=8:fontsize=24:fontcolor=white:box=1:boxcolor=black@0.6"
-[ -n "$FONT" ] && DRAW="drawtext=fontfile=$FONT:text='%{pts\\:hms}':x=8:y=8:fontsize=24:fontcolor=white:box=1:boxcolor=black@0.6"
-TW="${SHEET_THUMB_W:-512}"; TILE="${SHEET_TILE:-5x6}"
-# (a) steady grid
+DRAW="drawtext=text='%{pts\\:hms}':x=6:y=6:fontsize=22:fontcolor=white:box=1:boxcolor=black@0.6"
+[ -n "$FONT" ] && DRAW="drawtext=fontfile=$FONT:text='%{pts\\:hms}':x=6:y=6:fontsize=22:fontcolor=white:box=1:boxcolor=black@0.6"
+PACK_W="${PACK_THUMB_W:-640}"; INDEX_W="${INDEX_THUMB_W:-320}"; TILE="${SHEET_TILE:-5x6}"
+
+# Keep the source video on the phone (master copy; gitignored).
+KEEPDIR="$ROOT/videos"; mkdir -p "$KEEPDIR"
+cp -f "$VID_FILE" "$KEEPDIR/${VID_ID}.${VID_FILE##*.}" 2>>"$LOGFILE"
+
+# Duration-aware fps so long videos do not make huge zips.
+DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$VID_FILE" 2>/dev/null | cut -d. -f1)
+FPS="${DENSE_FPS:-10}"; [ "${DUR:-0}" -gt "${DENSE_LONG_SECS:-180}" ] && FPS="${DENSE_FPS_LONG:-4}"
+
+PACK="$JOBDIR/pack"; mkdir -p "$PACK/frames" "$PACK/cuts"
+# (a) dense frames -- mpdecimate BEFORE drawtext, else the changing timestamp
+#     makes every frame look unique and nothing gets deduped.
 ffmpeg -loglevel error -i "$VID_FILE" \
-  -vf "fps=1/${SECS_PER_FRAME:-1},${DRAW},scale=${TW}:-1" \
-  -q:v 3 "frames/f%05d.jpg" 2>>"$LOGFILE"
-if [ "$(ls frames/*.jpg 2>/dev/null | wc -l | tr -d ' ')" -gt 0 ]; then
-  montage frames/*.jpg -tile "$TILE" -geometry +3+3 -background '#111' \
-    "$LIBDIR/sheet_%d.jpg" 2>>"$LOGFILE" || log "montage failed (imagemagick?)"
-fi
-# (b) scene-cut grid (one frame per hard cut)
+  -vf "fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1" -fps_mode vfr \
+  -q:v 3 "$PACK/frames/f%05d.jpg" 2>>"$LOGFILE"
+# (b) cut frames
 ffmpeg -loglevel error -i "$VID_FILE" \
-  -vf "select='gt(scene,${SCENE_THRESH:-0.3})',${DRAW},scale=${TW}:-1" \
-  -fps_mode vfr -q:v 3 "cuts/c%05d.jpg" 2>>"$LOGFILE"
-if [ "$(ls cuts/*.jpg 2>/dev/null | wc -l | tr -d ' ')" -gt 0 ]; then
-  montage cuts/*.jpg -tile "$TILE" -geometry +3+3 -background '#111' \
+  -vf "select='gt(scene,${SCENE_THRESH:-0.2})',${DRAW},scale=${PACK_W}:-1" -fps_mode vfr \
+  -q:v 3 "$PACK/cuts/c%05d.jpg" 2>>"$LOGFILE"
+NF=$(ls "$PACK/frames"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
+NC=$(ls "$PACK/cuts"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
+
+# Small browsable index in the repo: low-res montage of the cut frames (shots).
+if [ "${NC:-0}" -gt 0 ]; then
+  mkdir -p "$JOBDIR/idx"
+  for f in "$PACK/cuts"/*.jpg; do
+    convert "$f" -resize "${INDEX_W}x" "$JOBDIR/idx/$(basename "$f")" 2>>"$LOGFILE"
+  done
+  montage "$JOBDIR/idx"/*.jpg -tile "$TILE" -geometry +2+2 -background '#111' \
     "$LIBDIR/cuts_%d.jpg" 2>>"$LOGFILE" || log "cuts montage failed"
 fi
 
-# --- 4. Audio for transcription (small), queued for the Actions worker. ---
+# Zip the dense pack (Termux has no 'zip'; use python stdlib) and push to Release.
+FRAMES_URL=""; FRAMES_ASSET="${VID_ID}.zip"
+if [ "${NF:-0}" -gt 0 ] || [ "${NC:-0}" -gt 0 ]; then
+  python3 - "$JOBDIR" <<'PZ'
+import shutil,sys,os
+j=sys.argv[1]; shutil.make_archive(os.path.join(j,"pack"),"zip",root_dir=j,base_dir="pack")
+PZ
+  FRAMES_URL="$(upload_release_asset "$JOBDIR/pack.zip" "$FRAMES_ASSET")" || FRAMES_URL=""
+  [ -z "$FRAMES_URL" ] && log "frames: release upload failed for $VID_ID"
+fi
+
+# --- 4. Audio for transcription (small), picked up by the Actions worker. ---
 ffmpeg -loglevel error -i "$VID_FILE" -vn -ac 1 -ar 16000 -c:a libopus -b:a 24k \
   "$LIBDIR/audio.opus" 2>>"$LOGFILE" || log "audio extract failed"
 
-# --- 5. Archive full video to Drive (NOT to the repo). Drive path kept LOCAL. ---
-ARCHIVED="no"
-if command -v rclone >/dev/null 2>&1 && [ -n "${DRIVE_REMOTE:-}" ]; then
-  if rclone copyto "$VID_FILE" "${DRIVE_REMOTE}:${DRIVE_PATH}/${VID_ID}.mp4" \
-        --low-level-retries 10 2>>"$LOGFILE"; then
-    ARCHIVED="yes"
-    # Local-only mapping id -> drive path (gitignored, never public):
-    python3 - "$ROOT/runner/drive_index.local.json" "$VID_ID" "${DRIVE_PATH}/${VID_ID}.mp4" <<'PY'
-import json,sys,os
-p,vid,path=sys.argv[1],sys.argv[2],sys.argv[3]
-d=json.load(open(p)) if os.path.exists(p) else {}
-d[vid]=path; json.dump(d,open(p,"w"),indent=2)
-PY
-  else
-    log "Drive upload failed for $VID_ID (kept local)"
-  fi
-fi
-
-# Public marker: archived yes/no, no link.
-python3 - "$LIBDIR/meta.json" "$ARCHIVED" <<'PY'
+# --- 5. Record what we produced in the public meta (no personal data). ---
+python3 - "$LIBDIR/meta.json" "$FPS" "$NF" "$NC" "$FRAMES_ASSET" "$FRAMES_URL" <<'PM'
 import json,sys
-p,arch=sys.argv[1],sys.argv[2]
+p,fps,nf,nc,asset,url=sys.argv[1:7]
 try: d=json.load(open(p))
 except Exception: d={}
-d["archived_to_drive"]= (arch=="yes")
-d["transcript_status"]="pending"   # Actions worker flips this to "done"
+d["frames_fps"]=int(fps); d["n_frames"]=int(nf); d["n_cuts"]=int(nc)
+d["frames_asset"]=asset
+d["frames_url"]=url          # public Release download url ("" if upload failed)
+d["video_kept_on_phone"]=True
+d["transcript_status"]="pending"
 json.dump(d,open(p,"w"),ensure_ascii=False,indent=2)
-PY
+PM
 
-# --- 6. Free phone disk unless told to keep ---
-if [ "${KEEP_VIDEO_LOCAL_AFTER_UPLOAD:-0}" = "0" ] && [ "$ARCHIVED" = "yes" ]; then
-  rm -f "$VID_FILE"
-fi
-
-log "done $VID_ID (sheets=$([ -f "$LIBDIR/sheet_0.jpg" ] && echo yes || echo no), audio=$([ -f "$LIBDIR/audio.opus" ] && echo yes || echo no), drive=$ARCHIVED)"
+log "done $VID_ID (frames=$NF fps=$FPS, cuts=$NC, release=$([ -n "$FRAMES_URL" ] && echo yes || echo no), audio=$([ -f "$LIBDIR/audio.opus" ] && echo yes || echo no))"
 exit 0

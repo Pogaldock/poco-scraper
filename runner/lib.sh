@@ -60,6 +60,39 @@ ntfy() {
 # Optional cookies (beats YouTube's bot-check reliably). Gitignored, local only.
 cookies_arg() { [ -f "$RUNNER/cookies.txt" ] && printf -- '--cookies %s' "$RUNNER/cookies.txt"; }
 
+# Upload a file as an asset on the 'frames' GitHub Release (creating the release
+# once). Echoes the public browser_download_url on success, nothing on failure.
+# Never logs the token. Keeps big frame zips OFF the git tree so clones stay fast.
+RELEASE_TAG="${RELEASE_TAG:-frames}"
+upload_release_asset() {
+  local file="$1" name="$2"
+  [ -n "${GH_TOKEN:-}" ] && [ -n "${GH_REPO:-}" ] || { log "release: GH_TOKEN/GH_REPO missing"; return 1; }
+  local api="https://api.github.com/repos/$GH_REPO"
+  local auth="Authorization: Bearer $GH_TOKEN"
+  local rid
+  rid=$(curl -fsS -H "$auth" -H "Accept: application/vnd.github+json" \
+        "$api/releases/tags/$RELEASE_TAG" 2>/dev/null \
+        | python3 -c 'import json,sys;print(json.load(sys.stdin).get("id",""))' 2>/dev/null)
+  if [ -z "$rid" ]; then
+    rid=$(curl -fsS -X POST -H "$auth" -H "Accept: application/vnd.github+json" "$api/releases" \
+          -d "{\"tag_name\":\"$RELEASE_TAG\",\"name\":\"Dense frame packs\",\"body\":\"Per-video dense frame zips (public video frames, no personal data).\"}" \
+          2>/dev/null | python3 -c 'import json,sys;print(json.load(sys.stdin).get("id",""))' 2>/dev/null)
+  fi
+  [ -z "$rid" ] && { log "release: could not get/create release"; return 1; }
+  # overwrite an existing asset of the same name (re-scrape)
+  local aid
+  aid=$(curl -fsS -H "$auth" -H "Accept: application/vnd.github+json" \
+        "$api/releases/$rid/assets?per_page=100" 2>/dev/null \
+        | python3 -c "import json,sys;a=[x for x in json.load(sys.stdin) if x.get('name')=='$name'];print(a[0]['id'] if a else '')" 2>/dev/null)
+  [ -n "$aid" ] && curl -fsS -X DELETE -H "$auth" "$api/releases/assets/$aid" >/dev/null 2>&1
+  local url
+  url=$(curl -fsS -X POST -H "$auth" -H "Content-Type: application/zip" --data-binary @"$file" \
+        "https://uploads.github.com/repos/$GH_REPO/releases/$rid/assets?name=$name" 2>/dev/null \
+        | python3 -c 'import json,sys;print(json.load(sys.stdin).get("browser_download_url",""))' 2>/dev/null)
+  [ -z "$url" ] && { log "release: upload failed for $name"; return 1; }
+  echo "$url"
+}
+
 # Ensure the bgutil PO-token server is running (YouTube needs it for real formats).
 # Self-healing: if the port isn't answering, (re)start it. Called before downloads.
 ensure_pot() {

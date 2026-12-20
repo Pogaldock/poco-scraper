@@ -35,3 +35,6 @@ frames/
 
 # Learned adaptive-rate state (local; visible via heartbeat):
 runner/state/
+
+# Master source videos kept on the phone (never committed; re-render source):
+videos/
