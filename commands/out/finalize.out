@@ -1,0 +1,15 @@
+# 2026-12-20T22:33:50Z  finalize
+=== boot script installed ===
+#!/data/data/com.termux/files/usr/bin/bash
+termux-wake-lock
+cd ~/poco-scraper
+while true; do
+  bash runner/run.sh >> logs/boot.log 2>&1
+  echo "[watchdog] run.sh exited $(date -u); restarting in 5s" >> logs/boot.log
+  sleep 5
+done
+=== pacing ===
+DOWNLOAD_GAP_SECONDS=120
+BACKOFF_SECONDS=600
+=== POT server ===
+{"server_uptime":693.689668642,"version":"2.0.2"}# exit=0
