@@ -1,5 +1,3 @@
-[youtube] dQw4w9WgXcQ: Downloading tv downgraded player API JSON
-[info] dQw4w9WgXcQ: Downloading subtitles: en-en, en-orig, en, en-de-DE, en-ja, en-pt-BR, en-es-419
 ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-formats for a list of available formats
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [22:07:49] rebase hit a snag; aborting rebase, will retry next cycle
@@ -58,3 +56,5 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [23:22:11] runner starting (v1)
 [23:22:12] selftest: deps_ok=1 youtube=error cookies=yes
 [23:22:17] running command: deepframes
+[23:34:52] runner code updated; reloading
+[23:34:52] runner starting (v1)
