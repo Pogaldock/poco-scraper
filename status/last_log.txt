@@ -1,5 +1,3 @@
-  git config --global user.email "you@example.com"
-  git config --global user.name "Your Name"
 
 to set your account's default identity.
 Omit --global to set the identity only in this repository.
@@ -58,3 +56,5 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [22:20:21] running command: setup_pot
 [22:24:47] running command: check_pot
 [22:26:28] running command: dltest
+[22:29:30] runner code updated; reloading
+[22:29:30] runner starting (v1)
