@@ -1,9 +1,3 @@
-
-to set your account's default identity.
-Omit --global to set the identity only in this repository.
-
-fatal: unable to auto-detect email address (got 'u0_a296@localhost.(none)')
-[22:01:28] rebase hit a snag; aborting rebase, will retry next cycle
 Committer identity unknown
 
 *** Please tell me who you are.
@@ -58,3 +52,9 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [22:39:39] running command: exact
 [22:43:42] runner code updated; reloading
 [22:43:42] runner starting (v1)
+[22:43:43] selftest: deps_ok=1 youtube=error cookies=yes
+[22:43:49] download start
+[22:44:11] building contact sheets for dQw4w9WgXcQ
+2026/12/20 22:44:48 CRITICAL: Failed to create file system for destination "gdrive:scrape/videos/": drive: failed when making oauth client: failed to create oauth client: empty token found - please run "rclone config reconnect gdrive:"
+[22:44:48] Drive upload failed for dQw4w9WgXcQ (kept local)
+[22:44:49] done dQw4w9WgXcQ (sheets=yes, audio=yes, drive=no)
