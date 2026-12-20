@@ -63,6 +63,8 @@ expand_channel() {
 }
 
 while true; do
+  # re-read config each loop so pacing/backoff changes apply without a restart
+  set -a; [ -f "$RUNNER/config.env" ] && . "$RUNNER/config.env" 2>/dev/null; set +a
   sync_repo
   # Auto-update: if I pushed new runner code, reload into it (no manual restart).
   if [ "$(code_sum)" != "$SELF_SUM" ]; then
