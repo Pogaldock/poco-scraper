@@ -13,6 +13,23 @@ LAST_DL=0
 COOLDOWN_UNTIL=0   # after a 429 we pause DOWNLOADS until this time, but the
                    # loop keeps polling (self-update + commands stay responsive)
 
+# --- Adaptive download rate (AIMD) ------------------------------------------
+# There is no fixed "safe" rate; it depends on this IP/account. So we probe for
+# it: shave the gap after every clean download (speed up), double it on a 429 or
+# bot-check (back off), and settle in a sawtooth just under the ceiling. The
+# learned gap is persisted so a reboot/reload keeps what it found.
+MIN_GAP="${MIN_GAP_SECONDS:-12}"     # floor (~300 videos/hr, YouTube's line)
+MAX_GAP="${MAX_GAP_SECONDS:-300}"    # ceiling after repeated blocks
+GAP_STEP="${GAP_STEP_SECONDS:-3}"    # speed-up per clean download
+RATE_STATE="$RUNNER/state/rate.env"
+mkdir -p "$RUNNER/state"
+CUR_GAP="${START_GAP_SECONDS:-30}"
+[ -f "$RATE_STATE" ] && . "$RATE_STATE" 2>/dev/null   # restore learned gap
+[ "$CUR_GAP" -lt "$MIN_GAP" ] 2>/dev/null && CUR_GAP="$MIN_GAP"
+[ "$CUR_GAP" -gt "$MAX_GAP" ] 2>/dev/null && CUR_GAP="$MAX_GAP"
+save_gap() { echo "CUR_GAP=$CUR_GAP" > "$RATE_STATE"; }
+save_gap
+
 # Self-update: checksum the runner's own code. After each sync, if the code
 # changed on disk (I pushed a fix), re-exec so the new version takes over.
 # This is why no future fix needs a manual restart.
@@ -83,7 +100,7 @@ while true; do
     log "low disk (${FREE_MB}MB free); pausing downloads"
     sleep "${POLL_SECONDS:-30}"; continue
   fi
-  if [ -n "$JOB" ] && [ "$NOW" -ge "$COOLDOWN_UNTIL" ] && [ $((NOW - LAST_DL)) -ge "${DOWNLOAD_GAP_SECONDS:-90}" ]; then
+  if [ -n "$JOB" ] && [ "$NOW" -ge "$COOLDOWN_UNTIL" ] && [ $((NOW - LAST_DL)) -ge "$CUR_GAP" ]; then
     URL="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("url",""))' "$JOB" 2>/dev/null)"
     CHAN="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("channel",""))' "$JOB" 2>/dev/null)"
     LIM="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("limit",10))' "$JOB" 2>/dev/null)"
@@ -97,14 +114,18 @@ while true; do
       heartbeat "downloading" "$(basename "$JOB" .json)"
       bash "$RUNNER/process_video.sh" "$URL"; rc=$?
       if [ "$rc" -eq 10 ]; then
-        # Non-blocking cooldown: pause downloads, but keep the loop alive so
-        # self-update and commands still work. Job stays queued to retry later.
+        # Back off HARD (multiplicative): double the gap, cool down. Loop stays
+        # alive (self-update + commands still work); job stays queued to retry.
+        CUR_GAP=$(( CUR_GAP * 2 )); [ "$CUR_GAP" -gt "$MAX_GAP" ] && CUR_GAP="$MAX_GAP"; save_gap
         COOLDOWN_UNTIL=$(( $(date +%s) + ${BACKOFF_SECONDS:-900} ))
-        log "429; downloads paused ${BACKOFF_SECONDS:-900}s (job stays queued)"
-        heartbeat "cooldown-429" "" "rate limited; downloads paused"
-        ntfy "poco: YouTube rate-limited; downloads paused briefly"
+        log "429/bot-check; gap->${CUR_GAP}s, downloads paused ${BACKOFF_SECONDS:-900}s (job stays queued)"
+        heartbeat "cooldown-429" "" "rate limited; gap now ${CUR_GAP}s"
+        ntfy "poco: rate-limited; backing off to ${CUR_GAP}s gap"
         continue
       elif [ "$rc" -eq 0 ]; then
+        # Clean run: speed up GENTLY (additive) toward the floor.
+        CUR_GAP=$(( CUR_GAP - GAP_STEP )); [ "$CUR_GAP" -lt "$MIN_GAP" ] && CUR_GAP="$MIN_GAP"; save_gap
+        log "clean; gap->${CUR_GAP}s"
         mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
         LAST_DL=$(date +%s)
       else

@@ -29,3 +29,6 @@ work/
 frames/
 # OS junk:
 .DS_Store
+
+# Learned adaptive-rate state (local; visible via heartbeat):
+runner/state/

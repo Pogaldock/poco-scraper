@@ -45,6 +45,7 @@ heartbeat() {
   "queue_depth": ${qd:-0},
   "last_error": $(printf '%s' "${err}" | python3 -c 'import json,sys; print(json.dumps(sys.stdin.read()))' 2>/dev/null || echo '""'),
   "disk_free_mb": ${disk:-0},
+  "rate_gap_s": ${CUR_GAP:-0},
   "runner_version": "1"
 }
 EOF
