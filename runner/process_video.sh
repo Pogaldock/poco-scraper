@@ -17,31 +17,37 @@ cleanup() { cd "$ROOT"; rm -rf "$JOBDIR"; }
 trap cleanup EXIT
 
 log "download start"
-# --- 1. Download (paced, polite). Capture output to detect 429. ---
+# --- 1. Download (paced). Subtitles use EXACT lang codes, never 'en.*':
+#        'en.*' matches every auto-translated track (en-de-DE, en-fr-FR, ...),
+#        firing a request burst that trips a subtitle-only 429. Success is
+#        judged by "is the video on disk", so a subtitle/metadata hiccup never
+#        discards a good video or pauses the queue. ---
 DL_LOG="$JOBDIR/dl.log"
-if ! yt-dlp \
+yt-dlp \
       --no-playlist \
       --no-warnings \
       --retries 10 --fragment-retries 10 \
       $(cookies_arg) \
       --sleep-requests 2 --min-sleep-interval 2 --max-sleep-interval 6 \
       --write-info-json \
-      --write-auto-subs --sub-langs 'en.*' --sub-format vtt \
+      --write-auto-subs --write-subs --sub-langs 'en,en-orig' --sub-format vtt \
       -f 'bv*[height<=1080]+ba/b[height<=1080]/b' \
       --merge-output-format mp4 \
-      -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1; then
-  if grep -qiE '429|too many requests|rate.?limit|sign in to confirm' "$DL_LOG"; then
-    log "rate-limited (429) on download"
-    exit 10
-  fi
-  log "download failed (non-429); see today's log"
-  sed -e 's/[A-Za-z0-9_-]\{20,\}/[REDACTED]/g' "$DL_LOG" | tail -5 >> "$LOGFILE"
-  exit 1
-fi
+      -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1 || true
 
 VID_FILE="$(ls v.mp4 v.mkv v.webm 2>/dev/null | head -1)"
 INFO_JSON="$(ls v.info.json 2>/dev/null | head -1)"
-[ -z "$VID_FILE" ] && { log "no video file after download"; exit 1; }
+if [ -z "$VID_FILE" ]; then
+  # No video on disk => a real failure. Only here does 429 mean "back off".
+  if grep -qiE '429|too many requests|rate.?limit|sign in to confirm' "$DL_LOG"; then
+    log "rate-limited (429): no video produced, backing off"
+    exit 10
+  fi
+  log "download failed (no video, non-429); see today's log"
+  sed -e 's/[A-Za-z0-9_-]\{20,\}/[REDACTED]/g' "$DL_LOG" | tail -5 >> "$LOGFILE"
+  exit 1
+fi
+grep -qiE '429|too many requests' "$DL_LOG" && log "note: 429 on subtitles only; video kept"
 
 # --- 2. Identify + build public meta.json (public fields only). ---
 VID_ID="$(python3 - "$INFO_JSON" <<'PY'
