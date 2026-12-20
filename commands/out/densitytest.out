@@ -1,0 +1,13 @@
+# 2026-12-20T23:17:39Z  densitytest
+downloading test short (Jenny Hoyos speed pizza)...
+video=v.mp4 dur=49.294000s
+Unrecognized option 'vsync'.
+Error splitting the argument list: Option not found
+frames: current=25 dense=49 cuts=0
+sizes:
+total 11956
+-rw-------. 1 u0_a296 u0_a296 2666193 Dec 21 00:18 A_current_0.jpg
+-rw-------. 1 u0_a296 u0_a296 5754306 Dec 21 00:18 B_dense_0.jpg
+-rw-------. 1 u0_a296 u0_a296 3658147 Dec 21 00:18 B_dense_1.jpg
+-rw-------. 1 u0_a296 u0_a296  148976 Dec 21 00:18 audio.opus
+# exit=0
