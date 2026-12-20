@@ -1,0 +1,7 @@
+# 2026-12-20T22:24:47Z  check_pot
+server proc:
+11605
+ping:
+{"server_uptime":150.957334891,"version":"2.0.2"}--- pot_server.log tail ---
+Started POT server (v2.0.2) on address [::1]:4416, 127.0.0.1:4416
+# exit=0
