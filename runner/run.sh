@@ -10,6 +10,8 @@
 log "runner starting (v1)"
 heartbeat "starting"
 LAST_DL=0
+COOLDOWN_UNTIL=0   # after a 429 we pause DOWNLOADS until this time, but the
+                   # loop keeps polling (self-update + commands stay responsive)
 
 # Self-update: checksum the runner's own code. After each sync, if the code
 # changed on disk (I pushed a fix), re-exec so the new version takes over.
@@ -62,7 +64,7 @@ while true; do
 
   JOB="$(next_job)"
   NOW=$(date +%s)
-  if [ -n "$JOB" ] && [ $((NOW - LAST_DL)) -ge "${DOWNLOAD_GAP_SECONDS:-90}" ]; then
+  if [ -n "$JOB" ] && [ "$NOW" -ge "$COOLDOWN_UNTIL" ] && [ $((NOW - LAST_DL)) -ge "${DOWNLOAD_GAP_SECONDS:-90}" ]; then
     URL="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("url",""))' "$JOB" 2>/dev/null)"
     CHAN="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("channel",""))' "$JOB" 2>/dev/null)"
     LIM="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("limit",10))' "$JOB" 2>/dev/null)"
@@ -75,12 +77,12 @@ while true; do
       heartbeat "downloading" "$(basename "$JOB" .json)"
       bash "$RUNNER/process_video.sh" "$URL"; rc=$?
       if [ "$rc" -eq 10 ]; then
-        log "backing off ${BACKOFF_SECONDS:-3600}s after 429"
-        heartbeat "backoff-429" "" "rate limited; sleeping"
-        ntfy "poco: rate-limited, backing off"
-        sync_repo
-        sleep "${BACKOFF_SECONDS:-3600}"
-        LAST_DL=$(date +%s)
+        # Non-blocking cooldown: pause downloads, but keep the loop alive so
+        # self-update and commands still work. Job stays queued to retry later.
+        COOLDOWN_UNTIL=$(( $(date +%s) + ${BACKOFF_SECONDS:-900} ))
+        log "429; downloads paused ${BACKOFF_SECONDS:-900}s (job stays queued)"
+        heartbeat "cooldown-429" "" "rate limited; downloads paused"
+        ntfy "poco: YouTube rate-limited; downloads paused briefly"
         continue
       elif [ "$rc" -eq 0 ]; then
         mv "$JOB" "$ROOT/queue/done/" 2>/dev/null

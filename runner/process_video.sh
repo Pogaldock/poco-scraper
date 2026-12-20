@@ -22,6 +22,8 @@ DL_LOG="$JOBDIR/dl.log"
 if ! yt-dlp \
       --no-playlist \
       --no-warnings \
+      --retries 10 --fragment-retries 10 \
+      --extractor-args "youtube:player_client=android,web_safari" \
       --sleep-requests 2 --min-sleep-interval 2 --max-sleep-interval 6 \
       --write-info-json \
       --write-auto-subs --sub-langs 'en.*' --sub-format vtt \
