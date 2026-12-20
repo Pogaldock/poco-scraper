@@ -21,11 +21,11 @@ yes | pkg update -y || true
 yes | pkg upgrade -y || true
 PKGS="git ffmpeg imagemagick python rclone openssh termux-api"
 pkg install -y $PKGS || { echo "retrying package install in 4s..."; sleep 4; pkg install -y $PKGS; }
-# Verify the critical tools actually landed; stop with a clear message if not.
+# Install yt-dlp BEFORE verifying (ordering bug fixed), then check everything once.
+pip install --upgrade yt-dlp || echo "yt-dlp pip install had an issue (will re-check)"
+hash -r   # refresh the shell's command lookup so freshly-installed tools are found
 MISSING=""
 for b in git ffmpeg montage python rclone yt-dlp; do command -v "$b" >/dev/null 2>&1 || MISSING="$MISSING $b"; done
-pip install --upgrade yt-dlp || echo "yt-dlp pip install had an issue (will re-check)"
-command -v yt-dlp >/dev/null 2>&1 || MISSING="$MISSING yt-dlp"
 if [ -n "$MISSING" ]; then
   echo
   echo "!! These tools didn't install:$MISSING"
