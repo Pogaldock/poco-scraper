@@ -34,7 +34,9 @@ log() {
 heartbeat() {
   local state="$1" vid="${2:-}" err="${3:-}"
   local qd; qd=$(find "$ROOT/queue" -maxdepth 1 -name '*.json' 2>/dev/null | wc -l | tr -d ' ')
-  local disk; disk=$(df -Pm "$ROOT" 2>/dev/null | awk 'NR==2{print $4}')
+  local disk; disk=$(df -Pk "$ROOT" 2>/dev/null | awk 'NR==2{print int($4/1024)}')
+  # Publish a tail of the live log (which itself is NOT tracked) for remote eyes.
+  tail -n 60 "$LOGFILE" 2>/dev/null > "$ROOT/status/last_log.txt"
   cat > "$ROOT/status/heartbeat.json" <<EOF
 {
   "ts": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
@@ -58,9 +60,10 @@ ntfy() {
 # we never `git add -A` across the tree, so a stray secret file can't be swept in.
 stage_and_commit() {
   cd "$ROOT" || return 1
-  git add -- status/heartbeat.json logs library queue/done commands/out 2>/dev/null
-  # Record consumption of queue items / commands (these dirs are safe):
-  git add -- queue commands 2>/dev/null
+  # status covers heartbeat.json + last_log.txt; library = artifacts;
+  # queue/commands cover new items, consumption, done/ and out/.
+  # NOTE: logs/ is intentionally NOT added (live log is gitignored).
+  git add -- status library queue commands 2>/dev/null
   if ! git diff --cached --quiet; then
     git -c user.name="$GIT_USER_NAME" -c user.email="$GIT_USER_EMAIL" \
         commit -q -m "runner: update $(date -u +%H:%M:%SZ)" 2>>"$LOGFILE"

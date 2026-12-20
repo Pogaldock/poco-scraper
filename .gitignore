@@ -12,6 +12,10 @@ tailscaled.state
 *.pem
 # Local-only mapping of video id -> your Drive path (keeps Drive private):
 runner/drive_index.local.json
+# Live-appended run log: NEVER track it (constant writes = perpetually dirty
+# tree = git pull --rebase fails). A tail snapshot is published as
+# status/last_log.txt instead.
+logs/*.log
 # Work scratch, downloaded media, extracted frames/audio (never pushed):
 work/
 *.mp4
