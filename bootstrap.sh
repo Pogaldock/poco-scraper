@@ -14,7 +14,11 @@ say(){ printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
 ask(){ local p="$1" v; read -r -p "$p" v; printf '%s' "$v"; }
 
 say "1/6  Installing packages (git, ffmpeg, imagemagick, python, rclone, openssh)"
+# Termux ships a partial base; the mirror is usually ahead. Installing new
+# packages against old libs breaks dynamic linking (the libplacebo/ffmpeg
+# 'CANNOT LINK EXECUTABLE' error). Upgrade everything together FIRST.
 yes | pkg update -y || true
+yes | pkg upgrade -y || true
 PKGS="git ffmpeg imagemagick python rclone openssh termux-api"
 pkg install -y $PKGS || { echo "retrying package install in 4s..."; sleep 4; pkg install -y $PKGS; }
 # Verify the critical tools actually landed; stop with a clear message if not.
