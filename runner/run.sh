@@ -23,7 +23,9 @@ SELF_SUM="$(code_sum)"
 # 1) git identity, so a commit can never fail on "unknown committer".
 git -C "$ROOT" config user.email "${GIT_USER_EMAIL:-poco-runner@users.noreply.github.com}" 2>/dev/null
 git -C "$ROOT" config user.name  "${GIT_USER_NAME:-poco-runner}" 2>/dev/null
-# 2) run the self-test and publish the verdict before entering the loop.
+# 2) make sure the PO-token server is up (YouTube downloads need it).
+ensure_pot
+# 3) run the self-test and publish the verdict before entering the loop.
 selftest
 sync_repo
 
@@ -89,6 +91,7 @@ while true; do
       expand_channel "$CHAN" "$LIM"
       mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
     elif [ -n "$URL" ]; then
+      ensure_pot   # token server must be up for YouTube to return real formats
       heartbeat "downloading" "$(basename "$JOB" .json)"
       bash "$RUNNER/process_video.sh" "$URL"; rc=$?
       if [ "$rc" -eq 10 ]; then

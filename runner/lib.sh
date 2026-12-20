@@ -59,6 +59,19 @@ ntfy() {
 # Optional cookies (beats YouTube's bot-check reliably). Gitignored, local only.
 cookies_arg() { [ -f "$RUNNER/cookies.txt" ] && printf -- '--cookies %s' "$RUNNER/cookies.txt"; }
 
+# Ensure the bgutil PO-token server is running (YouTube needs it for real formats).
+# Self-healing: if the port isn't answering, (re)start it. Called before downloads.
+ensure_pot() {
+  curl -s -m 5 http://127.0.0.1:4416/ping >/dev/null 2>&1 && return 0
+  local main="$HOME/bgutil/server/build/main.js"
+  [ -f "$main" ] || { log "POT server not installed ($main missing)"; return 1; }
+  log "POT server down; starting it"
+  pkill -f 'bgutil.*main.js' 2>/dev/null
+  setsid node "$main" >> "$ROOT/logs/pot_server.log" 2>&1 < /dev/null &
+  sleep 4
+  curl -s -m 5 http://127.0.0.1:4416/ping >/dev/null 2>&1 && log "POT server up" || log "POT server failed to start"
+}
+
 # Startup self-test: checks deps + probes YouTube reachability (metadata only,
 # no download) and writes a plain verdict to status/selftest.json so health is
 # knowable from the repo without reading logs.
