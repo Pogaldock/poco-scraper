@@ -68,3 +68,20 @@ Cloning into '/data/data/com.termux/files/home/bgutil'...
 + cd /data/data/com.termux/files/home/bgutil/server
 + npm install --no-audit --no-fund
 npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
+
+added 316 packages in 2m
++ npx tsc
+npm notice run bgutil-ytdlp-pot-provider@2.0.2 npx
+npm notice run 'tsc'
+++ date -u
++ echo 'BUILD_DONE Sun Dec 20 22:22:16 UTC 2026'
+BUILD_DONE Sun Dec 20 22:22:16 UTC 2026
++ pkill -f 'bgutil.*main.js'
++ sleep 4
++ setsid node /data/data/com.termux/files/home/bgutil/server/build/main.js
++ curl -s -m 8 http://127.0.0.1:4416/ping
++ echo ' POT_DOWN'
+ POT_DOWN
+++ date -u
++ echo 'DONE Sun Dec 20 22:22:20 UTC 2026'
+DONE Sun Dec 20 22:22:20 UTC 2026
