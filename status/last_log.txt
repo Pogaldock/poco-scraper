@@ -1,12 +1,4 @@
 
-fatal: unable to auto-detect email address (got 'u0_a296@localhost.(none)')
-[21:59:53] rebase hit a snag; aborting rebase, will retry next cycle
-Committer identity unknown
-
-*** Please tell me who you are.
-
-Run
-
   git config --global user.email "you@example.com"
   git config --global user.name "Your Name"
 
@@ -58,3 +50,11 @@ Omit --global to set the identity only in this repository.
 fatal: unable to auto-detect email address (got 'u0_a296@localhost.(none)')
 [22:01:59] rebase hit a snag; aborting rebase, will retry next cycle
 [22:02:24] runner starting (v1)
+[22:02:25] selftest: deps_ok=1 youtube=error cookies=yes
+[22:02:30] download start
+[22:02:40] download failed (non-429); see today's log
+[youtube] jNQXAC9IVRw: Downloading player 32ecd6ef-tcl
+[youtube] Sleeping 2.0 seconds ...
+[youtube] jNQXAC9IVRw: Downloading tv downgraded player API JSON
+[info] jNQXAC9IVRw: Downloading subtitles: en-en, en-de
+ERROR: [youtube] jNQXAC9IVRw: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
