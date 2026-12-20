@@ -43,13 +43,12 @@ or a whole channel's latest N:
 
 - **Status:** read `status/heartbeat.json` and `logs/`.
 - **Run a fix remotely:** drop `commands/<name>.sh`; the phone runs it next poll
-  and writes sanitised output to `commands/out/<name>.out`.
-- **Live SSH (optional):** install the Tailscale app on the phone, run `sshd`
-  in Termux (`sshd`, port 8022), and SSH to the phone's tailnet IP.
+  and writes sanitised output to `commands/out/<name>.out`. This is the whole
+  remote-control surface, no inbound connection to the phone is needed.
 
 ## Setup (on the Poco)
 
-1. Install **Termux**, **Termux:Boot**, and (optional) **Tailscale** from F-Droid.
+1. Install **Termux** and **Termux:Boot** from F-Droid.
 2. In Termux run:
    ```
    curl -fsSL https://raw.githubusercontent.com/Pogaldock/poco-scraper/main/bootstrap.sh | bash
