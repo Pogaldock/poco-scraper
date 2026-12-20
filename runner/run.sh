@@ -10,6 +10,7 @@
 log "runner starting (v1)"
 heartbeat "starting"
 LAST_DL=0
+CONSEC_429=0       # consecutive 429s -> exponential cooldown so a hot IP cools
 COOLDOWN_UNTIL=0   # after a 429 we pause DOWNLOADS until this time, but the
                    # loop keeps polling (self-update + commands stay responsive)
 
@@ -117,13 +118,19 @@ while true; do
         # Back off HARD (multiplicative): double the gap, cool down. Loop stays
         # alive (self-update + commands still work); job stays queued to retry.
         CUR_GAP=$(( CUR_GAP * 2 )); [ "$CUR_GAP" -gt "$MAX_GAP" ] && CUR_GAP="$MAX_GAP"; save_gap
-        COOLDOWN_UNTIL=$(( $(date +%s) + ${BACKOFF_SECONDS:-900} ))
-        log "429/bot-check; gap->${CUR_GAP}s, downloads paused ${BACKOFF_SECONDS:-900}s (job stays queued)"
-        heartbeat "cooldown-429" "" "rate limited; gap now ${CUR_GAP}s"
-        ntfy "poco: rate-limited; backing off to ${CUR_GAP}s gap"
+        # Exponential cooldown: 1st 429 = BACKOFF, then x2 each consecutive 429,
+        # capped. A hot IP needs to actually cool, not be poked every 10 min.
+        CONSEC_429=$(( CONSEC_429 + 1 ))
+        COOL=$(( ${BACKOFF_SECONDS:-600} * (1 << (CONSEC_429 > 6 ? 6 : CONSEC_429 - 1)) ))
+        MAXCOOL="${MAX_BACKOFF_SECONDS:-3600}"; [ "$COOL" -gt "$MAXCOOL" ] && COOL="$MAXCOOL"
+        COOLDOWN_UNTIL=$(( $(date +%s) + COOL ))
+        log "429/bot-check #$CONSEC_429; gap->${CUR_GAP}s, downloads paused ${COOL}s (job stays queued)"
+        heartbeat "cooldown-429" "" "rate limited (#$CONSEC_429); paused ${COOL}s"
+        ntfy "poco: rate-limited (#$CONSEC_429); cooling ${COOL}s"
         continue
       elif [ "$rc" -eq 0 ]; then
-        # Clean run: speed up GENTLY (additive) toward the floor.
+        # Clean run: speed up GENTLY (additive) toward the floor; reset 429 streak.
+        CONSEC_429=0
         CUR_GAP=$(( CUR_GAP - GAP_STEP )); [ "$CUR_GAP" -lt "$MIN_GAP" ] && CUR_GAP="$MIN_GAP"; save_gap
         log "clean; gap->${CUR_GAP}s"
         mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
