@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-20T21:37:36Z",
-  "state": "starting",
+  "ts": "2026-12-20T21:37:48Z",
+  "state": "backoff-429",
   "current_video_id": "",
   "queue_depth": 1,
-  "last_error": "",
+  "last_error": "rate limited; sleeping",
   "disk_free_mb": 92923,
   "runner_version": "1"
 }
