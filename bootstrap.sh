@@ -5,7 +5,8 @@
 # It installs tools, clones the repo, walks you through the 3 logins, and sets
 # the runner to start on boot. Nothing secret is ever committed.
 
-set -e
+# No `set -e`: we handle failures explicitly and show output, so a flaky
+# package mirror can't kill the whole setup silently.
 REPO_SSH_NAME="poco-scraper"
 REPO="Pogaldock/poco-scraper"
 DEST="$HOME/$REPO_SSH_NAME"
@@ -13,9 +14,21 @@ say(){ printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
 ask(){ local p="$1" v; read -r -p "$p" v; printf '%s' "$v"; }
 
 say "1/6  Installing packages (git, ffmpeg, imagemagick, python, rclone, openssh)"
-pkg update -y >/dev/null 2>&1 || true
-pkg install -y git ffmpeg imagemagick python rclone openssh termux-api >/dev/null 2>&1
-pip install -q --upgrade yt-dlp
+yes | pkg update -y || true
+PKGS="git ffmpeg imagemagick python rclone openssh termux-api"
+pkg install -y $PKGS || { echo "retrying package install in 4s..."; sleep 4; pkg install -y $PKGS; }
+# Verify the critical tools actually landed; stop with a clear message if not.
+MISSING=""
+for b in git ffmpeg montage python rclone yt-dlp; do command -v "$b" >/dev/null 2>&1 || MISSING="$MISSING $b"; done
+pip install --upgrade yt-dlp || echo "yt-dlp pip install had an issue (will re-check)"
+command -v yt-dlp >/dev/null 2>&1 || MISSING="$MISSING yt-dlp"
+if [ -n "$MISSING" ]; then
+  echo
+  echo "!! These tools didn't install:$MISSING"
+  echo "   Run 'pkg install -y $PKGS' yourself to see the real error, then re-run this bootstrap."
+  exit 1
+fi
+echo "packages OK."
 
 say "2/6  Getting the code"
 if [ -d "$DEST/.git" ]; then git -C "$DEST" pull -q || true; else git clone -q "https://github.com/$REPO.git" "$DEST"; fi
