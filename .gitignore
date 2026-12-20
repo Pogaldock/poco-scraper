@@ -25,6 +25,9 @@ work/
 *.webm
 *.m4a
 *.opus
+# ...but DO keep the small mono audio we hand to CI for transcription
+# (deleted by the transcribe workflow once transcript.txt is written):
+!library/**/audio.opus
 *.part
 frames/
 # OS junk:

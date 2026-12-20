@@ -76,20 +76,30 @@ SUB="$(ls v*.vtt 2>/dev/null | head -1)"
 [ -n "$SUB" ] && cp "$SUB" "$LIBDIR/captions.vtt"
 
 log "building contact sheets for $VID_ID"
-# --- 3. Contact sheets: sample 1 frame / SECS_PER_FRAME, burn timestamp, tile. ---
-mkdir -p frames
+# --- 3. Contact sheets. Two timestamped grids, cells SHEET_THUMB_W wide:
+#   (a) sheet_*  steady grid, 1 frame / SECS_PER_FRAME (default 1s) for rhythm/pacing
+#   (b) cuts_*   one frame at every hard cut (scene change) so no transition is
+#               missed whatever the cadence -- the real tool for editing analysis.
+mkdir -p frames cuts
 FONT="$PREFIX/share/fonts/TTF/DejaVuSans.ttf"; [ -f "$FONT" ] || FONT=""
-DRAW="drawtext=text='%{pts\\:hms}':x=8:y=8:fontsize=26:fontcolor=white:box=1:boxcolor=black@0.6"
-[ -n "$FONT" ] && DRAW="drawtext=fontfile=$FONT:text='%{pts\\:hms}':x=8:y=8:fontsize=26:fontcolor=white:box=1:boxcolor=black@0.6"
+DRAW="drawtext=text='%{pts\\:hms}':x=8:y=8:fontsize=24:fontcolor=white:box=1:boxcolor=black@0.6"
+[ -n "$FONT" ] && DRAW="drawtext=fontfile=$FONT:text='%{pts\\:hms}':x=8:y=8:fontsize=24:fontcolor=white:box=1:boxcolor=black@0.6"
+TW="${SHEET_THUMB_W:-512}"; TILE="${SHEET_TILE:-5x6}"
+# (a) steady grid
 ffmpeg -loglevel error -i "$VID_FILE" \
-  -vf "fps=1/${SECS_PER_FRAME:-2},${DRAW},scale=${SHEET_THUMB_W:-360}:-1" \
-  -q:v 4 "frames/f%05d.jpg" 2>>"$LOGFILE"
-NFRAMES=$(ls frames/*.jpg 2>/dev/null | wc -l | tr -d ' ')
-if [ "${NFRAMES:-0}" -gt 0 ]; then
-  # montage auto-paginates into sheet_0.jpg, sheet_1.jpg ... when frames exceed the tile.
-  montage frames/*.jpg -tile "${SHEET_TILE:-5x6}" -geometry +3+3 \
-    -background '#111' "$LIBDIR/sheet_%d.jpg" 2>>"$LOGFILE" || \
-    log "montage failed (is imagemagick installed?)"
+  -vf "fps=1/${SECS_PER_FRAME:-1},${DRAW},scale=${TW}:-1" \
+  -q:v 3 "frames/f%05d.jpg" 2>>"$LOGFILE"
+if [ "$(ls frames/*.jpg 2>/dev/null | wc -l | tr -d ' ')" -gt 0 ]; then
+  montage frames/*.jpg -tile "$TILE" -geometry +3+3 -background '#111' \
+    "$LIBDIR/sheet_%d.jpg" 2>>"$LOGFILE" || log "montage failed (imagemagick?)"
+fi
+# (b) scene-cut grid (one frame per hard cut)
+ffmpeg -loglevel error -i "$VID_FILE" \
+  -vf "select='gt(scene,${SCENE_THRESH:-0.3})',${DRAW},scale=${TW}:-1" \
+  -vsync vfr -q:v 3 "cuts/c%05d.jpg" 2>>"$LOGFILE"
+if [ "$(ls cuts/*.jpg 2>/dev/null | wc -l | tr -d ' ')" -gt 0 ]; then
+  montage cuts/*.jpg -tile "$TILE" -geometry +3+3 -background '#111' \
+    "$LIBDIR/cuts_%d.jpg" 2>>"$LOGFILE" || log "cuts montage failed"
 fi
 
 # --- 4. Audio for transcription (small), queued for the Actions worker. ---
