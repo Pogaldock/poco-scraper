@@ -1,0 +1,70 @@
+++ date -u
++ echo 'START Sun Dec 20 22:20:21 UTC 2026'
+START Sun Dec 20 22:20:21 UTC 2026
++ pkg install -y nodejs
++ yes
+No mirror or mirror group selected. You might want to select one by running 'termux-change-repo'
+Checking availability of current mirror:
+[*] https://termux.3san.dev/termux/termux-main: ok
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Hit:1 https://termux.3san.dev/termux/termux-main stable InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  c-ares libicu npm
+The following NEW packages will be installed:
+  c-ares libicu nodejs npm
+0 upgraded, 4 newly installed, 0 to remove and 0 not upgraded.
+Need to get 23.3 MB of archives.
+After this operation, 118 MB of additional disk space will be used.
+Get:1 https://termux.3san.dev/termux/termux-main stable/main aarch64 c-ares aarch64 1.34.9 [200 kB]
+Get:2 https://termux.3san.dev/termux/termux-main stable/main aarch64 libicu aarch64 79.1 [10.3 MB]
+Get:3 https://termux.3san.dev/termux/termux-main stable/main aarch64 nodejs aarch64 26.15.1 [10.7 MB]
+Get:4 https://termux.3san.dev/termux/termux-main stable/main aarch64 npm all 12.2.3 [2073 kB]
+Fetched 23.3 MB in 5s (4618 kB/s)
+Selecting previously unselected package c-ares.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 27547 files and directories currently installed.)
+Preparing to unpack .../c-ares_1.34.9_aarch64.deb ...
+Unpacking c-ares (1.34.9) ...
+Selecting previously unselected package libicu.
+Preparing to unpack .../libicu_79.1_aarch64.deb ...
+Unpacking libicu (79.1) ...
+Selecting previously unselected package nodejs.
+Preparing to unpack .../nodejs_26.15.1_aarch64.deb ...
+Unpacking nodejs (26.15.1) ...
+Selecting previously unselected package npm.
+Preparing to unpack .../archives/npm_12.2.3_all.deb ...
+Unpacking npm (12.2.3) ...
+Setting up libicu (79.1) ...
+Setting up c-ares (1.34.9) ...
+Setting up nodejs (26.15.1) ...
+Setting up npm (12.2.3) ...
+Earlier versions of npm bundled with nodejs and nodejs-lts used to set npm config foreground-scripts to true.
+This is no longer the case. If you had set this config, you might want to unset it now.
+You can do this by running: npm config delete foreground-scripts
++ node --version
+v26.15.1
++ npm --version
+12.2.3
++ pip install -U bgutil-ytdlp-pot-provider
+Collecting bgutil-ytdlp-pot-provider
+  Downloading bgutil_ytdlp_pot_provider-2.0.2-py3-none-any.whl.metadata (10 kB)
+Downloading bgutil_ytdlp_pot_provider-2.0.2-py3-none-any.whl (12 kB)
+Installing collected packages: bgutil-ytdlp-pot-provider
+Successfully installed bgutil-ytdlp-pot-provider-2.0.2
++ rm -rf /data/data/com.termux/files/home/bgutil
++ git clone --depth 1 https://github.com/Brainicism/bgutil-ytdlp-pot-provider /data/data/com.termux/files/home/bgutil
+Cloning into '/data/data/com.termux/files/home/bgutil'...
++ cd /data/data/com.termux/files/home/bgutil/server
++ npm install --no-audit --no-fund
+npm warn deprecated prebuild-install@7.1.3: No longer maintained. Please contact the author of the relevant native addon; alternatives are available.
