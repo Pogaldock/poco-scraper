@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-20T23:45:39Z",
-  "state": "cooldown-429",
+  "ts": "2026-12-20T23:45:43Z",
+  "state": "idle",
   "current_video_id": "",
   "queue_depth": 501,
-  "last_error": "rate limited; gap now 120s",
+  "last_error": "",
   "disk_free_mb": 92055,
   "rate_gap_s": 120,
   "runner_version": "1"
