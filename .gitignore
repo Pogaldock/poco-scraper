@@ -1,0 +1,25 @@
+# ---- NEVER COMMIT THESE (local-only, may contain personal info) ----
+# Real config with tokens, Drive account, Tailscale, ntfy topic:
+runner/config.env
+# Credentials / auth state of any kind:
+*.token
+*token*
+rclone.conf
+*.conf
+.rclone*
+tailscaled.state
+*.key
+*.pem
+# Local-only mapping of video id -> your Drive path (keeps Drive private):
+runner/drive_index.local.json
+# Work scratch, downloaded media, extracted frames/audio (never pushed):
+work/
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.opus
+*.part
+frames/
+# OS junk:
+.DS_Store

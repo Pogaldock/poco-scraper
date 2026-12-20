@@ -1,0 +1,82 @@
+name: transcribe
+
+# Runs on free (unlimited for public repos) GitHub-hosted runners.
+# Picks up any library/<id>/audio.opus that has no transcript yet, runs
+# Whisper, commits transcript.txt back, deletes the audio to keep the repo lean.
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"     # every 15 min; batches whatever the phone queued
+  workflow_dispatch: {}         # and a manual "run now" button
+
+concurrency:
+  group: transcribe
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  whisper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find pending audio
+        id: find
+        run: |
+          mapfile -t PENDING < <(find library -maxdepth 2 -name audio.opus 2>/dev/null | while read -r a; do
+            d="$(dirname "$a")"; [ -f "$d/transcript.txt" ] || echo "$a"; done)
+          printf '%s\n' "${PENDING[@]}" > /tmp/pending.txt
+          echo "count=${#PENDING[@]}" >> "$GITHUB_OUTPUT"
+          echo "Pending: ${#PENDING[@]}"
+
+      - name: Set up Python
+        if: steps.find.outputs.count != '0'
+        uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+
+      - name: Install Whisper + ffmpeg
+        if: steps.find.outputs.count != '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q faster-whisper
+
+      - name: Transcribe
+        if: steps.find.outputs.count != '0'
+        run: |
+          python3 - <<'PY'
+          from faster_whisper import WhisperModel
+          import json, os, pathlib
+          model = WhisperModel("base", device="cpu", compute_type="int8")
+          for a in [l.strip() for l in open("/tmp/pending.txt") if l.strip()]:
+              d = os.path.dirname(a)
+              print("transcribing", d)
+              try:
+                  segs, info = model.transcribe(a, vad_filter=True)
+                  text = "\n".join(f"[{s.start:7.2f}] {s.text.strip()}" for s in segs)
+              except Exception as e:
+                  text = ""; print("  failed:", e)
+              pathlib.Path(d, "transcript.txt").write_text(text, encoding="utf-8")
+              # flip status + language in meta, if present
+              mp = pathlib.Path(d, "meta.json")
+              if mp.exists():
+                  try:
+                      m = json.load(open(mp))
+                      m["transcript_status"] = "done" if text else "empty"
+                      m["transcript_lang"] = getattr(info, "language", "") if text else ""
+                      json.dump(m, open(mp, "w"), ensure_ascii=False, indent=2)
+                  except Exception as e:
+                      print("  meta update failed:", e)
+              os.remove(a)   # drop audio to keep the repo small
+          PY
+
+      - name: Commit transcripts
+        if: steps.find.outputs.count != '0'
+        run: |
+          git config user.name  "transcriber"
+          git config user.email "transcriber@users.noreply.github.com"
+          git add -- library
+          git diff --cached --quiet || git commit -q -m "transcribe: add transcripts"
+          git push

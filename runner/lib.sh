@@ -1,0 +1,82 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# Shared helpers. Sourced by run.sh and process_video.sh.
+# Design rule: this file (and the repo) must never receive personal data.
+# Secrets live only in config.env (gitignored). Commits use an explicit
+# whitelist of safe paths, never `git add -A`.
+
+set -o pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+RUNNER="$ROOT/runner"
+WORK="$ROOT/work"            # scratch, gitignored
+mkdir -p "$WORK" "$ROOT/logs" "$ROOT/status" "$ROOT/library" \
+         "$ROOT/queue/done" "$ROOT/commands/out"
+
+# Load config
+if [ -f "$RUNNER/config.env" ]; then
+  set -a; . "$RUNNER/config.env"; set +a
+else
+  echo "FATAL: runner/config.env missing. Copy config.example.env and fill it in." >&2
+  exit 1
+fi
+
+LOGFILE="$ROOT/logs/run-$(date -u +%Y%m%d).log"
+
+log() {
+  # Never log tokens or Drive paths. Callers pass sanitized messages only.
+  local msg="[$(date -u +%H:%M:%S)] $*"
+  echo "$msg" | tee -a "$LOGFILE" >&2
+}
+
+# Write a sanitized heartbeat the whole world can read (public repo).
+# Contains: state, current public video id, queue depth, last error text,
+# disk free. NO ip, NO account, NO paths, NO topic.
+heartbeat() {
+  local state="$1" vid="${2:-}" err="${3:-}"
+  local qd; qd=$(find "$ROOT/queue" -maxdepth 1 -name '*.json' 2>/dev/null | wc -l | tr -d ' ')
+  local disk; disk=$(df -Pm "$ROOT" 2>/dev/null | awk 'NR==2{print $4}')
+  cat > "$ROOT/status/heartbeat.json" <<EOF
+{
+  "ts": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
+  "state": "$state",
+  "current_video_id": "$vid",
+  "queue_depth": ${qd:-0},
+  "last_error": $(printf '%s' "${err}" | python3 -c 'import json,sys; print(json.dumps(sys.stdin.read()))' 2>/dev/null || echo '""'),
+  "disk_free_mb": ${disk:-0},
+  "runner_version": "1"
+}
+EOF
+}
+
+ntfy() {
+  # Optional phone push. Topic stays local; never committed.
+  [ -z "${NTFY_TOPIC:-}" ] && return 0
+  curl -s -m 10 -d "$1" "${NTFY_SERVER:-https://ntfy.sh}/${NTFY_TOPIC}" >/dev/null 2>&1 || true
+}
+
+# Stage ONLY explicit safe paths, then commit. This whitelist is the leak guard:
+# we never `git add -A` across the tree, so a stray secret file can't be swept in.
+stage_and_commit() {
+  cd "$ROOT" || return 1
+  git add -- status/heartbeat.json logs library queue/done commands/out 2>/dev/null
+  # Record consumption of queue items / commands (these dirs are safe):
+  git add -- queue commands 2>/dev/null
+  if ! git diff --cached --quiet; then
+    git -c user.name="$GIT_USER_NAME" -c user.email="$GIT_USER_EMAIL" \
+        commit -q -m "runner: update $(date -u +%H:%M:%SZ)" 2>>"$LOGFILE"
+  fi
+}
+
+# One safe sync: commit local outputs, rebase remote (brings new queue items /
+# commands that I pushed), then push. Phone writes library/status/logs/queue-done;
+# I write queue/*.json and commands/*.sh — disjoint paths, so rebase won't conflict.
+sync_repo() {
+  cd "$ROOT" || return 1
+  stage_and_commit
+  if ! git pull -q --rebase --autostash 2>>"$LOGFILE"; then
+    log "rebase hit a snag; aborting rebase, will retry next cycle"
+    git rebase --abort 2>/dev/null
+    return 1
+  fi
+  git push -q 2>>"$LOGFILE" || { sleep 5; git push -q 2>>"$LOGFILE" || log "push failed (will retry next cycle)"; }
+}
