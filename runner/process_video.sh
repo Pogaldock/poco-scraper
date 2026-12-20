@@ -96,7 +96,7 @@ fi
 # (b) scene-cut grid (one frame per hard cut)
 ffmpeg -loglevel error -i "$VID_FILE" \
   -vf "select='gt(scene,${SCENE_THRESH:-0.3})',${DRAW},scale=${TW}:-1" \
-  -vsync vfr -q:v 3 "cuts/c%05d.jpg" 2>>"$LOGFILE"
+  -fps_mode vfr -q:v 3 "cuts/c%05d.jpg" 2>>"$LOGFILE"
 if [ "$(ls cuts/*.jpg 2>/dev/null | wc -l | tr -d ' ')" -gt 0 ]; then
   montage cuts/*.jpg -tile "$TILE" -geometry +3+3 -background '#111' \
     "$LIBDIR/cuts_%d.jpg" 2>>"$LOGFILE" || log "cuts montage failed"
