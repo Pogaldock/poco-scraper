@@ -1,5 +1,3 @@
-[22:00:25] rebase hit a snag; aborting rebase, will retry next cycle
-Committer identity unknown
 
 *** Please tell me who you are.
 
@@ -58,3 +56,5 @@ ERROR: [youtube] jNQXAC9IVRw: No video formats found!; please report this issue 
 [youtube] dQw4w9WgXcQ: Downloading tv downgraded player API JSON
 [info] dQw4w9WgXcQ: Downloading subtitles: en-en, en-orig, en, en-de-DE, en-ja, en-pt-BR, en-es-419
 ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-formats for a list of available formats
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[22:07:49] rebase hit a snag; aborting rebase, will retry next cycle
