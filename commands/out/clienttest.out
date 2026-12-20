@@ -1,0 +1,28 @@
+# 2026-12-20T23:57:59Z  clienttest
+ytdlp: 2026.12.18.232715
+=== -F: are any formats offered at all? (tail) ===
+136 mp4   1280x720    25    |   25.23MiB   993k https | avc1.4D401F     993k video only          720p, mp4_dash
+609 mp4   1280x720    25    | ~ 26.62MiB  1048k m3u8  | vp09.00.31.08  1048k video only
+247 webm  1280x720    25    |   16.87MiB   664k https | vp9             664k video only          720p, webm_dash
+398 mp4   1280x720    25    |   16.78MiB   661k https | av01.0.05M.08   661k video only          720p, mp4_dash
+270 mp4   1920x1080   25    | ~119.04MiB  4688k m3u8  | avc1.640028    4688k video only
+137 mp4   1920x1080   25    |   77.16MiB  3038k https | avc1.640028    3038k video only          1080p, mp4_dash
+614 mp4   1920x1080   25    | ~ 44.79MiB  1764k m3u8  | vp09.00.40.08  1764k video only
+248 webm  1920x1080   25    |   29.42MiB  1158k https | vp9            1158k video only          1080p, webm_dash
+399 mp4   1920x1080   25    |   29.01MiB  1142k https | av01.0.08M.08  1142k video only          1080p, mp4_dash
+620 mp4   2560x1440   25    | ~242.86MiB  9564k m3u8  | vp09.00.50.08  9564k video only
+271 webm  2560x1440   25    |  144.10MiB  5674k https | vp9            5674k video only          1440p, webm_dash
+400 mp4   2560x1440   25    |  116.51MiB  4588k https | av01.0.12M.08  4588k video only          1440p, mp4_dash
+625 mp4   3840x2160   25    | ~485.43MiB 19118k m3u8  | vp09.00.50.08 19118k video only
+313 webm  3840x2160   25    |  342.00MiB 13466k https | vp9           13466k video only          2160p, webm_dash
+401 mp4   3840x2160   25    |  229.20MiB  9025k https | av01.0.12M.08  9025k video only          2160p, mp4_dash
+=== which player_client returns a usable format (simulate, no download) ===
+default: OK -> 401+251 2160p
+tv: FAIL -> ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-form
+tv_simply: FAIL -> ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-form
+ios: FAIL -> ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-form
+web: FAIL -> ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-form
+web_safari: FAIL -> ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-form
+mweb: FAIL -> ERROR: [youtube] dQw4w9WgXcQ: Requested format is not available. Use --list-form
+android: OK -> 18 360p
+# exit=0

@@ -1,4 +1,3 @@
-[22:33:51] download start
 [22:34:00] rate-limited (429) on download
 [22:34:00] 429; downloads paused 3600s (job stays queued)
 [22:39:39] running command: exact
@@ -58,3 +57,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [23:49:23] 429/bot-check #1; gap->240s, downloads paused 600s (job stays queued)
 [23:52:16] running command: probe
 [23:55:06] running command: probe
+[23:57:59] running command: clienttest
