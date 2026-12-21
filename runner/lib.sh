@@ -126,8 +126,10 @@ selftest() {
   for b in git ffmpeg montage python rclone yt-dlp; do
     command -v "$b" >/dev/null 2>&1 || { deps_ok=0; missing="$missing $b"; }
   done
+  # Do NOT probe YouTube on every start by default — each probe is a request that
+  # feeds the per-IP rate limit. Only probe when SELFTEST_PROBE=1 is set.
   local probe="skipped" perr=""
-  if command -v yt-dlp >/dev/null 2>&1; then
+  if [ "${SELFTEST_PROBE:-0}" = "1" ] && command -v yt-dlp >/dev/null 2>&1; then
     if yt-dlp --no-warnings --skip-download $(cookies_arg) \
          --print "%(id)s" "https://www.youtube.com/watch?v=jNQXAC9IVRw" \
          >/tmp/poco_probe 2>/tmp/poco_probe_err; then

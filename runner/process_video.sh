@@ -28,17 +28,16 @@ yt-dlp \
       --no-warnings \
       --retries 10 --fragment-retries 10 --extractor-retries 3 --socket-timeout 30 \
       $(cookies_arg) \
-      --extractor-args "youtube:fetch_pot=always" \
       --sleep-requests 2 --min-sleep-interval 2 --max-sleep-interval 6 \
       --write-info-json \
       --write-auto-subs --write-subs --sub-langs 'en,en-orig' --sub-format vtt \
       -f 'bv*[height<=1080]+ba/b[height<=1080]/bv*+ba/b' \
       --merge-output-format mp4 \
       -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1 || true
-#   fetch_pot=always: force the bgutil PO token onto every client so YouTube does
-#   not withhold the web/web_safari formats (the real cause of the intermittent
-#   "Requested format is not available"). No player_client override -> keep the
-#   default cookie-compatible set; never hardcode a single client.
+#   No player_client override: keep yt-dlp's default cookie-compatible client set
+#   (proven to return formats); never hardcode one. fetch_pot stays 'auto' to keep
+#   per-video requests minimal — every extra request feeds the per-IP rate limit.
+#   If formats get withheld, the exit-11 soft-retry + a fresh yt-dlp usually clear it.
 
 VID_FILE="$(ls v.mp4 v.mkv v.webm 2>/dev/null | head -1)"
 INFO_JSON="$(ls v.info.json 2>/dev/null | head -1)"

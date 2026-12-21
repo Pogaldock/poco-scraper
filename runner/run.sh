@@ -129,6 +129,11 @@ while true; do
         log "429/bot-check #$CONSEC_429; gap->${CUR_GAP}s, downloads paused ${COOL}s (job stays queued)"
         heartbeat "cooldown-429" "" "rate limited (#$CONSEC_429); paused ${COOL}s"
         ntfy "poco: rate-limited (#$CONSEC_429); cooling ${COOL}s"
+        if [ "$CONSEC_429" -ge 3 ]; then
+          log "IP looks rate-blocked by YouTube (>=3 in a row). These escalate and can last hours-to-days; constant retries make it worse. Best fix is a new IP: mobile data + airplane-mode toggle, or reset the home router. Leaving it to cool."
+          ntfy "poco: IP looks blocked; may need an IP change (mobile data or router reset)"
+          yt-dlp --rm-cache-dir >/dev/null 2>&1   # drop any expired cached tokens
+        fi
         continue
       elif [ "$rc" -eq 11 ]; then
         # Extraction miss (client/SABR/nsig) — transient. Keep the job queued,
