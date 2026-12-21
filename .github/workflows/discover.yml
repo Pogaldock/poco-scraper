@@ -1,25 +1,38 @@
 name: discover
 
 # Channel discovery (no YouTube API quota): autocomplete -> channel + video
-# search via yt-dlp flat listings. Manual trigger only. Results come back as a
-# run artifact (not committed), so it never races the phone's pushes.
+# search via yt-dlp flat listings. Manual trigger only.
+#
+# Saving: every SAVE_EVERY_MIN minutes the current results are force-pushed as a
+# single commit to branch discovery-<shard> (history replaced each time, so the
+# repo never bloats). The phone only pulls main, so it never sees these.
+# Resume: a new run of the same shard starts from that branch, so a crash or the
+# 6-hour job limit loses at most one save interval, and runs chain cleanly.
+# Parallel: each shard has its own branch + concurrency group: no overwrites.
 
 on:
   workflow_dispatch:
     inputs:
       max_terms:
         description: "Max phrases to search this run"
-        default: "8"
+        default: "100000"
       niches:
         description: "Comma-separated sub-niches (blank = all)"
-        default: "fpv"
+        default: ""
+      shard:
+        description: "Shard name (branch discovery-<shard>); one per parallel job"
+        default: "all"
 
 concurrency:
-  group: discover
+  group: discover-${{ inputs.shard }}
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write
+
+env:
+  SAVE_EVERY_MIN: "10"
+  BRANCH: discovery-${{ inputs.shard }}
 
 jobs:
   discover:
@@ -32,16 +45,52 @@ jobs:
           python-version: "3.12"
       - name: Install yt-dlp (current)
         run: pip install -U --pre "yt-dlp[default]" && yt-dlp --version
-      - name: Discover
-        timeout-minutes: 320
+
+      - name: Resume from last save (if any)
         run: |
+          mkdir -p discovery-out
+          if git fetch -q --depth=1 origin "$BRANCH" 2>/dev/null; then
+            git --work-tree=discovery-out checkout FETCH_HEAD -- . 2>/dev/null || true
+            git reset -q
+            echo "Resumed: $(ls discovery-out)"
+          else
+            echo "No previous save for $BRANCH; starting fresh"
+          fi
+
+      - name: Discover (saves every SAVE_EVERY_MIN minutes)
+        timeout-minutes: 330
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config --global user.name poco-runner
+          git config --global user.email poco-runner@users.noreply.github.com
+          python3 discovery/save_progress.py discovery-out > /dev/null || true
+          save() {
+            rm -rf /tmp/save && mkdir -p /tmp/save
+            cp discovery-out/*.json discovery-out/*.jsonl /tmp/save/ 2>/dev/null || return 0
+            python3 discovery/save_progress.py discovery-out > /tmp/save/progress.json
+            ( cd /tmp/save && rm -rf .git && git init -q -b "$BRANCH" && git add -A && \
+              git commit -qm "discovery save $(date -u +%FT%TZ)" && \
+              git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" "$BRANCH" ) \
+              && echo "saved: $(tr -d '\n ' < /tmp/save/progress.json | cut -c1-200)" \
+              || echo "save failed (retry next interval)"
+          }
           ARGS="--max-terms ${{ inputs.max_terms }} --out discovery-out"
           [ -n "${{ inputs.niches }}" ] && ARGS="$ARGS --niches ${{ inputs.niches }}"
-          python3 discovery/discover.py discovery/config.json $ARGS || echo "discover exited non-zero (see log.jsonl)"
+          python3 discovery/discover.py discovery/config.json $ARGS > discover.log 2>&1 &
+          PID=$!
+          while kill -0 "$PID" 2>/dev/null; do
+            for i in $(seq 1 $(( SAVE_EVERY_MIN * 6 ))); do kill -0 "$PID" 2>/dev/null || break; sleep 10; done
+            tail -1 discover.log; save
+          done
+          wait "$PID" || echo "discover exited non-zero (see log.jsonl)"
+          tail -5 discover.log
+          save
+
       - name: Upload results
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: discovery-${{ github.run_id }}
+          name: discovery-${{ inputs.shard }}-${{ github.run_id }}
           path: discovery-out/
           retention-days: 30
