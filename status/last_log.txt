@@ -8,12 +8,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [01:06:10] done 5lOW0lndCDg (frames=454 fps=10, cuts=26, release=yes, audio=yes)
 [01:06:10] clean; gap->12s
 [01:06:48] download start
@@ -58,3 +52,9 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [out#0/image2 @ 0xb4000073db41b3c0] Nothing was written into output file, because at least one of its streams received no packets.
 [01:10:37] done 5UmBy4EdoN0 (frames=522 fps=10, cuts=0, release=yes, audio=yes)
 [01:10:38] clean; gap->12s
+[01:11:15] download start
+[01:11:33] building frames for 5O0_Ao-ZIJI
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[01:11:41] done 5O0_Ao-ZIJI (frames=93 fps=10, cuts=2, release=yes, audio=yes)
+[01:11:41] clean; gap->12s
