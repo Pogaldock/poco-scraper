@@ -1,0 +1,13 @@
+# 2026-12-21T13:40:30Z  storage_audit
+master_count=487
+master_total_kb=3334804
+master_avg_kb=6847
+-- library (repo) --
+lib_dirs=0
+-- free space --
+/dev/fuse      106596156 17251124  89213960  17% /storage/emulated
+-- biggest 3 masters (kb) --
+118984	/data/data/com.termux/files/home/storage/shared/SymbiozeScrape/YWfwnYOA8wk.mp4
+113036	/data/data/com.termux/files/home/storage/shared/SymbiozeScrape/-SZ1ce3pQuM.mp4
+105992	/data/data/com.termux/files/home/storage/shared/SymbiozeScrape/xuA_3mWBfUw.mp4
+# exit=0
