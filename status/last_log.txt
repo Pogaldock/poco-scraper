@@ -1,7 +1,3 @@
- ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 3c9e30fc44e67ad0d9ac003952ad0383ec737baf but expected b8f2f760b7d204338b9b629c19762794a3885bf9)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]        main -> main (fetch first)
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 hint: Updates were rejected because the remote contains work that you do not
 hint: have locally. This is usually caused by another repository pushing to
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [12:36:42] building frames for zLVKpAyo_4k
 [12:36:56] done zLVKpAyo_4k (frames=243 fps=10, cuts=6, release=yes, audio=yes)
 [12:36:56] clean; gap->12s
+[12:37:34] download start
+[12:37:55] building frames for zE6JjzyN7dk
+[12:38:39] done zE6JjzyN7dk (frames=1671 fps=10, cuts=21, release=yes, audio=yes)
+[12:38:40] clean; gap->12s
