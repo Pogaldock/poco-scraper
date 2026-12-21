@@ -1,12 +1,3 @@
-	status/heartbeat.json
-	status/last_log.txt
-Please commit your changes or stash them before you merge.
-Aborting
-fatal: Cannot fast-forward your working tree.
-After making sure that you saved anything precious from
-$ git diff 42a9f6c4ddd2499346dc9b9465b481c373b20969
-output, run
-$ git reset --hard
 to recover.
 [23:48:42] pull failed/timed out; aborting any rebase, will retry next cycle
 warning: fetch updated the current branch head.
@@ -58,3 +49,12 @@ Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/l
 [23:54:46] single-decode ffmpeg pass failed/timed out for 8LFwHrHZHR0
 [23:55:00] done 8LFwHrHZHR0 (frames=563 fps=10, cuts=0, release=yes, audio=yes)
 [23:55:00] clean; gap->12s
+[23:55:37] download start
+[23:55:58] building frames for 8Ipt4h2KDg8
+[vost#1:0/mjpeg @ 0xb4000076b9081a00] [enc:mjpeg @ 0xb4000076b906e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb4000076b9081a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb4000076b9081a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb4000076b901b780] Nothing was written into output file, because at least one of its streams received no packets.
+[23:56:00] single-decode ffmpeg pass failed/timed out for 8Ipt4h2KDg8
+[23:56:07] done 8Ipt4h2KDg8 (frames=192 fps=10, cuts=0, release=yes, audio=yes)
+[23:56:07] clean; gap->12s
