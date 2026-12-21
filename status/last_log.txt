@@ -1,17 +1,3 @@
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[06:17:36] done _kml-YupBag (frames=328 fps=10, cuts=8, release=yes, audio=yes)
-[06:17:37] clean; gap->12s
-[06:18:14] download start
-[06:18:32] building frames for _XoHZZCsBqM
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[06:18:42] done _XoHZZCsBqM (frames=99 fps=10, cuts=3, release=yes, audio=yes)
-[06:18:42] clean; gap->12s
-[06:19:20] download start
 [06:19:33] building frames for _X57wAobNIE
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [06:19:44] done _X57wAobNIE (frames=98 fps=10, cuts=1, release=yes, audio=yes)
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [06:23:31] done _K7P-XF1k94 (frames=457 fps=10, cuts=24, release=yes, audio=yes)
 [06:23:31] clean; gap->12s
+[06:24:08] download start
+[06:24:31] building frames for _HI_QPwLlGw
+[mjpeg @ 0xb40000785c20f780] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb4000078eae22180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb4000078eae71e00] [enc:mjpeg @ 0xb4000078eaee2140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb4000078eafd7000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb4000078eafd7000] Task finished with error: Invalid argument
+[vf#0:0 @ 0xb4000078eafd7000] Terminating thread with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb4000078eae71e00] [enc:mjpeg @ 0xb4000078eaee2140] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0xb4000078eae71e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb4000078eae71e00] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb4000078eae1b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[06:25:22] done _HI_QPwLlGw (frames=935 fps=10, cuts=0, release=yes, audio=yes)
+[06:25:23] clean; gap->12s
