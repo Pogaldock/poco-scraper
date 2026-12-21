@@ -12,11 +12,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [03:30:06] done 7qv5qjSvxps (frames=401 fps=10, cuts=24, release=yes, audio=yes)
 [03:30:06] clean; gap->12s
 [03:30:45] download start
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [03:33:39] done 7NVJGZhWz1M (frames=169 fps=10, cuts=2, release=yes, audio=yes)
 [03:33:40] clean; gap->12s
+[03:34:17] download start
+[03:34:36] building frames for 7LjM-zRErLc
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[03:34:47] done 7LjM-zRErLc (frames=118 fps=10, cuts=1, release=yes, audio=yes)
+[03:34:47] clean; gap->12s
