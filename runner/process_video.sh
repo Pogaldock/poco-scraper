@@ -26,14 +26,19 @@ DL_LOG="$JOBDIR/dl.log"
 yt-dlp \
       --no-playlist \
       --no-warnings \
-      --retries 10 --fragment-retries 10 \
+      --retries 10 --fragment-retries 10 --extractor-retries 3 --socket-timeout 30 \
       $(cookies_arg) \
+      --extractor-args "youtube:fetch_pot=always" \
       --sleep-requests 2 --min-sleep-interval 2 --max-sleep-interval 6 \
       --write-info-json \
       --write-auto-subs --write-subs --sub-langs 'en,en-orig' --sub-format vtt \
-      -f 'bv*[height<=1080]+ba/b[height<=1080]/b' \
+      -f 'bv*[height<=1080]+ba/b[height<=1080]/bv*+ba/b' \
       --merge-output-format mp4 \
       -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1 || true
+#   fetch_pot=always: force the bgutil PO token onto every client so YouTube does
+#   not withhold the web/web_safari formats (the real cause of the intermittent
+#   "Requested format is not available"). No player_client override -> keep the
+#   default cookie-compatible set; never hardcode a single client.
 
 VID_FILE="$(ls v.mp4 v.mkv v.webm 2>/dev/null | head -1)"
 INFO_JSON="$(ls v.info.json 2>/dev/null | head -1)"
@@ -42,6 +47,12 @@ if [ -z "$VID_FILE" ]; then
   if grep -qiE '429|too many requests|rate.?limit|sign in to confirm' "$DL_LOG"; then
     log "rate-limited (429): no video produced, backing off"
     exit 10
+  fi
+  if grep -qiE 'requested format is not available|only images are available|no video formats|forcing sabr|nsig' "$DL_LOG"; then
+    # Extraction miss (client rotation / SABR / nsig) — usually transient. Keep
+    # the job queued and retry; a yt-dlp self-update often clears it.
+    log "extraction miss (format/SABR/nsig): keeping job queued to retry"
+    exit 11
   fi
   log "download failed (no video, non-429); see today's log"
   sed -e 's/[A-Za-z0-9_-]\{20,\}/[REDACTED]/g' "$DL_LOG" | tail -5 >> "$LOGFILE"

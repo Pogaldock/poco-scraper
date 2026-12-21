@@ -43,6 +43,8 @@ git -C "$ROOT" config user.email "${GIT_USER_EMAIL:-poco-runner@users.noreply.gi
 git -C "$ROOT" config user.name  "${GIT_USER_NAME:-poco-runner}" 2>/dev/null
 # 2) make sure the PO-token server is up (YouTube downloads need it).
 ensure_pot
+# 2b) keep yt-dlp current (rate-limited inside the helper).
+maybe_update_ytdlp
 # 3) run the self-test and publish the verdict before entering the loop.
 selftest
 sync_repo
@@ -127,6 +129,14 @@ while true; do
         log "429/bot-check #$CONSEC_429; gap->${CUR_GAP}s, downloads paused ${COOL}s (job stays queued)"
         heartbeat "cooldown-429" "" "rate limited (#$CONSEC_429); paused ${COOL}s"
         ntfy "poco: rate-limited (#$CONSEC_429); cooling ${COOL}s"
+        continue
+      elif [ "$rc" -eq 11 ]; then
+        # Extraction miss (client/SABR/nsig) — transient. Keep the job queued,
+        # short pause, and try a yt-dlp update so the retry uses a fresh build.
+        COOLDOWN_UNTIL=$(( $(date +%s) + ${MISS_COOLDOWN_SECONDS:-120} ))
+        log "extraction miss; job stays queued, pause ${MISS_COOLDOWN_SECONDS:-120}s"
+        heartbeat "extraction-miss" "" "format/SABR miss; retrying after update"
+        maybe_update_ytdlp
         continue
       elif [ "$rc" -eq 0 ]; then
         # Clean run: speed up GENTLY (additive) toward the floor; reset 429 streak.

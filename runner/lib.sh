@@ -109,6 +109,18 @@ ensure_pot() {
 # Startup self-test: checks deps + probes YouTube reachability (metadata only,
 # no download) and writes a plain verdict to status/selftest.json so health is
 # knowable from the repo without reading logs.
+# Keep yt-dlp current (YouTube breaks extraction ~weekly). Rate-limited to once
+# per YTDLP_UPDATE_MIN_GAP so frequent restarts don't re-run pip every time.
+maybe_update_ytdlp() {
+  local stamp="$RUNNER/state/ytdlp_updated"; mkdir -p "$RUNNER/state"
+  local now last; now=$(date +%s); last=$(cat "$stamp" 2>/dev/null || echo 0)
+  [ $((now - last)) -lt "${YTDLP_UPDATE_MIN_GAP:-21600}" ] && return 0
+  log "updating yt-dlp (pip -U --pre yt-dlp[default])"
+  { python -m pip install -U --pre "yt-dlp[default]" 2>&1 \
+    || pip install -U --pre "yt-dlp[default]" 2>&1; } | tail -2 >>"$LOGFILE"
+  echo "$now" > "$stamp"; hash -r 2>/dev/null
+}
+
 selftest() {
   local deps_ok=1 missing=""
   for b in git ffmpeg montage python rclone yt-dlp; do
