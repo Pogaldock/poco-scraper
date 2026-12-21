@@ -42,7 +42,7 @@
   "frames_asset": "9hEDEBZOoGY.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/9hEDEBZOoGY.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 92,
     "render_s": 35,
@@ -574,5 +574,6 @@
       "end_time": 164
     }
   ],
-  "channel_follower_count": 89200
+  "channel_follower_count": 89200,
+  "transcript_lang": "en"
 }
