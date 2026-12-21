@@ -191,6 +191,11 @@ while true; do
   # (transcribe now fires from the push trigger on audio.opus — no API dispatch needed)
 
   JOB="$(next_job)"
+  # Downloads switch: if control/PAUSE_DOWNLOADS exists (committed to the repo),
+  # the video queue is left untouched (nothing deleted, nothing processed) and the
+  # node only runs commands/discovery. Delete the file to resume.
+  DL_PAUSED=0
+  if [ -f "$ROOT/control/PAUSE_DOWNLOADS" ]; then JOB=""; DL_PAUSED=1; fi
   NOW=$(date +%s)
   # Disk guard: never fill the phone. Pause downloads if free space is low.
   FREE_MB=$(df -Pk "$ROOT" 2>/dev/null | awk 'NR==2{print int($4/1024)}')
@@ -263,7 +268,7 @@ while true; do
       mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
     fi
   else
-    heartbeat "idle"
+    if [ "$DL_PAUSED" -eq 1 ]; then heartbeat "downloads-paused"; else heartbeat "idle"; fi
   fi
 
   sleep "${POLL_SECONDS:-30}"
