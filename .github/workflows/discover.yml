@@ -77,7 +77,7 @@ jobs:
           save() {
             [ -f discovery-out/channels.json ] || [ -f discovery-out/phrases.json ] || return 0
             rm -rf /tmp/save && mkdir -p /tmp/save
-            for f in discovery-out/*.json discovery-out/*.jsonl; do [ -f "$f" ] && gzip -c "$f" > "/tmp/save/$(basename "$f").gz"; done
+            for f in discovery-out/*.json discovery-out/*.jsonl; do [ -f "$f" ] && [ "$(basename "$f")" != progress.json ] && gzip -c "$f" > "/tmp/save/$(basename "$f").gz"; done
             python3 discovery/save_progress.py discovery-out > /tmp/save/progress.json && cp /tmp/save/progress.json discovery-out/progress.json
             ( cd /tmp/save && rm -rf .git && git init -q -b "$BRANCH" && git add -A && \
               git commit -qm "discovery save $(date -u +%FT%TZ)" && \
