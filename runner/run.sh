@@ -10,9 +10,8 @@
 log "runner starting (v1)"
 heartbeat "starting"
 LAST_DL=0
-CONSEC_429=0       # consecutive 429s -> exponential cooldown so a hot IP cools
-COOLDOWN_UNTIL=0   # after a 429 we pause DOWNLOADS until this time, but the
-                   # loop keeps polling (self-update + commands stay responsive)
+COOLDOWN_UNTIL=0   # only set when a real rate-limit is plausible (see below); the
+                   # loop keeps polling regardless (self-update + commands stay live)
 
 # --- Adaptive download rate (AIMD) ------------------------------------------
 # There is no fixed "safe" rate; it depends on this IP/account. So we probe for
@@ -26,11 +25,11 @@ RATE_STATE="$RUNNER/state/rate.env"
 mkdir -p "$RUNNER/state"
 CUR_GAP="${START_GAP_SECONDS:-30}"
 [ -f "$RATE_STATE" ] && . "$RATE_STATE" 2>/dev/null   # restore learned gap
+COOLDOWN_UNTIL=0   # never inherit a stale cooldown from a previous run
 [ "$CUR_GAP" -lt "$MIN_GAP" ] 2>/dev/null && CUR_GAP="$MIN_GAP"
 [ "$CUR_GAP" -gt "$MAX_GAP" ] 2>/dev/null && CUR_GAP="$MAX_GAP"
-save_state() { printf 'CUR_GAP=%s\nCONSEC_429=%s\nCOOLDOWN_UNTIL=%s\n' "$CUR_GAP" "$CONSEC_429" "$COOLDOWN_UNTIL" > "$RATE_STATE"; }
-save_gap() { save_state; }   # back-compat: persists gap + 429 streak + cooldown
-save_state
+save_gap() { echo "CUR_GAP=$CUR_GAP" > "$RATE_STATE"; }   # persist only the learned rate
+save_gap
 
 # Per-job attempt cap so ONE bad video (deleted / private / age-gated / geo-blocked)
 # can never block or infinitely retry the whole queue. A failing job goes to the
@@ -47,6 +46,18 @@ requeue_or_shelve() {   # $1=job path  $2=reason
     touch "$1" 2>/dev/null   # ls -1tr is mtime order -> this moves to the back
     log "job $b: $2 (try ${JOB_TRIES["$b"]}/$JOB_MAX_ATTEMPTS); moved to back of queue"
   fi
+}
+
+# Count download ATTEMPTS in the last hour. A real YouTube IP rate-limit is only
+# plausible above ~RATE_LIMIT_HINT/hr; below that a failure is almost certainly the
+# video itself, not the IP -- so we DON'T pause the whole queue for it.
+DL_TIMES="$RUNNER/state/dl_times"
+record_attempt() { date +%s >> "$DL_TIMES"; }
+recent_attempts() {
+  local cut=$(( $(date +%s) - 3600 ))
+  [ -f "$DL_TIMES" ] || { echo 0; return; }
+  awk -v c="$cut" '$1>=c' "$DL_TIMES" > "$DL_TIMES.t" 2>/dev/null && mv "$DL_TIMES.t" "$DL_TIMES"
+  wc -l < "$DL_TIMES" | tr -d ' '
 }
 
 # Self-update: checksum the runner's own code. After each sync, if the code
@@ -133,49 +144,34 @@ while true; do
     elif [ -n "$URL" ]; then
       ensure_pot   # token server must be up for YouTube to return real formats
       heartbeat "downloading" "$(basename "$JOB" .json)"
+      record_attempt
       bash "$RUNNER/process_video.sh" "$URL"; rc=$?
-      if [ "$rc" -eq 10 ]; then
-        # Back off HARD (multiplicative): double the gap, cool down. Loop stays
-        # alive (self-update + commands still work); job stays queued to retry.
-        CUR_GAP=$(( CUR_GAP * 2 )); [ "$CUR_GAP" -gt "$MAX_GAP" ] && CUR_GAP="$MAX_GAP"; save_gap
-        # Exponential cooldown: 1st 429 = BACKOFF, then x2 each consecutive 429,
-        # capped. A hot IP needs to actually cool, not be poked every 10 min.
-        CONSEC_429=$(( CONSEC_429 + 1 ))
-        COOL=$(( ${BACKOFF_SECONDS:-600} * (1 << (CONSEC_429 > 6 ? 6 : CONSEC_429 - 1)) ))
-        MAXCOOL="${MAX_BACKOFF_SECONDS:-3600}"; [ "$COOL" -gt "$MAXCOOL" ] && COOL="$MAXCOOL"
-        COOLDOWN_UNTIL=$(( $(date +%s) + COOL ))
-        log "429/bot-check #$CONSEC_429; gap->${CUR_GAP}s, downloads paused ${COOL}s (job stays queued)"
-        heartbeat "cooldown-429" "" "rate limited (#$CONSEC_429); paused ${COOL}s"
-        ntfy "poco: rate-limited (#$CONSEC_429); cooling ${COOL}s"
-        if [ "$CONSEC_429" -ge 3 ]; then
-          log "IP looks rate-blocked by YouTube (>=3 in a row). These escalate and can last hours-to-days; constant retries make it worse. Best fix is a new IP: mobile data + airplane-mode toggle, or reset the home router. Leaving it to cool."
-          ntfy "poco: IP looks blocked; may need an IP change (mobile data or router reset)"
-          yt-dlp --rm-cache-dir >/dev/null 2>&1   # drop any expired cached tokens
-        fi
-        requeue_or_shelve "$JOB" "rate-limited"   # don't get stuck on one job
-        save_state
-        continue
-      elif [ "$rc" -eq 11 ]; then
-        # Extraction miss (client/SABR/nsig) — transient. Keep the job queued,
-        # short pause, and try a yt-dlp update so the retry uses a fresh build.
-        COOLDOWN_UNTIL=$(( $(date +%s) + ${MISS_COOLDOWN_SECONDS:-120} ))
-        log "extraction miss; pause ${MISS_COOLDOWN_SECONDS:-120}s"
-        heartbeat "extraction-miss" "" "format/SABR miss; retrying after update"
-        maybe_update_ytdlp
-        requeue_or_shelve "$JOB" "extraction miss"   # move on if this video is just bad
-        save_state
-        continue
-      elif [ "$rc" -eq 0 ]; then
-        # Clean run: speed up GENTLY (additive) toward the floor; reset 429 streak.
-        CONSEC_429=0
+      if [ "$rc" -eq 0 ]; then
+        # Clean: speed up gently toward the floor.
         CUR_GAP=$(( CUR_GAP - GAP_STEP )); [ "$CUR_GAP" -lt "$MIN_GAP" ] && CUR_GAP="$MIN_GAP"; save_gap
+        mv "$JOB" "$ROOT/queue/done/" 2>/dev/null; LAST_DL=$(date +%s)
         log "clean; gap->${CUR_GAP}s"
-        mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
-        LAST_DL=$(date +%s)
+      elif [ "$rc" -eq 10 ] || [ "$rc" -eq 11 ]; then
+        # No video. DEFAULT ASSUMPTION: this video is the problem, NOT an IP block.
+        # Move the job along (the per-job cap handles a persistently bad one). Pause
+        # the WHOLE queue only when a real rate-limit is actually plausible: a
+        # no-video 429 AND >= RATE_LIMIT_HINT attempts in the last hour. Otherwise
+        # keep going immediately -- no waiting for a problem that isn't happening.
+        RECENT=$(recent_attempts)
+        [ "$rc" -eq 11 ] && maybe_update_ytdlp
+        if [ "$rc" -eq 10 ] && [ "${RECENT:-0}" -ge "${RATE_LIMIT_HINT:-250}" ]; then
+          COOLDOWN_UNTIL=$(( $(date +%s) + ${BACKOFF_SECONDS:-300} ))
+          log "no-video 429 AND ${RECENT} attempts/last-hr (>= ${RATE_LIMIT_HINT:-250}): real rate-limit plausible; pausing ${BACKOFF_SECONDS:-300}s"
+          heartbeat "cooldown-429" "" "possible real rate limit; paused"
+          ntfy "poco: possible real rate-limit (${RECENT}/hr); brief pause"
+        else
+          log "no-video (rc=$rc), only ${RECENT:-0} attempts/last-hr: this video's issue, not an IP block; moving on"
+        fi
+        requeue_or_shelve "$JOB" "no-video rc=$rc"
       else
-        # Non-429 failure: shelve the job so it doesn't jam the queue.
+        # Other failure: shelve so it can't jam the queue.
         mv "$JOB" "$ROOT/queue/done/$(basename "$JOB" .json).failed.json" 2>/dev/null
-        ntfy "poco: a video failed (non-429) — check logs"
+        ntfy "poco: a video failed (rc=$rc) — check logs"
       fi
       heartbeat "idle"
       sync_repo
