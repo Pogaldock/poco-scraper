@@ -8,11 +8,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [04:02:42] done Pi1sO6DtV8A (frames=375 fps=10, cuts=15, release=yes, audio=yes)
 [04:02:42] clean; gap->12s
 [04:03:19] download start
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [out#0/image2 @ 0xb4000076bf01b3c0] Nothing was written into output file, because at least one of its streams received no packets.
 [04:05:05] done PXYQWWKeGzM (frames=100 fps=10, cuts=0, release=yes, audio=yes)
 [04:05:05] clean; gap->12s
+[04:05:42] download start
+[04:06:00] building frames for PW8MJwT6biM
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[04:06:22] done PW8MJwT6biM (frames=503 fps=10, cuts=1, release=yes, audio=yes)
+[04:06:23] clean; gap->12s
