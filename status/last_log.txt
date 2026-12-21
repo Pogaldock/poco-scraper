@@ -1,22 +1,3 @@
-error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at b5fe411050052ef1d5e9f2d7405ccaad41df5514 but expected 078bd15533f3bf50c57a02992a9d953aaabf0ec0
-error: cannot lock ref 'refs/remotes/origin/discovery-s3': is at a2d483387f60285c16bb081db53e7278ca7a3288 but expected 0bf44b226fd76a64517fbcc2d5399c39ed1f068e
-error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at 9e6c8f1a62c3d7644877e023d877fc598644a286 but expected 94118a05e310aad6646d74289826cf072cc11163
-error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at 8750e70ab28cac1daaaa719320f0961232b79340 but expected 4bae74bca75984dae4c96b916cc0be6449856f35
-[23:37:17] pull failed/timed out; aborting any rebase, will retry next cycle
-[23:38:55] download start
-[23:38:57] download start
-[23:39:16] building frames for 8yeTaBn4OM4
-[23:39:17] building frames for 8yeTaBn4OM4
-[23:39:46] release: upload failed for 8yeTaBn4OM4.zip
-[23:39:47] frames: release upload failed for 8yeTaBn4OM4; pack kept in packs_pending/
-[23:39:47] done 8yeTaBn4OM4 (frames=768 fps=10, cuts=56, release=yes, audio=yes)
-[23:39:47] done 8yeTaBn4OM4 (frames=768 fps=10, cuts=56, release=no, audio=yes)
-[23:39:47] clean; gap->12s
-[23:39:47] clean; gap->12s
-warning: fetch updated the current branch head.
-fast-forwarding your working tree from
-commit 9e2f11c40702ad6c05c91359529bb832540c9a7c.
-error: Your local changes to the following files would be overwritten by merge:
 	status/heartbeat.json
 	status/last_log.txt
 Please commit your changes or stash them before you merge.
@@ -58,3 +39,22 @@ fatal: Cannot rebase onto multiple branches.
 [23:40:50] clean; gap->12s
 [23:40:53] done 8v8EvC0dJV0 (frames=353 fps=10, cuts=0, release=yes, audio=yes)
 [23:40:53] clean; gap->12s
+[23:41:27] download start
+Applied autostash.
+[23:41:31] download start
+[23:41:46] building frames for 8p5uDf9i_Yc
+[23:41:51] building frames for 8p5uDf9i_Yc
+[vost#1:0/mjpeg @ 0xb400007a06081a00] [enc:mjpeg @ 0xb400007a0606e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb400007a06081a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb400007a06081a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb400007a0601b6c0] Nothing was written into output file, because at least one of its streams received no packets.
+[23:42:19] single-decode ffmpeg pass failed/timed out for 8p5uDf9i_Yc
+[vost#1:0/mjpeg @ 0xb400007654481a00] [enc:mjpeg @ 0xb40000765446e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb400007654481a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb400007654481a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb40000765441b6c0] Nothing was written into output file, because at least one of its streams received no packets.
+[23:42:23] single-decode ffmpeg pass failed/timed out for 8p5uDf9i_Yc
+[23:42:32] release: upload failed for 8p5uDf9i_Yc.zip
+[23:42:32] frames: release upload failed for 8p5uDf9i_Yc; pack kept in packs_pending/
+[23:42:32] done 8p5uDf9i_Yc (frames=1461 fps=10, cuts=0, release=no, audio=yes)
+[23:42:33] clean; gap->12s
