@@ -1,9 +1,4 @@
 fatal: Cannot rebase onto multiple branches.
-fatal: Cannot rebase onto multiple branches.
-[21:18:31] pull failed/timed out; aborting any rebase, will retry next cycle
-[21:18:31] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: Cannot rebase onto multiple branches.
-fatal: Cannot rebase onto multiple branches.
 [21:19:03] pull failed/timed out; aborting any rebase, will retry next cycle
 [21:19:03] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Unable to create '/data/data/com.termux/files/home/poco-scraper/.git/index.lock': File exists.
@@ -58,3 +53,8 @@ error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.gi
 error: cannot lock ref 'refs/remotes/origin/discovery-s1': is at ffce7c6013a650746b0332a65d08d5c9f8c2b7b6 but expected de1401e5ef75aa5ab7def447371bea42063b77f7
 error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at cb20d3a5ba32b0edd462cd30935c30d820531818 but expected a95fc3dd172aacbabc575d846a0a13006e063b54
 [21:54:55] pull failed/timed out; aborting any rebase, will retry next cycle
+error: cannot lock ref 'refs/remotes/origin/discovery-s3': is at 11949d286afd6c85305866067eeb88828906a5b9 but expected 16cbb81d2d8aecfd82a83cfc2f4f7587184994ae
+error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at 5759bb847db7cd34d9d45138959cd6fbfeb0db49 but expected 93f3da7bcc17c62c7c7abd26204201d8701f8840
+error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at b54f8e4a7cc131da7f19af9541051c1c259dd211 but expected 8c8c69a63db6c61e35aded6258f3bb91d041a183
+error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at 628fde72df4ca54a1ea2dce9830c729b89855fac but expected 1a083a46599bf338e6f0524d6431e36a0e182822
+[21:55:59] pull failed/timed out; aborting any rebase, will retry next cycle
