@@ -1,17 +1,3 @@
-[08:57:54] download start
-[08:58:11] download failed (no video, non-429); see today's log
-[youtube] Sleeping 2.0 seconds ...
-[youtube] f62pGOMlR60: Downloading initial data API JSON
-[youtube] Sleeping 2.0 seconds ...
-[youtube] f62pGOMlR60: Downloading initial data API JSON
-ERROR: [youtube] f62pGOMlR60: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[08:58:12] rebase hit a snag; aborting rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[08:58:42] rebase hit a snag; aborting rebase, will retry next cycle
-[08:58:44] download start
-[08:59:00] download failed (no video, non-429); see today's log
-[youtube] Sleeping 2.0 seconds ...
 [youtube] f5xPX3a6zTA: Downloading initial data API JSON
 [youtube] Sleeping 2.0 seconds ...
 [youtube] f5xPX3a6zTA: Downloading initial data API JSON
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:01:50] done eqQZD15ozzs (frames=252 fps=10, cuts=14, release=yes, audio=yes)
 [09:01:50] clean; gap->12s
+[09:02:28] download start
+[09:02:44] building frames for eT8gMOx8kQU
+[mjpeg @ 0xb40000700e2d8a80] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb40000709c422180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb40000709c471e00] [enc:mjpeg @ 0xb40000709c4be140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb40000709c559000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb40000709c559000] Task finished with error: Invalid argument
+[vf#0:0 @ 0xb40000709c559000] Terminating thread with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb40000709c471e00] [enc:mjpeg @ 0xb40000709c4be140] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0xb40000709c471e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb40000709c471e00] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb40000709c41b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[09:02:55] done eT8gMOx8kQU (frames=184 fps=10, cuts=0, release=yes, audio=yes)
+[09:02:55] clean; gap->12s
