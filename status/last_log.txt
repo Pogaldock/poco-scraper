@@ -1,4 +1,3 @@
-error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at 6caf3610a4048d02bb4603581ac2043cbd5ec811 but expected e25554165bce803d3509840a09cf2fc7f693c4c8
 [21:35:05] pull failed/timed out; aborting any rebase, will retry next cycle
 error: cannot lock ref 'refs/remotes/origin/discovery-s3': is at 8cf18d5c50504903684fb384a891ce0eda09618d but expected b617a496aa09ea13b3de1209311699b94e47aa88
 error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at a96ab2cd0061035132e7a9c9ca194d5929915118 but expected aa6c60e205391727c1871d0d68cc1b171b840b6d
@@ -58,3 +57,4 @@ fatal: Cannot rebase onto multiple branches.
 To https://github.com/Pogaldock/poco-scraper.git
  ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at bcbf7c7e9b5536c417bfd26cb2c9542790a11bb8 but expected 77ae696f015af9b78ed34accf13f7c1392ef5b80)
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+Applied autostash.
