@@ -41,7 +41,7 @@
   "frames_asset": "ricc-IUNLUc.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/ricc-IUNLUc.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "most_replayed": [
     {
       "start_time": 0.0,
@@ -546,5 +546,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 1010000
+  "channel_follower_count": 1010000,
+  "transcript_lang": "en"
 }
