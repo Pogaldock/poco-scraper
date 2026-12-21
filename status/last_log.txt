@@ -1,6 +1,4 @@
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[19:59:13] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [19:59:45] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [20:00:17] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +56,5 @@ error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at 3391dbecad7821c
 error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at 1d8b5d148535244dd5aa8c57e3bc59fadbb98b7d but expected 5a976434c47099d0afdf88154ccfc9bbc2164797
 [20:24:47] pull failed/timed out; aborting any rebase, will retry next cycle
 Applied autostash.
+error: cannot lock ref 'refs/remotes/origin/discovery-s1': is at 4e90f58cf10be878533c4fe6f282682267d19cfc but expected ae7a4706092ef7b7a7bf1819fa0e6a5696aeb6d2
+[20:34:39] pull failed/timed out; aborting any rebase, will retry next cycle
