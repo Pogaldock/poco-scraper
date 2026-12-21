@@ -1,18 +1,12 @@
-#  @ 2026-12-21T09:00:38Z  [2026.12.18.232715]
-[youtube] Extracting URL: https://www.youtube.com/watch?v=ergrPgFBg9o
-[youtube] ergrPgFBg9o: Downloading webpage
+#  @ 2026-12-21T12:02:21Z  [2026.12.18.232715]
+[youtube] Extracting URL: https://www.youtube.com/watch?v=oEyVDVDQfaY
+[youtube] oEyVDVDQfaY: Downloading webpage
 [youtube] Sleeping 2.0 seconds ...
-[youtube] ergrPgFBg9o: Downloading webpage
+[youtube] oEyVDVDQfaY: Downloading visionos player API JSON
 [youtube] Sleeping 2.0 seconds ...
-[youtube] ergrPgFBg9o: Downloading webpage
+[youtube] oEyVDVDQfaY: Downloading web embedded client config
 [youtube] Sleeping 2.0 seconds ...
-[youtube] ergrPgFBg9o: Downloading webpage
+[youtube] oEyVDVDQfaY: Downloading player 32ecd6ef-tcl
 [youtube] Sleeping 2.0 seconds ...
-[youtube] ergrPgFBg9o: Downloading initial data API JSON
-[youtube] Sleeping 2.0 seconds ...
-[youtube] ergrPgFBg9o: Downloading initial data API JSON
-[youtube] Sleeping 2.0 seconds ...
-[youtube] ergrPgFBg9o: Downloading initial data API JSON
-[youtube] Sleeping 2.0 seconds ...
-[youtube] ergrPgFBg9o: Downloading initial data API JSON
-ERROR: [youtube] ergrPgFBg9o: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
+[youtube] oEyVDVDQfaY: Downloading web embedded player API JSON
+ERROR: [youtube] oEyVDVDQfaY: Sign in to confirm your age. This video may be inappropriate for some users. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#[REDACTED]  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#[REDACTED]  for tips on effectively exporting YouTube cookies
