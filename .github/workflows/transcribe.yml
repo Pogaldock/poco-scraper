@@ -7,6 +7,7 @@ name: transcribe
 on:
   push:
     paths:
+      - 'adhoc/**/audio.opus'
       - 'library/**/audio.opus'  # the phone pushes new audio -> transcribe fires (PAT pushes trigger workflows; no token scope needed)
   workflow_dispatch: {}         # and a manual "run now" button
   # S5: removed the */15 cron. GitHub throttles scheduled runs anyway, and three
@@ -31,7 +32,7 @@ jobs:
       - name: Find pending audio
         id: find
         run: |
-          mapfile -t PENDING < <(find library -maxdepth 2 -name audio.opus 2>/dev/null | while read -r a; do
+          mapfile -t PENDING < <(find library adhoc -maxdepth 2 -name audio.opus 2>/dev/null | while read -r a; do
             d="$(dirname "$a")"; [ -f "$d/transcript.txt" ] || echo "$a"; done)
           printf '%s\n' "${PENDING[@]}" > /tmp/pending.txt
           echo "count=${#PENDING[@]}" >> "$GITHUB_OUTPUT"
@@ -82,7 +83,7 @@ jobs:
         run: |
           git config user.name  "transcriber"
           git config user.email "transcriber@users.noreply.github.com"
-          git add -- library
+          git add -- library adhoc
           git diff --cached --quiet && exit 0
           git commit -q -m "transcribe: add transcripts"
           # the phone pushes to main constantly, so a plain push loses the race.

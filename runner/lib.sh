@@ -201,7 +201,7 @@ stage_and_commit() {
   # status covers heartbeat.json + last_log.txt; library = artifacts;
   # queue/commands cover new items, consumption, done/ and out/.
   # NOTE: logs/ is intentionally NOT added (live log is gitignored).
-  git add -- status library queue commands 2>/dev/null
+  git add -- status library queue commands adhoc 2>/dev/null
   if ! git diff --cached --quiet; then
     git -c user.name="$GIT_USER_NAME" -c user.email="$GIT_USER_EMAIL" \
         commit -q -m "runner: update $(date -u +%H:%M:%SZ)" 2>>"$LOGFILE"
