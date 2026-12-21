@@ -1,1 +1,8 @@
 [00:02:42] runner starting (v1)
+[00:02:43] updating yt-dlp (pip -U --pre yt-dlp[default])
+Requirement already satisfied: charset_normalizer<4,>=2 in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from requests<3,>=2.32.2->yt-dlp[default]) (3.5.3)
+Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from requests<3,>=2.32.2->yt-dlp[default]) (3.22)
+[00:02:45] selftest: deps_ok=1 youtube=error cookies=yes
+[00:02:51] download start
+[00:03:01] rate-limited (429): no video produced, backing off
+[00:03:02] 429/bot-check #1; gap->300s, downloads paused 600s (job stays queued)
