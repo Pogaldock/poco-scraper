@@ -5,8 +5,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:37:19] done tk-w1zHHIZM (frames=926 fps=10, cuts=32, release=yes, audio=yes)
 [09:37:20] clean; gap->12s
 [09:37:57] download start
@@ -58,3 +56,5 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [09:47:00] single-decode ffmpeg pass failed for tMEdzhgdgxA
 [09:47:05] done tMEdzhgdgxA (frames=101 fps=10, cuts=0, release=yes, audio=yes)
 [09:47:05] clean; gap->12s
+[09:47:41] running command: move_masters
+[10:00:35] runner starting (v1)
