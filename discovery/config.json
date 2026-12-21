@@ -4,16 +4,21 @@
  "gl": "us",
  "sleep_min": 2,
  "sleep_max": 6,
+ "ac_sleep_min": 0.3,
+ "ac_sleep_max": 1.0,
  "channels_per_term": 60,
  "videos_per_term": 100,
- "expand_suffixes": [""],
+ "expand_suffixes": ["", "how", "why", "what", "explained", "vs", "for beginners", "i built", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"],
  "stop_after_fails": 3,
- "blocklist": ["ukraine", "russia", "war ", "military", "combat", "kamikaze", "frontline"],
  "sub_niches": {
-  "fpv": ["fpv freestyle", "fpv drone", "cinewhoop", "tiny whoop", "fpv tutorial"],
-  "essay_philosophy": ["video essay", "philosophy explained", "existentialism", "stoicism explained"],
-  "engineering_robotics": ["robotics project", "i built a robot", "engineering explained", "diy electronics"],
-  "ai_facts": ["ai explained", "how ai works", "machine learning explained", "mind blowing facts"],
-  "neuro_cogsci": ["neuroscience explained", "how the brain works", "cognitive science", "psychology facts"]
+  "fpv": ["fpv", "fpv freestyle", "fpv drone", "cinewhoop", "tiny whoop", "fpv racing", "betaflight", "elrs", "analog fpv", "dji fpv", "drone build", "drone cinematic", "long range fpv", "fpv crash", "drone tricks"],
+  "electronics": ["electronics", "diy electronics", "arduino", "esp32", "raspberry pi", "soldering", "pcb design", "circuit", "oscilloscope", "electronics project", "teardown", "hardware hacking", "3d printing", "maker"],
+  "robotics": ["robotics", "robot", "i built a robot", "robot arm", "humanoid robot", "robot dog", "ros robotics", "self driving", "boston dynamics", "robot project"],
+  "engineering": ["engineering", "engineering explained", "mechanical engineering", "how it's made", "i built", "i made", "i tried", "build log", "invention", "prototype", "engineering failure", "physics experiment"],
+  "ai": ["ai", "ai explained", "how ai works", "chatgpt", "claude ai", "llm", "machine learning", "neural network", "deep learning", "ai agents", "ai news", "ai art", "ai tools", "agi"],
+  "tech_explainer": ["explained", "how does", "how it works", "tech explained", "computer science", "programming", "coding", "linux", "cybersecurity", "hacking", "math explained", "physics explained", "science explained", "space explained", "facts"],
+  "cogsci_psych": ["psychology", "psychology facts", "cognitive science", "cognitive bias", "consciousness", "perception", "attention span", "memory", "learning how to learn", "habits", "dopamine", "behavioral science", "illusion"],
+  "neuroscience": ["neuroscience", "brain", "how the brain works", "neuroplasticity", "neuron", "brain science", "sleep science", "adhd", "neuralink", "brain computer interface"],
+  "philosophy": ["philosophy", "philosophy explained", "existentialism", "stoicism", "nihilism", "absurdism", "free will", "simulation theory", "ethics", "video essay", "essay", "the meaning of life", "thought experiment"]
  }
 }

@@ -12,7 +12,7 @@ Outputs (all JSON / JSONL, human-readable):
   out/terms_done.json phrases already searched (so a rerun never repeats work)
   out/log.jsonl       one line per request: what, ok/error, real error text
 
-Usage:  python3 discover.py config.json [--max-terms N]
+Usage:  python3 discover.py config.json [--max-terms N] [--niches a,b] [--out DIR]
 """
 import json, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -68,10 +68,6 @@ def ytdlp_json(target, limit):
     except json.JSONDecodeError as e:
         return None, f"bad json: {e}"
 
-def blocked(text, cfg):
-    t = text.lower()
-    return any(b in t for b in cfg["blocklist"])
-
 def add_channel(chans, cid, name, niche, term, subs=None, views=None):
     if not cid or not cid.startswith("UC"):
         return
@@ -100,9 +96,8 @@ def search_term(term, niche, chans, cfg):
     if entries is None:
         ok = False
     for e in entries or []:
-        if not blocked(e.get("title") or "", cfg):
-            add_channel(chans, e.get("channel_id") or e.get("id"), e.get("title"),
-                        niche, term, subs=e.get("channel_follower_count"))
+        add_channel(chans, e.get("channel_id") or e.get("id"), e.get("title"),
+                    niche, term, subs=e.get("channel_follower_count"))
     pause(cfg)
     # 2) video search: who actually ranks for this phrase, with video views
     entries, err = ytdlp_json(f"ytsearch{cfg['videos_per_term']}:{term}",
@@ -112,9 +107,8 @@ def search_term(term, niche, chans, cfg):
     if entries is None:
         ok = False
     for e in entries or []:
-        if not blocked((e.get("title") or "") + " " + (e.get("channel") or ""), cfg):
-            add_channel(chans, e.get("channel_id"), e.get("channel"), niche, term,
-                        views=e.get("view_count"))
+        add_channel(chans, e.get("channel_id"), e.get("channel"), niche, term,
+                    views=e.get("view_count"))
     pause(cfg)
     return ok
 
@@ -124,26 +118,46 @@ def main():
     if not cfg:
         sys.exit("config missing or invalid JSON")
     max_terms = int(sys.argv[sys.argv.index("--max-terms") + 1]) if "--max-terms" in sys.argv else 10**9
-    OUT = cfg.get("out_dir", "out")
+    OUT = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else cfg.get("out_dir", "out")
     os.makedirs(OUT, exist_ok=True)
     chans = load(os.path.join(OUT, "channels.json"), {})
     done = set(load(os.path.join(OUT, "terms_done.json"), []))
     fails_in_row, n = 0, 0
+    only = sys.argv[sys.argv.index("--niches") + 1].split(",") if "--niches" in sys.argv else None
 
+    # Phase 1: build the phrase list (cheap autocomplete calls), saved so a rerun
+    # skips straight to searching. Every seed is expanded with each suffix
+    # ("", "how", "why", a..z ...); autocomplete only returns phrases that START
+    # with what we typed, so relevance comes from the seed itself, no blocklist.
+    ppath = os.path.join(OUT, "phrases.json")
+    phrases = load(ppath, {})
     for niche, seeds in cfg["sub_niches"].items():
-        # Expand seeds with autocomplete; keep only phrases that contain the seed
-        # and aren't blocklisted (e.g. "fpv drone ukraine" is off-niche).
-        phrases = []
+        if only and niche not in only:
+            continue
+        if niche in phrases:
+            continue
+        lst = []
         for s in seeds:
-            phrases.append(s)
+            if s not in lst:
+                lst.append(s)
             for suffix in cfg["expand_suffixes"]:
-                for p in autocomplete(f"{s} {suffix}".strip() + " ", cfg):
-                    if s.lower() in p.lower() and not blocked(p, cfg) and p not in phrases:
-                        phrases.append(p)
-                pause(cfg)
-        for term in phrases:
-            if term in done or n >= max_terms:
+                for p in autocomplete(f"{s} {suffix}".rstrip() + " ", cfg):
+                    if p not in lst:
+                        lst.append(p)
+                time.sleep(random.uniform(cfg["ac_sleep_min"], cfg["ac_sleep_max"]))
+        phrases[niche] = lst
+        save(ppath, phrases)
+        print(f"[{niche}] {len(lst)} phrases", flush=True)
+
+    # Phase 2: search every phrase. Niches are interleaved (round-robin) so a
+    # partial run is balanced across sub-niches instead of all-FPV-first.
+    queues = {n: [p for p in ps if p not in done] for n, ps in phrases.items()
+              if not only or n in only}
+    while any(queues.values()) and n < max_terms:
+        for niche in list(queues):
+            if not queues[niche] or n >= max_terms:
                 continue
+            term = queues[niche].pop(0)
             ok = search_term(term, niche, chans, cfg)
             n += 1
             done.add(term)
@@ -152,8 +166,7 @@ def main():
             print(f"[{niche}] {term!r}: channels so far {len(chans)}", flush=True)
             fails_in_row = 0 if ok else fails_in_row + 1
             if fails_in_row >= cfg["stop_after_fails"]:
-                # Several failures in a row: stop and leave the real errors in
-                # log.jsonl to read, instead of hammering YouTube.
+                # Stop and leave the real errors in log.jsonl instead of hammering.
                 sys.exit(f"stopped: {fails_in_row} failed terms in a row; read {OUT}/log.jsonl")
     print(f"done: {n} terms searched, {len(chans)} channels total")
 

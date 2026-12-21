@@ -1,0 +1,46 @@
+name: discover
+
+# Channel discovery (no YouTube API quota): autocomplete -> channel + video
+# search via yt-dlp flat listings. Manual trigger only. Results come back as a
+# run artifact (not committed), so it never races the phone's pushes.
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_terms:
+        description: "Max phrases to search this run"
+        default: "8"
+      niches:
+        description: "Comma-separated sub-niches (blank = all)"
+        default: "fpv"
+
+concurrency:
+  group: discover
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install yt-dlp (current)
+        run: pip install -U --pre "yt-dlp[default]" && yt-dlp --version
+      - name: Discover
+        run: |
+          ARGS="--max-terms ${{ inputs.max_terms }} --out discovery-out"
+          [ -n "${{ inputs.niches }}" ] && ARGS="$ARGS --niches ${{ inputs.niches }}"
+          python3 discovery/discover.py discovery/config.json $ARGS || echo "discover exited non-zero (see log.jsonl)"
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: discovery-${{ github.run_id }}
+          path: discovery-out/
+          retention-days: 30
