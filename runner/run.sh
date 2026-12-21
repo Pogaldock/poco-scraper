@@ -119,9 +119,20 @@ while true; do
   sync_repo
   # Auto-update: if I pushed new runner code, reload into it (no manual restart).
   if [ "$(code_sum)" != "$SELF_SUM" ]; then
-    log "runner code updated; reloading"
-    heartbeat "reloading"
-    exec bash "$RUNNER/run.sh"
+    # Validate the pushed code BEFORE exec'ing into it. A syntax error in a push
+    # would otherwise land on a dead script and kill the always-on node until a
+    # manual reboot. If it fails the check, stay on the current (working) version
+    # and alert; remember this sum so we don't re-nag every loop. A later fix
+    # changes the sum again and re-triggers the check.
+    if bash -n "$RUNNER/run.sh" 2>/dev/null && bash -n "$RUNNER/lib.sh" 2>/dev/null && bash -n "$RUNNER/process_video.sh" 2>/dev/null; then
+      log "runner code updated; reloading"
+      heartbeat "reloading"
+      exec bash "$RUNNER/run.sh"
+    else
+      log "pushed runner code FAILED syntax check; staying on current version"
+      ntfy "poco: pushed runner code has a syntax error; node kept the old version"
+      SELF_SUM="$(code_sum)"
+    fi
   fi
   run_commands
   # (transcribe now fires from the push trigger on audio.opus — no API dispatch needed)
@@ -148,11 +159,16 @@ while true; do
       ensure_pot   # token server must be up for YouTube to return real formats
       heartbeat "downloading" "$(basename "$JOB" .json)"
       record_attempt
+      # Pace from the START of the download, not the end of rendering. The gap is
+      # an anti-rate-limit spacing between DOWNLOADS; measuring it after the (now
+      # single-pass, but still CPU-heavy) render used to add the render time on top
+      # of the gap for no rate-limit benefit.
+      LAST_DL=$(date +%s)
       bash "$RUNNER/process_video.sh" "$URL"; rc=$?
       if [ "$rc" -eq 0 ]; then
         # Clean: speed up gently toward the floor.
         CUR_GAP=$(( CUR_GAP - GAP_STEP )); [ "$CUR_GAP" -lt "$MIN_GAP" ] && CUR_GAP="$MIN_GAP"; save_gap
-        mv "$JOB" "$ROOT/queue/done/" 2>/dev/null; LAST_DL=$(date +%s)
+        mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
         log "clean; gap->${CUR_GAP}s"
       elif [ "$rc" -eq 10 ] || [ "$rc" -eq 11 ]; then
         # No video. DEFAULT ASSUMPTION: this video is the problem, NOT an IP block.

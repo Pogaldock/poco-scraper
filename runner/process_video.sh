@@ -117,15 +117,20 @@ DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$VID_FILE" 2>/
 FPS="${DENSE_FPS:-10}"; [ "${DUR:-0}" -gt "${DENSE_LONG_SECS:-180}" ] && FPS="${DENSE_FPS_LONG:-4}"
 
 PACK="$JOBDIR/pack"; mkdir -p "$PACK/frames" "$PACK/cuts"
-# (a) dense frames -- mpdecimate BEFORE drawtext, else the changing timestamp
-#     makes every frame look unique and nothing gets deduped.
+# ONE decode, three outputs. This replaces three separate full video decodes
+# (dense frames, cut frames, audio) with a single read of the file, which is the
+# real throughput win: decoding on the old Poco CPU was the bottleneck, not the
+# download rate. The decoded video is split into a dense branch and a cuts branch,
+# and the audio is pulled from the same pass. Density is UNCHANGED (same fps,
+# mpdecimate, scale). mpdecimate BEFORE drawtext, else the changing timestamp makes
+# every frame look unique and nothing dedupes. -map 0:a:0? makes audio optional so
+# a silent video still produces frames instead of failing the whole command.
 ffmpeg -loglevel error -i "$VID_FILE" \
-  -vf "fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1" -fps_mode vfr \
-  -q:v 3 "$PACK/frames/f%05d.jpg" 2>>"$LOGFILE"
-# (b) cut frames
-ffmpeg -loglevel error -i "$VID_FILE" \
-  -vf "select='gt(scene,${SCENE_THRESH:-0.2})',${DRAW},scale=${PACK_W}:-1" -fps_mode vfr \
-  -q:v 3 "$PACK/cuts/c%05d.jpg" 2>>"$LOGFILE"
+  -filter_complex "[0:v]split=2[d0][c0];[d0]fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1[d];[c0]select='gt(scene,${SCENE_THRESH:-0.2})',${DRAW},scale=${PACK_W}:-1[c]" \
+  -map "[d]" -fps_mode vfr -q:v 3 "$PACK/frames/f%05d.jpg" \
+  -map "[c]" -fps_mode vfr -q:v 3 "$PACK/cuts/c%05d.jpg" \
+  -map 0:a:0? -ac 1 -ar 16000 -c:a libopus -b:a 24k "$LIBDIR/audio.opus" \
+  2>>"$LOGFILE" || log "single-decode ffmpeg pass failed for $VID_ID"
 NF=$(ls "$PACK/frames"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 NC=$(ls "$PACK/cuts"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 
@@ -155,9 +160,9 @@ PZ
   fi
 fi
 
-# --- 4. Audio for transcription (small), picked up by the Actions worker. ---
-ffmpeg -loglevel error -i "$VID_FILE" -vn -ac 1 -ar 16000 -c:a libopus -b:a 24k \
-  "$LIBDIR/audio.opus" 2>>"$LOGFILE" || log "audio extract failed"
+# --- 4. Audio for transcription: already produced by the single-decode pass above
+#        (same libopus 16k mono settings), picked up by the Actions worker. ---
+[ -f "$LIBDIR/audio.opus" ] || log "audio missing after single-decode for $VID_ID"
 
 # --- 5. Record what we produced in the public meta (no personal data). ---
 python3 - "$LIBDIR/meta.json" "$FPS" "$NF" "$NC" "$FRAMES_ASSET" "$FRAMES_URL" "$INFO_JSON" <<'PM'
