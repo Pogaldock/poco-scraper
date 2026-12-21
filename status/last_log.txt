@@ -1,7 +1,3 @@
-[14:52:11] clean; gap->12s
-[14:52:50] download start
-[14:53:10] building frames for 5436Z5DcI3k
-[14:54:39] done 5436Z5DcI3k (frames=593 fps=10, cuts=70, release=yes, audio=yes)
 [14:54:39] clean; gap->12s
 [14:55:18] download start
 [14:55:58] building frames for 538hD6VqepA
@@ -58,3 +54,7 @@
 [15:09:32] building frames for 4g_i-LYvOgc
 [15:09:42] done 4g_i-LYvOgc (frames=88 fps=10, cuts=4, release=yes, audio=yes)
 [15:09:42] clean; gap->12s
+[15:10:20] download start
+[15:10:36] building frames for 4g4cuojCiIY
+[15:10:58] done 4g4cuojCiIY (frames=438 fps=10, cuts=25, release=yes, audio=yes)
+[15:10:58] clean; gap->12s
