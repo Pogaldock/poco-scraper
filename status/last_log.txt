@@ -1,7 +1,3 @@
-$ git diff 9e2f11c40702ad6c05c91359529bb832540c9a7c
-output, run
-$ git reset --hard
-to recover.
 [23:39:48] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Cannot rebase onto multiple branches.
 [23:39:48] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +54,7 @@ error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.gi
 [23:43:39] building frames for 8p4afmqduJw
 [23:44:52] done 8p4afmqduJw (frames=1575 fps=10, cuts=15, release=yes, audio=yes)
 [23:44:52] clean; gap->12s
+[23:44:53] release: upload failed for 8p4afmqduJw.zip
+[23:44:53] frames: release upload failed for 8p4afmqduJw; pack kept in packs_pending/
+[23:44:53] done 8p4afmqduJw (frames=1575 fps=10, cuts=15, release=no, audio=yes)
+[23:44:53] clean; gap->12s
