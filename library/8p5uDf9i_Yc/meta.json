@@ -37,14 +37,14 @@
   "n_frames": 1461,
   "n_cuts": 0,
   "frames_asset": "8p5uDf9i_Yc.zip",
-  "frames_url": "",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/8p5uDf9i_Yc.zip",
   "video_kept_on_phone": true,
   "transcript_status": "pending",
   "timings": {
-    "download_s": 18,
-    "render_s": 33,
+    "download_s": 20,
+    "render_s": 31,
     "video_bytes": 45398868,
-    "dl_mbps": 20.18
+    "dl_mbps": 18.16
   },
   "most_replayed": [
     {
