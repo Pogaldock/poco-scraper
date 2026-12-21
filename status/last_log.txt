@@ -1,7 +1,3 @@
-[14:29:31] no-video (rc=10), only 61 attempts/last-hr: this video's issue, not an IP block; moving on
-[14:29:31] job cand_5xfJ4W6ZuKA.json: no-video rc=10 (try 1/5); moved to back of queue
-[14:30:11] download start
-[14:30:28] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [14:30:29] no-video (rc=10), only 61 attempts/last-hr: this video's issue, not an IP block; moving on
 [14:30:29] job cand_5vskQ0bIEzg.json: no-video rc=10 (try 1/5); moved to back of queue
 [14:31:09] download start
@@ -58,3 +54,7 @@
 [14:43:34] building frames for 5Qn2Hnv05KY
 [14:44:05] done 5Qn2Hnv05KY (frames=283 fps=10, cuts=1, release=yes, audio=yes)
 [14:44:05] clean; gap->12s
+[14:44:44] download start
+[14:45:03] building frames for 5O0PnoWNGiA
+[14:46:06] done 5O0PnoWNGiA (frames=599 fps=10, cuts=13, release=yes, audio=yes)
+[14:46:06] clean; gap->12s
