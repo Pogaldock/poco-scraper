@@ -2,15 +2,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [12:13:48] done nZ0flY52BCM (frames=550 fps=10, cuts=16, release=yes, audio=yes)
 [12:13:48] clean; gap->12s
 [12:14:26] download start
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [12:23:22] building frames for mgRND61xLcI
 [12:24:00] done mgRND61xLcI (frames=1444 fps=10, cuts=24, release=yes, audio=yes)
 [12:24:00] clean; gap->12s
+[12:24:37] download start
+[12:24:56] building frames for mMmBC2nwcjY
+[vost#1:0/mjpeg @ 0xb400007e75c81a00] [enc:mjpeg @ 0xb400007e75c6e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb400007e75c81a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb400007e75c81a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb400007e75c1b780] Nothing was written into output file, because at least one of its streams received no packets.
+[12:24:57] single-decode ffmpeg pass failed/timed out for mMmBC2nwcjY
+[12:25:02] done mMmBC2nwcjY (frames=68 fps=10, cuts=0, release=yes, audio=yes)
+[12:25:02] clean; gap->12s
