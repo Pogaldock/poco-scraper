@@ -1,12 +1,3 @@
-[14:48:44] clean; gap->12s
-[14:49:22] download start
-[14:49:40] building frames for 5CJSsdxZeqY
-[14:49:49] done 5CJSsdxZeqY (frames=97 fps=10, cuts=2, release=yes, audio=yes)
-[14:49:50] clean; gap->12s
-[14:50:29] download start
-[14:50:49] building frames for 57r0ys7qP90
-[vost#1:0/mjpeg @ 0xb400007ba1281a00] [enc:mjpeg @ 0xb400007ba126e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb400007ba1281a00] Task finished with error: Invalid argument
 [vost#1:0/mjpeg @ 0xb400007ba1281a00] Terminating thread with error: Invalid argument
 [out#1/image2 @ 0xb400007ba121b780] Nothing was written into output file, because at least one of its streams received no packets.
 [14:50:51] single-decode ffmpeg pass failed/timed out for 57r0ys7qP90
@@ -58,3 +49,12 @@
 [15:05:02] building frames for 4jk-hqsbq14
 [15:05:49] done 4jk-hqsbq14 (frames=598 fps=10, cuts=4, release=yes, audio=yes)
 [15:05:49] clean; gap->12s
+[15:06:28] download start
+[15:06:53] building frames for 4iLL96U89hM
+[vost#1:0/mjpeg @ 0xb400007890481a00] [enc:mjpeg @ 0xb40000789046e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb400007890481a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb400007890481a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb40000789041b780] Nothing was written into output file, because at least one of its streams received no packets.
+[15:06:57] single-decode ffmpeg pass failed/timed out for 4iLL96U89hM
+[15:07:15] done 4iLL96U89hM (frames=356 fps=10, cuts=0, release=yes, audio=yes)
+[15:07:15] clean; gap->12s
