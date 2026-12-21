@@ -1,13 +1,3 @@
-[vf#0:0 @ 0xb40000773ba91000] Error sending frames to consumers: Invalid argument
-[vf#0:0 @ 0xb40000773ba91000] Task finished with error: Invalid argument
-[vf#0:0 @ 0xb40000773ba91000] Terminating thread with error: Invalid argument
-[vost#0:0/mjpeg @ 0xb40000773ba71e00] [enc:mjpeg @ 0xb40000773bac3140] Could not open encoder before EOF
-[vost#0:0/mjpeg @ 0xb40000773ba71e00] Task finished with error: Invalid argument
-[vost#0:0/mjpeg @ 0xb40000773ba71e00] Terminating thread with error: Invalid argument
-[out#0/image2 @ 0xb40000773ba1b3c0] Nothing was written into output file, because at least one of its streams received no packets.
-[02:27:44] done CTIWj5y6DTQ (frames=96 fps=10, cuts=0, release=yes, audio=yes)
-[02:27:45] clean; gap->12s
-[02:28:21] download start
 [02:28:36] building frames for CPqrUZ7xA0o
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +48,13 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [02:33:58] done Ba3P28w412o (frames=541 fps=10, cuts=2, release=yes, audio=yes)
 [02:33:58] clean; gap->12s
+[02:34:35] download start
+[02:34:54] building frames for BYiKhKSLqZw
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[02:35:31] done BYiKhKSLqZw (frames=637 fps=10, cuts=6, release=yes, audio=yes)
+[02:35:31] clean; gap->12s
