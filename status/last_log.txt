@@ -1,7 +1,3 @@
-[13:12:07] building frames for wQsN3IJga6I
-[13:12:24] done wQsN3IJga6I (frames=453 fps=10, cuts=2, release=yes, audio=yes)
-[13:12:24] clean; gap->12s
-[13:13:01] download start
 [13:13:16] building frames for wN2p6Mhbl7o
 [vost#1:0/mjpeg @ 0xb400007a58681a00] [enc:mjpeg @ 0xb400007a5866e1e0] Could not open encoder before EOF
 [vost#1:0/mjpeg @ 0xb400007a58681a00] Task finished with error: Invalid argument
@@ -58,3 +54,7 @@
 [13:27:10] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [13:27:11] no-video (rc=10), only 49 attempts/last-hr: this video's issue, not an IP block; moving on
 [13:27:11] job cand_-EonGpeA6uc.json: no-video rc=10 (try 1/5); moved to back of queue
+[13:27:47] download start
+[13:27:53] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[13:27:53] no-video (rc=10), only 50 attempts/last-hr: this video's issue, not an IP block; moving on
+[13:27:53] job cand_-E5RiGtnESo.json: no-video rc=10 (try 1/5); moved to back of queue
