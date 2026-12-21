@@ -1,6 +1,3 @@
-[23:27:06] pull failed/timed out; aborting any rebase, will retry next cycle
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]          main -> main (fetch first)
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 hint: Updates were rejected because the remote contains work that you do not
 hint: have locally. This is usually caused by another repository pushing to
@@ -58,3 +55,6 @@ fatal: Cannot rebase onto multiple branches.
 [23:34:07] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Cannot rebase onto multiple branches.
 [23:35:12] pull failed/timed out; aborting any rebase, will retry next cycle
+error: cannot lock ref 'refs/remotes/origin/discovery-s1': is at ca898b8fba7a46a02ffd5da551ccb4aebea67ed4 but expected 0c3946ef12661c388eec15a2d65e235844606bac
+error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at ea4d529e7d2326ec8164d9723073f48ad573d96a but expected be88159b8cb0e470bd68cfc5d0e9a8ee87af9183
+[23:35:57] pull failed/timed out; aborting any rebase, will retry next cycle
