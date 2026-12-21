@@ -1,0 +1,39 @@
+{
+  "id": "Wy3mdA4LxZA",
+  "title": "Nobody watches FPV freestyle on YouTube anymore. Do they?",
+  "uploader": "Joshua Bardwell",
+  "uploader_id": "@JoshuaBardwell",
+  "channel": "Joshua Bardwell",
+  "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+  "duration": 151,
+  "view_count": 31994,
+  "like_count": 1731,
+  "comment_count": 277,
+  "upload_date": "20230828",
+  "webpage_url": "https://www.youtube.com/watch?v=Wy3mdA4LxZA",
+  "tags": [
+    "joshua bardwell",
+    "ultimate fpv shopping list",
+    "support me on patreon",
+    "This is my full time job"
+  ],
+  "categories": [
+    "Education"
+  ],
+  "description": "You can build the exact quad I'm flying in this video! https://www.youtube.com/watch?v=tNwHNYgWnp8&list=PLwoDb7WF6c8l24IM83wIS94XzhuMVC2gx",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1507,
+  "n_cuts": 5,
+  "frames_asset": "Wy3mdA4LxZA.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Wy3mdA4LxZA.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 451000
+}
