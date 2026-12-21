@@ -42,9 +42,15 @@ yt-dlp \
 VID_FILE="$(ls v.mp4 v.mkv v.webm 2>/dev/null | head -1)"
 INFO_JSON="$(ls v.info.json 2>/dev/null | head -1)"
 if [ -z "$VID_FILE" ]; then
+  # ONE SOURCE OF TRUTH: always preserve the real failing output (sanitized) to a
+  # committed file, so diagnosis reads the ACTUAL pipeline error -- never a
+  # throwaway side-probe (which keep breaking, e.g. /tmp does not exist on Termux).
+  { echo "# $VID_ID @ $(date -u +%FT%TZ)  [$(yt-dlp --version 2>/dev/null)]";
+    sed -e 's/[A-Za-z0-9_-]\{24,\}/[REDACTED]/g' "$DL_LOG" | tail -45; } \
+    > "$ROOT/status/last_error.txt" 2>/dev/null
   # No video on disk => a real failure. Only here does 429 mean "back off".
   if grep -qiE '429|too many requests|rate.?limit|sign in to confirm' "$DL_LOG"; then
-    log "rate-limited (429): no video produced, backing off"
+    log "rate-limited (429): no video produced, backing off (see status/last_error.txt)"
     exit 10
   fi
   if grep -qiE 'requested format is not available|only images are available|no video formats|forcing sabr|nsig' "$DL_LOG"; then
