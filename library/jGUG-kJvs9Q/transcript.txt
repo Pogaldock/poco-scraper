@@ -1,0 +1,5 @@
+[   0.00] I've always wondered how people create thumbnails where the text is behind their body, and I think I figured it out.
+[   5.00] Go to Canva and have two versions of your image, one without text and one with text on top of your body.
+[  11.00] For the photo that has no text, go to edit photo and remove the background.
+[  15.00] Once the background's removed, just copy, go down to this photo, paste it, and now the text is behind your body.
+[  22.00] All you have to do is align it, and there you go.
