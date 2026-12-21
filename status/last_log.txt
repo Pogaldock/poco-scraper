@@ -23,15 +23,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [11:49:41] done pTIGIhGSrso (frames=518 fps=10, cuts=57, release=yes, audio=yes)
 [11:49:41] clean; gap->12s
 [11:50:19] download start
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [11:50:54] done pJJf9itRTks (frames=466 fps=10, cuts=20, release=yes, audio=yes)
 [11:50:55] clean; gap->12s
+[11:51:32] download start
+[11:51:49] building frames for pHT07ctInHg
+[vost#1:0/mjpeg @ 0xb400006fe2c81a00] [enc:mjpeg @ 0xb400006fe2c6e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb400006fe2c81a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb400006fe2c81a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb400006fe2c1b780] Nothing was written into output file, because at least one of its streams received no packets.
+[11:51:51] single-decode ffmpeg pass failed/timed out for pHT07ctInHg
+[11:51:58] done pHT07ctInHg (frames=149 fps=10, cuts=0, release=yes, audio=yes)
+[11:51:58] clean; gap->12s
