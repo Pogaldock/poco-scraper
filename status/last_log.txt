@@ -1,7 +1,3 @@
-[13:08:19] building frames for wuupiCNeqBY
-[13:08:39] done wuupiCNeqBY (frames=424 fps=10, cuts=37, release=yes, audio=yes)
-[13:08:39] clean; gap->12s
-[13:09:16] download start
 [13:09:36] building frames for wq8YUe2zbZo
 [13:09:57] done wq8YUe2zbZo (frames=416 fps=10, cuts=37, release=yes, audio=yes)
 [13:09:58] clean; gap->12s
@@ -58,3 +54,7 @@
 [13:25:03] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [13:25:03] no-video (rc=10), only 48 attempts/last-hr: this video's issue, not an IP block; moving on
 [13:25:03] job cand_-LPrvADoKcc.json: no-video rc=10 (try 1/5); moved to back of queue
+[13:25:40] download start
+[13:25:46] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[13:25:46] no-video (rc=10), only 48 attempts/last-hr: this video's issue, not an IP block; moving on
+[13:25:46] job cand_-KaOq9fPtQg.json: no-video rc=10 (try 1/5); moved to back of queue
