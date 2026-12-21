@@ -1,5 +1,3 @@
-Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from requests<3,>=2.32.2->yt-dlp[default]) (3.22)
-[16:29:16] selftest: deps_ok=1 youtube=skipped cookies=yes
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [16:55:30] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
@@ -58,3 +56,5 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [17:09:42] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [17:10:14] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[17:10:45] pull failed/timed out; aborting any rebase, will retry next cycle
