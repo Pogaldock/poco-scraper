@@ -1,0 +1,73 @@
+name: discover-watchdog
+
+# Every 30 min: relaunch any discovery shard (discovery/shards.json) that still
+# has phrases left, whatever stopped it (timeout, crash). A relaunch while that
+# shard is still running just waits in its queue (one pending max), so this is
+# safe to fire often. A shard with no save for 12 h is reported as stalled and
+# NOT relaunched. When every shard is finished it merges them into one dataset
+# (GitHub Release "discovery-merged") and switches itself off.
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check shards, relaunch unfinished ones
+        id: check
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, time, datetime, os
+          shards = json.load(open("discovery/shards.json"))
+          finished, report = [], []
+          for shard, niches in shards.items():
+              br = f"discovery-{shard}"
+              ok = subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", br]).returncode == 0
+              p = None
+              if ok:
+                  try:
+                      p = json.loads(subprocess.run(["git", "show", "FETCH_HEAD:progress.json"],
+                                                    capture_output=True, text=True).stdout)
+                  except Exception:
+                      p = None
+              if p and p["phrases_total"] > 0 and p["phrases_done"] >= p["phrases_total"]:
+                  finished.append(shard); report.append(f"{shard}: finished ({p['channels']} channels)"); continue
+              if p:
+                  age_h = (datetime.datetime.utcnow() - datetime.datetime.strptime(p["saved_at"], "%Y-%m-%dT%H:%M:%SZ")).total_seconds() / 3600
+                  if age_h > 12:
+                      report.append(f"{shard}: STALLED, last save {age_h:.1f} h ago; not relaunching"); continue
+              r = subprocess.run(["gh", "api", "-X", "POST", f"repos/{os.environ['REPO']}/actions/workflows/discover.yml/dispatches",
+                                  "-f", "ref=main", "-f", f"inputs[niches]={niches}", "-f", f"inputs[shard]={shard}"],
+                                 capture_output=True, text=True)
+              state = f"{p['phrases_done']}/{p['phrases_total']} phrases, {p['channels']} channels" if p else "no save yet"
+              report.append(f"{shard}: {state}; relaunch queued" + ("" if r.returncode == 0 else f" (FAILED: {r.stderr.strip()[:120]})"))
+          print("\n".join(report))
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"all_done={'yes' if len(finished) == len(shards) else 'no'}\n")
+          open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("\n".join(report) + "\n")
+          PY
+
+      - name: All finished -> merge into one dataset, then switch off
+        if: steps.check.outputs.all_done == 'yes'
+        run: |
+          dirs=""
+          for shard in $(python3 -c "import json;print(' '.join(json.load(open('discovery/shards.json'))))"); do
+            mkdir -p "m/$shard"; git fetch -q --depth=1 origin "discovery-$shard"
+            git --work-tree="m/$shard" checkout FETCH_HEAD -- . && git reset -q; dirs="$dirs m/$shard"
+          done
+          python3 discovery/merge.py merged $dirs
+          gh release create discovery-merged --repo "$REPO" --title "Discovery: merged channel dataset" \
+            --notes "$(cat merged/summary.json)" merged/channels_merged.json.gz merged/summary.json \
+            || gh release upload discovery-merged --repo "$REPO" --clobber merged/channels_merged.json.gz merged/summary.json
+          gh api -X PUT "repos/$REPO/actions/workflows/discover-watchdog.yml/disable" && echo "watchdog switched off"

@@ -12,7 +12,7 @@ Outputs (all JSON / JSONL, human-readable):
   out/terms_done.json phrases already searched (so a rerun never repeats work)
   out/log.jsonl       one line per request: what, ok/error, real error text
 
-Usage:  python3 discover.py config.json [--max-terms N] [--niches a,b] [--out DIR]
+Usage:  python3 discover.py config.json [--max-terms N] [--max-minutes M] [--niches a,b] [--out DIR]
 """
 import json, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
 
@@ -166,7 +166,10 @@ def main():
     chans = load(os.path.join(OUT, "channels.json"), {})
     done = set(load(os.path.join(OUT, "terms_done.json"), []))
     fails_in_row, n = 0, 0
+    max_minutes = float(sys.argv[sys.argv.index("--max-minutes") + 1]) if "--max-minutes" in sys.argv else 1e9
+    t0 = time.time()
     only = sys.argv[sys.argv.index("--niches") + 1].split(",") if "--niches" in sys.argv else None
+    only = [x for x in (only or []) if x.strip()] or None   # blank --niches = all
 
     # Phase 1: build the phrase list (cheap autocomplete calls), saved so a rerun
     # skips straight to searching. Every seed is expanded with each suffix
@@ -196,9 +199,9 @@ def main():
     # partial run is balanced across sub-niches instead of all-FPV-first.
     queues = {n: [p for p in ps if p not in done] for n, ps in phrases.items()
               if not only or n in only}
-    while any(queues.values()) and n < max_terms:
+    while any(queues.values()) and n < max_terms and time.time() - t0 < max_minutes * 60:
         for niche in list(queues):
-            if not queues[niche] or n >= max_terms:
+            if not queues[niche] or n >= max_terms or time.time() - t0 >= max_minutes * 60:
                 continue
             term = queues[niche].pop(0)
             ok = search_term(term, niche, chans, cfg)

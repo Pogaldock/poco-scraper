@@ -1,27 +1,33 @@
 name: discover
+run-name: discover ${{ inputs.shard }} chain ${{ inputs.chain }}
 
 # Channel discovery (no YouTube API quota): autocomplete -> channel + video
-# search via yt-dlp flat listings. Manual trigger only.
-#
-# Saving: every SAVE_EVERY_MIN minutes the current results are force-pushed as a
-# single commit to branch discovery-<shard> (history replaced each time, so the
-# repo never bloats). The phone only pulls main, so it never sees these.
-# Resume: a new run of the same shard starts from that branch, so a crash or the
-# 6-hour job limit loses at most one save interval, and runs chain cleanly.
-# Parallel: each shard has its own branch + concurrency group: no overwrites.
+# search via yt-dlp flat listings.
+# Saving: every SAVE_EVERY_MIN minutes the results (gzipped) are force-pushed as
+#   one commit to branch discovery-<shard>. The phone only pulls main.
+# Resume: a run of a shard starts from that branch's last save.
+# Chaining: a run stops itself cleanly after run_minutes (before GitHub's 6 h
+#   kill) and launches the next run of its shard, up to max_chain. The
+#   watchdog workflow relaunches any shard whose run died some other way.
 
 on:
   workflow_dispatch:
     inputs:
-      max_terms:
-        description: "Max phrases to search this run"
-        default: "100000"
       niches:
-        description: "Comma-separated sub-niches (blank = all)"
+        description: "Comma-separated sub-niches"
         default: ""
       shard:
-        description: "Shard name (branch discovery-<shard>); one per parallel job"
+        description: "Shard name (branch discovery-<shard>)"
         default: "all"
+      run_minutes:
+        description: "Search minutes per run before handing over to the next run"
+        default: "300"
+      chain:
+        description: "Run number within the chain (set automatically)"
+        default: "0"
+      max_chain:
+        description: "Max runs in the chain"
+        default: "100"
 
 concurrency:
   group: discover-${{ inputs.shard }}
@@ -53,10 +59,13 @@ jobs:
           if git fetch -q --depth=1 origin "$BRANCH" 2>/dev/null; then
             git --work-tree=discovery-out checkout FETCH_HEAD -- . 2>/dev/null || true
             git reset -q
-            echo "Resumed: $(ls discovery-out)"
+            for f in discovery-out/*.gz; do [ -f "$f" ] && gunzip -f "$f"; done
+            python3 discovery/save_progress.py discovery-out
           else
             echo "No previous save for $BRANCH; starting fresh"
           fi
+          python3 -c "import json;print(len(json.load(open('discovery-out/terms_done.json'))))" > /tmp/start_done 2>/dev/null || echo 0 > /tmp/start_done
+          echo "phrases already done: $(cat /tmp/start_done)"
 
       - name: Discover (saves every SAVE_EVERY_MIN minutes)
         timeout-minutes: 330
@@ -65,10 +74,10 @@ jobs:
         run: |
           git config --global user.name poco-runner
           git config --global user.email poco-runner@users.noreply.github.com
-          python3 -c "import json;print(len(json.load(open('discovery-out/terms_done.json'))))" > /tmp/start_done 2>/dev/null || echo 0 > /tmp/start_done
           save() {
+            [ -f discovery-out/channels.json ] || [ -f discovery-out/phrases.json ] || return 0
             rm -rf /tmp/save && mkdir -p /tmp/save
-            cp discovery-out/*.json discovery-out/*.jsonl /tmp/save/ 2>/dev/null || return 0
+            for f in discovery-out/*.json discovery-out/*.jsonl; do [ -f "$f" ] && gzip -c "$f" > "/tmp/save/$(basename "$f").gz"; done
             python3 discovery/save_progress.py discovery-out > /tmp/save/progress.json
             ( cd /tmp/save && rm -rf .git && git init -q -b "$BRANCH" && git add -A && \
               git commit -qm "discovery save $(date -u +%FT%TZ)" && \
@@ -76,9 +85,8 @@ jobs:
               && echo "saved: $(tr -d '\n ' < /tmp/save/progress.json | cut -c1-200)" \
               || echo "save failed (retry next interval)"
           }
-          ARGS="--max-terms ${{ inputs.max_terms }} --out discovery-out"
-          [ -n "${{ inputs.niches }}" ] && ARGS="$ARGS --niches ${{ inputs.niches }}"
-          python3 discovery/discover.py discovery/config.json $ARGS > discover.log 2>&1 &
+          python3 discovery/discover.py discovery/config.json --niches "${{ inputs.niches }}" \
+            --max-minutes "${{ inputs.run_minutes }}" --out discovery-out > discover.log 2>&1 &
           PID=$!
           while kill -0 "$PID" 2>/dev/null; do
             for i in $(seq 1 $(( SAVE_EVERY_MIN * 6 ))); do kill -0 "$PID" 2>/dev/null || break; sleep 10; done
@@ -93,25 +101,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # Chain: GitHub caps a job at 6 h, so a fresh run picks up from the last
-          # save. Guard: only re-launch if this run actually made progress, so a
-          # broken run can never loop forever.
-          python3 - <<'PY' > /tmp/decide
-          import json
-          p = json.load(open("/tmp/save/progress.json"))
-          left = p["phrases_total"] - p["phrases_done"]
-          print("yes" if left > 0 and p["phrases_done"] > 0 else "no", left)
-          PY
-          read go left < /tmp/decide; echo "phrases left: $left -> continue: $go"
-          START=$(cat /tmp/start_done 2>/dev/null || echo 0)
-          NOW=$(python3 -c "import json;print(json.load(open('/tmp/save/progress.json'))['phrases_done'])")
-          if [ "$go" = yes ] && [ "$NOW" -gt "$START" ] && [ "${{ inputs.max_terms }}" -ge 1000 ]; then
+          read left done_now < <(python3 -c "import json;p=json.load(open('/tmp/save/progress.json'));print(p['phrases_total']-p['phrases_done'], p['phrases_done'])")
+          START=$(cat /tmp/start_done); CHAIN=${{ inputs.chain }}; MAX=${{ inputs.max_chain }}
+          echo "phrases left: $left | done this run: $(( done_now - START )) | chain $CHAIN of max $MAX"
+          if [ "$left" -gt 0 ] && [ "$done_now" -gt "$START" ] && [ "$CHAIN" -lt "$MAX" ]; then
             gh api -X POST "repos/${{ github.repository }}/actions/workflows/discover.yml/dispatches" \
-              -f ref=main -f "inputs[max_terms]=${{ inputs.max_terms }}" \
-              -f "inputs[niches]=${{ inputs.niches }}" -f "inputs[shard]=${{ inputs.shard }}" \
-              && echo "next run launched"
+              -f ref=main -f "inputs[niches]=${{ inputs.niches }}" -f "inputs[shard]=${{ inputs.shard }}" \
+              -f "inputs[run_minutes]=${{ inputs.run_minutes }}" -f "inputs[chain]=$(( CHAIN + 1 ))" \
+              -f "inputs[max_chain]=$MAX" && echo "next run launched (chain $(( CHAIN + 1 )))"
           else
-            echo "not continuing (done, no progress, or a small test run)"
+            echo "not continuing (finished, no progress, or chain limit)"
           fi
 
       - name: Upload results
