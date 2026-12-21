@@ -44,3 +44,4 @@ packs_pending/
 
 # Local working candidate list (not for the public repo):
 candidates.staged.jsonl
+candidates.strata.jsonl
