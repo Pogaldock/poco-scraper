@@ -1,19 +1,5 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [07:42:38] done m5j1thSae-w (frames=843 fps=10, cuts=88, release=yes, audio=yes)
 [07:42:38] clean; gap->12s
 [07:43:18] download start
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [07:46:16] done lrCZ6PjsnDg (frames=258 fps=10, cuts=3, release=yes, audio=yes)
 [07:46:16] clean; gap->12s
+[07:46:53] download start
+[07:47:13] building frames for lpoMc5O3o1g
+[mjpeg @ 0xb400007256423d80] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb400007256422180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb400007256471e00] [enc:mjpeg @ 0xb4000072564c8140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb4000072565a7000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb4000072565a7000] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007256471e00] [enc:mjpeg @ 0xb4000072564c8140] Could not open encoder before EOF
+[vf#0:0 @ 0xb4000072565a7000] Terminating thread with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007256471e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007256471e00] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb40000725641b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[07:47:50] done lpoMc5O3o1g (frames=582 fps=10, cuts=0, release=yes, audio=yes)
+[07:47:50] clean; gap->12s
