@@ -1,7 +1,3 @@
-[15:25:18] clean; gap->12s
-[15:25:56] download start
-[15:26:17] building frames for B3Em3awViic
-[15:27:45] done B3Em3awViic (frames=393 fps=10, cuts=10, release=yes, audio=yes)
 [15:27:45] clean; gap->12s
 [15:28:25] download start
 [15:28:56] building frames for B0KPkioham8
@@ -58,3 +54,7 @@
 [15:42:53] building frames for AMWvRXbVtxw
 [15:43:13] done AMWvRXbVtxw (frames=345 fps=10, cuts=15, release=yes, audio=yes)
 [15:43:13] clean; gap->12s
+[15:43:52] download start
+[15:44:10] building frames for AL0Py-ErInY
+[15:44:23] done AL0Py-ErInY (frames=174 fps=10, cuts=23, release=yes, audio=yes)
+[15:44:23] clean; gap->12s
