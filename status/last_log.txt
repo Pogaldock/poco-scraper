@@ -1,11 +1,4 @@
 fatal: Cannot rebase onto multiple branches.
-fatal: Cannot rebase onto multiple branches.
-[21:58:49] pull failed/timed out; aborting any rebase, will retry next cycle
-[21:58:49] pull failed/timed out; aborting any rebase, will retry next cycle
-warning: fetch updated the current branch head.
-fast-forwarding your working tree from
-commit 2c05871812d0c46fa3ede366883b029ec3d88871.
-fatal: Cannot rebase onto multiple branches.
 [21:59:22] pull failed/timed out; aborting any rebase, will retry next cycle
 To https://github.com/Pogaldock/poco-scraper.git
  ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at abdf6e0df8adb3ff2a0369f70e49244da63a468d but expected 524f9d1957c48ccbc8c277d0029e5b3a321ccbc9)
@@ -58,3 +51,10 @@ fatal: Cannot rebase onto multiple branches.
 fatal: Cannot rebase onto multiple branches.
 [22:29:11] pull failed/timed out; aborting any rebase, will retry next cycle
 [22:29:11] pull failed/timed out; aborting any rebase, will retry next cycle
+warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 84c0fd4dc5787d83bcbe5786971e148f91b5746f.
+fatal: Cannot rebase onto multiple branches.
+fatal: Cannot rebase onto multiple branches.
+[22:29:43] pull failed/timed out; aborting any rebase, will retry next cycle
+[22:29:43] pull failed/timed out; aborting any rebase, will retry next cycle
