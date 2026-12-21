@@ -16,28 +16,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [07:35:47] done Smm8GlRQ-Uc (frames=510 fps=10, cuts=43, release=yes, audio=yes)
 [07:35:47] clean; gap->12s
 [07:36:26] download start
@@ -58,3 +36,25 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [07:37:12] done SLjgdiO6WbM (frames=345 fps=10, cuts=14, release=yes, audio=yes)
 [07:37:12] clean; gap->12s
+[07:37:50] download start
+[07:38:08] building frames for SAG_Lqo-KBw
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[07:38:52] done SAG_Lqo-KBw (frames=548 fps=10, cuts=18, release=yes, audio=yes)
+[07:38:52] clean; gap->12s
