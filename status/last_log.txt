@@ -1,5 +1,3 @@
-warning: fetch updated the current branch head.
-fast-forwarding your working tree from
 commit 5987d4f229ef6fe496ba3bf6733c7d2c8dfc90c3.
 fatal: Cannot rebase onto multiple branches.
 fatal: Cannot rebase onto multiple branches.
@@ -58,3 +56,5 @@ fast-forwarding your working tree from
 commit 1b705e3805cb333b46257a10d831e242688aa07d.
 fatal: Cannot rebase onto multiple branches.
 [20:52:57] pull failed/timed out; aborting any rebase, will retry next cycle
+error: cannot lock ref 'refs/remotes/origin/discovery-s1': is at 77fad9519eeb2b6a47ba9443dfe3ecf2c52818b5 but expected 7adf3cad91f3c65c921faebaad4e7acb0acb9ed5
+[20:54:07] pull failed/timed out; aborting any rebase, will retry next cycle
