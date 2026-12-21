@@ -1,0 +1,40 @@
+{
+  "id": "w_yOerbXTmE",
+  "title": "Drone + 800FPS 4K + Redbull Flugtag Cincinnati = 🥵",
+  "uploader": "Mr Steele",
+  "uploader_id": "@MrSteeleFPV",
+  "channel": "Mr Steele",
+  "channel_id": "UCQEqPV0AwJ6mQYLmSO0rcNA",
+  "duration": 35,
+  "view_count": 41184,
+  "like_count": 1908,
+  "comment_count": 48,
+  "upload_date": "20230815",
+  "webpage_url": "https://www.youtube.com/watch?v=w_yOerbXTmE",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 348,
+  "n_cuts": 16,
+  "frames_asset": "w_yOerbXTmE.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/w_yOerbXTmE.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 17,
+    "render_s": 6,
+    "video_bytes": 5547142,
+    "dl_mbps": 2.61
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 562000
+}
