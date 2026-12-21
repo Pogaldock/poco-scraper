@@ -14,3 +14,5 @@ Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/l
 [00:08:27] 429/bot-check #1; gap->300s, downloads paused 600s (job stays queued)
 [00:10:13] running command: realdl
 [00:13:07] running command: fulldl
+[00:15:57] runner code updated; reloading
+[00:15:57] runner starting (v1)
