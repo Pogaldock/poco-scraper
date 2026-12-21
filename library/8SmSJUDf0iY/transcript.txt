@@ -1,0 +1,5 @@
+[   0.00] And the good thing about this set is that you can train with a controller in a simulator
+[   3.80] like liftoff.
+[   5.28] Simulators are a fantastic way to get familiar with the controls and physics of FPV flying
+[   9.60] without risking real damage to your drone.
+[  11.64] Okay, but what exactly was my biggest mistake?
