@@ -29,6 +29,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 env:
   SAVE_EVERY_MIN: "10"
@@ -64,7 +65,7 @@ jobs:
         run: |
           git config --global user.name poco-runner
           git config --global user.email poco-runner@users.noreply.github.com
-          python3 discovery/save_progress.py discovery-out > /dev/null || true
+          python3 -c "import json;print(len(json.load(open('discovery-out/terms_done.json'))))" > /tmp/start_done 2>/dev/null || echo 0 > /tmp/start_done
           save() {
             rm -rf /tmp/save && mkdir -p /tmp/save
             cp discovery-out/*.json discovery-out/*.jsonl /tmp/save/ 2>/dev/null || return 0
@@ -86,6 +87,32 @@ jobs:
           wait "$PID" || echo "discover exited non-zero (see log.jsonl)"
           tail -5 discover.log
           save
+
+      - name: Continue in a new run if phrases remain
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Chain: GitHub caps a job at 6 h, so a fresh run picks up from the last
+          # save. Guard: only re-launch if this run actually made progress, so a
+          # broken run can never loop forever.
+          python3 - <<'PY' > /tmp/decide
+          import json
+          p = json.load(open("/tmp/save/progress.json"))
+          left = p["phrases_total"] - p["phrases_done"]
+          print("yes" if left > 0 and p["phrases_done"] > 0 else "no", left)
+          PY
+          read go left < /tmp/decide; echo "phrases left: $left -> continue: $go"
+          START=$(cat /tmp/start_done 2>/dev/null || echo 0)
+          NOW=$(python3 -c "import json;print(json.load(open('/tmp/save/progress.json'))['phrases_done'])")
+          if [ "$go" = yes ] && [ "$NOW" -gt "$START" ] && [ "${{ inputs.max_terms }}" -ge 1000 ]; then
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/discover.yml/dispatches" \
+              -f ref=main -f "inputs[max_terms]=${{ inputs.max_terms }}" \
+              -f "inputs[niches]=${{ inputs.niches }}" -f "inputs[shard]=${{ inputs.shard }}" \
+              && echo "next run launched"
+          else
+            echo "not continuing (done, no progress, or a small test run)"
+          fi
 
       - name: Upload results
         if: always()
