@@ -1,18 +1,4 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[03:04:30] done 9LGg2anChqg (frames=323 fps=10, cuts=13, release=yes, audio=yes)
-[03:04:31] clean; gap->12s
-[03:05:08] download start
-[03:05:26] building frames for 9IJ7tq6VLhc
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [03:05:47] done 9IJ7tq6VLhc (frames=591 fps=10, cuts=5, release=yes, audio=yes)
 [03:05:47] clean; gap->12s
 [03:06:24] download start
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [03:09:40] done 91NZkgnOrwI (frames=590 fps=10, cuts=9, release=yes, audio=yes)
 [03:09:41] clean; gap->12s
+[03:10:18] download start
+[03:10:36] building frames for 904T_sKjqVc
+[mjpeg @ 0xb400007f65424100] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb400007f65422180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb400007f65471e00] [enc:mjpeg @ 0xb400007f654d2140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb400007f6553b000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb400007f6553b000] Task finished with error: Invalid argument
+[vf#0:0 @ 0xb400007f6553b000] Terminating thread with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007f65471e00] [enc:mjpeg @ 0xb400007f654d2140] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0xb400007f65471e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007f65471e00] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb400007f6541b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[03:10:52] done 904T_sKjqVc (frames=196 fps=10, cuts=0, release=yes, audio=yes)
+[03:10:53] clean; gap->12s
