@@ -141,7 +141,11 @@ DUR=$(timeout 60 ffprobe -v error -show_entries format=duration -of csv=p=0 "$VI
 FPS="${DENSE_FPS:-10}"; [ "${DUR:-0}" -gt "${DENSE_LONG_SECS:-180}" ] && FPS="${DENSE_FPS_LONG:-4}"
 
 PACK="$JOBDIR/pack"; mkdir -p "$PACK/frames" "$PACK/cuts"
-# ONE decode, three outputs. This replaces three separate full video decodes
+# Cuts set REMOVED (22 Dec 2026, Rowan): on shaky FPV footage nearly every frame
+# counted as a scene cut (2,944 cut images for a 2-min clip, more than the dense
+# frames), which was most of the render time. Dense frames are unchanged and
+# already hold every visual moment. Cuts can be re-derived later from the masters.
+# ONE decode, two outputs (dense frames + audio). This replaces three separate full video decodes
 # (dense frames, cut frames, audio) with a single read of the file, which is the
 # real throughput win: decoding on the old Poco CPU was the bottleneck, not the
 # download rate. The decoded video is split into a dense branch and a cuts branch,
@@ -151,9 +155,8 @@ PACK="$JOBDIR/pack"; mkdir -p "$PACK/frames" "$PACK/cuts"
 # a silent video still produces frames instead of failing the whole command.
 T_R0=$(date +%s)
 timeout -k 30 "${RENDER_TIMEOUT:-600}" ffmpeg -nostdin -y -loglevel error -i "$VID_FILE" \
-  -filter_complex "[0:v]split=2[d0][c0];[d0]fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1[d];[c0]select='gt(scene,${SCENE_THRESH:-0.15})',${DRAW},scale=${PACK_W}:-1[c]" \
+  -filter_complex "[0:v]fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1[d]" \
   -map "[d]" -fps_mode vfr -q:v 3 "$PACK/frames/f%05d.jpg" \
-  -map "[c]" -fps_mode vfr -q:v 3 "$PACK/cuts/c%05d.jpg" \
   -map 0:a:0? -ac 1 -ar 16000 -c:a libopus -b:a 24k "$LIBDIR/audio.opus" \
   2>>"$LOGFILE" || log "single-decode ffmpeg pass failed/timed out for $VID_ID"
 T_RENDER=$(( $(date +%s) - T_R0 ))   # render wall time (CPU-bound; Wi-Fi-independent)
