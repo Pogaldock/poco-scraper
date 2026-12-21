@@ -1,5 +1,3 @@
-[16:21:50] frames: release upload failed for 9ICKJTtE8eY; pack kept in packs_pending/
-[16:21:50] done 9ICKJTtE8eY (frames=509 fps=10, cuts=1, release=no, audio=yes)
 [16:21:50] clean; gap->12s
 [16:23:00] download start
 [16:25:01] building frames for 9Aedt16xqqk
@@ -58,3 +56,5 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [17:04:26] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [17:04:57] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[17:05:29] pull failed/timed out; aborting any rebase, will retry next cycle
