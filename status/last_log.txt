@@ -1,17 +1,3 @@
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[06:23:31] done _K7P-XF1k94 (frames=457 fps=10, cuts=24, release=yes, audio=yes)
-[06:23:31] clean; gap->12s
-[06:24:08] download start
-[06:24:31] building frames for _HI_QPwLlGw
 [mjpeg @ 0xb40000785c20f780] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
 [mjpeg @ 0xb4000078eae22180] ff_frame_thread_encoder_init failed
 [vost#0:0/mjpeg @ 0xb4000078eae71e00] [enc:mjpeg @ 0xb4000078eaee2140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [06:28:31] done _6sHmSM11z0 (frames=674 fps=10, cuts=1, release=yes, audio=yes)
 [06:28:31] clean; gap->12s
+[06:29:08] download start
+[06:29:24] building frames for _6HBjE29oKc
+[mjpeg @ 0xb4000071681d2700] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb4000071f6422180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb4000071f6471e00] [enc:mjpeg @ 0xb4000071f64d7140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb4000071f6541000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb4000071f6541000] Task finished with error: Invalid argument
+[vf#0:0 @ 0xb4000071f6541000] Terminating thread with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb4000071f6471e00] [enc:mjpeg @ 0xb4000071f64d7140] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0xb4000071f6471e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb4000071f6471e00] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb4000071f641b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[06:29:38] done _6HBjE29oKc (frames=207 fps=10, cuts=0, release=yes, audio=yes)
+[06:29:38] clean; gap->12s
