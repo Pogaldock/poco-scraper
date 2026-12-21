@@ -221,7 +221,11 @@ while true; do
       # single-pass, but still CPU-heavy) render used to add the render time on top
       # of the gap for no rate-limit benefit.
       LAST_DL=$(date +%s)
-      bash "$RUNNER/process_video.sh" "$URL"; rc=$?
+      # Hard outer cap so a job can NEVER linger: the per-stage timeouts bound the
+      # download and render, but a finished job occasionally hung after them (e.g. a
+      # slow fuse cp to shared storage), leaving an orphaned process_video.sh asleep
+      # forever. -k force-kills if it ignores TERM. rc=124 falls through to requeue.
+      timeout -k 60 "${JOB_MAX_SECONDS:-1800}" bash "$RUNNER/process_video.sh" "$URL"; rc=$?
       if [ "$rc" -eq 0 ]; then
         # Clean: speed up gently toward the floor.
         CUR_GAP=$(( CUR_GAP - GAP_STEP )); [ "$CUR_GAP" -lt "$MIN_GAP" ] && CUR_GAP="$MIN_GAP"; save_gap

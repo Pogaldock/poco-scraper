@@ -28,7 +28,7 @@ DL_LOG="$JOBDIR/dl.log"
 # the job retried). --socket-timeout only covers an idle socket, not a slow-drip
 # stall, so the outer `timeout` is the real guard.
 T_DL0=$(date +%s)
-timeout "${DL_TIMEOUT:-1200}" yt-dlp \
+timeout -k 30 "${DL_TIMEOUT:-1200}" yt-dlp \
       --no-playlist \
       --no-warnings \
       --retries 10 --fragment-retries 10 --extractor-retries 3 --socket-timeout 30 \
@@ -131,7 +131,8 @@ PACK_W="${PACK_THUMB_W:-640}"; INDEX_W="${INDEX_THUMB_W:-320}"; TILE="${SHEET_TI
 if [ -d "$HOME/storage/shared" ]; then KEEPDIR="$HOME/storage/shared/SymbiozeScrape"; else KEEPDIR="$ROOT/videos"; fi
 mkdir -p "$KEEPDIR"
 MASTER="$KEEPDIR/${VID_ID}.${VID_FILE##*.}"
-cp -f "$VID_FILE" "$MASTER" 2>>"$LOGFILE"
+timeout -k 15 "${CP_TIMEOUT:-180}" cp -f "$VID_FILE" "$MASTER" 2>>"$LOGFILE" \
+  || log "master copy to shared storage slow/failed for $VID_ID (kept in videos/ fallback path)"
 # Make the phone's Gallery index it right away (needs termux-api; harmless if absent).
 command -v termux-media-scan >/dev/null 2>&1 && termux-media-scan "$MASTER" >/dev/null 2>&1 &
 
@@ -149,7 +150,7 @@ PACK="$JOBDIR/pack"; mkdir -p "$PACK/frames" "$PACK/cuts"
 # every frame look unique and nothing dedupes. -map 0:a:0? makes audio optional so
 # a silent video still produces frames instead of failing the whole command.
 T_R0=$(date +%s)
-timeout "${RENDER_TIMEOUT:-600}" ffmpeg -nostdin -y -loglevel error -i "$VID_FILE" \
+timeout -k 30 "${RENDER_TIMEOUT:-600}" ffmpeg -nostdin -y -loglevel error -i "$VID_FILE" \
   -filter_complex "[0:v]split=2[d0][c0];[d0]fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1[d];[c0]select='gt(scene,${SCENE_THRESH:-0.15})',${DRAW},scale=${PACK_W}:-1[c]" \
   -map "[d]" -fps_mode vfr -q:v 3 "$PACK/frames/f%05d.jpg" \
   -map "[c]" -fps_mode vfr -q:v 3 "$PACK/cuts/c%05d.jpg" \
