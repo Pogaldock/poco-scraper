@@ -5,8 +5,11 @@ name: transcribe
 # Whisper, commits transcript.txt back, deletes the audio to keep the repo lean.
 
 on:
+  push:
+    paths:
+      - 'library/**/audio.opus'  # the phone pushes new audio -> transcribe fires (PAT pushes trigger workflows; no token scope needed)
   schedule:
-    - cron: "*/15 * * * *"     # every 15 min; batches whatever the phone queued
+    - cron: "*/15 * * * *"     # backup: every 15 min (GitHub throttles this, so push is the primary trigger)
   workflow_dispatch: {}         # and a manual "run now" button
 
 concurrency:

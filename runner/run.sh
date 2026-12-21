@@ -124,7 +124,7 @@ while true; do
     exec bash "$RUNNER/run.sh"
   fi
   run_commands
-  maybe_dispatch_transcribe   # keep transcripts moving without relying on GitHub's cron
+  # (transcribe now fires from the push trigger on audio.opus — no API dispatch needed)
 
   JOB="$(next_job)"
   NOW=$(date +%s)
