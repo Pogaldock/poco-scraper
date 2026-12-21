@@ -1,7 +1,3 @@
-[vost#1:0/mjpeg @ 0xb400007e75c81a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb400007e75c81a00] Terminating thread with error: Invalid argument
-[out#1/image2 @ 0xb400007e75c1b780] Nothing was written into output file, because at least one of its streams received no packets.
-[12:24:57] single-decode ffmpeg pass failed/timed out for mMmBC2nwcjY
 [12:25:02] done mMmBC2nwcjY (frames=68 fps=10, cuts=0, release=yes, audio=yes)
 [12:25:02] clean; gap->12s
 [12:25:38] download start
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [12:34:01] building frames for zWawtqwcXoI
 [12:34:15] done zWawtqwcXoI (frames=419 fps=10, cuts=18, release=yes, audio=yes)
 [12:34:15] clean; gap->12s
+[12:34:55] download start
+[12:35:13] building frames for zR0iRxcbjsQ
+[12:35:40] done zR0iRxcbjsQ (frames=364 fps=10, cuts=15, release=yes, audio=yes)
+[12:35:40] clean; gap->12s
