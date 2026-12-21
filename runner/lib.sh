@@ -38,6 +38,22 @@ log() {
 # Write a sanitized heartbeat the whole world can read (public repo).
 # Contains: state, current public video id, queue depth, last error text,
 # disk free. NO ip, NO account, NO paths, NO topic.
+# Dead-man's-switch: ping an external uptime monitor (healthchecks.io) alongside
+# every heartbeat. The in-repo heartbeat.json cannot signal a reboot or a total
+# phone death, because a dead node writes nothing; an external watcher that
+# alerts when the pings STOP covers exactly that gap. HEALTHCHECK_URL lives only
+# in config.env (gitignored) and is never committed to the public repo.
+# Synchronous (no backgrounding, so it adds no orphan processes) and rate-limited
+# so frequent heartbeats don't spam the endpoint. All failures are ignored.
+ping_healthcheck() {
+  [ -n "${HEALTHCHECK_URL:-}" ] || return 0
+  local stamp="$RUNNER/state/hc_pinged" now last
+  now=$(date +%s); last=$(cat "$stamp" 2>/dev/null || echo 0)
+  [ $((now - last)) -lt "${HC_PING_GAP:-120}" ] && return 0
+  mkdir -p "$RUNNER/state"
+  curl -fsS -m "${CURL_TIMEOUT:-20}" "$HEALTHCHECK_URL" >/dev/null 2>&1 && echo "$now" > "$stamp"
+}
+
 heartbeat() {
   local state="$1" vid="${2:-}" err="${3:-}"
   local qd; qd=$(find "$ROOT/queue" -maxdepth 1 -name '*.json' 2>/dev/null | wc -l | tr -d ' ')
@@ -66,6 +82,7 @@ heartbeat() {
   "runner_version": "1"
 }
 EOF
+  ping_healthcheck
 }
 
 ntfy() {
