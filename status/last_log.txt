@@ -1,8 +1,3 @@
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[06:06:18] done aRM2WgwAP7I (frames=435 fps=10, cuts=12, release=yes, audio=yes)
-[06:06:18] clean; gap->12s
-[06:06:56] download start
 [06:07:12] building frames for aNBou8921Os
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [06:12:21] done a2i1mlKel_o (frames=307 fps=10, cuts=3, release=yes, audio=yes)
 [06:12:21] clean; gap->12s
+[06:12:58] download start
+[06:13:18] building frames for a178T6R-Ap4
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[06:13:44] done a178T6R-Ap4 (frames=586 fps=10, cuts=1, release=yes, audio=yes)
+[06:13:45] clean; gap->12s
