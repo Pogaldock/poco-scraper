@@ -1,0 +1,18 @@
+[   0.00] If you've ever seen their satisfying 3D printing time lapses, you might think they're
+[   3.52] created using a simple camera setup, but that's not actually the case.
+[   6.96] So today, I'm going to attempt to recreate that look myself and see how hard it really is.
+[  11.68] Now, first, you need to understand how these time lapses were.
+[  14.32] If you take a normal time lapse of your printer, it'll end up just looking like a blur,
+[  17.68] and you can't really see what's being made.
+[  19.60] Now, some printers have a time lapse setting where, after every layer,
+[  22.64] the printer moves to a set position and takes a frame.
+[  25.44] But the issue with that is that you're using the inbuilt camera, which isn't exactly the best quality.
+[  29.76] So then, how are people taking these satisfying time lapses using a normal camera?
+[  33.76] Well, to do this, you need to get yourself a remote shutter trigger.
+[  36.64] The idea is that if you mount it in this corner, it'll physically press the shutter button on the
+[  40.32] remote every time the printer moves into position.
+[  42.88] So first, I designed and printed a mount that latches onto this corner of the printer.
+[  46.72] Next, I designed a holder for the remote, mounted it to the corner piece,
+[  50.00] and added a small knob to press the shutter button when the printer head reaches this point.
+[  53.84] And now, every time the printer moves to that corner, it triggers the camera.
+[  57.28] And you get a time lapse like this.

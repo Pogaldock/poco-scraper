@@ -1,0 +1,38 @@
+[   0.00] These are five AI tools that I use pretty much every day.
+[   3.20] Firstly, we have Claude by Anthropic.
+[   5.16] I use Claude for most things rather than chat GPT these days,
+[   7.68] because it's just way better.
+[   8.68] And it's also got really nice language features
+[  10.32] where you can directly talk to the app.
+[  11.76] Next up is VoicePal, which is an app that my team and I actually built.
+[  14.48] And I use VoicePal every day for writing.
+[  16.24] So instead of typing stuff out on the computer,
+[  18.04] instead I speak it into VoicePal.
+[  19.84] VoicePal asks me sensible follow-up questions based on what I've said.
+[  22.36] And then with a single click, I can export it as a first draft of my writing.
+[  25.48] And because of this, I get way more writing done,
+[  27.00] it's way more fun, and I can walk around while doing my writing.
+[  29.76] Thirdly, there is an app called Green, which I use to record all of my Zoom calls.
+[  33.40] This is super helpful because it transcribes all the Zoom calls.
+[  35.48] It figures out action points, figures out takeaways.
+[  37.32] And if I'm speaking to a friend or a coach or a team member,
+[  39.32] and we come up with some cool ideas,
+[  40.64] we can take the transcript of that call from Green.
+[  42.72] We can put it into Claude,
+[  43.88] and we can use that to generate ideas for writing.
+[  46.12] Fourth on the list is Gamma AI,
+[  47.72] and that is a cool app that helps you generate slides using AI.
+[  50.84] This is good for like proposals and pitch decks and stuff.
+[  53.08] And then finally, the AI augmented app that I used to listen to my podcasts
+[  56.24] is called SNIPT.
+[  57.36] And SNIPT is really cool because it generates transcripts
+[  59.56] for every single podcast that you might listen to.
+[  61.20] And if you hear something that you find interesting,
+[  62.80] you can create a SNIP.
+[  63.84] And then the AI will figure out what was the thing that was just being said
+[  66.24] and will turn that into like a takeaway or a highlight
+[  68.56] that you can then save.
+[  69.40] And this makes it way easier to remember the stuff
+[  71.20] that you listen to in podcasts.
+[  72.60] I'd love to know, what is one AI tool that you use in your life
+[  75.20] that I should try out?

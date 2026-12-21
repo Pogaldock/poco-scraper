@@ -1,0 +1,45 @@
+[   0.00] I'm getting a ton of messages from people who can't find their V2 DJI goggles to their
+[   5.00] Cadix Vista Video Transmitter Cadix Vista, Runcam Link DJI Air Unit, anything but the
+[  11.10] O3 Air Unit.
+[  12.94] And here is the way you got yourself into this situation.
+[  16.66] It seems like the right thing to do.
+[  18.84] You bought a brand new, maybe buy a fly quadcopter or a brand new Vista, and the very first thing
+[  23.02] you did was you plugged it in, you loaded up DJI Companion, and you updated it to the latest
+[  28.08] firmware.
+[  29.08] And that, it turns out, is the reason why it won't bind to your V2 goggles.
+[  34.00] Here in DJI Assistant, if we click on the Air Unit, we can see that the latest firmware
+[  38.40] is o1.o1.0000.
+[  41.92] And the problem with that is that that is the firmware that unlocks the ability for the
+[  46.60] Cadix Vista and all of the other air units of that generation, basically all the air units
+[  50.96] but the O3.
+[  52.56] That is the firmware that unlocks the ability to bind them with the new goggles, too.
+[  57.20] But that also breaks backwards compatibility with the V2 goggles.
+[  62.44] In other words, if you have the V2 goggles and you want to use a Vista Air Unit, et cetera,
+[  69.92] you cannot update to o1.o1.0000.
+[  73.60] But the good news is that as you can see here on screen, you can downgrade.
+[  77.88] So this is not one of those DJI firmwares where once you upgrade, you're locked out
+[  81.92] and you're screwed forever.
+[  83.56] If you've done this, the simplest thing to do is to simply downgrade to o608 or o606.
+[  91.04] I think o608 is the one that unlocked the Runcam wasp.
+[  94.00] I don't think there's really any functional difference between them.
+[  96.60] Then you will be able to bind to your V2 goggles just like always and that is where you will
+[ 100.72] stay forever.
+[ 101.72] You will not update to any more DJI firmwares.
+[ 104.32] After that, unless you later get the goggles, too, and you want to use the Vista with
+[ 108.72] them.
+[ 109.72] As far as rooting and everything, what does that do?
+[ 113.00] That's fine.
+[ 114.00] If you had previously rooted the video transmitter, then it is still rooted.
+[ 117.96] But as with any time that you flash a new DJI firmware, you will need to reinstall WTFOS.
+[ 125.16] And if you don't know what the hell all that is that I'm talking about, you definitely
+[ 129.12] should.
+[ 130.12] Because if you have the V2 goggles and you're not rooting your goggles and your air units,
+[ 135.08] then you are not getting the full capabilities.
+[ 137.08] You really, you trust me.
+[ 138.80] You want this.
+[ 139.80] And I'll have a video about it.
+[ 141.04] And I will put a card on screen for what is WTFOS and rooting, and for what is butter,
+[ 148.04] butter.
+[ 149.04] These are the two things that if you have V2 goggles, the Vista isn't everything.
+[ 152.20] You have to know about them.
+[ 154.20] So go watch them or if you can't see the cards, there's a link in the video description.

@@ -37,7 +37,7 @@
   "frames_asset": "SAG_Lqo-KBw.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/SAG_Lqo-KBw.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "most_replayed": [
     {
       "start_time": 0.0,
@@ -542,5 +542,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 4730000
+  "channel_follower_count": 4730000,
+  "transcript_lang": "en"
 }
