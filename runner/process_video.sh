@@ -108,9 +108,17 @@ DRAW="drawtext=text='%{pts\\:hms}':x=6:y=6:fontsize=22:fontcolor=white:box=1:box
 [ -n "$FONT" ] && DRAW="drawtext=fontfile=$FONT:text='%{pts\\:hms}':x=6:y=6:fontsize=22:fontcolor=white:box=1:boxcolor=black@0.6"
 PACK_W="${PACK_THUMB_W:-640}"; INDEX_W="${INDEX_THUMB_W:-320}"; TILE="${SHEET_TILE:-5x6}"
 
-# Keep the source video on the phone (master copy; gitignored).
-KEEPDIR="$ROOT/videos"; mkdir -p "$KEEPDIR"
-cp -f "$VID_FILE" "$KEEPDIR/${VID_ID}.${VID_FILE##*.}" 2>>"$LOGFILE"
+# Keep the source video on the phone as the master. If Termux shared storage is
+# set up (termux-setup-storage), store masters in a Gallery/Files-visible folder
+# so they can be eyeballed from the phone's normal apps; otherwise fall back to
+# the repo-local videos/ dir. Either location is outside git, so masters never
+# leave the phone. Re-render later reads from whichever KEEPDIR exists.
+if [ -d "$HOME/storage/shared" ]; then KEEPDIR="$HOME/storage/shared/SymbiozeScrape"; else KEEPDIR="$ROOT/videos"; fi
+mkdir -p "$KEEPDIR"
+MASTER="$KEEPDIR/${VID_ID}.${VID_FILE##*.}"
+cp -f "$VID_FILE" "$MASTER" 2>>"$LOGFILE"
+# Make the phone's Gallery index it right away (needs termux-api; harmless if absent).
+command -v termux-media-scan >/dev/null 2>&1 && termux-media-scan "$MASTER" >/dev/null 2>&1 &
 
 # Duration-aware fps so long videos do not make huge zips.
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$VID_FILE" 2>/dev/null | cut -d. -f1)
