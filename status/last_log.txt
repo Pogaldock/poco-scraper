@@ -1,6 +1,3 @@
-[20:55:58] pull failed/timed out; aborting any rebase, will retry next cycle
-To https://github.com/Pogaldock/poco-scraper.git
- ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at f815185863ec804fe1c06220414033f5b96d38b2 but expected 0ed31a569331ec800de596f54ac2f74a50b55152)
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at 898e817cc5afb0539e7cd59cc1cc74f33c9f5b67 but expected af5895c9fd08eab9dde44c22d24fa8b9621d5831
 error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at 6a1a5b0ddb9f3dfa487307ff4a889ce058c6df3f but expected c4653d059359cd2c8c0160c7332227a6997d4521
@@ -58,3 +55,6 @@ error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at f231a65ed0c887b
 error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at 004c65a0e1646f7d895dd27435b3a2bd3031163c but expected 82768017aa6863345c94a761d9804dd3ed0e1e41
 error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at 6caf3610a4048d02bb4603581ac2043cbd5ec811 but expected e25554165bce803d3509840a09cf2fc7f693c4c8
 [21:35:05] pull failed/timed out; aborting any rebase, will retry next cycle
+error: cannot lock ref 'refs/remotes/origin/discovery-s3': is at 8cf18d5c50504903684fb384a891ce0eda09618d but expected b617a496aa09ea13b3de1209311699b94e47aa88
+error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at a96ab2cd0061035132e7a9c9ca194d5929915118 but expected aa6c60e205391727c1871d0d68cc1b171b840b6d
+[21:35:46] pull failed/timed out; aborting any rebase, will retry next cycle
