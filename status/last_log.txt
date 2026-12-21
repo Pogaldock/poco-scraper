@@ -1,11 +1,4 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:34:40] done tndNDcUvCjw (frames=1170 fps=10, cuts=72, release=yes, audio=yes)
 [09:34:40] clean; gap->12s
 [09:35:16] download start
@@ -58,3 +51,10 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:37:19] done tk-w1zHHIZM (frames=926 fps=10, cuts=32, release=yes, audio=yes)
 [09:37:20] clean; gap->12s
+[09:37:57] download start
+[09:38:13] building frames for tQiAgr4ALhE
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[09:38:29] done tQiAgr4ALhE (frames=842 fps=10, cuts=3, release=yes, audio=yes)
+[09:38:29] clean; gap->12s
