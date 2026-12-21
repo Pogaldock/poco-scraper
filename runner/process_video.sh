@@ -17,11 +17,11 @@ cleanup() { cd "$ROOT"; rm -rf "$JOBDIR"; }
 trap cleanup EXIT
 
 log "download start"
-# --- 1. Download (paced). Subtitles use EXACT lang codes, never 'en.*':
-#        'en.*' matches every auto-translated track (en-de-DE, en-fr-FR, ...),
-#        firing a request burst that trips a subtitle-only 429. Success is
-#        judged by "is the video on disk", so a subtitle/metadata hiccup never
-#        discards a good video or pauses the queue. ---
+# --- 1. Download (paced). NO subtitles here on purpose: yt-dlp writes subs
+#        BEFORE the video, so a subtitle 429 aborts the whole job before the video
+#        is ever saved (the recurring bug). Transcripts come from whisper (CI) off
+#        audio.opus, so YouTube captions are an optional bonus, fetched separately
+#        and non-fatally below. Success = "is the video on disk". ---
 DL_LOG="$JOBDIR/dl.log"
 yt-dlp \
       --no-playlist \
@@ -30,7 +30,6 @@ yt-dlp \
       $(cookies_arg) \
       --sleep-requests 2 --min-sleep-interval 2 --max-sleep-interval 6 \
       --write-info-json \
-      --write-auto-subs --write-subs --sub-langs 'en,en-orig' --sub-format vtt \
       -f 'bv*[height<=1080]+ba/b[height<=1080]/bv*+ba/b' \
       --merge-output-format mp4 \
       -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1 || true
@@ -87,7 +86,14 @@ PY
 [ -z "$VID_ID" ] && VID_ID="vid_$(date -u +%s)"
 LIBDIR="$ROOT/library/$VID_ID"; mkdir -p "$LIBDIR"
 [ -f meta_out/meta.json ] && cp meta_out/meta.json "$LIBDIR/meta.json"
-# Grab auto-subs if yt-dlp happened to get them (free bonus, often absent):
+# Optional YouTube captions (bonus; whisper is the real transcript). Separate,
+# NON-FATAL call so a subtitle 429 can never touch the already-saved video or the
+# runner's backoff. Off by default (FETCH_SUBS=1 to enable) to keep requests low.
+if [ "${FETCH_SUBS:-0}" = "1" ]; then
+  yt-dlp --no-playlist --no-warnings --skip-download $(cookies_arg) \
+    --write-auto-subs --write-subs --sub-langs 'en,en-orig' --sub-format vtt \
+    -o 'v.%(ext)s' "$URL" >"$JOBDIR/subs.log" 2>&1 || true
+fi
 SUB="$(ls v*.vtt 2>/dev/null | head -1)"
 [ -n "$SUB" ] && cp "$SUB" "$LIBDIR/captions.vtt"
 
