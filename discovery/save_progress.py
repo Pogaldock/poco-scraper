@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Print a small progress summary (JSON) for a discovery output folder."""
+"""Print a progress summary (JSON) for a discovery output folder.
+Keeps a short history (time, phrases done, channels) across saves, carried in
+the previous progress.json that the resume step restores, so a dashboard can
+work out real speed and an ETA."""
 import json, os, sys, time
 d = sys.argv[1] if len(sys.argv) > 1 else "out"
 def ld(f, dflt):
@@ -8,11 +11,19 @@ def ld(f, dflt):
     except Exception:
         return dflt
 ch, done, ph = ld("channels.json", {}), ld("terms_done.json", []), ld("phrases.json", {})
-print(json.dumps({
-    "saved_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+prev = ld("progress.json", {})
+now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+hist = (prev.get("history") or [])[-287:]          # ~2 days at one save per 10 min
+point = {"t": now, "done": len(done), "channels": len(ch)}
+if not hist or hist[-1]["done"] != point["done"] or hist[-1]["channels"] != point["channels"]:
+    hist.append(point)
+out = {
+    "saved_at": now,
     "channels": len(ch),
     "channels_with_subs": sum(1 for v in ch.values() if v.get("subs") is not None),
     "phrases_done": len(done),
     "phrases_total": sum(len(v) for v in ph.values()),
     "phrases_per_niche": {k: len(v) for k, v in ph.items()},
-}, indent=1))
+    "history": hist,
+}
+print(json.dumps(out, indent=1))
