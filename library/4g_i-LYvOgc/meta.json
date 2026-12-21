@@ -26,7 +26,7 @@
   "frames_asset": "4g_i-LYvOgc.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/4g_i-LYvOgc.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 18,
     "render_s": 1,
@@ -537,5 +537,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 16200
+  "channel_follower_count": 16200,
+  "transcript_lang": "en"
 }
