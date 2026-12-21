@@ -1,12 +1,5 @@
 warning: fetch updated the current branch head.
 fast-forwarding your working tree from
-commit 84c0fd4dc5787d83bcbe5786971e148f91b5746f.
-fatal: Cannot rebase onto multiple branches.
-fatal: Cannot rebase onto multiple branches.
-[22:29:43] pull failed/timed out; aborting any rebase, will retry next cycle
-[22:29:43] pull failed/timed out; aborting any rebase, will retry next cycle
-warning: fetch updated the current branch head.
-fast-forwarding your working tree from
 commit 5b0c36a27a12fb6ddb941330ccf4688997525b5b.
 fatal: Cannot rebase onto multiple branches.
 [22:30:18] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +51,10 @@ fatal: Cannot rebase onto multiple branches.
 fatal: Cannot rebase onto multiple branches.
 [22:38:42] pull failed/timed out; aborting any rebase, will retry next cycle
 [22:38:42] pull failed/timed out; aborting any rebase, will retry next cycle
+warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit 0310dec73c99fe177c1a301f50b3fbc01ad22be5.
+fatal: Cannot rebase onto multiple branches.
+fatal: Cannot rebase onto multiple branches.
+[22:39:14] pull failed/timed out; aborting any rebase, will retry next cycle
+[22:39:14] pull failed/timed out; aborting any rebase, will retry next cycle
