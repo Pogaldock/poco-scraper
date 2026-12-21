@@ -1,7 +1,3 @@
-[12:36:25] download start
-[12:36:42] building frames for zLVKpAyo_4k
-[12:36:56] done zLVKpAyo_4k (frames=243 fps=10, cuts=6, release=yes, audio=yes)
-[12:36:56] clean; gap->12s
 [12:37:34] download start
 [12:37:55] building frames for zE6JjzyN7dk
 [12:38:39] done zE6JjzyN7dk (frames=1671 fps=10, cuts=21, release=yes, audio=yes)
@@ -58,3 +54,7 @@
 [12:48:56] building frames for y71JnnzbjCA
 [12:49:12] done y71JnnzbjCA (frames=314 fps=10, cuts=25, release=yes, audio=yes)
 [12:49:12] clean; gap->12s
+[12:49:49] download start
+[12:50:06] building frames for xybpfL1GnEQ
+[12:50:12] done xybpfL1GnEQ (frames=214 fps=10, cuts=1, release=yes, audio=yes)
+[12:50:12] clean; gap->12s
