@@ -1,0 +1,11 @@
+#  @ 2026-12-21T00:16:14Z  [2026.12.18.232715]
+[youtube] Extracting URL: https://www.youtube.com/watch?v=fvl5DhXNUOM
+[youtube] fvl5DhXNUOM: Downloading webpage
+[youtube] Sleeping 2.0 seconds ...
+[youtube] fvl5DhXNUOM: Downloading visionos player API JSON
+[youtube] Sleeping 2.0 seconds ...
+[youtube] fvl5DhXNUOM: Downloading m3u8 information
+[info] fvl5DhXNUOM: Downloading subtitles: en, en-orig
+[info] fvl5DhXNUOM: Downloading 1 format(s): 788+251-12
+[info] Writing video subtitles to: v.en.vtt
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests

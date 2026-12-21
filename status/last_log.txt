@@ -16,3 +16,7 @@ Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/l
 [00:13:07] running command: fulldl
 [00:15:57] runner code updated; reloading
 [00:15:57] runner starting (v1)
+[00:15:58] selftest: deps_ok=1 youtube=skipped cookies=yes
+[00:16:05] download start
+[00:16:15] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[00:16:16] 429/bot-check #1; gap->300s, downloads paused 600s (job stays queued)
