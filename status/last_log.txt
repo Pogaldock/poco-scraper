@@ -1,5 +1,3 @@
-error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at aa6c60e205391727c1871d0d68cc1b171b840b6d but expected a642f7a212e001650167031f31060dc02ac5d462
-[21:25:29] pull failed/timed out; aborting any rebase, will retry next cycle
 error: cannot lock ref 'refs/remotes/origin/discovery-s1': is at 1c261d449b875d5b960a3cb4d3c0b23912d02b9d but expected 327181cecbe5dae59b4dbe0afaadd2ffcc998c08
 error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at f231a65ed0c887b25c66b790b16dbeae11e784a8 but expected 0c693dcc60d5d0c43dd5c014a4f14abe540c74ac
 error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at 004c65a0e1646f7d895dd27435b3a2bd3031163c but expected 82768017aa6863345c94a761d9804dd3ed0e1e41
@@ -58,3 +56,5 @@ error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at 38b6fd571e96d6d
 error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at ba14bfb5e36def6f92a54eb1f7fb4d3af07d9c3d but expected b54f8e4a7cc131da7f19af9541051c1c259dd211
 error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at 4c994f070b6a949a87cfbf23ec8adc0501572a98 but expected 628fde72df4ca54a1ea2dce9830c729b89855fac
 [22:06:31] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: Cannot rebase onto multiple branches.
+[22:07:04] pull failed/timed out; aborting any rebase, will retry next cycle
