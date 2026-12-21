@@ -1,6 +1,4 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:10:42] done dpUTRVXkFUc (frames=236 fps=10, cuts=3, release=yes, audio=yes)
 [09:10:42] clean; gap->12s
 [09:11:19] download start
@@ -58,3 +56,5 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:15:04] done dJ4Xbq86ZOk (frames=121 fps=10, cuts=1, release=yes, audio=yes)
 [09:15:04] clean; gap->12s
+[09:15:40] runner code updated; reloading
+[09:15:41] runner starting (v1)
