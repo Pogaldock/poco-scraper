@@ -78,5 +78,12 @@ jobs:
           git config user.name  "transcriber"
           git config user.email "transcriber@users.noreply.github.com"
           git add -- library
-          git diff --cached --quiet || git commit -q -m "transcribe: add transcripts"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -q -m "transcribe: add transcripts"
+          # the phone pushes to main constantly, so a plain push loses the race.
+          # rebase onto its latest and retry so the transcripts are never dropped.
+          for i in $(seq 1 8); do
+            git pull --rebase --autostash -q && git push -q && exit 0
+            sleep $((RANDOM % 8 + 3))
+          done
+          echo "push failed after 8 rebase+retry attempts"; exit 1
