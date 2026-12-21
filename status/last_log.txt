@@ -1,7 +1,3 @@
-[15:08:34] done 4hlrroqMtjE (frames=323 fps=10, cuts=12, release=yes, audio=yes)
-[15:08:35] clean; gap->12s
-[15:09:13] download start
-[15:09:32] building frames for 4g_i-LYvOgc
 [15:09:42] done 4g_i-LYvOgc (frames=88 fps=10, cuts=4, release=yes, audio=yes)
 [15:09:42] clean; gap->12s
 [15:10:20] download start
@@ -58,3 +54,7 @@
 [15:23:49] building frames for BAxRw3uZDGE
 [15:24:06] done BAxRw3uZDGE (frames=310 fps=10, cuts=26, release=yes, audio=yes)
 [15:24:06] clean; gap->12s
+[15:24:45] download start
+[15:25:04] building frames for B3cF8mOuf14
+[15:25:18] done B3cF8mOuf14 (frames=376 fps=10, cuts=3, release=yes, audio=yes)
+[15:25:18] clean; gap->12s
