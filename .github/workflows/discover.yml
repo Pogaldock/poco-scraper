@@ -113,6 +113,15 @@ jobs:
             echo "not continuing (finished, no progress, or chain limit)"
           fi
 
+      - name: Ask the watchdog to check for the final merge
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Event-driven trigger: don't depend on GitHub's timer to notice the last shard finishing.
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/discover-watchdog.yml/dispatches" \
+            -f ref=main -f "inputs[mode]=merge" && echo "watchdog merge check requested" || echo "could not start watchdog"
+
       - name: Upload results
         if: always()
         uses: actions/upload-artifact@v4

@@ -1,6 +1,7 @@
 name: discover-watchdog
 
-# Every 30 min: relaunch any discovery shard (discovery/shards.json) that still
+# Started at the end of every discovery run (merge check only, so a broken run can't
+# loop through it) and by a backup timer (full check). Full check: relaunch any discovery shard (discovery/shards.json) that still
 # has phrases left, whatever stopped it (timeout, crash). A relaunch while that
 # shard is still running just waits in its queue (one pending max), so this is
 # safe to fire often. A shard with no save for 12 h is reported as stalled and
@@ -9,8 +10,12 @@ name: discover-watchdog
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
-  workflow_dispatch: {}
+    - cron: "13,43 * * * *"   # backup only: GitHub delays or drops timers, worst at :00 and :30
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = relaunch unfinished shards + merge when all done; merge = only the merge check"
+        default: "full"
 
 permissions:
   contents: write
@@ -27,6 +32,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check shards, relaunch unfinished ones
         id: check
+        env:
+          MODE: ${{ inputs.mode || 'full' }}
         run: |
           python3 - <<'PY'
           import json, subprocess, time, datetime, os
@@ -48,6 +55,8 @@ jobs:
                   age_h = (datetime.datetime.utcnow() - datetime.datetime.strptime(p["saved_at"], "%Y-%m-%dT%H:%M:%SZ")).total_seconds() / 3600
                   if age_h > 12:
                       report.append(f"{shard}: STALLED, last save {age_h:.1f} h ago; not relaunching"); continue
+              if os.environ.get("MODE") == "merge":
+                  report.append(f"{shard}: not finished ({p['phrases_done'] if p else 0}/{p['phrases_total'] if p else '?'}); merge-only check, no relaunch"); continue
               r = subprocess.run(["gh", "api", "-X", "POST", f"repos/{os.environ['REPO']}/actions/workflows/discover.yml/dispatches",
                                   "-f", "ref=main", "-f", f"inputs[niches]={niches}", "-f", f"inputs[shard]={shard}"],
                                  capture_output=True, text=True)
