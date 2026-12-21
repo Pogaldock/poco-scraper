@@ -1,12 +1,3 @@
-[14:00:53] done 2d52kDsJ1Kc (frames=178 fps=10, cuts=0, release=yes, audio=yes)
-[14:00:53] clean; gap->12s
-[14:01:29] runner code updated; reloading
-[14:01:30] runner starting (v1)
-[14:01:31] selftest: deps_ok=1 youtube=skipped cookies=yes
-[14:01:36] running command: proc_cleanup
-[14:01:39] download start
-[14:01:56] building frames for 2T4bsSKxfd8
-[14:02:06] done 2T4bsSKxfd8 (frames=266 fps=10, cuts=24, release=yes, audio=yes)
 [14:02:06] clean; gap->12s
 [14:02:43] download start
 [14:02:59] building frames for 2LHLAHPOlwc
@@ -58,3 +49,12 @@
 [14:20:08] building frames for 1nkUioursBg
 [14:21:41] done 1nkUioursBg (frames=539 fps=10, cuts=38, release=yes, audio=yes)
 [14:21:41] clean; gap->12s
+[14:22:18] download start
+[14:22:35] building frames for 1lLscVaplR8
+[vost#1:0/mjpeg @ 0xb4000073a5081a00] [enc:mjpeg @ 0xb4000073a506e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb4000073a5081a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb4000073a5081a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb4000073a501b780] Nothing was written into output file, because at least one of its streams received no packets.
+[14:22:37] single-decode ffmpeg pass failed/timed out for 1lLscVaplR8
+[14:23:13] done 1lLscVaplR8 (frames=220 fps=10, cuts=0, release=yes, audio=yes)
+[14:23:13] clean; gap->12s
