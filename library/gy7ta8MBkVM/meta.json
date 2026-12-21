@@ -66,7 +66,7 @@
   "frames_asset": "gy7ta8MBkVM.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/gy7ta8MBkVM.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "most_replayed": [
     {
       "start_time": 0.0,
@@ -602,5 +602,6 @@
       "end_time": 100
     }
   ],
-  "channel_follower_count": 562000
+  "channel_follower_count": 562000,
+  "transcript_lang": ""
 }
