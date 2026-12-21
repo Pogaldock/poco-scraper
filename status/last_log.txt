@@ -29,8 +29,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [00:20:49] done fvl5DhXNUOM (frames=493 fps=10, cuts=34, release=yes, audio=yes)
 [00:20:49] clean; gap->297s
 [00:25:23] runner code updated; reloading
@@ -58,3 +56,5 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [out#0/image2 @ 0xb400007ea321b3c0] Nothing was written into output file, because at least one of its streams received no packets.
 [00:31:31] done 0_D-hcs8yB8 (frames=89 fps=10, cuts=0, release=yes, audio=yes)
 [00:31:31] clean; gap->291s
+[00:32:07] runner code updated; reloading
+[00:32:08] runner starting (v1)
