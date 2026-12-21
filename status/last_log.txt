@@ -1,7 +1,3 @@
-[13:15:27] download start
-[13:15:46] building frames for w9sF4n6U610
-[13:15:59] done w9sF4n6U610 (frames=247 fps=10, cuts=4, release=yes, audio=yes)
-[13:15:59] clean; gap->12s
 [13:16:36] download start
 [13:16:57] building frames for vwMNJGNV0xE
 [13:17:14] done vwMNJGNV0xE (frames=567 fps=10, cuts=45, release=yes, audio=yes)
@@ -58,3 +54,7 @@
 [13:30:00] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [13:30:00] no-video (rc=10), only 51 attempts/last-hr: this video's issue, not an IP block; moving on
 [13:30:00] job cand_-68TIqMvl34.json: no-video rc=10 (try 1/5); moved to back of queue
+[13:30:37] download start
+[13:30:43] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[13:30:43] no-video (rc=10), only 51 attempts/last-hr: this video's issue, not an IP block; moving on
+[13:30:43] job cand_-3ZJFF0Vnpw.json: no-video rc=10 (try 1/5); moved to back of queue
