@@ -116,8 +116,8 @@ maybe_update_ytdlp() {
   local now last; now=$(date +%s); last=$(cat "$stamp" 2>/dev/null || echo 0)
   [ $((now - last)) -lt "${YTDLP_UPDATE_MIN_GAP:-21600}" ] && return 0
   log "updating yt-dlp (pip -U --pre yt-dlp[default])"
-  { python -m pip install -U --pre "yt-dlp[default]" 2>&1 \
-    || pip install -U --pre "yt-dlp[default]" 2>&1; } | tail -2 >>"$LOGFILE"
+  { timeout 300 python -m pip install -U --pre "yt-dlp[default]" 2>&1 \
+    || timeout 300 pip install -U --pre "yt-dlp[default]" 2>&1; } | tail -2 >>"$LOGFILE"
   echo "$now" > "$stamp"; hash -r 2>/dev/null
 }
 

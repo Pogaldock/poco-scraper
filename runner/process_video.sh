@@ -17,11 +17,12 @@ cleanup() { cd "$ROOT"; rm -rf "$JOBDIR"; }
 trap cleanup EXIT
 
 log "download start"
-# --- 1. Download (paced). NO subtitles here on purpose: yt-dlp writes subs
-#        BEFORE the video, so a subtitle 429 aborts the whole job before the video
-#        is ever saved (the recurring bug). Transcripts come from whisper (CI) off
-#        audio.opus, so YouTube captions are an optional bonus, fetched separately
-#        and non-fatally below. Success = "is the video on disk". ---
+# --- 1. Download (paced). Subtitles are inline but NON-FATAL via --ignore-errors:
+#        yt-dlp writes subs before the video, and without this a subtitle 429 would
+#        abort the whole job before the video downloads (the recurring bug). With
+#        --ignore-errors a subtitle miss is just a warning -> grab subs if they
+#        come, skip them if they don't, and the video ALWAYS downloads.
+#        Success = "is the video on disk". ---
 DL_LOG="$JOBDIR/dl.log"
 yt-dlp \
       --no-playlist \
@@ -29,7 +30,9 @@ yt-dlp \
       --retries 10 --fragment-retries 10 --extractor-retries 3 --socket-timeout 30 \
       $(cookies_arg) \
       --sleep-requests 2 --min-sleep-interval 2 --max-sleep-interval 6 \
+      --ignore-errors \
       --write-info-json \
+      --write-auto-subs --write-subs --sub-langs 'en,en-orig' --sub-format vtt \
       -f 'bv*[height<=1080]+ba/b[height<=1080]/bv*+ba/b' \
       --merge-output-format mp4 \
       -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1 || true
@@ -38,7 +41,7 @@ yt-dlp \
 #   per-video requests minimal — every extra request feeds the per-IP rate limit.
 #   If formats get withheld, the exit-11 soft-retry + a fresh yt-dlp usually clear it.
 
-VID_FILE="$(ls v.mp4 v.mkv v.webm 2>/dev/null | head -1)"
+VID_FILE="$(ls v.mp4 v.mkv v.webm v.mov v.m4v 2>/dev/null | head -1)"
 INFO_JSON="$(ls v.info.json 2>/dev/null | head -1)"
 if [ -z "$VID_FILE" ]; then
   # ONE SOURCE OF TRUTH: always preserve the real failing output (sanitized) to a
@@ -86,14 +89,8 @@ PY
 [ -z "$VID_ID" ] && VID_ID="vid_$(date -u +%s)"
 LIBDIR="$ROOT/library/$VID_ID"; mkdir -p "$LIBDIR"
 [ -f meta_out/meta.json ] && cp meta_out/meta.json "$LIBDIR/meta.json"
-# Optional YouTube captions (bonus; whisper is the real transcript). Separate,
-# NON-FATAL call so a subtitle 429 can never touch the already-saved video or the
-# runner's backoff. Off by default (FETCH_SUBS=1 to enable) to keep requests low.
-if [ "${FETCH_SUBS:-0}" = "1" ]; then
-  yt-dlp --no-playlist --no-warnings --skip-download $(cookies_arg) \
-    --write-auto-subs --write-subs --sub-langs 'en,en-orig' --sub-format vtt \
-    -o 'v.%(ext)s' "$URL" >"$JOBDIR/subs.log" 2>&1 || true
-fi
+# Keep the inline captions if yt-dlp grabbed them (bonus; whisper is the real
+# transcript). A subtitle miss was already downgraded to a warning by --ignore-errors.
 SUB="$(ls v*.vtt 2>/dev/null | head -1)"
 [ -n "$SUB" ] && cp "$SUB" "$LIBDIR/captions.vtt"
 

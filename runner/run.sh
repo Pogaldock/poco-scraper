@@ -28,8 +28,26 @@ CUR_GAP="${START_GAP_SECONDS:-30}"
 [ -f "$RATE_STATE" ] && . "$RATE_STATE" 2>/dev/null   # restore learned gap
 [ "$CUR_GAP" -lt "$MIN_GAP" ] 2>/dev/null && CUR_GAP="$MIN_GAP"
 [ "$CUR_GAP" -gt "$MAX_GAP" ] 2>/dev/null && CUR_GAP="$MAX_GAP"
-save_gap() { echo "CUR_GAP=$CUR_GAP" > "$RATE_STATE"; }
-save_gap
+save_state() { printf 'CUR_GAP=%s\nCONSEC_429=%s\nCOOLDOWN_UNTIL=%s\n' "$CUR_GAP" "$CONSEC_429" "$COOLDOWN_UNTIL" > "$RATE_STATE"; }
+save_gap() { save_state; }   # back-compat: persists gap + 429 streak + cooldown
+save_state
+
+# Per-job attempt cap so ONE bad video (deleted / private / age-gated / geo-blocked)
+# can never block or infinitely retry the whole queue. A failing job goes to the
+# BACK of the line; after JOB_MAX_ATTEMPTS it is shelved and the queue moves on.
+declare -A JOB_TRIES
+JOB_MAX_ATTEMPTS="${JOB_MAX_ATTEMPTS:-5}"
+requeue_or_shelve() {   # $1=job path  $2=reason
+  local b; b="$(basename "$1")"
+  JOB_TRIES["$b"]=$(( ${JOB_TRIES["$b"]:-0} + 1 ))
+  if [ "${JOB_TRIES["$b"]}" -ge "$JOB_MAX_ATTEMPTS" ]; then
+    mv "$1" "$ROOT/queue/done/${b%.json}.failed.json" 2>/dev/null
+    log "job $b failed ${JOB_TRIES["$b"]}x ($2); shelved so it can't block the queue"
+  else
+    touch "$1" 2>/dev/null   # ls -1tr is mtime order -> this moves to the back
+    log "job $b: $2 (try ${JOB_TRIES["$b"]}/$JOB_MAX_ATTEMPTS); moved to back of queue"
+  fi
+}
 
 # Self-update: checksum the runner's own code. After each sync, if the code
 # changed on disk (I pushed a fix), re-exec so the new version takes over.
@@ -134,14 +152,18 @@ while true; do
           ntfy "poco: IP looks blocked; may need an IP change (mobile data or router reset)"
           yt-dlp --rm-cache-dir >/dev/null 2>&1   # drop any expired cached tokens
         fi
+        requeue_or_shelve "$JOB" "rate-limited"   # don't get stuck on one job
+        save_state
         continue
       elif [ "$rc" -eq 11 ]; then
         # Extraction miss (client/SABR/nsig) — transient. Keep the job queued,
         # short pause, and try a yt-dlp update so the retry uses a fresh build.
         COOLDOWN_UNTIL=$(( $(date +%s) + ${MISS_COOLDOWN_SECONDS:-120} ))
-        log "extraction miss; job stays queued, pause ${MISS_COOLDOWN_SECONDS:-120}s"
+        log "extraction miss; pause ${MISS_COOLDOWN_SECONDS:-120}s"
         heartbeat "extraction-miss" "" "format/SABR miss; retrying after update"
         maybe_update_ytdlp
+        requeue_or_shelve "$JOB" "extraction miss"   # move on if this video is just bad
+        save_state
         continue
       elif [ "$rc" -eq 0 ]; then
         # Clean run: speed up GENTLY (additive) toward the floor; reset 429 streak.
