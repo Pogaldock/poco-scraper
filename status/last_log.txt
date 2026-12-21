@@ -1,17 +1,3 @@
-[02:26:10] building frames for CgmJOn-1q9Q
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [02:30:10] done CGC27g4gsGY (frames=538 fps=10, cuts=5, release=yes, audio=yes)
 [02:30:10] clean; gap->12s
+[02:30:47] download start
+[02:31:02] building frames for CDTpXo9kpLM
+[mjpeg @ 0xb400007374a24100] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb400007374a22180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb400007374a71e00] [enc:mjpeg @ 0xb400007374ad7140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb400007374b4d000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb400007374b4d000] Task finished with error: Invalid argument
+[vf#0:0 @ 0xb400007374b4d000] Terminating thread with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007374a71e00] [enc:mjpeg @ 0xb400007374ad7140] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0xb400007374a71e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007374a71e00] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb400007374a1b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[02:31:12] done CDTpXo9kpLM (frames=130 fps=10, cuts=0, release=yes, audio=yes)
+[02:31:12] clean; gap->12s
