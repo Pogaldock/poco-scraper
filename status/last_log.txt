@@ -1,5 +1,3 @@
-[12:25:02] done mMmBC2nwcjY (frames=68 fps=10, cuts=0, release=yes, audio=yes)
-[12:25:02] clean; gap->12s
 [12:25:38] download start
 [12:26:00] building frames for mL5A6z64zz4
 [12:26:22] done mL5A6z64zz4 (frames=829 fps=10, cuts=16, release=yes, audio=yes)
@@ -58,3 +56,5 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [12:35:13] building frames for zR0iRxcbjsQ
 [12:35:40] done zR0iRxcbjsQ (frames=364 fps=10, cuts=15, release=yes, audio=yes)
 [12:35:40] clean; gap->12s
+[12:36:17] runner code updated; reloading
+[12:36:17] runner starting (v1)
