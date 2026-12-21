@@ -24,7 +24,10 @@ log "download start"
 #        come, skip them if they don't, and the video ALWAYS downloads.
 #        Success = "is the video on disk". ---
 DL_LOG="$JOBDIR/dl.log"
-yt-dlp \
+# Hard wall-clock cap: a stuck download can NEVER hang the loop (it is killed and
+# the job retried). --socket-timeout only covers an idle socket, not a slow-drip
+# stall, so the outer `timeout` is the real guard.
+timeout "${DL_TIMEOUT:-1200}" yt-dlp \
       --no-playlist \
       --no-warnings \
       --retries 10 --fragment-retries 10 --extractor-retries 3 --socket-timeout 30 \
@@ -35,7 +38,8 @@ yt-dlp \
       --write-auto-subs --write-subs --sub-langs 'en,en-orig' --sub-format vtt \
       -f 'bv*[height<=1080]+ba/b[height<=1080]/bv*+ba/b' \
       --merge-output-format mp4 \
-      -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1 || true
+      -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1
+DLRC=$?
 #   No player_client override: keep yt-dlp's default cookie-compatible client set
 #   (proven to return formats); never hardcode one. fetch_pot stays 'auto' to keep
 #   per-video requests minimal — every extra request feeds the per-IP rate limit.
@@ -50,6 +54,11 @@ if [ -z "$VID_FILE" ]; then
   { echo "# $VID_ID @ $(date -u +%FT%TZ)  [$(yt-dlp --version 2>/dev/null)]";
     sed -e 's/[A-Za-z0-9_-]\{24,\}/[REDACTED]/g' "$DL_LOG" | tail -45; } \
     > "$ROOT/status/last_error.txt" 2>/dev/null
+  # A wall-clock timeout kill (exit 124) is transient -> keep the job and retry.
+  if [ "${DLRC:-0}" -eq 124 ]; then
+    log "download timed out (>${DL_TIMEOUT:-1200}s); keeping job queued to retry"
+    exit 11
+  fi
   # No video on disk => a real failure. Only here does 429 mean "back off".
   if grep -qiE '429|too many requests|rate.?limit|sign in to confirm' "$DL_LOG"; then
     log "rate-limited (429): no video produced, backing off (see status/last_error.txt)"
@@ -94,6 +103,9 @@ LIBDIR="$ROOT/library/$VID_ID"; mkdir -p "$LIBDIR"
 SUB="$(ls v*.vtt 2>/dev/null | head -1)"
 [ -n "$SUB" ] && cp "$SUB" "$LIBDIR/captions.vtt"
 
+# Refresh the heartbeat before the render so the supervisor's watchdog sees the
+# download and the render as separate (shorter) windows, never one long stall.
+heartbeat "rendering" "$VID_ID"
 log "building frames for $VID_ID"
 # --- 3. Frames, both timestamped:
 #   (a) dense pack: fps DENSE_FPS with mpdecimate (drops near-identical frames so
@@ -121,7 +133,7 @@ cp -f "$VID_FILE" "$MASTER" 2>>"$LOGFILE"
 command -v termux-media-scan >/dev/null 2>&1 && termux-media-scan "$MASTER" >/dev/null 2>&1 &
 
 # Duration-aware fps so long videos do not make huge zips.
-DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$VID_FILE" 2>/dev/null | cut -d. -f1)
+DUR=$(timeout 60 ffprobe -v error -show_entries format=duration -of csv=p=0 "$VID_FILE" 2>/dev/null | cut -d. -f1)
 FPS="${DENSE_FPS:-10}"; [ "${DUR:-0}" -gt "${DENSE_LONG_SECS:-180}" ] && FPS="${DENSE_FPS_LONG:-4}"
 
 PACK="$JOBDIR/pack"; mkdir -p "$PACK/frames" "$PACK/cuts"
@@ -133,12 +145,12 @@ PACK="$JOBDIR/pack"; mkdir -p "$PACK/frames" "$PACK/cuts"
 # mpdecimate, scale). mpdecimate BEFORE drawtext, else the changing timestamp makes
 # every frame look unique and nothing dedupes. -map 0:a:0? makes audio optional so
 # a silent video still produces frames instead of failing the whole command.
-ffmpeg -loglevel error -i "$VID_FILE" \
+timeout "${RENDER_TIMEOUT:-600}" ffmpeg -nostdin -y -loglevel error -i "$VID_FILE" \
   -filter_complex "[0:v]split=2[d0][c0];[d0]fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1[d];[c0]select='gt(scene,${SCENE_THRESH:-0.2})',${DRAW},scale=${PACK_W}:-1[c]" \
   -map "[d]" -fps_mode vfr -q:v 3 "$PACK/frames/f%05d.jpg" \
   -map "[c]" -fps_mode vfr -q:v 3 "$PACK/cuts/c%05d.jpg" \
   -map 0:a:0? -ac 1 -ar 16000 -c:a libopus -b:a 24k "$LIBDIR/audio.opus" \
-  2>>"$LOGFILE" || log "single-decode ffmpeg pass failed for $VID_ID"
+  2>>"$LOGFILE" || log "single-decode ffmpeg pass failed/timed out for $VID_ID"
 NF=$(ls "$PACK/frames"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 NC=$(ls "$PACK/cuts"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 
@@ -146,16 +158,16 @@ NC=$(ls "$PACK/cuts"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 if [ "${NC:-0}" -gt 0 ]; then
   mkdir -p "$JOBDIR/idx"
   for f in "$PACK/cuts"/*.jpg; do
-    convert "$f" -resize "${INDEX_W}x" "$JOBDIR/idx/$(basename "$f")" 2>>"$LOGFILE"
+    timeout 30 convert "$f" -resize "${INDEX_W}x" "$JOBDIR/idx/$(basename "$f")" 2>>"$LOGFILE"
   done
-  montage "$JOBDIR/idx"/*.jpg -tile "$TILE" -geometry +2+2 -background '#111' \
-    "$LIBDIR/cuts_%d.jpg" 2>>"$LOGFILE" || log "cuts montage failed"
+  timeout 180 montage "$JOBDIR/idx"/*.jpg -tile "$TILE" -geometry +2+2 -background '#111' \
+    "$LIBDIR/cuts_%d.jpg" 2>>"$LOGFILE" || log "cuts montage failed/timed out"
 fi
 
 # Zip the dense pack (Termux has no 'zip'; use python stdlib) and push to Release.
 FRAMES_URL=""; FRAMES_ASSET="${VID_ID}.zip"
 if [ "${NF:-0}" -gt 0 ] || [ "${NC:-0}" -gt 0 ]; then
-  python3 - "$JOBDIR" <<'PZ'
+  timeout 120 python3 - "$JOBDIR" <<'PZ'
 import shutil,sys,os
 j=sys.argv[1]; shutil.make_archive(os.path.join(j,"pack"),"zip",root_dir=j,base_dir="pack")
 PZ

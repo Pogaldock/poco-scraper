@@ -7,6 +7,44 @@
 
 . "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 
+# --- Self-supervision (so no one ever has to touch the phone) -----------------
+# Launched bare, this process becomes a SUPERVISOR: it runs the real loop as a
+# child, relaunches it if it ever exits or crashes, and force-kills it (so it
+# relaunches) if the heartbeat goes stale -- i.e. a hang the per-op timeouts
+# somehow missed. The real loop runs with POCO_SUPERVISED=1 and skips this block.
+# A self-update `exec` keeps the same PID and the exported var, so it stays the
+# supervised child and does NOT trigger a relaunch. Everything reads /dev/null so
+# nothing can ever block on terminal input.
+if [ -z "${POCO_SUPERVISED:-}" ]; then
+  export POCO_SUPERVISED=1
+  command -v termux-wake-lock >/dev/null 2>&1 && termux-wake-lock
+  SUP_LOG="$ROOT/logs/boot.log"
+  WD_MAX="${WATCHDOG_MAX_SECONDS:-1500}"   # > longest single stage (download cap)
+  echo "$(date -u +%FT%TZ) [supervisor] up; watchdog=${WD_MAX}s" >> "$SUP_LOG"
+  while true; do
+    POCO_SUPERVISED=1 bash "$RUNNER/run.sh" </dev/null >> "$SUP_LOG" 2>&1 &
+    BODY=$!
+    while kill -0 "$BODY" 2>/dev/null; do
+      sleep 60
+      hb="$ROOT/status/heartbeat.json"; now=$(date +%s)
+      mt=$(stat -c %Y "$hb" 2>/dev/null || echo "$now")
+      if [ $(( now - mt )) -ge "$WD_MAX" ]; then
+        echo "$(date -u +%FT%TZ) [supervisor] heartbeat stale $(( now - mt ))s; killing hung worker" >> "$SUP_LOG"
+        pkill -9 -f 'process_video.sh' 2>/dev/null
+        pkill -9 -f 'yt-dlp'          2>/dev/null
+        pkill -9 -f 'ffmpeg'          2>/dev/null
+        kill -9 "$BODY" 2>/dev/null
+        break
+      fi
+    done
+    wait "$BODY" 2>/dev/null
+    echo "$(date -u +%FT%TZ) [supervisor] loop exited; relaunching in 5s" >> "$SUP_LOG"
+    sleep 5
+  done
+  exit 0   # unreachable
+fi
+# --- end self-supervision; below runs only in the supervised loop -------------
+
 log "runner starting (v1)"
 heartbeat "starting"
 LAST_DL=0
@@ -89,7 +127,7 @@ run_commands() {
     log "running command: $name"
     {
       echo "# $(date -u +%FT%TZ)  $name"
-      timeout 300 bash "$cmd" 2>&1
+      timeout 300 bash "$cmd" </dev/null 2>&1
       echo "# exit=$?"
     } | sed -e 's/[A-Za-z0-9_-]\{24,\}/[REDACTED]/g' > "$ROOT/commands/out/${name}.out"
     rm -f "$cmd"

@@ -6,6 +6,13 @@
 
 set -o pipefail
 
+# FULLY NON-INTERACTIVE. No human is ever at this phone, so nothing may block
+# waiting for terminal input -- a single y/n or credential prompt would deadlock
+# the loop with no way to clear it. git must FAIL instead of prompting for creds
+# or opening an editor; ffmpeg gets -nostdin -y; pushed commands get </dev/null.
+export GIT_TERMINAL_PROMPT=0 GIT_EDITOR=true GIT_PAGER=cat GIT_ASKPASS=true
+export DEBIAN_FRONTEND=noninteractive
+
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 RUNNER="$ROOT/runner"
 WORK="$ROOT/work"            # scratch, gitignored
@@ -70,23 +77,23 @@ upload_release_asset() {
   local api="https://api.github.com/repos/$GH_REPO"
   local auth="Authorization: Bearer $GH_TOKEN"
   local rid
-  rid=$(curl -fsS -H "$auth" -H "Accept: application/vnd.github+json" \
+  rid=$(curl -fsS --max-time "${CURL_TIMEOUT:-120}" -H "$auth" -H "Accept: application/vnd.github+json" \
         "$api/releases/tags/$RELEASE_TAG" 2>/dev/null \
         | python3 -c 'import json,sys;print(json.load(sys.stdin).get("id",""))' 2>/dev/null)
   if [ -z "$rid" ]; then
-    rid=$(curl -fsS -X POST -H "$auth" -H "Accept: application/vnd.github+json" "$api/releases" \
+    rid=$(curl -fsS --max-time "${CURL_TIMEOUT:-120}" -XPOST -H "$auth" -H "Accept: application/vnd.github+json" "$api/releases" \
           -d "{\"tag_name\":\"$RELEASE_TAG\",\"name\":\"Dense frame packs\",\"body\":\"Per-video dense frame zips (public video frames, no personal data).\"}" \
           2>/dev/null | python3 -c 'import json,sys;print(json.load(sys.stdin).get("id",""))' 2>/dev/null)
   fi
   [ -z "$rid" ] && { log "release: could not get/create release"; return 1; }
   # overwrite an existing asset of the same name (re-scrape)
   local aid
-  aid=$(curl -fsS -H "$auth" -H "Accept: application/vnd.github+json" \
+  aid=$(curl -fsS --max-time "${CURL_TIMEOUT:-120}" -H "$auth" -H "Accept: application/vnd.github+json" \
         "$api/releases/$rid/assets?per_page=100" 2>/dev/null \
         | python3 -c "import json,sys;a=[x for x in json.load(sys.stdin) if x.get('name')=='$name'];print(a[0]['id'] if a else '')" 2>/dev/null)
-  [ -n "$aid" ] && curl -fsS -X DELETE -H "$auth" "$api/releases/assets/$aid" >/dev/null 2>&1
+  [ -n "$aid" ] && curl -fsS --max-time "${CURL_TIMEOUT:-120}" -XDELETE -H "$auth" "$api/releases/assets/$aid" >/dev/null 2>&1
   local url
-  url=$(curl -fsS -X POST -H "$auth" -H "Content-Type: application/zip" --data-binary @"$file" \
+  url=$(curl -fsS --max-time "${CURL_TIMEOUT:-120}" -XPOST -H "$auth" -H "Content-Type: application/zip" --data-binary @"$file" \
         "https://uploads.github.com/repos/$GH_REPO/releases/$rid/assets?name=$name" 2>/dev/null \
         | python3 -c 'import json,sys;print(json.load(sys.stdin).get("browser_download_url",""))' 2>/dev/null)
   [ -z "$url" ] && { log "release: upload failed for $name"; return 1; }
@@ -121,7 +128,7 @@ maybe_dispatch_transcribe() {
   mkdir -p "$RUNNER/state"; echo "$now" > "$RUNNER/state/transcribe_dispatched"
   local api="https://api.github.com/repos/$GH_REPO" auth="Authorization: Bearer $GH_TOKEN"
   local busy
-  busy=$(curl -fsS -H "$auth" -H "Accept: application/vnd.github+json" \
+  busy=$(curl -fsS --max-time "${CURL_TIMEOUT:-120}" -H "$auth" -H "Accept: application/vnd.github+json" \
     "$api/actions/workflows/transcribe.yml/runs?per_page=10" 2>/dev/null \
     | python3 -c 'import json,sys
 try: rs=json.load(sys.stdin).get("workflow_runs",[])
@@ -129,7 +136,7 @@ except Exception: rs=[]
 print(sum(1 for r in rs if r.get("status") in ("in_progress","queued","requested","waiting")))' 2>/dev/null)
   [ "${busy:-0}" != "0" ] && return 0   # a run is already active; dont pile up
   log "dispatching transcribe (audio pending, no active run)"
-  curl -fsS -X POST -H "$auth" -H "Accept: application/vnd.github+json" \
+  curl -fsS --max-time "${CURL_TIMEOUT:-120}" -XPOST -H "$auth" -H "Accept: application/vnd.github+json" \
     "$api/actions/workflows/transcribe.yml/dispatches" -d '{"ref":"main"}' >/dev/null 2>&1 \
     && log "transcribe dispatched" || log "transcribe dispatch failed"
 }
@@ -200,10 +207,15 @@ stage_and_commit() {
 sync_repo() {
   cd "$ROOT" || return 1
   stage_and_commit
-  if ! git pull -q --rebase --autostash 2>>"$LOGFILE"; then
-    log "rebase hit a snag; aborting rebase, will retry next cycle"
-    git rebase --abort 2>/dev/null
+  # Hard-cap every network git call. A half-open connection (network there but
+  # stalled) would otherwise block the loop forever with no error -- the most
+  # likely cause of the 2026-12-21 silent freeze. On timeout/failure, just retry
+  # next cycle; the data is safe locally until it pushes.
+  if ! timeout "${GIT_TIMEOUT:-120}" git pull -q --rebase --autostash 2>>"$LOGFILE"; then
+    log "pull failed/timed out; aborting any rebase, will retry next cycle"
+    timeout 30 git rebase --abort 2>/dev/null
     return 1
   fi
-  git push -q 2>>"$LOGFILE" || { sleep 5; git push -q 2>>"$LOGFILE" || log "push failed (will retry next cycle)"; }
+  timeout "${GIT_TIMEOUT:-120}" git push -q 2>>"$LOGFILE" \
+    || { sleep 5; timeout "${GIT_TIMEOUT:-120}" git push -q 2>>"$LOGFILE" || log "push failed (will retry next cycle)"; }
 }
