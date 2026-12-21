@@ -1,23 +1,3 @@
-[youtube] Sleeping 2.0 seconds ...
-[youtube] fKN_VY0Na5A: Downloading initial data API JSON
-[youtube] Sleeping 2.0 seconds ...
-[youtube] fKN_VY0Na5A: Downloading initial data API JSON
-ERROR: [youtube] fKN_VY0Na5A: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[08:56:33] rebase hit a snag; aborting rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[08:57:03] rebase hit a snag; aborting rebase, will retry next cycle
-[08:57:04] download start
-[08:57:21] download failed (no video, non-429); see today's log
-[youtube] Sleeping 2.0 seconds ...
-[youtube] fJmvzTEYscg: Downloading initial data API JSON
-[youtube] Sleeping 2.0 seconds ...
-[youtube] fJmvzTEYscg: Downloading initial data API JSON
-ERROR: [youtube] fJmvzTEYscg: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[08:57:22] rebase hit a snag; aborting rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[08:57:53] rebase hit a snag; aborting rebase, will retry next cycle
 [08:57:54] download start
 [08:58:11] download failed (no video, non-429); see today's log
 [youtube] Sleeping 2.0 seconds ...
@@ -58,3 +38,23 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [youtube] Sleeping 2.0 seconds ...
 [youtube] ergrPgFBg9o: Downloading initial data API JSON
 ERROR: [youtube] ergrPgFBg9o: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[09:00:41] rebase hit a snag; aborting rebase, will retry next cycle
+[09:01:16] download start
+[09:01:34] building frames for eqQZD15ozzs
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[09:01:50] done eqQZD15ozzs (frames=252 fps=10, cuts=14, release=yes, audio=yes)
+[09:01:50] clean; gap->12s
