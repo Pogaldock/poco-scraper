@@ -1,10 +1,3 @@
-fast-forwarding your working tree from
-commit c7f5b41de05688db4dcf7d0da6ec977bcb06ca73.
-fatal: Cannot rebase onto multiple branches.
-fatal: Cannot rebase onto multiple branches.
-[20:45:51] pull failed/timed out; aborting any rebase, will retry next cycle
-[20:45:51] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: Unable to create '/data/data/com.termux/files/home/poco-scraper/.git/index.lock': File exists.
 
 Another git process seems to be running in this repository, or the lock file may be stale
 fatal: Cannot rebase onto multiple branches.
@@ -58,3 +51,10 @@ fatal: Cannot rebase onto multiple branches.
 fatal: Cannot rebase onto multiple branches.
 [20:50:44] pull failed/timed out; aborting any rebase, will retry next cycle
 [20:50:44] pull failed/timed out; aborting any rebase, will retry next cycle
+warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit eda8bcdc11fe32e7408a24fa9c0ede851ea89b7c.
+fatal: Cannot rebase onto multiple branches.
+fatal: Cannot rebase onto multiple branches.
+[20:51:15] pull failed/timed out; aborting any rebase, will retry next cycle
+[20:51:15] pull failed/timed out; aborting any rebase, will retry next cycle
