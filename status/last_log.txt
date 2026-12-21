@@ -1,12 +1,3 @@
-[out#0/image2 @ 0xb40000705aa1b3c0] Nothing was written into output file, because at least one of its streams received no packets.
-[07:55:56] done lA-NdtLjihU (frames=595 fps=10, cuts=0, release=yes, audio=yes)
-[07:55:56] clean; gap->12s
-[07:56:34] download start
-[07:56:51] building frames for l8Ah-xczQSk
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [07:58:58] done kxIyC-vj-lU (frames=470 fps=10, cuts=31, release=yes, audio=yes)
 [07:58:58] clean; gap->12s
+[07:59:36] download start
+[07:59:52] building frames for kpRkcOA0GOY
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[08:00:01] done kpRkcOA0GOY (frames=134 fps=10, cuts=5, release=yes, audio=yes)
+[08:00:01] clean; gap->12s
