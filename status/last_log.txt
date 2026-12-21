@@ -1,60 +1,60 @@
-[23:39:48] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: Cannot rebase onto multiple branches.
-[23:39:48] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: Cannot rebase onto multiple branches.
-[23:40:19] pull failed/timed out; aborting any rebase, will retry next cycle
-[23:40:21] download start
-[23:40:22] download start
-[23:40:36] building frames for 8v8EvC0dJV0
-[23:40:40] building frames for 8v8EvC0dJV0
-[vost#1:0/mjpeg @ 0xb400007936281a00] [enc:mjpeg @ 0xb40000793626e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb400007936281a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb400007936281a00] Terminating thread with error: Invalid argument
-[out#1/image2 @ 0xb40000793621b6c0] Nothing was written into output file, because at least one of its streams received no packets.
-[23:40:40] single-decode ffmpeg pass failed/timed out for 8v8EvC0dJV0
-[vost#1:0/mjpeg @ 0xb4000072e3c81a00] [enc:mjpeg @ 0xb4000072e3c6e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb4000072e3c81a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb4000072e3c81a00] Terminating thread with error: Invalid argument
-[out#1/image2 @ 0xb4000072e3c1b6c0] Nothing was written into output file, because at least one of its streams received no packets.
-[23:40:44] single-decode ffmpeg pass failed/timed out for 8v8EvC0dJV0
-[23:40:49] release: upload failed for 8v8EvC0dJV0.zip
-[23:40:50] frames: release upload failed for 8v8EvC0dJV0; pack kept in packs_pending/
-[23:40:50] done 8v8EvC0dJV0 (frames=353 fps=10, cuts=0, release=no, audio=yes)
-[23:40:50] clean; gap->12s
-[23:40:53] done 8v8EvC0dJV0 (frames=353 fps=10, cuts=0, release=yes, audio=yes)
-[23:40:53] clean; gap->12s
-[23:41:27] download start
-Applied autostash.
-[23:41:31] download start
-[23:41:46] building frames for 8p5uDf9i_Yc
-[23:41:51] building frames for 8p5uDf9i_Yc
-[vost#1:0/mjpeg @ 0xb400007a06081a00] [enc:mjpeg @ 0xb400007a0606e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb400007a06081a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb400007a06081a00] Terminating thread with error: Invalid argument
-[out#1/image2 @ 0xb400007a0601b6c0] Nothing was written into output file, because at least one of its streams received no packets.
-[23:42:19] single-decode ffmpeg pass failed/timed out for 8p5uDf9i_Yc
-[vost#1:0/mjpeg @ 0xb400007654481a00] [enc:mjpeg @ 0xb40000765446e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb400007654481a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb400007654481a00] Terminating thread with error: Invalid argument
-[out#1/image2 @ 0xb40000765441b6c0] Nothing was written into output file, because at least one of its streams received no packets.
-[23:42:23] single-decode ffmpeg pass failed/timed out for 8p5uDf9i_Yc
-[23:42:32] release: upload failed for 8p5uDf9i_Yc.zip
-[23:42:32] frames: release upload failed for 8p5uDf9i_Yc; pack kept in packs_pending/
-[23:42:32] done 8p5uDf9i_Yc (frames=1461 fps=10, cuts=0, release=no, audio=yes)
-[23:42:33] clean; gap->12s
-[23:42:34] done 8p5uDf9i_Yc (frames=1461 fps=10, cuts=0, release=yes, audio=yes)
-[23:42:35] clean; gap->12s
-Applied autostash.
-To https://github.com/Pogaldock/poco-scraper.git
- ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at 3341b7e36b2a34837d68a8486d6aa4d01d2eee03 but expected 887b2da123c7de38302b04eb51ef2a354daa5ccc)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-[23:43:10] download start
-[23:43:18] download start
-[23:43:31] building frames for 8p4afmqduJw
-[23:43:39] building frames for 8p4afmqduJw
-[23:44:52] done 8p4afmqduJw (frames=1575 fps=10, cuts=15, release=yes, audio=yes)
-[23:44:52] clean; gap->12s
 [23:44:53] release: upload failed for 8p4afmqduJw.zip
 [23:44:53] frames: release upload failed for 8p4afmqduJw; pack kept in packs_pending/
 [23:44:53] done 8p4afmqduJw (frames=1575 fps=10, cuts=15, release=no, audio=yes)
 [23:44:53] clean; gap->12s
+warning: fetch updated the current branch head.
+fast-forwarding your working tree from
+commit f1e6e5ac2f3dc025c3fea9f52da09b8f96a50145.
+error: Your local changes to the following files would be overwritten by merge:
+	status/heartbeat.json
+	status/last_log.txt
+Please commit your changes or stash them before you merge.
+Aborting
+fatal: Cannot fast-forward your working tree.
+After making sure that you saved anything precious from
+$ git diff f1e6e5ac2f3dc025c3fea9f52da09b8f96a50145
+output, run
+$ git reset --hard
+to recover.
+[23:44:54] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: Cannot rebase onto multiple branches.
+[23:44:55] pull failed/timed out; aborting any rebase, will retry next cycle
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [rejected]          main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at 6fa71a6dfe5cf74b33af54a54d7a45297e762b97 but expected a21d09c50c20f7c0305eb92e56a1725bad19e27b)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [rejected]          main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[23:45:32] push failed (will retry next cycle)
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [rejected]          main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[23:45:33] push failed (will retry next cycle)
+[23:45:34] download start
+[23:45:34] download start
+[23:45:53] building frames for 8p338Dupeb0
+[23:45:54] building frames for 8p338Dupeb0
+[23:46:10] done 8p338Dupeb0 (frames=398 fps=10, cuts=8, release=yes, audio=yes)
+[23:46:10] clean; gap->12s
+[23:46:10] release: upload failed for 8p338Dupeb0.zip
+[23:46:10] frames: release upload failed for 8p338Dupeb0; pack kept in packs_pending/
+[23:46:10] done 8p338Dupeb0 (frames=398 fps=10, cuts=8, release=no, audio=yes)
+[23:46:10] clean; gap->12s
