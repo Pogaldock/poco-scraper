@@ -1,12 +1,5 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[09:11:56] done dmqtag3CpKk (frames=479 fps=10, cuts=12, release=yes, audio=yes)
-[09:11:56] clean; gap->12s
-[09:12:32] download start
-[09:12:48] building frames for dat2ZqweWno
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +51,10 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:16:21] done dEkan10wlDc (frames=48 fps=10, cuts=10, release=yes, audio=yes)
 [09:16:21] clean; gap->12s
+[09:16:59] download start
+[09:17:18] building frames for d-dpeg1eNhE
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[09:17:28] done d-dpeg1eNhE (frames=234 fps=10, cuts=3, release=yes, audio=yes)
+[09:17:28] clean; gap->12s
