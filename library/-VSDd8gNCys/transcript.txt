@@ -1,0 +1,22 @@
+[   0.00] When you start FPV, you always start in the simulator, a virtual way to fly an FPV drone.
+[   5.52] But I was curious, does the simulator still have its place once you can fly?
+[  10.24] To find out, I'm going to spend 30 days mastering one trick solely in the simulator, and
+[  14.88] then we'll see if we can do it with a real drone.
+[  17.12] Now the trick I'm going to learn is called a Rubik's Cube and it looks like this.
+[  20.72] It's done by pitching forward, rolling 360 degrees, and then flipping back over.
+[  25.84] And day one, I was a mess, and mostly just got disorientated once I flipped upside down.
+[  30.56] But by day 10, I really started to understand the motion of how this trick works, and I realized
+[  34.80] I needed to slow down my movements to get them more accurately, and that seemed to help.
+[  39.84] By day 15, we could pretty confidently pull off this maneuver, but I wouldn't say it was
+[  44.16] masked, since it was still a little slow.
+[  46.32] For the next 15 days, I grinded out this trick repeatedly to get as comfortable as I could,
+[  50.64] and I learned the tiny details that made this trick possible, like watching the horizon
+[  54.40] line to know exactly when to flip back around.
+[  56.80] And by day 30, I could do it every single time.
+[  60.16] So, I went to try it in real life.
+[  62.72] At first, I hesitated.
+[  64.32] The muscle memory was there, but I could actually break my drone this time.
+[  67.60] So, I focused on the cues that I learned.
+[  69.76] Slow it down, watch the horizon.
+[  71.92] Eventually, I gave it a go, and...
+[  75.20] I got it first time, so I guess the simulator does it.

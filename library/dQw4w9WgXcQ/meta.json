@@ -49,5 +49,6 @@
   "height": 1080,
   "extractor": "youtube",
   "archived_to_drive": false,
-  "transcript_status": "pending"
+  "transcript_status": "empty",
+  "transcript_lang": ""
 }
