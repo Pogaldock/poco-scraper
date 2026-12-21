@@ -126,30 +126,8 @@ ensure_pot() {
 # Startup self-test: checks deps + probes YouTube reachability (metadata only,
 # no download) and writes a plain verdict to status/selftest.json so health is
 # knowable from the repo without reading logs.
-# Kick the transcribe GitHub Action ourselves when audio is waiting and no run is
-# active. The always-on runner is more reliable than GitHub's flaky scheduled cron,
-# so transcripts keep up without depending on the cron or any external check-in.
-# Rate-limited to once per TRANSCRIBE_MIN_GAP. Never logs the token.
-maybe_dispatch_transcribe() {
-  [ -n "${GH_TOKEN:-}" ] && [ -n "${GH_REPO:-}" ] || return 0
-  local now last; now=$(date +%s); last=$(cat "$RUNNER/state/transcribe_dispatched" 2>/dev/null || echo 0)
-  [ $((now - last)) -lt "${TRANSCRIBE_MIN_GAP:-900}" ] && return 0
-  ls "$ROOT"/library/*/audio.opus >/dev/null 2>&1 || return 0   # nothing to transcribe
-  mkdir -p "$RUNNER/state"; echo "$now" > "$RUNNER/state/transcribe_dispatched"
-  local api="https://api.github.com/repos/$GH_REPO" auth="Authorization: Bearer $GH_TOKEN"
-  local busy
-  busy=$(curl -fsS --max-time "${CURL_TIMEOUT:-120}" -H "$auth" -H "Accept: application/vnd.github+json" \
-    "$api/actions/workflows/transcribe.yml/runs?per_page=10" 2>/dev/null \
-    | python3 -c 'import json,sys
-try: rs=json.load(sys.stdin).get("workflow_runs",[])
-except Exception: rs=[]
-print(sum(1 for r in rs if r.get("status") in ("in_progress","queued","requested","waiting")))' 2>/dev/null)
-  [ "${busy:-0}" != "0" ] && return 0   # a run is already active; dont pile up
-  log "dispatching transcribe (audio pending, no active run)"
-  curl -fsS --max-time "${CURL_TIMEOUT:-120}" -XPOST -H "$auth" -H "Accept: application/vnd.github+json" \
-    "$api/actions/workflows/transcribe.yml/dispatches" -d '{"ref":"main"}' >/dev/null 2>&1 \
-    && log "transcribe dispatched" || log "transcribe dispatch failed"
-}
+# (maybe_dispatch_transcribe removed, L2: transcription now fires from the push
+#  trigger on library/**/audio.opus; the API-dispatch path was dead code.)
 
 # Keep yt-dlp current (YouTube breaks extraction ~weekly). Rate-limited to once
 # per YTDLP_UPDATE_MIN_GAP so frequent restarts don't re-run pip every time.
@@ -165,7 +143,9 @@ maybe_update_ytdlp() {
 
 selftest() {
   local deps_ok=1 missing=""
-  for b in git ffmpeg montage python rclone yt-dlp; do
+  # M8: dropped rclone (Drive upload is off; frames go via Releases) and montage
+  # (the in-repo montage was removed, H2). Added the deps actually used.
+  for b in git ffmpeg ffprobe python node yt-dlp; do
     command -v "$b" >/dev/null 2>&1 || { deps_ok=0; missing="$missing $b"; }
   done
   # Do NOT probe YouTube on every start by default — each probe is a request that
@@ -174,14 +154,14 @@ selftest() {
   if [ "${SELFTEST_PROBE:-0}" = "1" ] && command -v yt-dlp >/dev/null 2>&1; then
     if yt-dlp --no-warnings --skip-download $(cookies_arg) \
          --print "%(id)s" "https://www.youtube.com/watch?v=jNQXAC9IVRw" \
-         >/tmp/poco_probe 2>/tmp/poco_probe_err; then
+         >$WORK/poco_probe 2>$WORK/poco_probe_err; then
       probe="ok"
-    elif grep -qiE '429|too many requests|sign in to confirm|not a bot' /tmp/poco_probe_err; then
+    elif grep -qiE '429|too many requests|sign in to confirm|not a bot' $WORK/poco_probe_err; then
       probe="bot_check_429"
     else
       probe="error"
     fi
-    perr="$(tail -3 /tmp/poco_probe_err 2>/dev/null | tr '\n' ' ' | sed 's/[A-Za-z0-9_-]\{24,\}/[REDACTED]/g')"
+    perr="$(tail -3 $WORK/poco_probe_err 2>/dev/null | tr '\n' ' ' | sed 's/[A-Za-z0-9_-]\{24,\}/[REDACTED]/g')"
   fi
   local cookies="no"; [ -f "$RUNNER/cookies.txt" ] && cookies="yes"
   cat > "$ROOT/status/selftest.json" <<EOF

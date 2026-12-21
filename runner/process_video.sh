@@ -12,7 +12,7 @@
 URL="$1"
 [ -z "$URL" ] && { log "process_video: no url"; exit 1; }
 
-JOBDIR="$WORK/$$"; mkdir -p "$JOBDIR"; cd "$JOBDIR" || exit 1
+JOBDIR="$WORK/$$"; rm -rf "$JOBDIR"; mkdir -p "$JOBDIR"; cd "$JOBDIR" || exit 1
 cleanup() { cd "$ROOT"; rm -rf "$JOBDIR"; }
 trap cleanup EXIT
 
@@ -51,7 +51,7 @@ if [ -z "$VID_FILE" ]; then
   # ONE SOURCE OF TRUTH: always preserve the real failing output (sanitized) to a
   # committed file, so diagnosis reads the ACTUAL pipeline error -- never a
   # throwaway side-probe (which keep breaking, e.g. /tmp does not exist on Termux).
-  { echo "# $VID_ID @ $(date -u +%FT%TZ)  [$(yt-dlp --version 2>/dev/null)]";
+  { echo "# $URL @ $(date -u +%FT%TZ)  [$(yt-dlp --version 2>/dev/null)]";
     sed -e 's/[A-Za-z0-9_-]\{24,\}/[REDACTED]/g' "$DL_LOG" | tail -45; } \
     > "$ROOT/status/last_error.txt" 2>/dev/null
   # A wall-clock timeout kill (exit 124) is transient -> keep the job and retry.
@@ -146,7 +146,7 @@ PACK="$JOBDIR/pack"; mkdir -p "$PACK/frames" "$PACK/cuts"
 # every frame look unique and nothing dedupes. -map 0:a:0? makes audio optional so
 # a silent video still produces frames instead of failing the whole command.
 timeout "${RENDER_TIMEOUT:-600}" ffmpeg -nostdin -y -loglevel error -i "$VID_FILE" \
-  -filter_complex "[0:v]split=2[d0][c0];[d0]fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1[d];[c0]select='gt(scene,${SCENE_THRESH:-0.2})',${DRAW},scale=${PACK_W}:-1[c]" \
+  -filter_complex "[0:v]split=2[d0][c0];[d0]fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1[d];[c0]select='gt(scene,${SCENE_THRESH:-0.15})',${DRAW},scale=${PACK_W}:-1[c]" \
   -map "[d]" -fps_mode vfr -q:v 3 "$PACK/frames/f%05d.jpg" \
   -map "[c]" -fps_mode vfr -q:v 3 "$PACK/cuts/c%05d.jpg" \
   -map 0:a:0? -ac 1 -ar 16000 -c:a libopus -b:a 24k "$LIBDIR/audio.opus" \
@@ -154,15 +154,9 @@ timeout "${RENDER_TIMEOUT:-600}" ffmpeg -nostdin -y -loglevel error -i "$VID_FIL
 NF=$(ls "$PACK/frames"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 NC=$(ls "$PACK/cuts"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 
-# Small browsable index in the repo: low-res montage of the cut frames (shots).
-if [ "${NC:-0}" -gt 0 ]; then
-  mkdir -p "$JOBDIR/idx"
-  for f in "$PACK/cuts"/*.jpg; do
-    timeout 30 convert "$f" -resize "${INDEX_W}x" "$JOBDIR/idx/$(basename "$f")" 2>>"$LOGFILE"
-  done
-  timeout 180 montage "$JOBDIR/idx"/*.jpg -tile "$TILE" -geometry +2+2 -background '#111' \
-    "$LIBDIR/cuts_%d.jpg" 2>>"$LOGFILE" || log "cuts montage failed/timed out"
-fi
+# NOTE: the in-repo cuts_*.jpg montage was removed (H2). It duplicated the cut
+# frames that already ship in the Release pack (pack/cuts/*.jpg) and was the main
+# driver of git-tree growth on the phone. Readers get cut frames from frames_url.
 
 # Zip the dense pack (Termux has no 'zip'; use python stdlib) and push to Release.
 FRAMES_URL=""; FRAMES_ASSET="${VID_ID}.zip"

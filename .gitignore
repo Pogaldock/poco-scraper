@@ -45,3 +45,8 @@ packs_pending/
 # Local working candidate list (not for the public repo):
 candidates.staged.jsonl
 candidates.strata.jsonl
+
+# H2: in-repo cut-frame montages. The cut frames ship in the Release pack
+# (pack/cuts/*.jpg), so the committed montage only bloated the git tree and
+# slowed clones on the phone. Stop tracking them.
+library/**/cuts_*.jpg

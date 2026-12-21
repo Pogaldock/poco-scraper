@@ -8,9 +8,11 @@ on:
   push:
     paths:
       - 'library/**/audio.opus'  # the phone pushes new audio -> transcribe fires (PAT pushes trigger workflows; no token scope needed)
-  schedule:
-    - cron: "*/15 * * * *"     # backup: every 15 min (GitHub throttles this, so push is the primary trigger)
   workflow_dispatch: {}         # and a manual "run now" button
+  # S5: removed the */15 cron. GitHub throttles scheduled runs anyway, and three
+  # live triggers (push + cron + the old API dispatch) just created write races on
+  # meta.json. The push trigger is the reliable primary; dispatch is the manual
+  # fallback.
 
 concurrency:
   group: transcribe

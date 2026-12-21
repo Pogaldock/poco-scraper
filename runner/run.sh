@@ -76,16 +76,24 @@ save_gap
 # BACK of the line; after JOB_MAX_ATTEMPTS it is shelved and the queue moves on.
 declare -A JOB_TRIES
 JOB_MAX_ATTEMPTS="${JOB_MAX_ATTEMPTS:-5}"
+# Persist the per-job attempt counts so a code-reload (exec) can't reset them and
+# let a genuinely broken video retry forever across pushes.
+JOB_TRIES_STATE="$RUNNER/state/job_tries"
+mkdir -p "$RUNNER/state"
+[ -f "$JOB_TRIES_STATE" ] && source "$JOB_TRIES_STATE" 2>/dev/null
+save_job_tries() { declare -p JOB_TRIES > "$JOB_TRIES_STATE" 2>/dev/null; }
 requeue_or_shelve() {   # $1=job path  $2=reason
   local b; b="$(basename "$1")"
   JOB_TRIES["$b"]=$(( ${JOB_TRIES["$b"]:-0} + 1 ))
   if [ "${JOB_TRIES["$b"]}" -ge "$JOB_MAX_ATTEMPTS" ]; then
     mv "$1" "$ROOT/queue/done/${b%.json}.failed.json" 2>/dev/null
     log "job $b failed ${JOB_TRIES["$b"]}x ($2); shelved so it can't block the queue"
+    unset 'JOB_TRIES['"$b"']'
   else
     touch "$1" 2>/dev/null   # ls -1tr is mtime order -> this moves to the back
     log "job $b: $2 (try ${JOB_TRIES["$b"]}/$JOB_MAX_ATTEMPTS); moved to back of queue"
   fi
+  save_job_tries
 }
 
 # Count download ATTEMPTS in the last hour. A real YouTube IP rate-limit is only
@@ -141,14 +149,21 @@ next_job() {
 }
 
 expand_channel() {
-  # Enqueue latest N video URLs from a channel/handle as individual url jobs.
-  local chan="$1" limit="${2:-10}"
-  yt-dlp --flat-playlist --no-warnings --playlist-end "$limit" \
-         --print "%(url)s" "$chan" 2>>"$LOGFILE" | while read -r u; do
-    [ -z "$u" ] && continue
-    local id; id="job_$(date -u +%s)_$RANDOM"
-    printf '{"url": "%s"}\n' "$u" > "$ROOT/queue/$id.json"
-  done
+  # Enqueue latest N videos from a channel as individual url jobs, keyed by video
+  # id so a re-scrape SKIPS ones already queued or already in library/ (no wasted
+  # re-downloads). Returns success only if it produced >=1 new job, so a transient
+  # fetch failure does not silently consume the channel job. Timeout-capped, and
+  # the read loop is a process-substitution (not a pipe) so the counter survives.
+  local chan="$1" limit="${2:-10}" n=0 vid u
+  while read -r vid u; do
+    { [ -z "$vid" ] || [ -z "$u" ]; } && continue
+    [ -d "$ROOT/library/$vid" ] && continue       # already scraped
+    [ -f "$ROOT/queue/$vid.json" ] && continue     # already queued
+    printf '{"url": "%s"}\n' "$u" > "$ROOT/queue/$vid.json" && n=$((n+1))
+  done < <(timeout "${CHAN_TIMEOUT:-300}" yt-dlp --flat-playlist --no-warnings \
+             --playlist-end "$limit" --print "%(id)s %(url)s" "$chan" 2>>"$LOGFILE")
+  log "channel expand: +$n new jobs"
+  [ "$n" -gt 0 ]
 }
 
 while true; do
@@ -191,8 +206,12 @@ while true; do
 
     if [ -n "$CHAN" ]; then
       heartbeat "expanding-channel"
-      expand_channel "$CHAN" "$LIM"
-      mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
+      if expand_channel "$CHAN" "$LIM"; then
+        mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
+      else
+        log "channel $CHAN produced 0 jobs (transient fetch?); keeping it to retry"
+        touch "$JOB" 2>/dev/null
+      fi
     elif [ -n "$URL" ]; then
       ensure_pot   # token server must be up for YouTube to return real formats
       heartbeat "downloading" "$(basename "$JOB" .json)"
@@ -207,6 +226,7 @@ while true; do
         # Clean: speed up gently toward the floor.
         CUR_GAP=$(( CUR_GAP - GAP_STEP )); [ "$CUR_GAP" -lt "$MIN_GAP" ] && CUR_GAP="$MIN_GAP"; save_gap
         mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
+        unset 'JOB_TRIES['"$(basename "$JOB")"']' 2>/dev/null; save_job_tries
         log "clean; gap->${CUR_GAP}s"
       elif [ "$rc" -eq 10 ] || [ "$rc" -eq 11 ]; then
         # No video. DEFAULT ASSUMPTION: this video is the problem, NOT an IP block.
@@ -226,9 +246,11 @@ while true; do
         fi
         requeue_or_shelve "$JOB" "no-video rc=$rc"
       else
-        # Other failure: shelve so it can't jam the queue.
-        mv "$JOB" "$ROOT/queue/done/$(basename "$JOB" .json).failed.json" 2>/dev/null
-        ntfy "poco: a video failed (rc=$rc) — check logs"
+        # Other (unclassified) failure: may be transient (DNS blip, a momentary
+        # tool error, a format yt-dlp didn't flag). Give it the same capped retry
+        # as 10/11 instead of losing it on the first failure; the per-job cap still
+        # shelves a genuinely broken one after JOB_MAX_ATTEMPTS.
+        requeue_or_shelve "$JOB" "error rc=$rc"
       fi
       heartbeat "idle"
       sync_repo
