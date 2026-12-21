@@ -124,6 +124,7 @@ while true; do
     exec bash "$RUNNER/run.sh"
   fi
   run_commands
+  maybe_dispatch_transcribe   # keep transcripts moving without relying on GitHub's cron
 
   JOB="$(next_job)"
   NOW=$(date +%s)

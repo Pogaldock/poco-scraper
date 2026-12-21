@@ -109,6 +109,31 @@ ensure_pot() {
 # Startup self-test: checks deps + probes YouTube reachability (metadata only,
 # no download) and writes a plain verdict to status/selftest.json so health is
 # knowable from the repo without reading logs.
+# Kick the transcribe GitHub Action ourselves when audio is waiting and no run is
+# active. The always-on runner is more reliable than GitHub's flaky scheduled cron,
+# so transcripts keep up without depending on the cron or any external check-in.
+# Rate-limited to once per TRANSCRIBE_MIN_GAP. Never logs the token.
+maybe_dispatch_transcribe() {
+  [ -n "${GH_TOKEN:-}" ] && [ -n "${GH_REPO:-}" ] || return 0
+  local now last; now=$(date +%s); last=$(cat "$RUNNER/state/transcribe_dispatched" 2>/dev/null || echo 0)
+  [ $((now - last)) -lt "${TRANSCRIBE_MIN_GAP:-900}" ] && return 0
+  ls "$ROOT"/library/*/audio.opus >/dev/null 2>&1 || return 0   # nothing to transcribe
+  mkdir -p "$RUNNER/state"; echo "$now" > "$RUNNER/state/transcribe_dispatched"
+  local api="https://api.github.com/repos/$GH_REPO" auth="Authorization: Bearer $GH_TOKEN"
+  local busy
+  busy=$(curl -fsS -H "$auth" -H "Accept: application/vnd.github+json" \
+    "$api/actions/workflows/transcribe.yml/runs?per_page=10" 2>/dev/null \
+    | python3 -c 'import json,sys
+try: rs=json.load(sys.stdin).get("workflow_runs",[])
+except Exception: rs=[]
+print(sum(1 for r in rs if r.get("status") in ("in_progress","queued","requested","waiting")))' 2>/dev/null)
+  [ "${busy:-0}" != "0" ] && return 0   # a run is already active; dont pile up
+  log "dispatching transcribe (audio pending, no active run)"
+  curl -fsS -X POST -H "$auth" -H "Accept: application/vnd.github+json" \
+    "$api/actions/workflows/transcribe.yml/dispatches" -d '{"ref":"main"}' >/dev/null 2>&1 \
+    && log "transcribe dispatched" || log "transcribe dispatch failed"
+}
+
 # Keep yt-dlp current (YouTube breaks extraction ~weekly). Rate-limited to once
 # per YTDLP_UPDATE_MIN_GAP so frequent restarts don't re-run pip every time.
 maybe_update_ytdlp() {
