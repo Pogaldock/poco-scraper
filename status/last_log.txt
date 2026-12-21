@@ -1,18 +1,3 @@
-[08:06:57] done kZsBQBKlt-w (frames=1402 fps=10, cuts=3, release=yes, audio=yes)
-[08:06:57] clean; gap->12s
-[08:07:33] runner code updated; reloading
-[08:07:33] runner starting (v1)
-[08:07:34] updating yt-dlp (pip -U --pre yt-dlp[default])
-Requirement already satisfied: charset_normalizer<4,>=2 in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from requests<3,>=2.32.2->yt-dlp[default]) (3.5.3)
-Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from requests<3,>=2.32.2->yt-dlp[default]) (3.22)
-[08:07:36] selftest: deps_ok=1 youtube=skipped cookies=yes
-[08:07:42] dispatching transcribe (audio pending, no active run)
-[08:07:42] transcribe dispatch failed
-[08:07:43] download start
-[08:08:05] building frames for kZD1o05Kn64
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +43,18 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [08:10:51] clean; gap->12s
 [08:11:27] runner code updated; reloading
 [08:11:27] runner starting (v1)
+[08:11:28] selftest: deps_ok=1 youtube=skipped cookies=yes
+[08:11:34] download start
+[08:11:54] building frames for k2PEFBHkkGs
+[mjpeg @ 0xb400006ff4a5ea80] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb400007083622180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb400007083671e00] [enc:mjpeg @ 0xb4000070836eb140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb400007083766000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb400007083766000] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007083671e00] [enc:mjpeg @ 0xb4000070836eb140] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0xb400007083671e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007083671e00] Terminating thread with error: Invalid argument
+[vf#0:0 @ 0xb400007083766000] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb40000708361b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[08:12:12] done k2PEFBHkkGs (frames=241 fps=10, cuts=0, release=yes, audio=yes)
+[08:12:12] clean; gap->12s
