@@ -1,17 +1,3 @@
-[02:09:28] done Et4-lDTYV38 (frames=297 fps=10, cuts=5, release=yes, audio=yes)
-[02:09:28] clean; gap->12s
-[02:10:05] download start
-[02:10:24] building frames for EiYS90p1UCQ
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [02:12:58] done Dyliijbw_aQ (frames=459 fps=10, cuts=10, release=yes, audio=yes)
 [02:12:58] clean; gap->12s
+[02:13:35] download start
+[02:13:53] building frames for DvMxhZK45YM
+[mjpeg @ 0xb400007da1624480] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb400007da1622180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb400007da1671e00] [enc:mjpeg @ 0xb400007da16cd140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb400007da1691000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb400007da1691000] Task finished with error: Invalid argument
+[vf#0:0 @ 0xb400007da1691000] Terminating thread with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007da1671e00] [enc:mjpeg @ 0xb400007da16cd140] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0xb400007da1671e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007da1671e00] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb400007da161b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[02:13:59] done DvMxhZK45YM (frames=105 fps=10, cuts=0, release=yes, audio=yes)
+[02:13:59] clean; gap->12s
