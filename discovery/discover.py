@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""Channel discovery for the viral survey. Uses NO YouTube API quota.
+
+Pipeline per sub-niche:
+  seed terms -> YouTube autocomplete (expands each seed into real search phrases)
+  -> for every phrase: channel search (channels directly, with subscriber counts)
+                     + video search (channels that actually rank, with video views)
+  -> one merged channel table, resumable, deduped.
+
+Outputs (all JSON / JSONL, human-readable):
+  out/channels.json   channel_id -> {name, subs, sub_niches, terms, hits, video_views}
+  out/terms_done.json phrases already searched (so a rerun never repeats work)
+  out/log.jsonl       one line per request: what, ok/error, real error text
+
+Usage:  python3 discover.py config.json [--max-terms N]
+"""
+import json, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
+
+CHANNEL_FILTER = "EgIQAg%253D%253D"   # YouTube search filter: type = channel
+
+def load(path, default):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+def save(path, obj):
+    tmp = path + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(obj, f, indent=1, ensure_ascii=False)
+    os.replace(tmp, path)   # atomic: a crash never leaves a half-written file
+
+def log(entry):
+    entry["ts"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    with open(os.path.join(OUT, "log.jsonl"), "a") as f:
+        f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+
+def pause(cfg):
+    time.sleep(random.uniform(cfg["sleep_min"], cfg["sleep_max"]))
+
+def autocomplete(term, cfg):
+    """YouTube's own suggestions for a phrase. Returns a list of phrases."""
+    q = urllib.parse.quote(term)
+    url = ("https://suggestqueries-clients6.youtube.com/complete/search"
+           f"?client=youtube&ds=yt&hl={cfg['hl']}&gl={cfg['gl']}&q={q}")
+    try:
+        raw = urllib.request.urlopen(url, timeout=20).read().decode("utf-8", "replace")
+        # Response is JSONP: window.google.ac.h([...]) -> strip the wrapper
+        body = raw[raw.index("(") + 1: raw.rindex(")")]
+        sugg = [s[0] for s in json.loads(body)[1]]
+        log({"what": "autocomplete", "term": term, "ok": True, "n": len(sugg)})
+        return sugg
+    except Exception as e:
+        log({"what": "autocomplete", "term": term, "ok": False, "error": repr(e)[:300]})
+        return []
+
+def ytdlp_json(target, limit):
+    """Flat (no download) listing of a search. Returns entries, or None on error."""
+    cmd = ["yt-dlp", "--flat-playlist", "--no-warnings", "-J",
+           "--socket-timeout", "30", "--extractor-retries", "3",
+           "--playlist-end", str(limit), target]
+    p = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+    if p.returncode != 0:
+        return None, p.stderr.strip()[-500:]   # keep the REAL error text
+    try:
+        return json.loads(p.stdout).get("entries") or [], ""
+    except json.JSONDecodeError as e:
+        return None, f"bad json: {e}"
+
+def blocked(text, cfg):
+    t = text.lower()
+    return any(b in t for b in cfg["blocklist"])
+
+def add_channel(chans, cid, name, niche, term, subs=None, views=None):
+    if not cid or not cid.startswith("UC"):
+        return
+    c = chans.setdefault(cid, {"name": name, "subs": None, "sub_niches": [],
+                                "terms": [], "hits": 0, "video_views": []})
+    if name and not c["name"]:
+        c["name"] = name
+    if subs is not None:
+        c["subs"] = subs
+    if niche not in c["sub_niches"]:
+        c["sub_niches"].append(niche)
+    if term not in c["terms"] and len(c["terms"]) < 30:
+        c["terms"].append(term)
+    c["hits"] += 1
+    if views is not None and len(c["video_views"]) < 50:
+        c["video_views"].append(views)
+
+def search_term(term, niche, chans, cfg):
+    ok = True
+    # 1) channel search: channels directly, with subscriber counts
+    q = urllib.parse.quote_plus(term)
+    url = f"https://www.youtube.com/results?search_query={q}&sp={CHANNEL_FILTER}"
+    entries, err = ytdlp_json(url, cfg["channels_per_term"])
+    log({"what": "channel_search", "term": term, "ok": entries is not None,
+         "n": len(entries or []), "error": err or None})
+    if entries is None:
+        ok = False
+    for e in entries or []:
+        if not blocked(e.get("title") or "", cfg):
+            add_channel(chans, e.get("channel_id") or e.get("id"), e.get("title"),
+                        niche, term, subs=e.get("channel_follower_count"))
+    pause(cfg)
+    # 2) video search: who actually ranks for this phrase, with video views
+    entries, err = ytdlp_json(f"ytsearch{cfg['videos_per_term']}:{term}",
+                              cfg["videos_per_term"])
+    log({"what": "video_search", "term": term, "ok": entries is not None,
+         "n": len(entries or []), "error": err or None})
+    if entries is None:
+        ok = False
+    for e in entries or []:
+        if not blocked((e.get("title") or "") + " " + (e.get("channel") or ""), cfg):
+            add_channel(chans, e.get("channel_id"), e.get("channel"), niche, term,
+                        views=e.get("view_count"))
+    pause(cfg)
+    return ok
+
+def main():
+    global OUT
+    cfg = load(sys.argv[1], None)
+    if not cfg:
+        sys.exit("config missing or invalid JSON")
+    max_terms = int(sys.argv[sys.argv.index("--max-terms") + 1]) if "--max-terms" in sys.argv else 10**9
+    OUT = cfg.get("out_dir", "out")
+    os.makedirs(OUT, exist_ok=True)
+    chans = load(os.path.join(OUT, "channels.json"), {})
+    done = set(load(os.path.join(OUT, "terms_done.json"), []))
+    fails_in_row, n = 0, 0
+
+    for niche, seeds in cfg["sub_niches"].items():
+        # Expand seeds with autocomplete; keep only phrases that contain the seed
+        # and aren't blocklisted (e.g. "fpv drone ukraine" is off-niche).
+        phrases = []
+        for s in seeds:
+            phrases.append(s)
+            for suffix in cfg["expand_suffixes"]:
+                for p in autocomplete(f"{s} {suffix}".strip() + " ", cfg):
+                    if s.lower() in p.lower() and not blocked(p, cfg) and p not in phrases:
+                        phrases.append(p)
+                pause(cfg)
+        for term in phrases:
+            if term in done or n >= max_terms:
+                continue
+            ok = search_term(term, niche, chans, cfg)
+            n += 1
+            done.add(term)
+            save(os.path.join(OUT, "channels.json"), chans)
+            save(os.path.join(OUT, "terms_done.json"), sorted(done))
+            print(f"[{niche}] {term!r}: channels so far {len(chans)}", flush=True)
+            fails_in_row = 0 if ok else fails_in_row + 1
+            if fails_in_row >= cfg["stop_after_fails"]:
+                # Several failures in a row: stop and leave the real errors in
+                # log.jsonl to read, instead of hammering YouTube.
+                sys.exit(f"stopped: {fails_in_row} failed terms in a row; read {OUT}/log.jsonl")
+    print(f"done: {n} terms searched, {len(chans)} channels total")
+
+if __name__ == "__main__":
+    main()

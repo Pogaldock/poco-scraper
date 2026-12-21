@@ -1,0 +1,19 @@
+{
+ "out_dir": "out",
+ "hl": "en",
+ "gl": "us",
+ "sleep_min": 2,
+ "sleep_max": 6,
+ "channels_per_term": 60,
+ "videos_per_term": 100,
+ "expand_suffixes": [""],
+ "stop_after_fails": 3,
+ "blocklist": ["ukraine", "russia", "war ", "military", "combat", "kamikaze", "frontline"],
+ "sub_niches": {
+  "fpv": ["fpv freestyle", "fpv drone", "cinewhoop", "tiny whoop", "fpv tutorial"],
+  "essay_philosophy": ["video essay", "philosophy explained", "existentialism", "stoicism explained"],
+  "engineering_robotics": ["robotics project", "i built a robot", "engineering explained", "diy electronics"],
+  "ai_facts": ["ai explained", "how ai works", "machine learning explained", "mind blowing facts"],
+  "neuro_cogsci": ["neuroscience explained", "how the brain works", "cognitive science", "psychology facts"]
+ }
+}
