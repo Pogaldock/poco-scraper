@@ -11,11 +11,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [12:12:35] done n_qgTH_O5mE (frames=1769 fps=10, cuts=22, release=yes, audio=yes)
 [12:12:35] clean; gap->12s
 [12:13:12] download start
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [12:15:55] clean; gap->12s
 [12:16:31] runner code updated; reloading
 [12:16:31] runner starting (v1)
+[12:16:32] selftest: deps_ok=1 youtube=skipped cookies=yes
+[12:16:39] download start
+[12:16:56] building frames for n7t_xzMla6E
+[12:17:02] done n7t_xzMla6E (frames=104 fps=10, cuts=1, release=yes, audio=yes)
+[12:17:02] clean; gap->12s
