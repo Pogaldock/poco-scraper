@@ -44,6 +44,13 @@ heartbeat() {
   local disk; disk=$(df -Pk "$ROOT" 2>/dev/null | awk 'NR==2{print int($4/1024)}')
   # Publish a tail of the live log (which itself is NOT tracked) for remote eyes.
   tail -n 60 "$LOGFILE" 2>/dev/null > "$ROOT/status/last_log.txt"
+  # Flight-recorder fields: memory, CPU load, and live child-process count. The
+  # child count is the key signal for the Android 12+ phantom-process killer,
+  # which SIGKILLs a backgrounded app once its child processes exceed ~32 (or run
+  # hot). Watching this climb tells us if we are near the limit -- no guessing.
+  local mem_avail; mem_avail=$(awk '/MemAvailable/{print int($2/1024)}' /proc/meminfo 2>/dev/null)
+  local load1; load1=$(cut -d' ' -f1 /proc/loadavg 2>/dev/null)
+  local child_procs; child_procs=$(pgrep -f 'yt-dlp|ffmpeg|bgutil|runner/' 2>/dev/null | wc -l | tr -d ' ')
   cat > "$ROOT/status/heartbeat.json" <<EOF
 {
   "ts": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
@@ -53,6 +60,9 @@ heartbeat() {
   "last_error": $(printf '%s' "${err}" | python3 -c 'import json,sys; print(json.dumps(sys.stdin.read()))' 2>/dev/null || echo '""'),
   "disk_free_mb": ${disk:-0},
   "rate_gap_s": ${CUR_GAP:-0},
+  "mem_avail_mb": ${mem_avail:-0},
+  "load1": "${load1:-0}",
+  "child_procs": ${child_procs:-0},
   "runner_version": "1"
 }
 EOF
