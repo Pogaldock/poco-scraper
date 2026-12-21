@@ -1,7 +1,3 @@
-Please commit your changes or stash them before you merge.
-error: The following untracked working tree files would be overwritten by merge:
-	library/8yeTaBn4OM4/audio.opus
-	library/8yeTaBn4OM4/captions.vtt
 	library/8yeTaBn4OM4/meta.json
 	queue/done/cand_8yeTaBn4OM4.json
 Please move or remove them before you merge.
@@ -58,3 +54,7 @@ Applied autostash.
 [23:42:33] clean; gap->12s
 [23:42:34] done 8p5uDf9i_Yc (frames=1461 fps=10, cuts=0, release=yes, audio=yes)
 [23:42:35] clean; gap->12s
+Applied autostash.
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at 3341b7e36b2a34837d68a8486d6aa4d01d2eee03 but expected 887b2da123c7de38302b04eb51ef2a354daa5ccc)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
