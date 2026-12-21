@@ -1,0 +1,25 @@
+# 2026-12-21T13:55:43Z  proc_audit
+matched_total=99
+-- counts by type --
+yt-dlp=0
+ffmpeg=0
+bgutil=1
+python=0
+process_video.sh=95
+run.sh=3
+sh -c=1
+-- process states of matched (R/S/Z/D/T) --
+     99 S
+-- defunct/zombie total on device --
+0
+ps -o unavailable
+-- oldest 8 matched (etimes pid cmd) --
+425 | bash /data/data/com.termux/files/home/poco-scraper/runner/pr
+846 | bash /data/data/com.termux/files/home/poco-scraper/runner/pr
+875 | bash /data/data/com.termux/files/home/poco-scraper/runner/ru
+1362 | bash /data/data/com.termux/files/home/poco-scraper/runner/pr
+2154 | bash /data/data/com.termux/files/home/poco-scraper/runner/pr
+2572 | bash /data/data/com.termux/files/home/poco-scraper/runner/pr
+3003 | bash /data/data/com.termux/files/home/poco-scraper/runner/pr
+3083 | bash /data/data/com.termux/files/home/poco-scraper/runner/pr
+# exit=0

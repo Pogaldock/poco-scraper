@@ -1,0 +1,48 @@
+{
+  "id": "33XGW_eXjnM",
+  "title": "Heli Problem - Maiden Flight of the JCZK 300C",
+  "uploader": "CAPTAIN DRONE",
+  "uploader_id": "@CAPTAINDRONE798",
+  "channel": "CAPTAIN DRONE",
+  "channel_id": "UCm0rmRuPifODAiW8zSLXs2A",
+  "duration": 59,
+  "view_count": 56623,
+  "like_count": 1352,
+  "comment_count": 38,
+  "upload_date": "20231117",
+  "webpage_url": "https://www.youtube.com/watch?v=33XGW_eXjnM",
+  "tags": [
+    "RC Helicopter",
+    "JCZK 300C",
+    "Maiden",
+    "Problem",
+    "Vibration",
+    "Flight",
+    "Helicopter"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "RC Helicopters are a blast and this one is beautiful.  Vibration issue was a loose GPS module.",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 593,
+  "n_cuts": 7,
+  "frames_asset": "33XGW_eXjnM.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/33XGW_eXjnM.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 18,
+    "render_s": 8,
+    "video_bytes": 9050141,
+    "dl_mbps": 4.02
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 355000
+}
