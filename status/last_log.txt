@@ -1,17 +1,3 @@
-[08:41:24] done gdGkzMQu05I (frames=180 fps=10, cuts=0, release=yes, audio=yes)
-[08:41:25] clean; gap->12s
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]        main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]        main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-hint: Updates were rejected because the remote contains work that you do not
 hint: have locally. This is usually caused by another repository pushing to
 hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [08:47:49] done gbGcG_nU3eM (frames=1765 fps=10, cuts=37, release=yes, audio=yes)
 [08:47:49] clean; gap->12s
+error: RPC failed; HTTP 408 curl 22 The requested URL returned error: 408
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Failed to connect to github.com:443 after 3397 ms: Could not connect to server
+[08:48:18] push failed (will retry next cycle)
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[08:48:48] rebase hit a snag; aborting rebase, will retry next cycle
+[08:48:49] download start
+[08:49:06] download failed (no video, non-429); see today's log
+[youtube] Sleeping 2.0 seconds ...
+[youtube] gaKMNJRn2Xw: Downloading initial data API JSON
+[youtube] Sleeping 2.0 seconds ...
+[youtube] gaKMNJRn2Xw: Downloading initial data API JSON
+ERROR: [youtube] gaKMNJRn2Xw: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
