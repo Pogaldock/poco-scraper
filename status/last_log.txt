@@ -3,10 +3,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [12:12:35] done n_qgTH_O5mE (frames=1769 fps=10, cuts=22, release=yes, audio=yes)
 [12:12:35] clean; gap->12s
 [12:13:12] download start
@@ -58,3 +54,7 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [12:17:56] building frames for n4MBVslQTug
 [12:18:05] done n4MBVslQTug (frames=224 fps=10, cuts=3, release=yes, audio=yes)
 [12:18:05] clean; gap->12s
+[12:18:42] download start
+[12:19:01] building frames for msiGaXj35oI
+[12:19:46] done msiGaXj35oI (frames=1485 fps=10, cuts=4, release=yes, audio=yes)
+[12:19:46] clean; gap->12s
