@@ -1,8 +1,4 @@
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[23:11:17] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[23:11:20] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [23:11:49] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [23:11:52] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +54,7 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [23:19:45] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [23:19:51] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[23:20:28] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[23:20:34] pull failed/timed out; aborting any rebase, will retry next cycle
