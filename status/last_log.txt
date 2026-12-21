@@ -1,13 +1,4 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[09:23:11] done v6DexEerT-k (frames=593 fps=10, cuts=21, release=yes, audio=yes)
-[09:23:11] clean; gap->12s
-[09:23:48] download start
-[09:24:02] building frames for v4LLsrjzaZY
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:25:43] done v3ltjIJb-F0 (frames=334 fps=10, cuts=1, release=yes, audio=yes)
 [09:25:43] clean; gap->12s
+[09:26:21] download start
+[09:26:37] building frames for uswh94elsUU
+[vost#1:0/mjpeg @ 0xb4000078b8481a00] [enc:mjpeg @ 0xb4000078b846e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb4000078b8481a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb4000078b8481a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb4000078b841b780] Nothing was written into output file, because at least one of its streams received no packets.
+[09:26:42] single-decode ffmpeg pass failed for uswh94elsUU
+[09:26:53] done uswh94elsUU (frames=513 fps=10, cuts=0, release=yes, audio=yes)
+[09:26:53] clean; gap->12s
