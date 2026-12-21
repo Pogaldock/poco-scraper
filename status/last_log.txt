@@ -1,11 +1,3 @@
-[20:00:17] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[20:00:48] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[20:01:20] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[20:01:51] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [20:02:23] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [20:02:54] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +50,11 @@ error: cannot lock ref 'refs/remotes/origin/discovery-s1': is at 4e90f58cf10be87
 [20:36:27] pull failed/timed out; aborting any rebase, will retry next cycle
 Applied autostash.
 Applied autostash.
+error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at 2a0d7a8fd8c7dd396950fbb0cb6e3db3f02bf8fb but expected 22ce34f6af827f63bc57bad63d69eec331a5264b
+error: cannot lock ref 'refs/remotes/origin/discovery-s3': is at dac7559e7e4fbbf4ec30f4fe7e3e228e35147ff9 but expected c570b98574d8c215e10a340fec2bcdafedacbfcf
+error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at 52be0c37ce2734dba883a8436e0083afb713acda but expected 598ba5f24ee3f48517467f3802b1f7d984fe5dcb
+error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at e4f20b273c5d959e680f636f4c900b6a77b4eee9 but expected 2125034f7f2be989c67ff8eeb88dfaf324aaab09
+error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at 96e2aa36c48a6c254221dfbc3dfffe691b1650d8 but expected f4325a888df63ff9a1753b3d1e16f452b17dfa30
+fatal: Cannot rebase onto multiple branches.
+[20:45:19] pull failed/timed out; aborting any rebase, will retry next cycle
+[20:45:19] pull failed/timed out; aborting any rebase, will retry next cycle
