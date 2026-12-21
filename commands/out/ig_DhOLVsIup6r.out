@@ -1,0 +1,12 @@
+# 2026-12-21T20:07:30Z  ig_DhOLVsIup6r
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/DhOLVsIup6r/
+[Instagram] DhOLVsIup6r: Checking post accessibility
+WARNING: [Instagram] DhOLVsIup6r: No CSRF token set by Instagram API
+[Instagram] DhOLVsIup6r: Downloading webpage
+[info] DhOLVsIup6r: Downloading 1 format(s): dash-1890908902259199v+dash-1890908635592559a
+[info] Writing video metadata as JSON to: /data/data/com.termux/files/usr/tmp/igone/v.info.json
+[download] /data/data/com.termux/files/usr/tmp/igone/v.mp4 has already been downloaded
+48.412154
+{"uploader": "eli", "channel": "print.witheli", "title": "Video by print.witheli", "description": "Comment FLOW for the step-by-step Flow guide #picsartflow #picsartflows #picsartflowpartner #picsartflowcreator #texas", "duration": null, "like_count": 6, "view_count": null, "track": null, "artist": null}
+# exit=124
