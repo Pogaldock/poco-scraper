@@ -1,5 +1,3 @@
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [08:06:57] done kZsBQBKlt-w (frames=1402 fps=10, cuts=3, release=yes, audio=yes)
 [08:06:57] clean; gap->12s
 [08:07:33] runner code updated; reloading
@@ -58,3 +56,5 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [out#0/image2 @ 0xb40000713d01b3c0] Nothing was written into output file, because at least one of its streams received no packets.
 [08:10:50] done kNjkmXfUSVA (frames=441 fps=10, cuts=0, release=yes, audio=yes)
 [08:10:51] clean; gap->12s
+[08:11:27] runner code updated; reloading
+[08:11:27] runner starting (v1)
