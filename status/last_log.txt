@@ -1,23 +1,3 @@
- ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 0c7a47c173fd2c16cedcfb1c6225c886126da37a but expected 19de9f2d11c8b4db298899294d0cb4a80e99dc29)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]        main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-[09:06:51] push failed (will retry next cycle)
-[09:07:26] download start
-[09:07:46] building frames for duDgVfn1lCk
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[09:08:19] done duDgVfn1lCk (frames=587 fps=10, cuts=6, release=yes, audio=yes)
 [09:08:19] clean; gap->12s
 [09:08:57] download start
 [09:09:15] building frames for dsS2wg2Y39c
@@ -58,3 +38,23 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:11:56] done dmqtag3CpKk (frames=479 fps=10, cuts=12, release=yes, audio=yes)
 [09:11:56] clean; gap->12s
+[09:12:32] download start
+[09:12:48] building frames for dat2ZqweWno
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[09:13:01] done dat2ZqweWno (frames=154 fps=10, cuts=16, release=yes, audio=yes)
+[09:13:02] clean; gap->12s
