@@ -1,7 +1,3 @@
-[14:22:35] building frames for 1lLscVaplR8
-[vost#1:0/mjpeg @ 0xb4000073a5081a00] [enc:mjpeg @ 0xb4000073a506e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb4000073a5081a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb4000073a5081a00] Terminating thread with error: Invalid argument
 [out#1/image2 @ 0xb4000073a501b780] Nothing was written into output file, because at least one of its streams received no packets.
 [14:22:37] single-decode ffmpeg pass failed/timed out for 1lLscVaplR8
 [14:23:13] done 1lLscVaplR8 (frames=220 fps=10, cuts=0, release=yes, audio=yes)
@@ -58,3 +54,7 @@
 [14:34:30] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [14:34:31] no-video (rc=10), only 59 attempts/last-hr: this video's issue, not an IP block; moving on
 [14:34:31] job cand_5pC9J_QTqXw.json: no-video rc=10 (try 1/5); moved to back of queue
+[14:35:16] download start
+[14:35:41] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[14:35:41] no-video (rc=10), only 58 attempts/last-hr: this video's issue, not an IP block; moving on
+[14:35:41] job cand_5nE3KQx8CUI.json: no-video rc=10 (try 1/5); moved to back of queue
