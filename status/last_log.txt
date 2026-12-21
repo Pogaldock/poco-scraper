@@ -1,10 +1,4 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [00:42:42] done 0PupKyOOwek (frames=221 fps=10, cuts=7, release=yes, audio=yes)
 [00:42:42] clean; gap->15s
 [00:43:19] download start
@@ -58,3 +52,9 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [00:46:36] done -bbGVOVjR94 (frames=133 fps=10, cuts=3, release=yes, audio=yes)
 [00:46:36] clean; gap->12s
+[00:47:13] download start
+[00:47:29] building frames for -ZV-9zqjUME
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[00:47:53] done -ZV-9zqjUME (frames=584 fps=10, cuts=2, release=yes, audio=yes)
+[00:47:53] clean; gap->12s
