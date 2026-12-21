@@ -1,8 +1,8 @@
 {
-  "ts": "2026-12-21T00:02:45Z",
+  "ts": "2026-12-21T00:08:10Z",
   "deps_ok": 1,
   "missing_deps": "",
-  "youtube_probe": "error",
+  "youtube_probe": "skipped",
   "probe_detail": "",
   "cookies_present": "yes"
 }

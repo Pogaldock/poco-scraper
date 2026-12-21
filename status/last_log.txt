@@ -6,3 +6,5 @@ Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/l
 [00:02:51] download start
 [00:03:01] rate-limited (429): no video produced, backing off
 [00:03:02] 429/bot-check #1; gap->300s, downloads paused 600s (job stays queued)
+[00:08:09] runner code updated; reloading
+[00:08:09] runner starting (v1)
