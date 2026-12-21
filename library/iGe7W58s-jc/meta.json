@@ -32,9 +32,10 @@
   "frames_asset": "iGe7W58s-jc.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/iGe7W58s-jc.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 1010000
+  "channel_follower_count": 1010000,
+  "transcript_lang": "en"
 }
