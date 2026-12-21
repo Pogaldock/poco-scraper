@@ -1,8 +1,3 @@
-[19:54:29] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[19:55:01] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[19:55:32] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [19:56:04] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
@@ -58,3 +53,8 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [20:09:52] runner code updated; reloading
 [20:09:53] runner starting (v1)
 [20:09:54] selftest: deps_ok=1 youtube=skipped cookies=yes
+error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at 46f91bd1de8c6793f2044f01ab0d681882dedf90 but expected 7f3474ce18766d9ddf598ce52fc746ba50a7152e
+error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at 54e27d57e256d50af7526d4da688f79082e19d12 but expected ffa7d7bfb0e24a45943fe85e0441b07b1ff8d4e6
+error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at 7762c9158ae1e6a11c631d5df98c2a9a6679d52b but expected 41b0dfd71922ad318ec88b1a051b499de3c158fb
+error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at 5a976434c47099d0afdf88154ccfc9bbc2164797 but expected 7eaa0604dd8b8f574bc595df0b2b196e4adeaa6a
+[20:14:56] pull failed/timed out; aborting any rebase, will retry next cycle
