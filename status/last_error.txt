@@ -1,18 +1,18 @@
-#  @ 2026-12-21T08:49:05Z  [2026.12.18.232715]
-[youtube] Extracting URL: https://www.youtube.com/watch?v=gaKMNJRn2Xw
-[youtube] gaKMNJRn2Xw: Downloading webpage
+#  @ 2026-12-21T08:49:55Z  [2026.12.18.232715]
+[youtube] Extracting URL: https://www.youtube.com/watch?v=g9MlNSD8oaE
+[youtube] g9MlNSD8oaE: Downloading webpage
 [youtube] Sleeping 2.0 seconds ...
-[youtube] gaKMNJRn2Xw: Downloading webpage
+[youtube] g9MlNSD8oaE: Downloading webpage
 [youtube] Sleeping 2.0 seconds ...
-[youtube] gaKMNJRn2Xw: Downloading webpage
+[youtube] g9MlNSD8oaE: Downloading webpage
 [youtube] Sleeping 2.0 seconds ...
-[youtube] gaKMNJRn2Xw: Downloading webpage
+[youtube] g9MlNSD8oaE: Downloading webpage
 [youtube] Sleeping 2.0 seconds ...
-[youtube] gaKMNJRn2Xw: Downloading initial data API JSON
+[youtube] g9MlNSD8oaE: Downloading initial data API JSON
 [youtube] Sleeping 2.0 seconds ...
-[youtube] gaKMNJRn2Xw: Downloading initial data API JSON
+[youtube] g9MlNSD8oaE: Downloading initial data API JSON
 [youtube] Sleeping 2.0 seconds ...
-[youtube] gaKMNJRn2Xw: Downloading initial data API JSON
+[youtube] g9MlNSD8oaE: Downloading initial data API JSON
 [youtube] Sleeping 2.0 seconds ...
-[youtube] gaKMNJRn2Xw: Downloading initial data API JSON
-ERROR: [youtube] gaKMNJRn2Xw: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
+[youtube] g9MlNSD8oaE: Downloading initial data API JSON
+ERROR: [youtube] g9MlNSD8oaE: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
