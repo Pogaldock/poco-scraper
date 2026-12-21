@@ -1,12 +1,3 @@
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [12:05:47] done noESq4yeWCQ (frames=341 fps=10, cuts=22, release=yes, audio=yes)
 [12:05:47] clean; gap->12s
 [12:06:24] download start
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [12:09:49] done nc5jRVpleDo (frames=258 fps=10, cuts=15, release=yes, audio=yes)
 [12:09:49] clean; gap->12s
+[12:10:26] download start
+[12:10:43] building frames for na3lPo8aI2A
+[vost#1:0/mjpeg @ 0xb400007d43a81a00] [enc:mjpeg @ 0xb400007d43a6e3c0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb400007d43a81a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb400007d43a81a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb400007d43a1b780] Nothing was written into output file, because at least one of its streams received no packets.
+[12:10:45] single-decode ffmpeg pass failed/timed out for na3lPo8aI2A
+[12:10:48] done na3lPo8aI2A (frames=158 fps=10, cuts=0, release=yes, audio=yes)
+[12:10:49] clean; gap->12s
