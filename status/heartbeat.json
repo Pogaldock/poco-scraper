@@ -4,9 +4,9 @@
   "current_video_id": "",
   "queue_depth": 3373,
   "last_error": "",
-  "disk_free_mb": 84862,
+  "disk_free_mb": 84901,
   "rate_gap_s": 12,
-  "mem_avail_mb": 2453,
+  "mem_avail_mb": 2457,
   "load1": "0",
   "child_procs": 88,
   "runner_version": "1"
