@@ -1,11 +1,5 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[07:42:38] done m5j1thSae-w (frames=843 fps=10, cuts=88, release=yes, audio=yes)
-[07:42:38] clean; gap->12s
-[07:43:18] download start
-[07:43:39] building frames for m0bAtlPDCNM
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +52,9 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [out#0/image2 @ 0xb40000725641b3c0] Nothing was written into output file, because at least one of its streams received no packets.
 [07:47:50] done lpoMc5O3o1g (frames=582 fps=10, cuts=0, release=yes, audio=yes)
 [07:47:50] clean; gap->12s
+[07:48:27] download start
+[07:48:47] building frames for lmr9WCSpFGY
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[07:48:58] done lmr9WCSpFGY (frames=89 fps=10, cuts=2, release=yes, audio=yes)
+[07:48:58] clean; gap->12s
