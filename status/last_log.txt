@@ -1,7 +1,3 @@
-[14:17:21] single-decode ffmpeg pass failed/timed out for 1tyBhR5CEX4
-[14:19:11] done 1tyBhR5CEX4 (frames=463 fps=10, cuts=0, release=yes, audio=yes)
-[14:19:11] clean; gap->12s
-[14:19:49] download start
 [14:20:08] building frames for 1nkUioursBg
 [14:21:41] done 1nkUioursBg (frames=539 fps=10, cuts=38, release=yes, audio=yes)
 [14:21:41] clean; gap->12s
@@ -58,3 +54,7 @@
 [14:32:45] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [14:32:45] no-video (rc=10), only 59 attempts/last-hr: this video's issue, not an IP block; moving on
 [14:32:45] job cand_5qvfO_1BTnk.json: no-video rc=10 (try 1/5); moved to back of queue
+[14:33:25] download start
+[14:33:37] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[14:33:38] no-video (rc=10), only 59 attempts/last-hr: this video's issue, not an IP block; moving on
+[14:33:38] job cand_5qbxJnp3k-0.json: no-video rc=10 (try 1/5); moved to back of queue
