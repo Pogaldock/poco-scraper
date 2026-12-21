@@ -1,11 +1,6 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [04:13:15] done OWfN_Sj_1Wg (frames=333 fps=10, cuts=14, release=yes, audio=yes)
 [04:13:15] clean; gap->12s
 [04:13:52] download start
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [04:17:12] done NZYMUnBA2cM (frames=267 fps=10, cuts=1, release=yes, audio=yes)
 [04:17:12] clean; gap->12s
+[04:17:49] download start
+[04:18:08] building frames for NYHvp0gWg80
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[04:18:18] done NYHvp0gWg80 (frames=174 fps=10, cuts=1, release=yes, audio=yes)
+[04:18:18] clean; gap->12s
