@@ -1,21 +1,3 @@
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[09:37:19] done tk-w1zHHIZM (frames=926 fps=10, cuts=32, release=yes, audio=yes)
-[09:37:20] clean; gap->12s
-[09:37:57] download start
-[09:38:13] building frames for tQiAgr4ALhE
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[09:38:29] done tQiAgr4ALhE (frames=842 fps=10, cuts=3, release=yes, audio=yes)
-[09:38:29] clean; gap->12s
-[09:39:04] running command: move_masters
-[09:44:05] download start
 [09:44:23] building frames for tNst8wHB6kU
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +40,21 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [09:47:05] clean; gap->12s
 [09:47:41] running command: move_masters
 [10:00:35] runner starting (v1)
+[10:00:35] POT server down; starting it
+[10:00:40] POT server failed to start
+[10:00:40] selftest: deps_ok=1 youtube=skipped cookies=yes
+[10:00:44] running command: move_masters
+[10:05:45] download start
+[10:06:03] building frames for tCTcZbCLQUY
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[10:06:17] done tCTcZbCLQUY (frames=304 fps=10, cuts=10, release=yes, audio=yes)
+[10:06:18] clean; gap->12s
