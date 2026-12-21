@@ -9,11 +9,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [02:10:43] done EiYS90p1UCQ (frames=247 fps=10, cuts=26, release=yes, audio=yes)
 [02:10:43] clean; gap->12s
 [02:11:20] download start
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [out#0/image2 @ 0xb400007da161b3c0] Nothing was written into output file, because at least one of its streams received no packets.
 [02:13:59] done DvMxhZK45YM (frames=105 fps=10, cuts=0, release=yes, audio=yes)
 [02:13:59] clean; gap->12s
+[02:14:35] download start
+[02:14:50] building frames for DmRsB6iLSas
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[02:14:59] done DmRsB6iLSas (frames=191 fps=10, cuts=1, release=yes, audio=yes)
+[02:15:00] clean; gap->12s
