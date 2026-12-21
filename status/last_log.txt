@@ -1,14 +1,3 @@
-[10:17:54] done rdLLZUkupfQ (frames=397 fps=10, cuts=0, release=yes, audio=yes)
-[10:17:55] clean; gap->12s
-[10:18:31] download start
-[10:18:50] building frames for rH6xdB834lY
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +47,14 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [10:21:37] done quM0RqyCvgg (frames=263 fps=10, cuts=4, release=yes, audio=yes)
 [11:37:11] runner starting (v1)
+[11:37:13] selftest: deps_ok=1 youtube=skipped cookies=yes
+[11:37:19] download start
+[11:37:51] building frames for quM0RqyCvgg
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[11:38:00] release: upload failed for quM0RqyCvgg.zip
+[11:38:00] frames: release upload failed for quM0RqyCvgg; pack kept in packs_pending/
+[11:38:00] done quM0RqyCvgg (frames=263 fps=10, cuts=4, release=no, audio=yes)
+[11:38:00] clean; gap->12s
