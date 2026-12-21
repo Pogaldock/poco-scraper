@@ -7,6 +7,24 @@
 
 . "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 
+# --- Single instance (22 Dec 2026) --------------------------------------------
+# Root cause of every video being processed twice: nothing stopped a second
+# supervisor or loop from running alongside the first. Each role (supervisor,
+# loop) now holds a lock dir with its PID. mkdir is atomic, so only one process
+# can create it; a stale lock (PID dead or not a run.sh) is taken over. A
+# self-update `exec` keeps the same PID, so the holder keeps its lock.
+LOCK_BASE="$HOME/.poco-locks"; mkdir -p "$LOCK_BASE"
+lock_take() {   # $1 = lock name; returns 0 if this process now holds it
+  local d="$LOCK_BASE/$1" p
+  if mkdir "$d" 2>/dev/null; then echo $$ > "$d/pid"; return 0; fi
+  p=$(cat "$d/pid" 2>/dev/null)
+  [ "$p" = "$$" ] && return 0
+  if [ -n "$p" ] && kill -0 "$p" 2>/dev/null && tr '\0' ' ' < "/proc/$p/cmdline" 2>/dev/null | grep -q "run.sh"; then
+    return 1
+  fi
+  echo $$ > "$d/pid"; return 0
+}
+
 # --- Self-supervision (so no one ever has to touch the phone) -----------------
 # Launched bare, this process becomes a SUPERVISOR: it runs the real loop as a
 # child, relaunches it if it ever exits or crashes, and force-kills it (so it
@@ -16,6 +34,10 @@
 # supervised child and does NOT trigger a relaunch. Everything reads /dev/null so
 # nothing can ever block on terminal input.
 if [ -z "${POCO_SUPERVISED:-}" ]; then
+  if ! lock_take supervisor; then
+    echo "$(date -u +%FT%TZ) [supervisor] another supervisor is alive (pid $(cat "$LOCK_BASE/supervisor/pid")); exiting" >> "$ROOT/logs/boot.log" 2>/dev/null
+    exit 0
+  fi
   export POCO_SUPERVISED=1
   command -v termux-wake-lock >/dev/null 2>&1 && termux-wake-lock
   SUP_LOG="$ROOT/logs/boot.log"
@@ -45,7 +67,16 @@ if [ -z "${POCO_SUPERVISED:-}" ]; then
 fi
 # --- end self-supervision; below runs only in the supervised loop -------------
 
-log "runner starting (v1)"
+if ! lock_take loop; then
+  # A loop is already working. This one is the duplicate: stop it, and stop the
+  # supervisor that launched it (only if that parent really is a run.sh), so it
+  # doesn't relaunch a duplicate every 5 s.
+  OTHER=$(cat "$LOCK_BASE/loop/pid" 2>/dev/null)
+  log "duplicate runner loop (pid $$) found loop $OTHER already working; stopping this one"
+  if tr '\0' ' ' < "/proc/$PPID/cmdline" 2>/dev/null | grep -q "run.sh"; then kill "$PPID" 2>/dev/null; fi
+  exit 0
+fi
+log "runner starting (v1, single-instance)"
 heartbeat "starting"
 LAST_DL=0
 COOLDOWN_UNTIL=0   # only set when a real rate-limit is plausible (see below); the
