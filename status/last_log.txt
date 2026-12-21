@@ -1,11 +1,5 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [08:33:42] done iBM0PToZ2VM (frames=418 fps=10, cuts=25, release=yes, audio=yes)
 [08:33:42] clean; gap->12s
 [08:34:20] download start
@@ -58,3 +52,9 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [08:36:11] done i2bUeO1ID30 (frames=330 fps=10, cuts=25, release=yes, audio=yes)
 [08:36:11] clean; gap->12s
+[08:36:49] download start
+[08:37:05] building frames for hnhKhoOSm5A
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[08:37:19] done hnhKhoOSm5A (frames=346 fps=10, cuts=2, release=yes, audio=yes)
+[08:37:19] clean; gap->12s
