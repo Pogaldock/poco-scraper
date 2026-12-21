@@ -8,3 +8,7 @@ Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/l
 [00:03:02] 429/bot-check #1; gap->300s, downloads paused 600s (job stays queued)
 [00:08:09] runner code updated; reloading
 [00:08:09] runner starting (v1)
+[00:08:10] selftest: deps_ok=1 youtube=skipped cookies=yes
+[00:08:17] download start
+[00:08:26] rate-limited (429): no video produced, backing off
+[00:08:27] 429/bot-check #1; gap->300s, downloads paused 600s (job stays queued)
