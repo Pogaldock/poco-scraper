@@ -1,9 +1,3 @@
-[02:26:41] clean; gap->12s
-[02:27:19] download start
-[02:27:35] building frames for CTIWj5y6DTQ
-[mjpeg @ 0xb40000773ba24100] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
-[mjpeg @ 0xb40000773ba22180] ff_frame_thread_encoder_init failed
-[vost#0:0/mjpeg @ 0xb40000773ba71e00] [enc:mjpeg @ 0xb40000773bac3140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
 [vf#0:0 @ 0xb40000773ba91000] Error sending frames to consumers: Invalid argument
 [vf#0:0 @ 0xb40000773ba91000] Task finished with error: Invalid argument
 [vf#0:0 @ 0xb40000773ba91000] Terminating thread with error: Invalid argument
@@ -58,3 +52,9 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [02:32:37] done Bg_zMW61UK8 (frames=594 fps=10, cuts=6, release=yes, audio=yes)
 [02:32:37] clean; gap->12s
+[02:33:14] download start
+[02:33:32] building frames for Ba3P28w412o
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[02:33:58] done Ba3P28w412o (frames=541 fps=10, cuts=2, release=yes, audio=yes)
+[02:33:58] clean; gap->12s
