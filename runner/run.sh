@@ -27,7 +27,9 @@ CUR_GAP="${START_GAP_SECONDS:-30}"
 [ -f "$RATE_STATE" ] && . "$RATE_STATE" 2>/dev/null   # restore learned gap
 COOLDOWN_UNTIL=0   # never inherit a stale cooldown from a previous run
 [ "$CUR_GAP" -lt "$MIN_GAP" ] 2>/dev/null && CUR_GAP="$MIN_GAP"
-[ "$CUR_GAP" -gt "$MAX_GAP" ] 2>/dev/null && CUR_GAP="$MAX_GAP"
+# The gap only ever SHRINKS now (we removed 429 gap-ballooning), so a loaded value
+# above the start is stale -> clamp it down so we don't crawl on an old cooldown.
+[ "$CUR_GAP" -gt "${START_GAP_SECONDS:-30}" ] 2>/dev/null && CUR_GAP="${START_GAP_SECONDS:-30}"
 save_gap() { echo "CUR_GAP=$CUR_GAP" > "$RATE_STATE"; }   # persist only the learned rate
 save_gap
 
