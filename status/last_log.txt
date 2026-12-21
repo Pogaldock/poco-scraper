@@ -1,6 +1,3 @@
-[21:19:03] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: Unable to create '/data/data/com.termux/files/home/poco-scraper/.git/index.lock': File exists.
-
 Another git process seems to be running in this repository, or the lock file may be stale
 warning: fetch updated the current branch head.
 fast-forwarding your working tree from
@@ -58,3 +55,6 @@ error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at 628fde72df4ca54
 [21:55:59] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Cannot rebase onto multiple branches.
 [21:56:32] pull failed/timed out; aborting any rebase, will retry next cycle
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at d31b3a98c2dd5238ee55b9eec91535daf4c1d503 but expected d81dfb1383f4fb81c8df8e62b9b8a269b55f754e)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
