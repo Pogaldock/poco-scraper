@@ -1,7 +1,3 @@
-[12:13:30] building frames for nZ0flY52BCM
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +54,7 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [12:21:52] building frames for mhYBb-c9Zu4
 [12:22:24] done mhYBb-c9Zu4 (frames=1023 fps=10, cuts=59, release=yes, audio=yes)
 [12:22:24] clean; gap->12s
+[12:23:01] download start
+[12:23:22] building frames for mgRND61xLcI
+[12:24:00] done mgRND61xLcI (frames=1444 fps=10, cuts=24, release=yes, audio=yes)
+[12:24:00] clean; gap->12s
