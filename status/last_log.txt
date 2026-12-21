@@ -1,7 +1,3 @@
-[20:51:15] pull failed/timed out; aborting any rebase, will retry next cycle
-[20:51:15] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: Cannot rebase onto multiple branches.
-fatal: Cannot rebase onto multiple branches.
 [20:51:47] pull failed/timed out; aborting any rebase, will retry next cycle
 [20:51:47] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Cannot rebase onto multiple branches.
@@ -58,3 +54,7 @@ fast-forwarding your working tree from
 commit 3fd4ce369d13066a4a185796d3ce2d45b8cf5b5e.
 fatal: Cannot rebase onto multiple branches.
 [21:19:35] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: Cannot rebase onto multiple branches.
+fatal: Cannot rebase onto multiple branches.
+[21:20:41] pull failed/timed out; aborting any rebase, will retry next cycle
+[21:20:41] pull failed/timed out; aborting any rebase, will retry next cycle
