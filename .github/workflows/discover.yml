@@ -33,6 +33,7 @@ jobs:
       - name: Install yt-dlp (current)
         run: pip install -U --pre "yt-dlp[default]" && yt-dlp --version
       - name: Discover
+        timeout-minutes: 320
         run: |
           ARGS="--max-terms ${{ inputs.max_terms }} --out discovery-out"
           [ -n "${{ inputs.niches }}" ] && ARGS="$ARGS --niches ${{ inputs.niches }}"
