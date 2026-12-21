@@ -1,0 +1,40 @@
+{
+  "id": "8GQsh056S74",
+  "title": "Radiomaster GX12 ASMR Unboxing",
+  "uploader": "QuadKart",
+  "uploader_id": "@quadkart",
+  "channel": "QuadKart",
+  "channel_id": "UCTvISihMGCq2Nfh_zPx9oLA",
+  "duration": 28,
+  "view_count": 50078,
+  "like_count": 398,
+  "comment_count": 3,
+  "upload_date": "20260529",
+  "webpage_url": "https://www.youtube.com/watch?v=8GQsh056S74",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Radiomaster GX12 Gemini Radio Controller",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 278,
+  "n_cuts": 28,
+  "frames_asset": "8GQsh056S74.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/8GQsh056S74.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 16,
+    "render_s": 3,
+    "video_bytes": 2857317,
+    "dl_mbps": 1.43
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 19400
+}
