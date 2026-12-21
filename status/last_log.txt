@@ -1,15 +1,4 @@
 [youtube] Sleeping 2.0 seconds ...
-[youtube] g7CFwG6UvsE: Downloading initial data API JSON
-[youtube] Sleeping 2.0 seconds ...
-[youtube] g7CFwG6UvsE: Downloading initial data API JSON
-ERROR: [youtube] g7CFwG6UvsE: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[08:51:36] rebase hit a snag; aborting rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[08:52:06] rebase hit a snag; aborting rebase, will retry next cycle
-[08:52:08] download start
-[08:52:24] download failed (no video, non-429); see today's log
-[youtube] Sleeping 2.0 seconds ...
 [youtube] g6WXs4f3-4k: Downloading initial data API JSON
 [youtube] Sleeping 2.0 seconds ...
 [youtube] g6WXs4f3-4k: Downloading initial data API JSON
@@ -58,3 +47,14 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [youtube] Sleeping 2.0 seconds ...
 [youtube] fUHxnVkRAeg: Downloading initial data API JSON
 ERROR: [youtube] fUHxnVkRAeg: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[08:55:43] rebase hit a snag; aborting rebase, will retry next cycle
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[08:56:14] rebase hit a snag; aborting rebase, will retry next cycle
+[08:56:15] download start
+[08:56:32] download failed (no video, non-429); see today's log
+[youtube] Sleeping 2.0 seconds ...
+[youtube] fKN_VY0Na5A: Downloading initial data API JSON
+[youtube] Sleeping 2.0 seconds ...
+[youtube] fKN_VY0Na5A: Downloading initial data API JSON
+ERROR: [youtube] fKN_VY0Na5A: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 7] No address associated with hostname)"))
