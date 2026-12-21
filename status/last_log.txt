@@ -1,5 +1,3 @@
-[16:04:17] clean; gap->12s
-[16:04:56] download start
 [16:06:30] building frames for 9hEDEBZOoGY
 [16:08:49] done 9hEDEBZOoGY (frames=1600 fps=10, cuts=41, release=yes, audio=yes)
 [16:08:49] clean; gap->12s
@@ -58,3 +56,5 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [17:00:45] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [17:01:16] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[17:01:48] pull failed/timed out; aborting any rebase, will retry next cycle
