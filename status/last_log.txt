@@ -1,25 +1,3 @@
-[09:02:44] building frames for eT8gMOx8kQU
-[mjpeg @ 0xb40000700e2d8a80] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
-[mjpeg @ 0xb40000709c422180] ff_frame_thread_encoder_init failed
-[vost#0:0/mjpeg @ 0xb40000709c471e00] [enc:mjpeg @ 0xb40000709c4be140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
-[vf#0:0 @ 0xb40000709c559000] Error sending frames to consumers: Invalid argument
-[vf#0:0 @ 0xb40000709c559000] Task finished with error: Invalid argument
-[vf#0:0 @ 0xb40000709c559000] Terminating thread with error: Invalid argument
-[vost#0:0/mjpeg @ 0xb40000709c471e00] [enc:mjpeg @ 0xb40000709c4be140] Could not open encoder before EOF
-[vost#0:0/mjpeg @ 0xb40000709c471e00] Task finished with error: Invalid argument
-[vost#0:0/mjpeg @ 0xb40000709c471e00] Terminating thread with error: Invalid argument
-[out#0/image2 @ 0xb40000709c41b3c0] Nothing was written into output file, because at least one of its streams received no packets.
-[09:02:55] done eT8gMOx8kQU (frames=184 fps=10, cuts=0, release=yes, audio=yes)
-[09:02:55] clean; gap->12s
-[09:03:31] download start
-[09:03:48] building frames for eItL7E7Hh8c
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[09:04:03] done eItL7E7Hh8c (frames=257 fps=10, cuts=1, release=yes, audio=yes)
-[09:04:03] clean; gap->12s
-[09:04:41] download start
-[09:05:08] building frames for e89BdsfTPV4
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +36,25 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:06:40] done e108RLHXi6E (frames=347 fps=10, cuts=26, release=yes, audio=yes)
 [09:06:40] clean; gap->12s
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 0c7a47c173fd2c16cedcfb1c6225c886126da37a but expected 19de9f2d11c8b4db298899294d0cb4a80e99dc29)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[09:06:51] push failed (will retry next cycle)
+[09:07:26] download start
+[09:07:46] building frames for duDgVfn1lCk
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[09:08:19] done duDgVfn1lCk (frames=587 fps=10, cuts=6, release=yes, audio=yes)
+[09:08:19] clean; gap->12s
