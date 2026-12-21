@@ -1,7 +1,3 @@
-[13:17:51] download start
-[13:18:21] building frames for vid_gpK-6UI
-[13:18:49] done vid_gpK-6UI (frames=600 fps=10, cuts=2, release=yes, audio=yes)
-[13:18:49] clean; gap->12s
 [13:19:27] download start
 [13:19:43] building frames for viZjikLX0hg
 [13:20:02] done viZjikLX0hg (frames=450 fps=10, cuts=21, release=yes, audio=yes)
@@ -58,3 +54,7 @@
 [13:31:25] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [13:31:25] no-video (rc=10), only 52 attempts/last-hr: this video's issue, not an IP block; moving on
 [13:31:25] job cand_-2pEflGXriI.json: no-video rc=10 (try 1/5); moved to back of queue
+[13:32:02] download start
+[13:32:07] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[13:32:07] no-video (rc=10), only 52 attempts/last-hr: this video's issue, not an IP block; moving on
+[13:32:08] job cand_1UzNriHVLx0.json: no-video rc=10 (try 1/5); moved to back of queue
