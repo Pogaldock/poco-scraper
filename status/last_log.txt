@@ -1,18 +1,4 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[05:05:19] done Jowk-0WPlr4 (frames=256 fps=10, cuts=8, release=yes, audio=yes)
-[05:05:19] clean; gap->12s
-[05:05:56] download start
-[05:06:11] building frames for Jo3rVF0MuKk
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [05:08:10] done Jdn_j8EUdb4 (frames=679 fps=10, cuts=27, release=yes, audio=yes)
 [05:08:10] clean; gap->12s
+[05:08:47] download start
+[05:09:05] building frames for JDdjtI_aR50
+[mjpeg @ 0xb400007e4ca23680] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb400007e4ca22180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb400007e4ca71e00] [enc:mjpeg @ 0xb400007e4cae6140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb400007e4cb48000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb400007e4cb48000] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007e4ca71e00] [enc:mjpeg @ 0xb400007e4cae6140] Could not open encoder before EOF
+[vf#0:0 @ 0xb400007e4cb48000] Terminating thread with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007e4ca71e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007e4ca71e00] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb400007e4ca1b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[05:09:13] done JDdjtI_aR50 (frames=119 fps=10, cuts=0, release=yes, audio=yes)
+[05:09:13] clean; gap->12s
