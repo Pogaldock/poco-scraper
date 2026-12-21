@@ -1,14 +1,3 @@
-[vost#0:0/mjpeg @ 0xb400007ade471e00] Terminating thread with error: Invalid argument
-[out#0/image2 @ 0xb400007ade41b3c0] Nothing was written into output file, because at least one of its streams received no packets.
-[02:44:13] done AYoDfdYAE18 (frames=600 fps=10, cuts=0, release=yes, audio=yes)
-[02:44:13] clean; gap->12s
-[02:44:50] download start
-[02:45:11] building frames for ATMHOwWIbIc
-[mjpeg @ 0xb4000077ab623680] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
-[mjpeg @ 0xb4000077ab622180] ff_frame_thread_encoder_init failed
-[vost#0:0/mjpeg @ 0xb4000077ab671e00] [enc:mjpeg @ 0xb4000077ab6c7140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
-[vf#0:0 @ 0xb4000077ab6ea000] Error sending frames to consumers: Invalid argument
-[vf#0:0 @ 0xb4000077ab6ea000] Task finished with error: Invalid argument
 [vost#0:0/mjpeg @ 0xb4000077ab671e00] [enc:mjpeg @ 0xb4000077ab6c7140] Could not open encoder before EOF
 [vost#0:0/mjpeg @ 0xb4000077ab671e00] Task finished with error: Invalid argument
 [vost#0:0/mjpeg @ 0xb4000077ab671e00] Terminating thread with error: Invalid argument
@@ -58,3 +47,14 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [out#0/image2 @ 0xb4000071b6a1b3c0] Nothing was written into output file, because at least one of its streams received no packets.
 [02:48:35] done AMZ0uEmXXAk (frames=1176 fps=10, cuts=0, release=yes, audio=yes)
 [02:48:35] clean; gap->12s
+[02:49:12] download start
+[02:49:31] building frames for AMO3SMM4Eys
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[02:49:52] done AMO3SMM4Eys (frames=370 fps=10, cuts=7, release=yes, audio=yes)
+[02:49:52] clean; gap->12s
