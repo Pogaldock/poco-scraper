@@ -1,0 +1,13 @@
+[   0.00] I converted an ordinary hot wheels car into an FPV remote controlled micro-drift car and
+[   5.04] here's how I did it. After disassembling the toy car, I first made room for internal components
+[   9.44] by grinding and cutting away at its parts which led me to modifying and installing motors for
+[  13.68] driving and steering the car. Went through the difficulty of making the tiniest possible
+[  17.68] steering mechanism out of some small metal parts. Then I was troubled by figuring out which
+[  21.68] method of control to give to the car by trying out different receivers until I landed on making
+[  26.24] it all work through Wi-Fi. Uploaded the necessary Arduino codes to the two modules and made a
+[  31.04] custom motor driver board and sized down certain modules which were a little too big. I wired
+[  35.68] the whole circuit together powered by a tiny battery and even gave the microcar a set of headlights.
+[  40.56] After working a bit on the aesthetics of the body shell before closing things up, the car
+[  44.72] could now be paired to a couple of devices, one for controlling it and the other for receiving live
+[  49.12] video feed within a set of phone VR goggles converted for FPV. Now I can race my transformed RC
+[  54.56] hot wheels car in first person view. A childhood dream come true and you won't believe this but
