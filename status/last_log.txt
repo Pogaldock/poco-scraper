@@ -8,11 +8,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [05:10:33] done J8PS9Rm9ynk (frames=525 fps=10, cuts=19, release=yes, audio=yes)
 [05:10:33] clean; gap->12s
 [05:11:11] download start
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [05:14:55] done IRbnX_yDmk4 (frames=328 fps=10, cuts=4, release=yes, audio=yes)
 [05:14:55] clean; gap->12s
+[05:15:32] download start
+[05:15:47] building frames for ICCwFRpPrk0
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[05:16:16] done ICCwFRpPrk0 (frames=600 fps=10, cuts=1, release=yes, audio=yes)
+[05:16:16] clean; gap->12s
