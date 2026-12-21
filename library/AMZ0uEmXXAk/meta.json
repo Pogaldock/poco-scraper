@@ -29,7 +29,7 @@
   "frames_asset": "AMZ0uEmXXAk.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/AMZ0uEmXXAk.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": [
@@ -39,5 +39,6 @@
       "end_time": 118
     }
   ],
-  "channel_follower_count": 6720000
+  "channel_follower_count": 6720000,
+  "transcript_lang": "en"
 }

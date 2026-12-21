@@ -1,0 +1,9 @@
+[   0.00] While most people don't realise that when you start FPV the first thing you buy isn't a drone
+[   4.80] but a remote only. But why is this? See the way that FPV drones work is different to standard DJI drones.
+[  11.84] The main difference is that an FPV drone won't self-level and I can turn in any direction.
+[  16.40] So if you push it to do a roll it will spin a full 360 degrees and if you stop it upside down it will
+[  21.68] stay here till you roll it back. These exact controls make it incredibly easy to crash because of
+[  26.88] the first, they're not very intuitive. But once mastered allow you to have the ability to do tricks
+[  31.84] like these. And that's where you use the remote. By connecting it to a computer you can use
+[  36.48] a controller on a simulator that perfectly emulates the real world. This means you can perfect your
+[  41.84] ability to fly and then when you're ready then you can buy a drone.

@@ -1,0 +1,28 @@
+[   0.00] Hey there everybody, it's Joshua Bardwell here. I'm also known as the drone racing engineer on
+[   4.64] Facebook. On my channel I try to take technical topics related to multi-rotors and I make them
+[  11.12] accessible to the average person. One of the major focuses of my channel is on tuning of PIDs,
+[  17.52] both with line-up sight and with black box if you're familiar with black box. In addition to
+[  23.52] black box lug analysis and PID tuning tips, I have a series of videos on how to fly acromode
+[  29.44] starting from just step one. If you've never flown a multi-rotor or if you've done all your flying
+[  34.88] in auto level mode, taking from step one all the way through to doing basic aerobatics using
+[  40.08] the FPV free rider simulator so you don't even have to spend any money. All you need is a computer
+[  45.76] joystick or a transmitter and download this free program and you can get going. After I finished
+[  50.72] that series I went on and made another series in the real world using actual copter with black box
+[  57.12] stick overlays so you can see exactly what my sticks are doing. I'm starting the role pretty much
+[  61.92] after I have passed over the branch and here you watch you see I pass over the branch
+[  68.48] and then drop the throttle and do the roll. In addition to all that I do product reviews,
+[  74.00] anything I can get to come across my desk I'll do a review of it and I try to help everybody keep
+[  79.20] up with the latest news and developments. For example, clean flight and beta flight development is
+[  84.00] just at a breakneck pace. Features are being added faster than anyone can understand them
+[  89.20] and so I try and sort of distill the essence of that stuff down to a level where a new feature like
+[  94.64] for example a popular one has been air mode sort of breakdown. You know what is that? What is that
+[  99.04] doing? What does it mean when you enable it? So that kind of thing. But I'm not just an instructor
+[ 104.64] and a pontificator. I'm also a pilot. A mediocre pilot. Not a great pilot but I love quadcopter
+[ 112.96] racing and acroflight. I really love acroflight a lot and so I post my own videos, my own flight
+[ 119.28] videos and racing videos which some people seem to enjoy watching. Nothing on the level of a
+[ 125.60] mystery steal or a final glide but that's in there too if that's what you're looking for.
+[ 129.36] I think it's nice to know that the guy who's reviewing the frames and talking about the features
+[ 134.72] of the firmware is not just doing it from the perspective of a desk jockey, right? Like I may not
+[ 139.76] be the best racer or the best acro pilot in the world but I am out there tearing it up and if
+[ 143.92] something isn't good I will probably be able to tell you. Anyway thanks again and I hope you guys
+[ 149.60] will check out my channel. I look forward to seeing you there.

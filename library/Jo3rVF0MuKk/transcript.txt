@@ -1,0 +1,8 @@
+[   0.00] I found a secret SD card in my FPV remote. When I plugged it into my computer,
+[   4.48] I discovered this stores all the sound files for the remote, including the startup sound.
+[  10.80] So I got me thinking, can I make my own custom startup sound? I decided to find out.
+[  16.48] So first, I located the startup sound file. I then recorded my own version.
+[  20.64] Welcome to next, I replaced the file using the same file name but when I booted it,
+[  24.80] it didn't work. Turns out you need to convert the file into this very specific file type
+[  31.52] or it doesn't work. So I spent the next 20 minutes converting the file and then I replaced
+[  36.24] the old one. And now, will I have the coolest remote startup sound in FPV?
