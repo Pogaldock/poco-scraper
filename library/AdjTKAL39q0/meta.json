@@ -44,7 +44,7 @@
   "frames_asset": "AdjTKAL39q0.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/AdjTKAL39q0.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 29,
     "render_s": 38,
@@ -555,5 +555,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 12900
+  "channel_follower_count": 12900,
+  "transcript_lang": "fr"
 }
