@@ -1,8 +1,3 @@
-[vost#0:0/mjpeg @ 0xb40000798d271e00] Task finished with error: Invalid argument
-[vost#0:0/mjpeg @ 0xb40000798d271e00] Terminating thread with error: Invalid argument
-[out#0/image2 @ 0xb40000798d21b3c0] Nothing was written into output file, because at least one of its streams received no packets.
-[03:55:14] done QUgYOkaROOs (frames=129 fps=10, cuts=0, release=yes, audio=yes)
-[03:55:14] clean; gap->12s
 [03:55:51] download start
 [03:56:08] building frames for QPXihYA8cm4
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [04:00:26] done Q2m0vwuIl0Q (frames=383 fps=10, cuts=23, release=yes, audio=yes)
 [04:00:27] clean; gap->12s
+[04:01:04] download start
+[04:01:22] building frames for PiZ0pA48nks
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[04:01:31] done PiZ0pA48nks (frames=132 fps=10, cuts=1, release=yes, audio=yes)
+[04:01:31] clean; gap->12s
