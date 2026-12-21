@@ -59,7 +59,7 @@
   "frames_asset": "9gslw-233iA.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 75,
     "render_s": 1,
@@ -570,5 +570,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 24100
+  "channel_follower_count": 24100,
+  "transcript_lang": "en"
 }
