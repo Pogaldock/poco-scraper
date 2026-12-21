@@ -1,12 +1,3 @@
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[02:58:08] done 9zcoPYtzcJQ (frames=602 fps=10, cuts=25, release=yes, audio=yes)
-[02:58:08] clean; gap->12s
-[02:58:46] download start
-[02:59:05] building frames for 9woaA1fCMXc
-[mjpeg @ 0xb400007319023300] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
-[mjpeg @ 0xb400007319022180] ff_frame_thread_encoder_init failed
-[vost#0:0/mjpeg @ 0xb400007319071e00] [enc:mjpeg @ 0xb4000073190c3140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
-[vf#0:0 @ 0xb400007319091000] Error sending frames to consumers: Invalid argument
 [vf#0:0 @ 0xb400007319091000] Task finished with error: Invalid argument
 [vost#0:0/mjpeg @ 0xb400007319071e00] [enc:mjpeg @ 0xb4000073190c3140] Could not open encoder before EOF
 [vost#0:0/mjpeg @ 0xb400007319071e00] Task finished with error: Invalid argument
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [03:01:56] done 9flMPAJP-7Q (frames=442 fps=10, cuts=32, release=yes, audio=yes)
 [03:01:56] clean; gap->12s
+[03:02:35] download start
+[03:02:52] building frames for 9MgnR5_mbVQ
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[03:03:19] done 9MgnR5_mbVQ (frames=478 fps=10, cuts=5, release=yes, audio=yes)
+[03:03:20] clean; gap->12s
