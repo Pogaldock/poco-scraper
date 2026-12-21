@@ -20,11 +20,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [12:01:32] done oFSaioLc9-8 (frames=580 fps=10, cuts=54, release=yes, audio=yes)
 [12:01:32] clean; gap->12s
 [12:02:10] download start
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [12:03:33] done oDlKxzzNOPI (frames=331 fps=10, cuts=23, release=yes, audio=yes)
 [12:03:33] clean; gap->12s
+[12:04:10] download start
+[12:04:27] building frames for nwkm1AMWZ6w
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[12:04:33] done nwkm1AMWZ6w (frames=82 fps=10, cuts=1, release=yes, audio=yes)
+[12:04:33] clean; gap->12s
