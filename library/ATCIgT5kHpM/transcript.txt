@@ -1,0 +1,19 @@
+[   0.00] What's the difference between lithium ion and lipobatteries?
+[   3.36] And why would you want to fly lithium ion batteries
+[   6.12] on your drone?
+[   6.96] Lithium ion batteries have a greater energy density.
+[  10.08] For the same amount of weight, you're getting more milliamps,
+[  12.88] and that's why you get longer flight times.
+[  15.28] But by far the biggest reason is that the discharge cycle
+[  19.00] is so much more predictable.
+[  21.28] Why don't we fly them all the time?
+[  22.68] Lithium ion packs have a slower discharge rate,
+[  25.64] which means they can't deliver the amps as fast
+[  27.92] as lipos can.
+[  29.04] For example, this lipopac is rated at 100 C,
+[  32.40] and most lithium ion packs are rated at around 10 C.
+[  35.64] So when you want to raise or bass or just fly your quad
+[  38.76] really, really fast, lipos are gonna give you better performance
+[  42.80] and you just accept that they're gonna have shorter flight times.
+[  45.68] When you want to just cruise, lithium ion batteries
+[  48.56] are going to give you longer flight times.
