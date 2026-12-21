@@ -1,7 +1,3 @@
-[12:33:06] clean; gap->12s
-[12:33:43] download start
-[12:34:01] building frames for zWawtqwcXoI
-[12:34:15] done zWawtqwcXoI (frames=419 fps=10, cuts=18, release=yes, audio=yes)
 [12:34:15] clean; gap->12s
 [12:34:55] download start
 [12:35:13] building frames for zR0iRxcbjsQ
@@ -58,3 +54,7 @@
 [12:45:28] single-decode ffmpeg pass failed/timed out for ySZtQWUWp84
 [12:45:33] done ySZtQWUWp84 (frames=59 fps=10, cuts=0, release=yes, audio=yes)
 [12:45:33] clean; gap->12s
+[12:46:10] download start
+[12:46:28] building frames for yG5CPM-RbJ8
+[12:46:42] done yG5CPM-RbJ8 (frames=380 fps=10, cuts=7, release=yes, audio=yes)
+[12:46:43] clean; gap->12s
