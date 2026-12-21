@@ -1,7 +1,3 @@
-[13:53:35] building frames for 38yv4RDGdf8
-[13:53:42] done 38yv4RDGdf8 (frames=45 fps=10, cuts=5, release=yes, audio=yes)
-[13:53:43] clean; gap->12s
-[13:54:19] download start
 [13:54:38] building frames for 38rGNVs443c
 [13:55:00] done 38rGNVs443c (frames=716 fps=10, cuts=4, release=yes, audio=yes)
 [13:55:00] clean; gap->12s
@@ -58,3 +54,7 @@
 [14:06:50] building frames for 2FUMGUOvU-g
 [14:07:05] done 2FUMGUOvU-g (frames=1236 fps=10, cuts=37, release=yes, audio=yes)
 [14:07:06] clean; gap->12s
+[14:07:43] download start
+[14:08:03] building frames for 2EgPEq7Wd7E
+[14:08:09] done 2EgPEq7Wd7E (frames=86 fps=10, cuts=2, release=yes, audio=yes)
+[14:08:09] clean; gap->12s
