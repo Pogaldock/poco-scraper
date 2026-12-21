@@ -1,11 +1,3 @@
-hint:     pick cda11a65a2bbd4a423d16a6a0fad649c56ba1286 # runner: update 23:46:10Z
-hint:
-hint: It has been rescheduled; To edit the command before continuing, please
-hint: edit the todo list first:
-hint:
-hint:     git rebase --edit-todo
-hint:     git rebase --continue
-[23:46:43] pull failed/timed out; aborting any rebase, will retry next cycle
 [23:46:44] download start
 [23:46:44] download start
 [23:47:07] building frames for 8oR49b9TbGQ
@@ -58,3 +50,11 @@ to recover.
 [23:49:15] runner starting (v1, single-instance)
 [23:49:15] updating yt-dlp (pip -U --pre yt-dlp[default])
 [23:49:15] runner code updated; reloading
+[23:49:16] duplicate runner loop (pid 27681) found loop 18409 already working; stopping this one
+Requirement already satisfied: charset_normalizer<4,>=2 in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from requests<3,>=2.32.2->yt-dlp[default]) (3.5.3)
+Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from requests<3,>=2.32.2->yt-dlp[default]) (3.22)
+[23:49:18] selftest: deps_ok=1 youtube=skipped cookies=yes
+[23:49:24] download start
+[23:49:40] building frames for 8SmSJUDf0iY
+[23:49:48] done 8SmSJUDf0iY (frames=142 fps=10, cuts=10, release=yes, audio=yes)
+[23:49:48] clean; gap->12s
