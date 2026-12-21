@@ -15,20 +15,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [00:20:49] done fvl5DhXNUOM (frames=493 fps=10, cuts=34, release=yes, audio=yes)
 [00:20:49] clean; gap->297s
 [00:25:23] runner code updated; reloading
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [00:31:31] clean; gap->291s
 [00:32:07] runner code updated; reloading
 [00:32:08] runner starting (v1)
+[00:32:09] selftest: deps_ok=1 youtube=skipped cookies=yes
+[00:32:15] download start
+[00:32:34] building frames for 0ZAJs7xJeNo
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[00:32:56] done 0ZAJs7xJeNo (frames=377 fps=10, cuts=9, release=yes, audio=yes)
+[00:32:56] clean; gap->288s
