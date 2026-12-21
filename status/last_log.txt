@@ -1,7 +1,3 @@
-[12:42:01] building frames for yhDn57jC6WM
-[vost#1:0/mjpeg @ 0xb400007bb3081a00] [enc:mjpeg @ 0xb400007bb306e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb400007bb3081a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb400007bb3081a00] Terminating thread with error: Invalid argument
 [out#1/image2 @ 0xb400007bb301b780] Nothing was written into output file, because at least one of its streams received no packets.
 [12:42:03] single-decode ffmpeg pass failed/timed out for yhDn57jC6WM
 [12:42:11] done yhDn57jC6WM (frames=232 fps=10, cuts=0, release=yes, audio=yes)
@@ -58,3 +54,7 @@
 [12:55:05] building frames for x_Z59BXsNJ8
 [12:55:11] done x_Z59BXsNJ8 (frames=88 fps=10, cuts=7, release=yes, audio=yes)
 [12:55:11] clean; gap->12s
+[12:55:48] download start
+[12:56:04] building frames for xYZ0Fq4Gtz4
+[12:56:15] done xYZ0Fq4Gtz4 (frames=357 fps=10, cuts=28, release=yes, audio=yes)
+[12:56:16] clean; gap->12s
