@@ -1,12 +1,12 @@
 {
-  "ts": "2026-12-21T23:12:52Z",
+  "ts": "2026-12-21T23:12:56Z",
   "state": "downloads-paused",
   "current_video_id": "",
   "queue_depth": 3378,
   "last_error": "",
   "disk_free_mb": 85523,
   "rate_gap_s": 12,
-  "mem_avail_mb": 2825,
+  "mem_avail_mb": 2823,
   "load1": "0",
   "child_procs": 78,
   "runner_version": "1"
