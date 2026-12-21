@@ -1,0 +1,2 @@
+[   0.00] This is my Arduino FPV head tracker camera made to give you a more immersive experience controlling RC vehicles from the ground.
+[   8.00] I built this at Electronica 2024, check the link in my bio to see how I built it live on stage.

@@ -60,7 +60,7 @@
   "frames_asset": "5-IIVhn7GFY.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/5-IIVhn7GFY.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 16,
     "render_s": 2,
@@ -571,5 +571,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 21600
+  "channel_follower_count": 21600,
+  "transcript_lang": ""
 }
