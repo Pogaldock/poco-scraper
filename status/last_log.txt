@@ -1,7 +1,3 @@
-[14:03:15] clean; gap->12s
-[14:03:52] download start
-[14:04:07] building frames for 2L1SwafPJKE
-[14:04:18] done 2L1SwafPJKE (frames=277 fps=10, cuts=28, release=yes, audio=yes)
 [14:04:19] clean; gap->12s
 [14:04:55] download start
 [14:05:16] building frames for 2KuVjf4uB9k
@@ -58,3 +54,7 @@
 [14:23:56] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [14:23:56] no-video (rc=10), only 61 attempts/last-hr: this video's issue, not an IP block; moving on
 [14:23:56] job cand_1b-IEAuzOG8.json: no-video rc=10 (try 1/5); moved to back of queue
+[14:24:34] download start
+[14:24:39] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[14:24:39] no-video (rc=10), only 62 attempts/last-hr: this video's issue, not an IP block; moving on
+[14:24:40] job cand_1W33VkoeH5k.json: no-video rc=10 (try 1/5); moved to back of queue
