@@ -1,12 +1,3 @@
-[06:34:58] download start
-[06:35:19] building frames for Z_6tqDm4f64
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[06:35:28] done Z_6tqDm4f64 (frames=112 fps=10, cuts=6, release=yes, audio=yes)
 [06:35:28] clean; gap->12s
 [06:36:05] download start
 [06:36:27] building frames for ZWIFd1CB7Mw
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [06:42:43] done ZC749impUXY (frames=1567 fps=10, cuts=18, release=yes, audio=yes)
 [06:42:43] clean; gap->12s
+[06:43:21] download start
+[06:43:36] building frames for Z01FwxFbCm4
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[06:43:46] done Z01FwxFbCm4 (frames=99 fps=10, cuts=5, release=yes, audio=yes)
+[06:43:47] clean; gap->12s
