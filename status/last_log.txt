@@ -1,7 +1,3 @@
-[22:44:07] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: Cannot rebase onto multiple branches.
-warning: fetch updated the current branch head.
-fast-forwarding your working tree from
 commit d99fb7c3b2a652d2ac8069cdd572f2e324376503.
 fatal: Cannot rebase onto multiple branches.
 [22:44:55] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +54,7 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [22:54:28] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [22:54:35] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[22:55:12] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
+[22:55:18] pull failed/timed out; aborting any rebase, will retry next cycle
