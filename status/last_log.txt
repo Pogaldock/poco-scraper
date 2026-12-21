@@ -1,8 +1,3 @@
-[22:27:33] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: Unable to create '/data/data/com.termux/files/home/poco-scraper/.git/index.lock': File exists.
-
-Another git process seems to be running in this repository, or the lock file may be stale
-fatal: Cannot rebase onto multiple branches.
 [22:28:39] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Cannot rebase onto multiple branches.
 [22:28:39] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +53,8 @@ fatal: Cannot rebase onto multiple branches.
 [22:33:30] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Cannot rebase onto multiple branches.
 [22:34:04] pull failed/timed out; aborting any rebase, will retry next cycle
+error: cannot lock ref 'refs/remotes/origin/discovery-s1': is at 79b5bc7957e49040f3813f11b81ccd17c769bf15 but expected 6629f5db08435c9db653a1c79101ea13c7e6eaa8
+error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at 8b3ad2e8fd89fb0a7010100659409f0a71f9279e but expected 4622f431bd8e647f53251e7f06a5a02f36b5d045
+error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at 986333cbc609b21ce4f66217c16e57ddbcc647d0 but expected e996819d8ad1c746cfb3488c0e5aec23bcb9df75
+error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at 919cf01acf1ee566039e731511ba3243fbaf966e but expected f0348bab5e49c79557a08839f995db702a18ea37
+[22:35:48] pull failed/timed out; aborting any rebase, will retry next cycle
