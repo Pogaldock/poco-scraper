@@ -1,6 +1,3 @@
-commit 76eb6c904caa08ea12389e43e4c04e0efc35901e.
-fatal: Cannot rebase onto multiple branches.
-[20:49:39] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Cannot rebase onto multiple branches.
 [20:49:39] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Cannot rebase onto multiple branches.
@@ -58,3 +55,6 @@ error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at a642f7a212e0016
 [21:15:29] pull failed/timed out; aborting any rebase, will retry next cycle
 fatal: Cannot rebase onto multiple branches.
 [21:16:02] pull failed/timed out; aborting any rebase, will retry next cycle
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 495cc143f83d2f33fd062db577750897fc49508e but expected 164dc0d917aa3c4e4d4599db3d4a8d18f5ee6112)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
