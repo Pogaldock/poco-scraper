@@ -1,0 +1,40 @@
+{
+  "id": "38yv4RDGdf8",
+  "title": "Worse drone crash ever! #drone #dronevideo #djidrone #dji #shorts",
+  "uploader": "Warga Setempat",
+  "uploader_id": "@wargastempat",
+  "channel": "Warga Setempat",
+  "channel_id": "UCLgeg5tLA-x8opz1UKhhD3A",
+  "duration": 5,
+  "view_count": 52364,
+  "like_count": 81,
+  "comment_count": null,
+  "upload_date": "20260102",
+  "webpage_url": "https://www.youtube.com/watch?v=38yv4RDGdf8",
+  "tags": [],
+  "categories": [
+    "Film & Animation"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 45,
+  "n_cuts": 5,
+  "frames_asset": "38yv4RDGdf8.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/38yv4RDGdf8.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 18,
+    "render_s": 1,
+    "video_bytes": 531090,
+    "dl_mbps": 0.24
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 13500
+}
