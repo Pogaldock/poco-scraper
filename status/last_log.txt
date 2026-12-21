@@ -1,7 +1,3 @@
-[23:46:44] download start
-[23:46:44] download start
-[23:47:07] building frames for 8oR49b9TbGQ
-[23:47:09] building frames for 8oR49b9TbGQ
 [23:48:39] done 8oR49b9TbGQ (frames=1790 fps=10, cuts=4, release=yes, audio=yes)
 [23:48:39] clean; gap->12s
 [23:48:40] release: upload failed for 8oR49b9TbGQ.zip
@@ -58,3 +54,7 @@ Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/l
 [23:49:40] building frames for 8SmSJUDf0iY
 [23:49:48] done 8SmSJUDf0iY (frames=142 fps=10, cuts=10, release=yes, audio=yes)
 [23:49:48] clean; gap->12s
+[23:50:25] download start
+[23:50:43] building frames for 8S4lGifP9c0
+[23:50:51] done 8S4lGifP9c0 (frames=158 fps=10, cuts=1, release=yes, audio=yes)
+[23:50:52] clean; gap->12s
