@@ -2,12 +2,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [01:28:11] done 4LPAUjTaRgg (frames=422 fps=10, cuts=22, release=yes, audio=yes)
 [01:28:11] clean; gap->12s
 [01:28:50] download start
@@ -58,3 +52,9 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [out#0/image2 @ 0xb40000758941b3c0] Nothing was written into output file, because at least one of its streams received no packets.
 [01:32:33] done 4CLGr4qkrsc (frames=189 fps=10, cuts=0, release=yes, audio=yes)
 [01:32:33] clean; gap->12s
+[01:33:11] download start
+[01:33:30] building frames for 44-OtHZEq0Q
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[01:34:13] done 44-OtHZEq0Q (frames=737 fps=10, cuts=2, release=yes, audio=yes)
+[01:34:13] clean; gap->12s

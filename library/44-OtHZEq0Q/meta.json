@@ -1,0 +1,50 @@
+{
+  "id": "44-OtHZEq0Q",
+  "title": "Stop letting your social media traffic go to waste",
+  "uploader": "Pat Flynn",
+  "uploader_id": "@patflynn",
+  "channel": "Pat Flynn",
+  "channel_id": "UCGk1LitxAZVnqQn0_nt5qxw",
+  "duration": 80,
+  "view_count": 2169252,
+  "like_count": 4089,
+  "comment_count": 2,
+  "upload_date": "20260326",
+  "webpage_url": "https://www.youtube.com/watch?v=44-OtHZEq0Q",
+  "tags": [],
+  "categories": [
+    "Education"
+  ],
+  "description": "If you're putting in the work on social media but not capturing those connections you're missing a huge opportunity.\n\nI've been using Manychat lately, and it's been a game-changer.\n\nNot just for growing our email list, but for boosting engagement too. When people comment, it triggers conversations in the DMs automatically - so now we're connecting and building relationships at scale.\n\nFirst impressions matter, and this makes them count.\n\nIf you're serious about turning views into real connections (and actual business growth), this is a tool worth checking out.\n\nGive it a try and see what happens.\n\n#ManyChat #SocialMediaMarketing #DMMarketing #ad",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 737,
+  "n_cuts": 2,
+  "frames_asset": "44-OtHZEq0Q.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/44-OtHZEq0Q.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Intro",
+      "end_time": 15
+    },
+    {
+      "start_time": 15,
+      "title": "Social media is great",
+      "end_time": 30
+    },
+    {
+      "start_time": 30,
+      "title": "Why you need ManyChat",
+      "end_time": 80
+    }
+  ],
+  "channel_follower_count": 484000
+}
