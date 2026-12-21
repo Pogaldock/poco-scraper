@@ -1,16 +1,3 @@
-[09:14:41] download start
-[09:14:58] building frames for dJ4Xbq86ZOk
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[09:15:04] done dJ4Xbq86ZOk (frames=121 fps=10, cuts=1, release=yes, audio=yes)
-[09:15:04] clean; gap->12s
-[09:15:40] runner code updated; reloading
-[09:15:41] runner starting (v1)
-[09:15:42] selftest: deps_ok=1 youtube=skipped cookies=yes
-[09:15:48] download start
-[09:16:13] building frames for dEkan10wlDc
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +45,16 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [09:20:57] done vTlVJ8t9OUE (frames=248 fps=10, cuts=1, release=yes, audio=yes)
 [09:20:57] clean; gap->12s
+[09:21:32] download start
+[09:21:50] building frames for vN_4Y_85Es0
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[09:21:59] done vN_4Y_85Es0 (frames=347 fps=10, cuts=9, release=yes, audio=yes)
+[09:22:00] clean; gap->12s
