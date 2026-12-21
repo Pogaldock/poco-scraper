@@ -2,12 +2,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [07:20:40] done VtQjAI51ObQ (frames=1258 fps=10, cuts=26, release=yes, audio=yes)
 [07:20:41] clean; gap->12s
 [07:21:18] download start
@@ -58,3 +52,9 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [07:24:11] done VQBH4XvZGvs (frames=263 fps=10, cuts=10, release=yes, audio=yes)
 [07:24:11] clean; gap->12s
+[07:24:48] download start
+[07:25:04] building frames for VOlnv_dxuQA
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[07:25:22] done VOlnv_dxuQA (frames=181 fps=10, cuts=2, release=yes, audio=yes)
+[07:25:23] clean; gap->12s
