@@ -1,13 +1,3 @@
-[05:58:21] clean; gap->12s
-[05:58:58] download start
-[05:59:15] building frames for b2GeZ73ilK4
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[05:59:33] done b2GeZ73ilK4 (frames=305 fps=10, cuts=4, release=yes, audio=yes)
-[05:59:33] clean; gap->12s
-[06:00:10] download start
 [06:00:29] building frames for aywa0bEFxFY
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [06:01:03] done aywa0bEFxFY (frames=585 fps=10, cuts=1, release=yes, audio=yes)
@@ -58,3 +48,13 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [06:03:44] done akKcimvzEqA (frames=508 fps=10, cuts=28, release=yes, audio=yes)
 [06:03:44] clean; gap->12s
+[06:04:22] download start
+[06:04:35] building frames for aV97_98s_1c
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[06:05:01] done aV97_98s_1c (frames=485 fps=10, cuts=6, release=yes, audio=yes)
+[06:05:01] clean; gap->12s
