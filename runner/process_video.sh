@@ -27,6 +27,7 @@ DL_LOG="$JOBDIR/dl.log"
 # Hard wall-clock cap: a stuck download can NEVER hang the loop (it is killed and
 # the job retried). --socket-timeout only covers an idle socket, not a slow-drip
 # stall, so the outer `timeout` is the real guard.
+T_DL0=$(date +%s)
 timeout "${DL_TIMEOUT:-1200}" yt-dlp \
       --no-playlist \
       --no-warnings \
@@ -40,6 +41,7 @@ timeout "${DL_TIMEOUT:-1200}" yt-dlp \
       --merge-output-format mp4 \
       -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1
 DLRC=$?
+T_DL=$(( $(date +%s) - T_DL0 ))   # download wall time (network-bound; varies with Wi-Fi)
 #   No player_client override: keep yt-dlp's default cookie-compatible client set
 #   (proven to return formats); never hardcode one. fetch_pot stays 'auto' to keep
 #   per-video requests minimal — every extra request feeds the per-IP rate limit.
@@ -75,6 +77,7 @@ if [ -z "$VID_FILE" ]; then
   exit 1
 fi
 grep -qiE '429|too many requests' "$DL_LOG" && log "note: 429 on subtitles only; video kept"
+VID_BYTES=$(stat -c%s "$VID_FILE" 2>/dev/null || echo 0)   # for Wi-Fi-aware throughput
 
 # --- 2. Identify + build public meta.json (public fields only). ---
 VID_ID="$(python3 - "$INFO_JSON" <<'PY'
@@ -145,12 +148,14 @@ PACK="$JOBDIR/pack"; mkdir -p "$PACK/frames" "$PACK/cuts"
 # mpdecimate, scale). mpdecimate BEFORE drawtext, else the changing timestamp makes
 # every frame look unique and nothing dedupes. -map 0:a:0? makes audio optional so
 # a silent video still produces frames instead of failing the whole command.
+T_R0=$(date +%s)
 timeout "${RENDER_TIMEOUT:-600}" ffmpeg -nostdin -y -loglevel error -i "$VID_FILE" \
   -filter_complex "[0:v]split=2[d0][c0];[d0]fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1[d];[c0]select='gt(scene,${SCENE_THRESH:-0.15})',${DRAW},scale=${PACK_W}:-1[c]" \
   -map "[d]" -fps_mode vfr -q:v 3 "$PACK/frames/f%05d.jpg" \
   -map "[c]" -fps_mode vfr -q:v 3 "$PACK/cuts/c%05d.jpg" \
   -map 0:a:0? -ac 1 -ar 16000 -c:a libopus -b:a 24k "$LIBDIR/audio.opus" \
   2>>"$LOGFILE" || log "single-decode ffmpeg pass failed/timed out for $VID_ID"
+T_RENDER=$(( $(date +%s) - T_R0 ))   # render wall time (CPU-bound; Wi-Fi-independent)
 NF=$(ls "$PACK/frames"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 NC=$(ls "$PACK/cuts"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 
@@ -179,9 +184,9 @@ fi
 [ -f "$LIBDIR/audio.opus" ] || log "audio missing after single-decode for $VID_ID"
 
 # --- 5. Record what we produced in the public meta (no personal data). ---
-python3 - "$LIBDIR/meta.json" "$FPS" "$NF" "$NC" "$FRAMES_ASSET" "$FRAMES_URL" "$INFO_JSON" <<'PM'
+python3 - "$LIBDIR/meta.json" "$FPS" "$NF" "$NC" "$FRAMES_ASSET" "$FRAMES_URL" "$INFO_JSON" "${T_DL:-0}" "${T_RENDER:-0}" "${VID_BYTES:-0}" <<'PM'
 import json,sys
-p,fps,nf,nc,asset,url,info=sys.argv[1:8]
+p,fps,nf,nc,asset,url,info,t_dl,t_render,vbytes=sys.argv[1:11]
 try: d=json.load(open(p))
 except Exception: d={}
 d["frames_fps"]=int(fps); d["n_frames"]=int(nf); d["n_cuts"]=int(nc)
@@ -189,6 +194,13 @@ d["frames_asset"]=asset
 d["frames_url"]=url          # public Release download url ("" if upload failed)
 d["video_kept_on_phone"]=True
 d["transcript_status"]="pending"
+# stage timings on the phone: download is network-bound (varies with Wi-Fi),
+# render is CPU-bound (the fixed bottleneck). dl_mbps is a floor: download wall
+# time includes yt-dlp's polite inter-request sleeps, so true link speed is >=.
+t_dl=int(t_dl); t_render=int(t_render); vbytes=int(vbytes)
+tim={"download_s":t_dl,"render_s":t_render,"video_bytes":vbytes}
+if t_dl>0 and vbytes>0: tim["dl_mbps"]=round(vbytes*8/1e6/t_dl,2)
+d["timings"]=tim
 # perishable public signals for hook/structure analysis (not in the video file)
 try:
     ij=json.load(open(info))
