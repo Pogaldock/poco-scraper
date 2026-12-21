@@ -1,6 +1,3 @@
-[21:05:18] pull failed/timed out; aborting any rebase, will retry next cycle
-error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at 080f912dc4fa8c042acf24424071cc859e179919 but expected 898e817cc5afb0539e7cd59cc1cc74f33c9f5b67
-error: cannot lock ref 'refs/remotes/origin/discovery-s3': is at 7e6aeba63aa4aa85bcb3c5e9d98c2c23486e6194 but expected 4592f87215a7444859ac878f9e64b34bfa1b51e2
 error: cannot lock ref 'refs/remotes/origin/discovery-s4': is at c68006b701cbcc0bf015949757de2bc96d825af4 but expected 6a1a5b0ddb9f3dfa487307ff4a889ce058c6df3f
 error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at 61ddd3af840347c7c4239770ebc08ed5ffb54bb7 but expected 49c4552aa740ee204053b76c45a16f99afaae8bf
 error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at a642f7a212e001650167031f31060dc02ac5d462 but expected 976374675df31a8802146b08377187b27707b845
@@ -58,3 +55,6 @@ To https://github.com/Pogaldock/poco-scraper.git
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 fatal: Cannot rebase onto multiple branches.
 [21:41:28] pull failed/timed out; aborting any rebase, will retry next cycle
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at 93393b0de48e73e03c37095519ed27bd1f020045 but expected 9a9c8c68e0714f16e8d644ace4e8a811846fa420)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
