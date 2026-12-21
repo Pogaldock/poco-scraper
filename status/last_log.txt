@@ -1,33 +1,3 @@
-[08:16:41] clean; gap->12s
-[08:17:18] download start
-[08:17:34] building frames for jR2okWJlUaM
-[mjpeg @ 0xb4000070e8ee8700] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
-[mjpeg @ 0xb400007177022180] ff_frame_thread_encoder_init failed
-[vost#0:0/mjpeg @ 0xb400007177071e00] [enc:mjpeg @ 0xb4000071770eb140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
-[vf#0:0 @ 0xb400007177160000] Error sending frames to consumers: Invalid argument
-[vf#0:0 @ 0xb400007177160000] Task finished with error: Invalid argument
-[vost#0:0/mjpeg @ 0xb400007177071e00] [enc:mjpeg @ 0xb4000071770eb140] Could not open encoder before EOF
-[vost#0:0/mjpeg @ 0xb400007177071e00] Task finished with error: Invalid argument
-[vost#0:0/mjpeg @ 0xb400007177071e00] Terminating thread with error: Invalid argument
-[vf#0:0 @ 0xb400007177160000] Terminating thread with error: Invalid argument
-[out#0/image2 @ 0xb40000717701b3c0] Nothing was written into output file, because at least one of its streams received no packets.
-[08:17:48] done jR2okWJlUaM (frames=231 fps=10, cuts=0, release=yes, audio=yes)
-[08:17:48] clean; gap->12s
-[08:18:25] download start
-[08:18:43] building frames for jGUG-kJvs9Q
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[08:18:57] done jGUG-kJvs9Q (frames=257 fps=10, cuts=2, release=yes, audio=yes)
-[08:18:57] clean; gap->12s
-[08:19:35] download start
-[08:19:53] building frames for iwDLRt0_yz4
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[08:20:02] done iwDLRt0_yz4 (frames=140 fps=10, cuts=5, release=yes, audio=yes)
-[08:20:02] clean; gap->12s
 [08:20:39] download start
 [08:20:55] building frames for iuQDZ0kuqLQ
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +28,33 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [08:22:35] done irE5s3bDfz4 (frames=548 fps=10, cuts=12, release=yes, audio=yes)
 [08:22:35] clean; gap->12s
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 5e7faae253c13cb9cfc002c197f7e8284f239172 but expected c71796069d61559f33ad6cae5bafdc97cf499afb)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[08:22:44] push failed (will retry next cycle)
+[08:23:19] download start
+[08:23:35] building frames for inToNxn68XI
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[08:23:49] done inToNxn68XI (frames=253 fps=10, cuts=14, release=yes, audio=yes)
+[08:23:49] clean; gap->12s
