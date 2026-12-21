@@ -1,7 +1,3 @@
-fatal: Cannot rebase onto multiple branches.
-fatal: Cannot rebase onto multiple branches.
-[20:50:12] pull failed/timed out; aborting any rebase, will retry next cycle
-[20:50:12] pull failed/timed out; aborting any rebase, will retry next cycle
 warning: fetch updated the current branch head.
 fast-forwarding your working tree from
 commit 33a3a0684c010a3f14757b9b8ff7183db62a592b.
@@ -58,3 +54,7 @@ To https://github.com/Pogaldock/poco-scraper.git
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 fatal: Cannot rebase onto multiple branches.
 [21:17:59] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: Cannot rebase onto multiple branches.
+fatal: Cannot rebase onto multiple branches.
+[21:18:31] pull failed/timed out; aborting any rebase, will retry next cycle
+[21:18:31] pull failed/timed out; aborting any rebase, will retry next cycle
