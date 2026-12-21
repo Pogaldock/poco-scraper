@@ -1,15 +1,6 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[00:40:32] done 0RiJ5sE_L2k (frames=571 fps=10, cuts=11, release=yes, audio=yes)
-[00:40:32] clean; gap->21s
-[00:41:10] download start
-[00:41:26] building frames for 0R7MZffyJRs
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [00:41:35] done 0R7MZffyJRs (frames=134 fps=10, cuts=4, release=yes, audio=yes)
 [00:41:36] clean; gap->18s
 [00:42:13] download start
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [00:44:26] done 07T7V-Szcx0 (frames=892 fps=10, cuts=31, release=yes, audio=yes)
 [00:44:26] clean; gap->12s
+[00:45:05] download start
+[00:45:18] building frames for -h3tRWs9OLo
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[00:45:34] done -h3tRWs9OLo (frames=235 fps=10, cuts=5, release=yes, audio=yes)
+[00:45:34] clean; gap->12s
