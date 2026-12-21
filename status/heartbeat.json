@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-21T09:09:33Z",
+  "ts": "2026-12-21T09:10:42Z",
   "state": "idle",
   "current_video_id": "",
-  "queue_depth": 1023,
+  "queue_depth": 1022,
   "last_error": "",
-  "disk_free_mb": 89332,
+  "disk_free_mb": 89329,
   "rate_gap_s": 12,
   "runner_version": "1"
 }
