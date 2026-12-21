@@ -1,7 +1,3 @@
-[15:15:49] building frames for 43SqTS9dVHs
-[15:16:34] done 43SqTS9dVHs (frames=325 fps=10, cuts=8, release=yes, audio=yes)
-[15:16:34] clean; gap->12s
-[15:17:13] download start
 [15:17:35] building frames for 421SM-9goW0
 [15:17:54] done 421SM-9goW0 (frames=323 fps=10, cuts=12, release=yes, audio=yes)
 [15:17:54] clean; gap->12s
@@ -58,3 +54,7 @@
 [15:34:57] building frames for AdjTKAL39q0
 [15:36:26] done AdjTKAL39q0 (frames=1408 fps=10, cuts=39, release=yes, audio=yes)
 [15:36:26] clean; gap->12s
+[15:37:10] download start
+[15:37:35] building frames for Abt_gEHE0r8
+[15:37:47] done Abt_gEHE0r8 (frames=239 fps=10, cuts=11, release=yes, audio=yes)
+[15:37:47] clean; gap->12s
