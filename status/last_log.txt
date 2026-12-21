@@ -1,7 +1,3 @@
-error: cannot lock ref 'refs/remotes/origin/discovery-s3': is at 8a2a12759729f77de6f20b73ba84534471744b01 but expected 44bb5604aa6c601307d1fe586ec996dc5fb55703
-error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at ee78c48ff25141e7209016134be40337d221b1e6 but expected 6a98fa686a9e359ea0ff19075bc61f5bf9bd4735
-[22:37:35] pull failed/timed out; aborting any rebase, will retry next cycle
-warning: fetch updated the current branch head.
 fast-forwarding your working tree from
 commit 297b21423b4e8627257bf7b74f7c73a360dcd021.
 fatal: Cannot rebase onto multiple branches.
@@ -58,3 +54,7 @@ commit d99fb7c3b2a652d2ac8069cdd572f2e324376503.
 fatal: Cannot rebase onto multiple branches.
 [22:44:55] pull failed/timed out; aborting any rebase, will retry next cycle
 [22:44:55] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Failed to connect to github.com:443 after 31490 ms: Could not connect to server
+fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Failed to connect to github.com:443 after 31409 ms: Could not connect to server
+[22:45:59] pull failed/timed out; aborting any rebase, will retry next cycle
+[22:45:59] pull failed/timed out; aborting any rebase, will retry next cycle
