@@ -1,7 +1,3 @@
-[13:57:28] building frames for 2x2OtMFVpGs
-[13:57:42] done 2x2OtMFVpGs (frames=455 fps=10, cuts=4, release=yes, audio=yes)
-[13:57:42] clean; gap->12s
-[13:58:19] download start
 [13:58:33] building frames for 2ofk8qV78cE
 [13:58:42] done 2ofk8qV78cE (frames=216 fps=10, cuts=1, release=yes, audio=yes)
 [13:58:43] clean; gap->12s
@@ -58,3 +54,7 @@
 [14:11:51] building frames for 1vsjcUCWL5E
 [14:14:02] done 1vsjcUCWL5E (frames=1760 fps=10, cuts=19, release=yes, audio=yes)
 [14:14:02] clean; gap->12s
+[14:14:40] download start
+[14:15:04] building frames for 1u1LZV6o6iY
+[14:16:07] done 1u1LZV6o6iY (frames=824 fps=10, cuts=17, release=yes, audio=yes)
+[14:16:07] clean; gap->12s

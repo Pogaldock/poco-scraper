@@ -1,0 +1,568 @@
+{
+  "id": "1u1LZV6o6iY",
+  "title": "Control Arduino Visual Basic program Through Serial Connection LED example",
+  "uploader": "Oscar FPV",
+  "uploader_id": "@OscarFPV",
+  "channel": "Oscar FPV",
+  "channel_id": "UCQ3OvT0ZSWxoVDjZkVNmnlw",
+  "duration": 113,
+  "view_count": 54643,
+  "like_count": 97,
+  "comment_count": 15,
+  "upload_date": "20120102",
+  "webpage_url": "https://www.youtube.com/watch?v=1u1LZV6o6iY",
+  "tags": [
+    "Visual Basic",
+    "USB",
+    "serial",
+    "communication",
+    "arduino"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "tutorial and source code:\nhttp://blog.oscarliang.net/control-arduino-through-serial-connection-usb-vb-visual-basic-program/\n\nHexapod Example:\nhttp://www.youtube.com/watch?v=9Z9RObSeuuE",
+  "fps": 30,
+  "width": 960,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 824,
+  "n_cuts": 17,
+  "frames_asset": "1u1LZV6o6iY.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/1u1LZV6o6iY.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 6,
+    "video_bytes": 8579015,
+    "dl_mbps": 2.86
+  },
+  "most_replayed": [
+    {
+      "start_time": 0.0,
+      "end_time": 1.13,
+      "value": 0.12711910113902108
+    },
+    {
+      "start_time": 1.13,
+      "end_time": 2.26,
+      "value": 0.13083223973156358
+    },
+    {
+      "start_time": 2.26,
+      "end_time": 3.39,
+      "value": 0.19750006680511464
+    },
+    {
+      "start_time": 3.39,
+      "end_time": 4.52,
+      "value": 0.27982499021213136
+    },
+    {
+      "start_time": 4.52,
+      "end_time": 5.65,
+      "value": 0.3461058992225846
+    },
+    {
+      "start_time": 5.65,
+      "end_time": 6.78,
+      "value": 0.4072442853433991
+    },
+    {
+      "start_time": 6.78,
+      "end_time": 7.91,
+      "value": 0.48588309864921286
+    },
+    {
+      "start_time": 7.91,
+      "end_time": 9.04,
+      "value": 0.5604264519815868
+    },
+    {
+      "start_time": 9.04,
+      "end_time": 10.17,
+      "value": 0.5877935655765134
+    },
+    {
+      "start_time": 10.17,
+      "end_time": 11.3,
+      "value": 0.6091224161436459
+    },
+    {
+      "start_time": 11.3,
+      "end_time": 12.43,
+      "value": 0.5888097387883244
+    },
+    {
+      "start_time": 12.43,
+      "end_time": 13.56,
+      "value": 0.5387728917838044
+    },
+    {
+      "start_time": 13.56,
+      "end_time": 14.69,
+      "value": 0.5173945809161935
+    },
+    {
+      "start_time": 14.69,
+      "end_time": 15.82,
+      "value": 0.5587322987897365
+    },
+    {
+      "start_time": 15.82,
+      "end_time": 16.95,
+      "value": 0.593338757826924
+    },
+    {
+      "start_time": 16.95,
+      "end_time": 18.08,
+      "value": 0.6153665492449306
+    },
+    {
+      "start_time": 18.08,
+      "end_time": 19.21,
+      "value": 0.6407660989907157
+    },
+    {
+      "start_time": 19.21,
+      "end_time": 20.34,
+      "value": 0.6537022659069107
+    },
+    {
+      "start_time": 20.34,
+      "end_time": 21.47,
+      "value": 0.6577290820928215
+    },
+    {
+      "start_time": 21.47,
+      "end_time": 22.6,
+      "value": 0.674409032149563
+    },
+    {
+      "start_time": 22.6,
+      "end_time": 23.73,
+      "value": 0.6863363805454681
+    },
+    {
+      "start_time": 23.73,
+      "end_time": 24.86,
+      "value": 0.677932051966289
+    },
+    {
+      "start_time": 24.86,
+      "end_time": 25.99,
+      "value": 0.596877038628556
+    },
+    {
+      "start_time": 25.99,
+      "end_time": 27.12,
+      "value": 0.5764889756851447
+    },
+    {
+      "start_time": 27.12,
+      "end_time": 28.25,
+      "value": 0.5858366047409812
+    },
+    {
+      "start_time": 28.25,
+      "end_time": 29.38,
+      "value": 0.6131689061293754
+    },
+    {
+      "start_time": 29.38,
+      "end_time": 30.51,
+      "value": 0.6447643544578869
+    },
+    {
+      "start_time": 30.51,
+      "end_time": 31.64,
+      "value": 0.647706231066266
+    },
+    {
+      "start_time": 31.64,
+      "end_time": 32.77,
+      "value": 0.662357021732378
+    },
+    {
+      "start_time": 32.77,
+      "end_time": 33.9,
+      "value": 0.6864333398953526
+    },
+    {
+      "start_time": 33.9,
+      "end_time": 35.03,
+      "value": 0.7676936104156161
+    },
+    {
+      "start_time": 35.03,
+      "end_time": 36.16,
+      "value": 0.8380945563270082
+    },
+    {
+      "start_time": 36.16,
+      "end_time": 37.29,
+      "value": 0.8637229595572868
+    },
+    {
+      "start_time": 37.29,
+      "end_time": 38.42,
+      "value": 0.9058736772893745
+    },
+    {
+      "start_time": 38.42,
+      "end_time": 39.55,
+      "value": 0.9634682665899164
+    },
+    {
+      "start_time": 39.55,
+      "end_time": 40.68,
+      "value": 1.0
+    },
+    {
+      "start_time": 40.68,
+      "end_time": 41.81,
+      "value": 0.9250420872222286
+    },
+    {
+      "start_time": 41.81,
+      "end_time": 42.94,
+      "value": 0.7952558072031358
+    },
+    {
+      "start_time": 42.94,
+      "end_time": 44.07,
+      "value": 0.6850799540773062
+    },
+    {
+      "start_time": 44.07,
+      "end_time": 45.2,
+      "value": 0.6339289325964587
+    },
+    {
+      "start_time": 45.2,
+      "end_time": 46.33,
+      "value": 0.5731318041622161
+    },
+    {
+      "start_time": 46.33,
+      "end_time": 47.46,
+      "value": 0.5361426089395295
+    },
+    {
+      "start_time": 47.46,
+      "end_time": 48.59,
+      "value": 0.501132745072418
+    },
+    {
+      "start_time": 48.59,
+      "end_time": 49.72,
+      "value": 0.464194787533994
+    },
+    {
+      "start_time": 49.72,
+      "end_time": 50.85,
+      "value": 0.4848623287552013
+    },
+    {
+      "start_time": 50.85,
+      "end_time": 51.98,
+      "value": 0.45612528128630614
+    },
+    {
+      "start_time": 51.98,
+      "end_time": 53.11,
+      "value": 0.3970653309893114
+    },
+    {
+      "start_time": 53.11,
+      "end_time": 54.24,
+      "value": 0.31474310430251906
+    },
+    {
+      "start_time": 54.24,
+      "end_time": 55.37,
+      "value": 0.2957995640629179
+    },
+    {
+      "start_time": 55.37,
+      "end_time": 56.5,
+      "value": 0.2788471839744214
+    },
+    {
+      "start_time": 56.5,
+      "end_time": 57.63,
+      "value": 0.2601440808584592
+    },
+    {
+      "start_time": 57.63,
+      "end_time": 58.76,
+      "value": 0.22608119481376573
+    },
+    {
+      "start_time": 58.76,
+      "end_time": 59.89,
+      "value": 0.20400694626098514
+    },
+    {
+      "start_time": 59.89,
+      "end_time": 61.02,
+      "value": 0.20526821456773167
+    },
+    {
+      "start_time": 61.02,
+      "end_time": 62.15,
+      "value": 0.20328146723153967
+    },
+    {
+      "start_time": 62.15,
+      "end_time": 63.28,
+      "value": 0.20803437533785615
+    },
+    {
+      "start_time": 63.28,
+      "end_time": 64.41,
+      "value": 0.21372126797823698
+    },
+    {
+      "start_time": 64.41,
+      "end_time": 65.54,
+      "value": 0.19573677951296742
+    },
+    {
+      "start_time": 65.54,
+      "end_time": 66.67,
+      "value": 0.18632105827146608
+    },
+    {
+      "start_time": 66.67,
+      "end_time": 67.8,
+      "value": 0.17984745879472785
+    },
+    {
+      "start_time": 67.8,
+      "end_time": 68.93,
+      "value": 0.2007908009479707
+    },
+    {
+      "start_time": 68.93,
+      "end_time": 70.06,
+      "value": 0.2284066869835934
+    },
+    {
+      "start_time": 70.06,
+      "end_time": 71.19,
+      "value": 0.2665174726632245
+    },
+    {
+      "start_time": 71.19,
+      "end_time": 72.32,
+      "value": 0.3246220485316481
+    },
+    {
+      "start_time": 72.32,
+      "end_time": 73.45,
+      "value": 0.4028527377471452
+    },
+    {
+      "start_time": 73.45,
+      "end_time": 74.58,
+      "value": 0.4646182338983126
+    },
+    {
+      "start_time": 74.58,
+      "end_time": 75.71,
+      "value": 0.4815574368311674
+    },
+    {
+      "start_time": 75.71,
+      "end_time": 76.84,
+      "value": 0.4468991885078532
+    },
+    {
+      "start_time": 76.84,
+      "end_time": 77.97,
+      "value": 0.44569430616943395
+    },
+    {
+      "start_time": 77.97,
+      "end_time": 79.1,
+      "value": 0.4274615355762364
+    },
+    {
+      "start_time": 79.1,
+      "end_time": 80.23,
+      "value": 0.41895460905034015
+    },
+    {
+      "start_time": 80.23,
+      "end_time": 81.36,
+      "value": 0.42257213665311033
+    },
+    {
+      "start_time": 81.36,
+      "end_time": 82.49,
+      "value": 0.40858939713348447
+    },
+    {
+      "start_time": 82.49,
+      "end_time": 83.62,
+      "value": 0.4075754916182258
+    },
+    {
+      "start_time": 83.62,
+      "end_time": 84.75,
+      "value": 0.39739445343487384
+    },
+    {
+      "start_time": 84.75,
+      "end_time": 85.88,
+      "value": 0.33581539871376254
+    },
+    {
+      "start_time": 85.88,
+      "end_time": 87.01,
+      "value": 0.2737085835869272
+    },
+    {
+      "start_time": 87.01,
+      "end_time": 88.14,
+      "value": 0.2638271877939578
+    },
+    {
+      "start_time": 88.14,
+      "end_time": 89.27,
+      "value": 0.24796661166174597
+    },
+    {
+      "start_time": 89.27,
+      "end_time": 90.4,
+      "value": 0.24472950547789682
+    },
+    {
+      "start_time": 90.4,
+      "end_time": 91.53,
+      "value": 0.2606057716186867
+    },
+    {
+      "start_time": 91.53,
+      "end_time": 92.66,
+      "value": 0.273187381114476
+    },
+    {
+      "start_time": 92.66,
+      "end_time": 93.79,
+      "value": 0.2668113538785824
+    },
+    {
+      "start_time": 93.79,
+      "end_time": 94.92,
+      "value": 0.2713021898103691
+    },
+    {
+      "start_time": 94.92,
+      "end_time": 96.05,
+      "value": 0.24310620248103162
+    },
+    {
+      "start_time": 96.05,
+      "end_time": 97.18,
+      "value": 0.22422670934675876
+    },
+    {
+      "start_time": 97.18,
+      "end_time": 98.31,
+      "value": 0.18535869688595005
+    },
+    {
+      "start_time": 98.31,
+      "end_time": 99.44,
+      "value": 0.157538227847853
+    },
+    {
+      "start_time": 99.44,
+      "end_time": 100.57,
+      "value": 0.12762338782097407
+    },
+    {
+      "start_time": 100.57,
+      "end_time": 101.7,
+      "value": 0.11330450825429288
+    },
+    {
+      "start_time": 101.7,
+      "end_time": 102.83,
+      "value": 0.10288481033108615
+    },
+    {
+      "start_time": 102.83,
+      "end_time": 103.96,
+      "value": 0.10649001882555872
+    },
+    {
+      "start_time": 103.96,
+      "end_time": 105.09,
+      "value": 0.08421446623694022
+    },
+    {
+      "start_time": 105.09,
+      "end_time": 106.22,
+      "value": 0.07789773620143421
+    },
+    {
+      "start_time": 106.22,
+      "end_time": 107.35,
+      "value": 0.056342698225484544
+    },
+    {
+      "start_time": 107.35,
+      "end_time": 108.48,
+      "value": 0.04868566759392983
+    },
+    {
+      "start_time": 108.48,
+      "end_time": 109.61,
+      "value": 0.041289605933176744
+    },
+    {
+      "start_time": 109.61,
+      "end_time": 110.74,
+      "value": 0.03016342860028698
+    },
+    {
+      "start_time": 110.74,
+      "end_time": 111.87,
+      "value": 0.012232139070352283
+    },
+    {
+      "start_time": 111.87,
+      "end_time": 113.0,
+      "value": 0.0
+    }
+  ],
+  "has_heatmap": true,
+  "chapters": [
+    {
+      "start_time": 0,
+      "end_time": 5,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start_time": 5,
+      "title": "Arduino serial control through serial monitor",
+      "end_time": 32
+    },
+    {
+      "start_time": 32,
+      "title": "LED On/Off through VB program",
+      "end_time": 69
+    },
+    {
+      "start_time": 69,
+      "title": "LED display control by VB program",
+      "end_time": 113
+    }
+  ],
+  "channel_follower_count": 20200
+}
