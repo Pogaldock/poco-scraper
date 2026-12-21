@@ -1,9 +1,3 @@
-[15:42:29] download start
-[15:42:53] building frames for AMWvRXbVtxw
-[15:43:13] done AMWvRXbVtxw (frames=345 fps=10, cuts=15, release=yes, audio=yes)
-[15:43:13] clean; gap->12s
-[15:43:52] download start
-[15:44:10] building frames for AL0Py-ErInY
 [15:44:23] done AL0Py-ErInY (frames=174 fps=10, cuts=23, release=yes, audio=yes)
 [15:44:23] clean; gap->12s
 [15:45:01] download start
@@ -58,3 +52,9 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [16:06:30] building frames for 9hEDEBZOoGY
 [16:08:49] done 9hEDEBZOoGY (frames=1600 fps=10, cuts=41, release=yes, audio=yes)
 [16:08:49] clean; gap->12s
+[16:09:29] download start
+[16:10:45] building frames for 9gslw-233iA
+[16:13:32] release: upload failed for 9gslw-233iA.zip
+[16:13:32] frames: release upload failed for 9gslw-233iA; pack kept in packs_pending/
+[16:13:32] done 9gslw-233iA (frames=117 fps=10, cuts=5, release=no, audio=yes)
+[16:13:33] clean; gap->12s
