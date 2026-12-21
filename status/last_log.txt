@@ -1,13 +1,3 @@
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]          main -> main (non-fast-forward)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-hint: Updates were rejected because the tip of your current branch is behind
-hint: its remote counterpart. If you want to integrate the remote changes,
-hint: use 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-[23:28:12] push failed (will retry next cycle)
-fatal: Cannot rebase onto multiple branches.
 fatal: Cannot rebase onto multiple branches.
 [23:29:17] pull failed/timed out; aborting any rebase, will retry next cycle
 [23:29:17] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +48,13 @@ error: cannot lock ref 'refs/remotes/origin/discovery-s3': is at a2d483387f60285
 error: cannot lock ref 'refs/remotes/origin/discovery-s5': is at 9e6c8f1a62c3d7644877e023d877fc598644a286 but expected 94118a05e310aad6646d74289826cf072cc11163
 error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at 8750e70ab28cac1daaaa719320f0961232b79340 but expected 4bae74bca75984dae4c96b916cc0be6449856f35
 [23:37:17] pull failed/timed out; aborting any rebase, will retry next cycle
+[23:38:55] download start
+[23:38:57] download start
+[23:39:16] building frames for 8yeTaBn4OM4
+[23:39:17] building frames for 8yeTaBn4OM4
+[23:39:46] release: upload failed for 8yeTaBn4OM4.zip
+[23:39:47] frames: release upload failed for 8yeTaBn4OM4; pack kept in packs_pending/
+[23:39:47] done 8yeTaBn4OM4 (frames=768 fps=10, cuts=56, release=yes, audio=yes)
+[23:39:47] done 8yeTaBn4OM4 (frames=768 fps=10, cuts=56, release=no, audio=yes)
+[23:39:47] clean; gap->12s
+[23:39:47] clean; gap->12s
