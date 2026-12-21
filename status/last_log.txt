@@ -1,12 +1,3 @@
-[vost#1:0/mjpeg @ 0xb400007670c81a00] Terminating thread with error: Invalid argument
-[out#1/image2 @ 0xb400007670c1b6c0] Nothing was written into output file, because at least one of its streams received no packets.
-[10:07:13] single-decode ffmpeg pass failed for t09CADeh1GA
-[10:07:18] done t09CADeh1GA (frames=150 fps=10, cuts=0, release=yes, audio=yes)
-[10:07:18] clean; gap->12s
-[10:07:55] download start
-[10:08:13] building frames for srAHZU5SBSc
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [10:11:54] done sKZw7OExxCU (frames=239 fps=10, cuts=13, release=yes, audio=yes)
 [10:11:54] clean; gap->12s
+[10:12:31] download start
+[10:12:47] building frames for roERZzf0DUM
+[vost#1:0/mjpeg @ 0xb4000077c3681a00] [enc:mjpeg @ 0xb4000077c366e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb4000077c3681a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb4000077c3681a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb4000077c361b780] Nothing was written into output file, because at least one of its streams received no packets.
+[10:12:49] single-decode ffmpeg pass failed/timed out for roERZzf0DUM
+[10:12:54] done roERZzf0DUM (frames=123 fps=10, cuts=0, release=yes, audio=yes)
+[10:12:54] clean; gap->12s
