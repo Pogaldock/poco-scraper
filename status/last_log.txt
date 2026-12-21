@@ -1,7 +1,3 @@
-[14:05:55] clean; gap->12s
-[14:06:32] download start
-[14:06:50] building frames for 2FUMGUOvU-g
-[14:07:05] done 2FUMGUOvU-g (frames=1236 fps=10, cuts=37, release=yes, audio=yes)
 [14:07:06] clean; gap->12s
 [14:07:43] download start
 [14:08:03] building frames for 2EgPEq7Wd7E
@@ -58,3 +54,7 @@
 [14:25:27] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [14:25:28] no-video (rc=10), only 62 attempts/last-hr: this video's issue, not an IP block; moving on
 [14:25:28] job cand_69LYo9ikUkY.json: no-video rc=10 (try 1/5); moved to back of queue
+[14:26:05] download start
+[14:26:12] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[14:26:12] no-video (rc=10), only 62 attempts/last-hr: this video's issue, not an IP block; moving on
+[14:26:12] job cand_63ga_YXAj20.json: no-video rc=10 (try 1/5); moved to back of queue
