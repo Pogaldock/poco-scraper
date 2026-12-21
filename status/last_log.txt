@@ -1,12 +1,3 @@
-[15:50:39] done A4iXYvquLH8 (frames=100 fps=10, cuts=23, release=no, audio=yes)
-[15:50:40] clean; gap->12s
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[15:50:53] pull failed/timed out; aborting any rebase, will retry next cycle
-[15:51:29] download start
-[15:51:51] building frames for 9td7AYVKO8U
-[15:53:44] release: upload failed for 9td7AYVKO8U.zip
-[15:53:44] frames: release upload failed for 9td7AYVKO8U; pack kept in packs_pending/
-[15:53:44] done 9td7AYVKO8U (frames=412 fps=10, cuts=27, release=no, audio=yes)
 [15:53:44] clean; gap->12s
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [15:53:45] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +49,12 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [16:27:47] frames: release upload failed for 9Aedt16xqqk; pack kept in packs_pending/
 [16:27:47] done 9Aedt16xqqk (frames=237 fps=10, cuts=8, release=no, audio=yes)
 [16:27:48] clean; gap->12s
+error: RPC failed; HTTP 408 curl 22 The requested URL returned error: 408
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+error: RPC failed; HTTP 408 curl 22 The requested URL returned error: 408
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+[16:28:32] push failed (will retry next cycle)
+[16:29:11] runner code updated; reloading
+[16:29:12] runner starting (v1)
