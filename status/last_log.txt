@@ -1,9 +1,4 @@
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[05:43:05] done btWXOen0mpU (frames=154 fps=10, cuts=2, release=yes, audio=yes)
-[05:43:05] clean; gap->12s
-[05:43:41] download start
-[05:44:00] building frames for bq9wTO82wCM
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [05:45:55] done bidkyKEr6Uc (frames=347 fps=10, cuts=22, release=yes, audio=yes)
 [05:45:55] clean; gap->12s
+[05:46:33] download start
+[05:47:04] building frames for biZt31RegmA
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[05:48:17] done biZt31RegmA (frames=1201 fps=10, cuts=1, release=yes, audio=yes)
+[05:48:17] clean; gap->12s
