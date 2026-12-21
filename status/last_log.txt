@@ -1,12 +1,3 @@
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[05:18:59] done I9NIAIDIqlE (frames=365 fps=10, cuts=75, release=yes, audio=yes)
-[05:18:59] clean; gap->12s
-[05:19:39] download start
-[05:19:58] building frames for HzavUzEqbJ0
-[mjpeg @ 0xb400007e2939da80] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
 [mjpeg @ 0xb400007eb8022180] ff_frame_thread_encoder_init failed
 [vost#0:0/mjpeg @ 0xb400007eb8071e00] [enc:mjpeg @ 0xb400007eb80f0140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
 [vf#0:0 @ 0xb400007eb816c000] Error sending frames to consumers: Invalid argument
@@ -58,3 +49,12 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [05:27:40] done HQqD1uP7f74 (frames=570 fps=10, cuts=1, release=yes, audio=yes)
 [05:27:40] clean; gap->12s
+[05:28:17] download start
+[05:28:32] building frames for HC0cM3bZJB0
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[05:28:58] done HC0cM3bZJB0 (frames=229 fps=10, cuts=5, release=yes, audio=yes)
+[05:28:58] clean; gap->12s
