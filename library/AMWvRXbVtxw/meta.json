@@ -1,0 +1,40 @@
+{
+  "id": "AMWvRXbVtxw",
+  "title": "🔥 The New BetaFPV Air75 (March 2025) – Ultra-Light Freestyle Beast! 🚀",
+  "uploader": "NordFPV",
+  "uploader_id": "@NordFPV",
+  "channel": "NordFPV",
+  "channel_id": "UC1ESy39HRAfOrTbr4BSmR8A",
+  "duration": 35,
+  "view_count": 40726,
+  "like_count": 906,
+  "comment_count": 51,
+  "upload_date": "20250315",
+  "webpage_url": "https://www.youtube.com/watch?v=AMWvRXbVtxw",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "The latest BetaFPV Air75 (March 2025) is here! 🚀 Now with a 5-in-1 AIO flight controller featuring ExpressLRS, built-in video, ESC, FC, and OSD. Super lightweight and perfect for outdoor freestyle or advanced indoor flying. Ready to push your skills to the limit? 🔥\n\n#BetaFPV #Air75 #TinyWhoop #FPVFreestyle #WhoopLife #FPV #DroneLife #ExpressLRS #MicroDrone #FPVRacing",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 345,
+  "n_cuts": 15,
+  "frames_asset": "AMWvRXbVtxw.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/AMWvRXbVtxw.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 23,
+    "render_s": 4,
+    "video_bytes": 3162655,
+    "dl_mbps": 1.1
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10100
+}
