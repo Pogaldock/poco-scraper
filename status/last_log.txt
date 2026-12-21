@@ -1,6 +1,4 @@
 fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
-[23:23:23] pull failed/timed out; aborting any rebase, will retry next cycle
-fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could not resolve host: github.com
 [23:23:29] pull failed/timed out; aborting any rebase, will retry next cycle
 error: cannot lock ref 'refs/remotes/origin/discovery-s1': is at f17fd12da34383fc6b5ad43c4ccad22c26240e87 but expected 79b5bc7957e49040f3813f11b81ccd17c769bf15
 error: cannot lock ref 'refs/remotes/origin/discovery-s2': is at 924941308325a9985e3805af8559bd7d68227df5 but expected 8b3ad2e8fd89fb0a7010100659409f0a71f9279e
@@ -58,3 +56,5 @@ fast-forwarding your working tree from
 commit 893dba104ae9f4d27b59e3b356e5058e075ca3e9.
 fatal: Cannot rebase onto multiple branches.
 [23:31:24] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: Cannot rebase onto multiple branches.
+[23:32:29] pull failed/timed out; aborting any rebase, will retry next cycle
