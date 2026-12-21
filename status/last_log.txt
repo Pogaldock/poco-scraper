@@ -1,7 +1,3 @@
-[13:55:37] runner starting (v1)
-[13:55:38] selftest: deps_ok=1 youtube=skipped cookies=yes
-[13:55:43] running command: proc_audit
-[13:55:50] download start
 [13:56:09] building frames for 33XGW_eXjnM
 [13:56:34] done 33XGW_eXjnM (frames=593 fps=10, cuts=7, release=yes, audio=yes)
 [13:56:35] clean; gap->12s
@@ -58,3 +54,7 @@
 [14:09:01] building frames for 2EEF2Anhfjw
 [14:09:09] done 2EEF2Anhfjw (frames=186 fps=10, cuts=1, release=yes, audio=yes)
 [14:09:09] clean; gap->12s
+[14:09:46] download start
+[14:10:04] building frames for 2AJEDEYaXuc
+[14:10:54] done 2AJEDEYaXuc (frames=1654 fps=10, cuts=5, release=yes, audio=yes)
+[14:10:54] clean; gap->12s
