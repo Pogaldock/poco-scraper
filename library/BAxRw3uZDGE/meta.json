@@ -1,0 +1,46 @@
+{
+  "id": "BAxRw3uZDGE",
+  "title": "Comment devenir pilote professionnel ? Suis les étapes suivantes ! #drone #fpv #professionnel #pro",
+  "uploader": "KETMO",
+  "uploader_id": "@KETMO",
+  "channel": "KETMO",
+  "channel_id": "UC2uIugiiG84x87lMkGVQ-ww",
+  "duration": 32,
+  "view_count": 38213,
+  "like_count": 1942,
+  "comment_count": 23,
+  "upload_date": "20231202",
+  "webpage_url": "https://www.youtube.com/watch?v=BAxRw3uZDGE",
+  "tags": [
+    "Fpv",
+    "Drone",
+    "tuto",
+    "how to",
+    "Tournage"
+  ],
+  "categories": [
+    "Music"
+  ],
+  "description": "",
+  "fps": 25,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 310,
+  "n_cuts": 26,
+  "frames_asset": "BAxRw3uZDGE.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/BAxRw3uZDGE.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 21,
+    "render_s": 4,
+    "video_bytes": 4000351,
+    "dl_mbps": 1.52
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 33400
+}
