@@ -1,7 +1,3 @@
-[12:35:40] clean; gap->12s
-[12:36:17] runner code updated; reloading
-[12:36:17] runner starting (v1)
-[12:36:18] selftest: deps_ok=1 youtube=skipped cookies=yes
 [12:36:25] download start
 [12:36:42] building frames for zLVKpAyo_4k
 [12:36:56] done zLVKpAyo_4k (frames=243 fps=10, cuts=6, release=yes, audio=yes)
@@ -58,3 +54,7 @@
 [12:47:45] building frames for yDnSYqyaEQI
 [12:48:02] done yDnSYqyaEQI (frames=511 fps=10, cuts=21, release=yes, audio=yes)
 [12:48:02] clean; gap->12s
+[12:48:39] download start
+[12:48:56] building frames for y71JnnzbjCA
+[12:49:12] done y71JnnzbjCA (frames=314 fps=10, cuts=25, release=yes, audio=yes)
+[12:49:12] clean; gap->12s
