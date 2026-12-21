@@ -1,5 +1,3 @@
-error: cannot lock ref 'refs/remotes/origin/discovery-s6': is at 6a98fa686a9e359ea0ff19075bc61f5bf9bd4735 but expected 80575f1098cde56e109bb75932479d58e5092e58
-[22:26:25] pull failed/timed out; aborting any rebase, will retry next cycle
 Applied autostash.
 fatal: Cannot rebase onto multiple branches.
 [22:27:33] pull failed/timed out; aborting any rebase, will retry next cycle
@@ -58,3 +56,5 @@ fatal: Cannot rebase onto multiple branches.
 fatal: Cannot rebase onto multiple branches.
 [22:32:58] pull failed/timed out; aborting any rebase, will retry next cycle
 [22:32:58] pull failed/timed out; aborting any rebase, will retry next cycle
+fatal: Cannot rebase onto multiple branches.
+[22:33:30] pull failed/timed out; aborting any rebase, will retry next cycle
