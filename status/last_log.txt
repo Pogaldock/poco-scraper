@@ -1,7 +1,3 @@
-[12:19:46] done msiGaXj35oI (frames=1485 fps=10, cuts=4, release=yes, audio=yes)
-[12:19:46] clean; gap->12s
-[12:20:23] download start
-[12:20:43] building frames for mqG2kz9Iyhk
 [12:20:56] done mqG2kz9Iyhk (frames=267 fps=10, cuts=8, release=yes, audio=yes)
 [12:20:56] clean; gap->12s
 [12:21:33] download start
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [12:30:51] building frames for zkqtlEwEyaM
 [12:31:07] done zkqtlEwEyaM (frames=679 fps=10, cuts=28, release=yes, audio=yes)
 [12:31:07] clean; gap->12s
+[12:31:43] download start
+[12:31:58] building frames for zcSDZzC_PYU
+[12:32:04] done zcSDZzC_PYU (frames=102 fps=10, cuts=6, release=yes, audio=yes)
+[12:32:05] clean; gap->12s
