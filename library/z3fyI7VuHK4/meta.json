@@ -1,0 +1,40 @@
+{
+  "id": "z3fyI7VuHK4",
+  "title": "Being productive does not mean MORE HOURS of work (read comments)",
+  "uploader": "Jun Yuh",
+  "uploader_id": "@jun_yuh",
+  "channel": "Jun Yuh",
+  "channel_id": "UClDcKhHgT3x88I0q7BOT0ow",
+  "duration": 8,
+  "view_count": 59892,
+  "like_count": 3040,
+  "comment_count": 24,
+  "upload_date": "20250217",
+  "webpage_url": "https://www.youtube.com/watch?v=z3fyI7VuHK4",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Without sleep you harm:\n🧠 Memory consolidation\n🪫 Energy and productivity\n🦠 Immune system\n🫀 Cardiovascular health\n🧪 Hormones\n\nBeing productive does not mean MORE HOURS of work. Instead, it means to use your time more efficiently with these methods:\n\nSecond brain: 👨🏻‍💻\nThis is an external system to capture, organize, and retrieve ideas efficiently, ensuring you never lose any valuable information. Also, you’ll always have previous work to build upon so you’ll never start from scratch! ✅\n\nNight alarm clock: ⏰\nGetting 7-9 hours of sleep happens only if you focus on when to go to bed. Use an alarm to remind yourself to wrap up whatever you’re doing and initiate your nighttime routine. I have a second alarm to indicate when to turn off all screens as the light can negatively affect the quality of your sleep!\n\nPeak productivity window: 🙇🏻\nEveryone has natural fluctuations of energy and focus. Identify which part of the day is most optimal FOR YOU and leverage this 1.5 - 3 hour window for your most demanding tasks. \n\n5 minute rule: ⏲️\nReduce the initial friction when getting started by committing to only 5 minutes of working on a task before deciding whether to continue. I have found 8 out of 10 times that I will complete the entire task, because I’ve entered a flow state and began dismantling some of the perceived complexities.\n\nSubscribe for more productivity tips 🤝🏼",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 81,
+  "n_cuts": 9,
+  "frames_asset": "z3fyI7VuHK4.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/z3fyI7VuHK4.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 20,
+    "render_s": 1,
+    "video_bytes": 348390,
+    "dl_mbps": 0.14
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 765000
+}
