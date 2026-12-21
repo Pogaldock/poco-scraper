@@ -1,8 +1,3 @@
-[12:25:38] download start
-[12:26:00] building frames for mL5A6z64zz4
-[12:26:22] done mL5A6z64zz4 (frames=829 fps=10, cuts=16, release=yes, audio=yes)
-[12:26:22] clean; gap->12s
-To https://github.com/Pogaldock/poco-scraper.git
  ! [remote rejected] main -> main (cannot lock ref 'refs/heads/main': is at 3c9e30fc44e67ad0d9ac003952ad0383ec737baf but expected b8f2f760b7d204338b9b629c19762794a3885bf9)
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 To https://github.com/Pogaldock/poco-scraper.git
@@ -58,3 +53,8 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [12:35:40] clean; gap->12s
 [12:36:17] runner code updated; reloading
 [12:36:17] runner starting (v1)
+[12:36:18] selftest: deps_ok=1 youtube=skipped cookies=yes
+[12:36:25] download start
+[12:36:42] building frames for zLVKpAyo_4k
+[12:36:56] done zLVKpAyo_4k (frames=243 fps=10, cuts=6, release=yes, audio=yes)
+[12:36:56] clean; gap->12s
