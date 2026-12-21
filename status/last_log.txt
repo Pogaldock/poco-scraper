@@ -2,19 +2,6 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-[10:08:31] done srAHZU5SBSc (frames=581 fps=10, cuts=6, release=yes, audio=yes)
-[10:08:31] clean; gap->12s
-[10:09:08] download start
-[10:09:21] building frames for soaCJqzQcuw
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [10:09:35] done soaCJqzQcuw (frames=198 fps=10, cuts=10, release=yes, audio=yes)
 [10:09:35] clean; gap->12s
@@ -58,3 +45,16 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 [10:12:49] single-decode ffmpeg pass failed/timed out for roERZzf0DUM
 [10:12:54] done roERZzf0DUM (frames=123 fps=10, cuts=0, release=yes, audio=yes)
 [10:12:54] clean; gap->12s
+[10:13:30] running command: move_masters
+[10:13:32] download start
+[10:13:48] building frames for rkYackmjl5U
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[10:14:08] done rkYackmjl5U (frames=589 fps=10, cuts=8, release=yes, audio=yes)
+[10:14:08] clean; gap->12s
