@@ -1,0 +1,48 @@
+[   0.00] Can I shoot for you having features and today I've actually got to set up my flight controller
+[   9.17] So I've just finished building this frame. We're going to take it for a mate and tomorrow
+[  12.13] So I'm going to show you the quick fast and hard guide how to set it up
+[  15.17] So I had to set up your flight controller in about two minutes. All right, let's get cracking
+[  19.57] All right, so I'm just going to hit connect just here and I'm going to reset my settings
+[  23.41] So you can see they're all starting from default and the first thing here
+[  26.05] We're going to go to configuration and I'm going to turn on one shot
+[  29.65] Uh, I'm going to change my minimum throttle to 1050 because that's what I prefer
+[  35.09] And I've got to adjust my board so I'm going to put my your adjustment at 90 degrees
+[  39.89] Because I've got my USB on the right
+[  42.29] So oh and we're going to click ppm for our receiver mode
+[  47.01] So we're going to go down here and that all was good
+[  50.29] So that's save and reboot for this one
+[  52.77] To the PID tuning page. I'm using the rewrite and my roll rate
+[  57.41] Well, I like that at 0.6 or 0.60 whatever this uses
+[  62.53] And staying with my pitch rate and my your rate is going to be 30
+[  68.05] All right, I don't have any TPA
+[  69.89] So I'm going to click save on this page. Let's go over to our receiver
+[  72.61] And make sure you go down here to the free spot to the spectrum J.R.1
+[  76.37] So map set is T-A-E-A-1-2-3-4
+[  78.93] And oh, it's got my RC right there and my I think my RC XO rate is at 0.6
+[  86.45] So it's got 0.7 SE by default, but I like 0.6
+[  90.21] All right, so I'm going to save this
+[  95.41] Now we're going to go over to modes and get it at an R-Range
+[  97.65] Go slide this up here because that's where I need my R-Range right at the top
+[ 102.05] When I flip the switch and I've got that on OX setting 3
+[ 105.17] And if we've saved there and now we're going to go down to don't need any of this
+[ 109.81] But we'll go down to mode at the motor tab and we're going to calibrate our ESC
+[ 113.41] So flick this little switch slide it all the way up
+[ 115.57] And then let's plug it in
+[ 117.17] Ooh, bump in the camera
+[ 119.25] Plug it in so this is going to calibrate our ESCs
+[ 123.17] It should do a little dance, a little song
+[ 126.13] It's like a 1990s ringtone
+[ 128.93] And then you slide it all the way down while it's still plugged in
+[ 133.33] Do a bit more music, some lovely tunes
+[ 138.61] All right, that's all good
+[ 140.13] Now I'm going to unplug the battery
+[ 144.90] And we can continue on
+[ 146.74] I don't need any LED G-strips or any of this other sort of junkies
+[ 149.78] So I'm going to push disconnect
+[ 151.70] That's it, my nose is calibrated
+[ 153.78] So that's it, that's it, that's it, that'll be a flight controller
+[ 156.18] Really, really easy using clean flight
+[ 157.94] I'm actually running beta flight at the moment
+[ 159.78] So if you want to click this link, you can go to that
+[ 161.94] For more FPV content, subscribe
+[ 164.10] And as always, happy flight
