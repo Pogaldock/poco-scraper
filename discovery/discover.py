@@ -68,21 +68,64 @@ def ytdlp_json(target, limit):
     except json.JSONDecodeError as e:
         return None, f"bad json: {e}"
 
-def add_channel(chans, cid, name, niche, term, subs=None, views=None):
+def add_channel(chans, cid, name, niche, term, subs=None, views=None, ch=None, vid=None):
+    """Merge everything a search result tells us about a channel.
+    ch  = a channel-search entry (handle, description, verified, subs, avatar)
+    vid = a video-search entry (one of its videos that ranked: id, title, views,
+          duration, upload time, live status, description snippet)
+    Old saves without the newer keys are upgraded in place (setdefault)."""
     if not cid or not cid.startswith("UC"):
         return
-    c = chans.setdefault(cid, {"name": name, "subs": None, "sub_niches": [],
-                                "terms": [], "hits": 0, "video_views": []})
+    c = chans.setdefault(cid, {})
+    for k, v in (("name", name), ("subs", None), ("sub_niches", []), ("terms", []),
+                 ("hits", 0), ("video_views", []), ("handle", None), ("url", None),
+                 ("description", None), ("verified", None), ("avatar", None),
+                 ("videos", {}), ("first_seen", None), ("found_via", [])):
+        c.setdefault(k, v)
     if name and not c["name"]:
         c["name"] = name
     if subs is not None:
         c["subs"] = subs
     if niche not in c["sub_niches"]:
         c["sub_niches"].append(niche)
-    if term not in c["terms"] and len(c["terms"]) < 30:
+    if term not in c["terms"] and len(c["terms"]) < 40:
         c["terms"].append(term)
     c["hits"] += 1
-    if views is not None and len(c["video_views"]) < 50:
+    if not c["first_seen"]:
+        c["first_seen"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    if ch:
+        if "channel_search" not in c["found_via"]:
+            c["found_via"].append("channel_search")
+        c["handle"] = ch.get("uploader_id") or c["handle"]
+        c["url"] = ch.get("uploader_url") or ch.get("channel_url") or c["url"]
+        c["description"] = (ch.get("description") or c["description"] or "")[:1000] or None
+        if ch.get("channel_is_verified") is not None:
+            c["verified"] = ch.get("channel_is_verified")
+        th = ch.get("thumbnails") or []
+        if th:
+            c["avatar"] = th[-1].get("url")
+    if vid:
+        if "video_search" not in c["found_via"]:
+            c["found_via"].append("video_search")
+        if not c["handle"]:
+            c["handle"] = vid.get("uploader_id")
+        if not c["url"]:
+            c["url"] = vid.get("uploader_url") or vid.get("channel_url")
+        if c["verified"] is None and vid.get("channel_is_verified") is not None:
+            c["verified"] = vid.get("channel_is_verified")
+        vidid = vid.get("id")
+        if vidid and vidid not in c["videos"] and len(c["videos"]) < 60:
+            c["videos"][vidid] = {
+                "title": vid.get("title"),
+                "views": vid.get("view_count"),
+                "duration": vid.get("duration"),
+                "uploaded": vid.get("timestamp") or vid.get("release_timestamp"),
+                "live_status": vid.get("live_status"),
+                "availability": vid.get("availability"),
+                "description": (vid.get("description") or "")[:300] or None,
+                "found_by": term,
+            }
+    if views is not None and len(c["video_views"]) < 60:
         c["video_views"].append(views)
 
 def search_term(term, niche, chans, cfg):
@@ -97,7 +140,7 @@ def search_term(term, niche, chans, cfg):
         ok = False
     for e in entries or []:
         add_channel(chans, e.get("channel_id") or e.get("id"), e.get("title"),
-                    niche, term, subs=e.get("channel_follower_count"))
+                    niche, term, subs=e.get("channel_follower_count"), ch=e)
     pause(cfg)
     # 2) video search: who actually ranks for this phrase, with video views
     entries, err = ytdlp_json(f"ytsearch{cfg['videos_per_term']}:{term}",
@@ -108,7 +151,7 @@ def search_term(term, niche, chans, cfg):
         ok = False
     for e in entries or []:
         add_channel(chans, e.get("channel_id"), e.get("channel"), niche, term,
-                    views=e.get("view_count"))
+                    views=e.get("view_count"), vid=e)
     pause(cfg)
     return ok
 
