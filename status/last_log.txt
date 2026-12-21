@@ -1,9 +1,3 @@
-[13:49:08] job cand_-dAFCZNC_Es.json: no-video rc=10 (try 1/5); moved to back of queue
-[13:49:44] download start
-[13:49:50] rate-limited (429): no video produced, backing off (see status/last_error.txt)
-[13:49:50] no-video (rc=10), only 62 attempts/last-hr: this video's issue, not an IP block; moving on
-[13:49:50] job cand_3cYlVhz6gew.json: no-video rc=10 (try 1/5); moved to back of queue
-[13:50:26] download start
 [13:50:32] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [13:50:32] no-video (rc=10), only 63 attempts/last-hr: this video's issue, not an IP block; moving on
 [13:50:33] job cand_3UyR0-jbNc4.json: no-video rc=10 (try 1/5); moved to back of queue
@@ -58,3 +52,9 @@
 [14:00:53] clean; gap->12s
 [14:01:29] runner code updated; reloading
 [14:01:30] runner starting (v1)
+[14:01:31] selftest: deps_ok=1 youtube=skipped cookies=yes
+[14:01:36] running command: proc_cleanup
+[14:01:39] download start
+[14:01:56] building frames for 2T4bsSKxfd8
+[14:02:06] done 2T4bsSKxfd8 (frames=266 fps=10, cuts=24, release=yes, audio=yes)
+[14:02:06] clean; gap->12s
