@@ -1,12 +1,3 @@
-[15:38:54] building frames for AZr8rgWqlp8
-[vost#1:0/mjpeg @ 0xb4000074aaa81a00] [enc:mjpeg @ 0xb4000074aaa6e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb4000074aaa81a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb4000074aaa81a00] Terminating thread with error: Invalid argument
-[out#1/image2 @ 0xb4000074aaa1b780] Nothing was written into output file, because at least one of its streams received no packets.
-[15:38:56] single-decode ffmpeg pass failed/timed out for AZr8rgWqlp8
-[15:39:09] done AZr8rgWqlp8 (frames=200 fps=10, cuts=0, release=yes, audio=yes)
-[15:39:09] clean; gap->12s
-[15:39:50] download start
 [15:40:08] building frames for AUY7i4XU4cE
 [vost#1:0/mjpeg @ 0xb400007831a81a00] [enc:mjpeg @ 0xb400007831a6e1e0] Could not open encoder before EOF
 [vost#1:0/mjpeg @ 0xb400007831a81a00] Task finished with error: Invalid argument
@@ -58,3 +49,12 @@ fatal: unable to access 'https://github.com/Pogaldock/poco-scraper.git/': Could 
 [15:59:34] single-decode ffmpeg pass failed/timed out for 9s-afSfdVO4
 [15:59:56] done 9s-afSfdVO4 (frames=568 fps=10, cuts=0, release=yes, audio=yes)
 [15:59:56] clean; gap->12s
+[16:00:35] download start
+[16:01:01] building frames for 9rpFtlfiWUM
+[vost#1:0/mjpeg @ 0xb400007381e81a00] [enc:mjpeg @ 0xb400007381e6e1e0] Could not open encoder before EOF
+[vost#1:0/mjpeg @ 0xb400007381e81a00] Task finished with error: Invalid argument
+[vost#1:0/mjpeg @ 0xb400007381e81a00] Terminating thread with error: Invalid argument
+[out#1/image2 @ 0xb400007381e1b780] Nothing was written into output file, because at least one of its streams received no packets.
+[16:01:03] single-decode ffmpeg pass failed/timed out for 9rpFtlfiWUM
+[16:01:13] done 9rpFtlfiWUM (frames=150 fps=10, cuts=0, release=yes, audio=yes)
+[16:01:13] clean; gap->12s
