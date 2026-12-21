@@ -1,0 +1,11 @@
+[   0.00] The motion activated night light circuit for security or home automation that can be made without the need of an Arduino.
+[   5.92] Let's make it.
+[   6.74] Taking a few components, 17 breadboard jumper wires, a 2 cell battery, and a tiny breadboard itself, we can now get started.
+[  14.04] The list of parts and components can be found pinned in the comments below.
+[  18.26] First, let's plug in the wires.
+[  25.29] Followed by the passive components.
+[  28.69] The active components.
+[  30.75] Lastly, the PIR Emotion Center and LED.
+[  33.97] You may pause the video and screenshot the diagram to follow along.
+[  37.77] After powering up the circuit with this tiny battery, then blocking light from reaching the LDR, the motion sensor now can detect live movement in front of it, triggering the LED to stay on for about 5 seconds, then turning off.
+[  50.17] As I stand from a couple or even up to 5 meters away, the sensor picks up any movement and shines the LED, and that's how easily you can make...
