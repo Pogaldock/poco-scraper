@@ -1,17 +1,3 @@
-[vost#0:0/mjpeg @ 0xb40000713d071e00] Task finished with error: Invalid argument
-[vost#0:0/mjpeg @ 0xb40000713d071e00] Terminating thread with error: Invalid argument
-[out#0/image2 @ 0xb40000713d01b3c0] Nothing was written into output file, because at least one of its streams received no packets.
-[08:10:50] done kNjkmXfUSVA (frames=441 fps=10, cuts=0, release=yes, audio=yes)
-[08:10:51] clean; gap->12s
-[08:11:27] runner code updated; reloading
-[08:11:27] runner starting (v1)
-[08:11:28] selftest: deps_ok=1 youtube=skipped cookies=yes
-[08:11:34] download start
-[08:11:54] building frames for k2PEFBHkkGs
-[mjpeg @ 0xb400006ff4a5ea80] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
-[mjpeg @ 0xb400007083622180] ff_frame_thread_encoder_init failed
-[vost#0:0/mjpeg @ 0xb400007083671e00] [enc:mjpeg @ 0xb4000070836eb140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
-[vf#0:0 @ 0xb400007083766000] Error sending frames to consumers: Invalid argument
 [vf#0:0 @ 0xb400007083766000] Task finished with error: Invalid argument
 [vost#0:0/mjpeg @ 0xb400007083671e00] [enc:mjpeg @ 0xb4000070836eb140] Could not open encoder before EOF
 [vost#0:0/mjpeg @ 0xb400007083671e00] Task finished with error: Invalid argument
@@ -58,3 +44,17 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [08:16:41] done jiN35BF0q_k (frames=100 fps=10, cuts=6, release=yes, audio=yes)
 [08:16:41] clean; gap->12s
+[08:17:18] download start
+[08:17:34] building frames for jR2okWJlUaM
+[mjpeg @ 0xb4000070e8ee8700] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+[mjpeg @ 0xb400007177022180] ff_frame_thread_encoder_init failed
+[vost#0:0/mjpeg @ 0xb400007177071e00] [enc:mjpeg @ 0xb4000071770eb140] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[vf#0:0 @ 0xb400007177160000] Error sending frames to consumers: Invalid argument
+[vf#0:0 @ 0xb400007177160000] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007177071e00] [enc:mjpeg @ 0xb4000071770eb140] Could not open encoder before EOF
+[vost#0:0/mjpeg @ 0xb400007177071e00] Task finished with error: Invalid argument
+[vost#0:0/mjpeg @ 0xb400007177071e00] Terminating thread with error: Invalid argument
+[vf#0:0 @ 0xb400007177160000] Terminating thread with error: Invalid argument
+[out#0/image2 @ 0xb40000717701b3c0] Nothing was written into output file, because at least one of its streams received no packets.
+[08:17:48] done jR2okWJlUaM (frames=231 fps=10, cuts=0, release=yes, audio=yes)
+[08:17:48] clean; gap->12s
