@@ -1,8 +1,3 @@
-[06:11:35] download start
-[06:11:59] building frames for a2i1mlKel_o
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
-WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [06:12:21] done a2i1mlKel_o (frames=307 fps=10, cuts=3, release=yes, audio=yes)
 [06:12:21] clean; gap->12s
 [06:12:58] download start
@@ -58,3 +53,8 @@ WARNING: The convert command is deprecated in IMv7, use "magick" instead of "con
 WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
 [06:18:42] done _XoHZZCsBqM (frames=99 fps=10, cuts=3, release=yes, audio=yes)
 [06:18:42] clean; gap->12s
+[06:19:20] download start
+[06:19:33] building frames for _X57wAobNIE
+WARNING: The convert command is deprecated in IMv7, use "magick" instead of "convert" or "magick convert"
+[06:19:44] done _X57wAobNIE (frames=98 fps=10, cuts=1, release=yes, audio=yes)
+[06:19:44] clean; gap->12s
