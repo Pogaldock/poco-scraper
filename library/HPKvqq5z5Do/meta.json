@@ -1,0 +1,47 @@
+{
+  "id": "HPKvqq5z5Do",
+  "title": "VelcoiDrone - Track Editor - Rotation of Multiple Objects",
+  "uploader": "VelociDrone",
+  "uploader_id": "@Velocidrone",
+  "channel": "VelociDrone",
+  "channel_id": "UCaAJnlb-2sw2C5FsJwUbSeA",
+  "duration": 80,
+  "view_count": 1425,
+  "like_count": 5,
+  "comment_count": null,
+  "upload_date": "20160606",
+  "webpage_url": "https://www.youtube.com/watch?v=HPKvqq5z5Do",
+  "tags": [
+    "velcoidrone",
+    "track",
+    "editor",
+    "drone",
+    "racing",
+    "simulation"
+  ],
+  "categories": [
+    "Gaming"
+  ],
+  "description": "Demonstarting how the rotation origin can be changed for a compound selection by use of the P key in the track editor.",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 548,
+  "n_cuts": 0,
+  "frames_asset": "HPKvqq5z5Do.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 32,
+    "render_s": 7,
+    "video_bytes": 15454917,
+    "dl_mbps": 3.86
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 15300
+}
