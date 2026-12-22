@@ -1,0 +1,40 @@
+{
+  "id": "3DIvvPr0HOY",
+  "title": "2016 Gwacheon Drone Day_Heli Demo - MinChan Kim",
+  "uploader": "MCK FPV",
+  "uploader_id": "@MCKFPV",
+  "channel": "MCK FPV",
+  "channel_id": "UCFJdwOewIZBv3dDJmhtVn1g",
+  "duration": 123,
+  "view_count": 1154,
+  "like_count": 13,
+  "comment_count": null,
+  "upload_date": "20160612",
+  "webpage_url": "https://www.youtube.com/watch?v=3DIvvPr0HOY",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "과천 드론데이 헬기 데모비행 - 김민찬",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1224,
+  "n_cuts": 0,
+  "frames_asset": "3DIvvPr0HOY.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 9,
+    "video_bytes": 9433506,
+    "dl_mbps": 2.29
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 84000
+}
