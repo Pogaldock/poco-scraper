@@ -1,0 +1,52 @@
+{
+  "id": "DFUzEQiiAuw",
+  "title": "Blackout Super Mini H PID Testing",
+  "uploader": "Mr Steele",
+  "uploader_id": "@MrSteeleFPV",
+  "channel": "Mr Steele",
+  "channel_id": "UCQEqPV0AwJ6mQYLmSO0rcNA",
+  "duration": 174,
+  "view_count": 1459,
+  "like_count": 34,
+  "comment_count": 4,
+  "upload_date": "20150121",
+  "webpage_url": "https://www.youtube.com/watch?v=DFUzEQiiAuw",
+  "tags": [
+    "iMovie",
+    "Blackout Mini H Quad",
+    "Super Mini H",
+    "TM2206 2000KV",
+    "KISS 18A",
+    "PNP50",
+    "TBS",
+    "1.3GHz",
+    "UHF",
+    "Georgia",
+    "USA"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "Testing some new PIDs on my Blackout Mini H.\n\n- TM2206 2000KV\n- HQ 6045\n- KISS 18A - oneshot\n- Naze32(Cleanflight)\n- PZO420 600TVL \n- PIDs are close to Charpu's  High expo low RC rate ect..",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1729,
+  "n_cuts": 0,
+  "frames_asset": "DFUzEQiiAuw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 35,
+    "render_s": 19,
+    "video_bytes": 24265913,
+    "dl_mbps": 5.55
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 562000
+}
