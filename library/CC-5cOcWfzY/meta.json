@@ -1,0 +1,40 @@
+{
+  "id": "CC-5cOcWfzY",
+  "title": "Normalize not having an opinion.",
+  "uploader": "Dan Koe",
+  "uploader_id": "@DanKoeTalks",
+  "channel": "Dan Koe",
+  "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+  "duration": 56,
+  "view_count": 29099,
+  "like_count": 3826,
+  "comment_count": 67,
+  "upload_date": "20250308",
+  "webpage_url": "https://www.youtube.com/watch?v=CC-5cOcWfzY",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 556,
+  "n_cuts": 0,
+  "frames_asset": "CC-5cOcWfzY.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 8,
+    "video_bytes": 6218041,
+    "dl_mbps": 2.07
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1460000
+}
