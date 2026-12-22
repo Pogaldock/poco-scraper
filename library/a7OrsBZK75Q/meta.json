@@ -1,0 +1,40 @@
+{
+  "id": "a7OrsBZK75Q",
+  "title": "Raspberry Pi and Arduino Connected Using I2C Communication Tutorial",
+  "uploader": "Oscar FPV",
+  "uploader_id": "@OscarFPV",
+  "channel": "Oscar FPV",
+  "channel_id": "UCQ3OvT0ZSWxoVDjZkVNmnlw",
+  "duration": 50,
+  "view_count": 36840,
+  "like_count": 48,
+  "comment_count": 6,
+  "upload_date": "20130525",
+  "webpage_url": "https://www.youtube.com/watch?v=a7OrsBZK75Q",
+  "tags": [],
+  "categories": [
+    "Music"
+  ],
+  "description": "Detail http://blog.oscarliang.net/raspberry-pi-arduino-connected-i2c/\n\nThis tutorial shows you how to connect Raspberry Pi and Arduino using I2C communication, how to configure it. Linking them does not require your USB port.\n\nOther means of connecting:\n\nSerial with GPIO: http://blog.oscarliang.net/raspberry-pi-and-arduino-connected-serial-gpio/\nUsing USB Cable: http://blog.oscarliang.net/connect-raspberry-pi-and-arduino-usb-cable/",
+  "fps": 30,
+  "width": 960,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 453,
+  "n_cuts": 0,
+  "frames_asset": "a7OrsBZK75Q.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/a7OrsBZK75Q.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 3,
+    "video_bytes": 2940661,
+    "dl_mbps": 0.9
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 20200
+}
