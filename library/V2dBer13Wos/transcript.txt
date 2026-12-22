@@ -1,0 +1,26 @@
+[   0.00] Here are five reasons to upgrade to ELIRS4.x.
+[   4.36] One is smarter dynamic power.
+[   6.44] It adjusts your transmitter power based on your link quality
+[   9.52] instead of constantly using maximum output,
+[  12.04] helping reduce interference and improve radio battery life.
+[  15.44] Two, automatic Gemini antenna switching.
+[  18.76] If you're using Gemini hardware,
+[  20.32] ELIRS automatically manages Gemini antennas one and two
+[  24.16] or switching modes for you.
+[  25.72] Three, faster, more reliable telemetry.
+[  28.96] That's GPS data, battery voltage, RSSI, et cetera.
+[  32.76] And they even update more quickly
+[  34.36] with fewer sensor lost warnings.
+[  36.16] Four, more packet ray options.
+[  38.44] This is especially useful with ELIR1121 hardware
+[  41.84] like GemX giving you more flexibility
+[  44.40] depending on whether you prioritize latency,
+[  46.88] reliability, or long range flying.
+[  48.68] And five, more flexible army.
+[  51.64] You are no longer forced to use channel five
+[  53.72] as your arm switch provided you are using
+[  56.08] a compatible version of ITX.
+[  57.84] And that said, if you're still using ELIRS3.x
+[  60.76] and everything works,
+[  61.88] and none of these upgrade to benefit you, stay where you are.
+[  64.84] Which version of ELIRS are you using?
