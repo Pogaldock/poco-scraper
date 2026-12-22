@@ -1,11 +1,3 @@
-[11:59:03] lane 1: start 8ix5aciUgME
-[11:59:03] [L1] download start
-[11:59:14] [L3] release: upload failed for 5-8ufkJs4kQ.zip
-[11:59:14] [L3] frames: release upload failed for 5-8ufkJs4kQ; pack kept in packs_pending/
-[11:59:15] [L3] done 5-8ufkJs4kQ (frames=867 fps=10, cuts=0, release=no, audio=yes)
-[11:59:16] lane 4: start 8ivL3fL-nss
-[11:59:16] [L4] download start
-[11:59:18] clean; gap->10s
 [11:59:21] [L2] note: 429 on subtitles only; video kept
 [11:59:21] [L2] building frames for 4y1hd4iQeeg
 [11:59:29] lane 3: start 8i0onmuzKfo
@@ -58,3 +50,11 @@
 [12:01:05] [L3] note: 429 on subtitles only; video kept
 [12:01:05] lane 2: start 8UyEdTWDFqY
 [12:01:05] [L3] building frames for 8cIWZ1xOzJo
+[12:01:05] [L2] download start
+[12:01:15] [L3] release: upload failed for 8cIWZ1xOzJo.zip
+[12:01:15] [L3] frames: release upload failed for 8cIWZ1xOzJo; pack kept in packs_pending/
+[12:01:16] [L3] done 8cIWZ1xOzJo (frames=319 fps=10, cuts=0, release=no, audio=yes)
+[12:01:18] lane 4: start 8Q1-7QvOfGY
+[12:01:18] [L4] download start
+[12:01:20] [L1] building frames for 8boF-1pS0wg
+[12:01:20] clean; gap->10s
