@@ -1,16 +1,3 @@
-[11:41:37] [L2] building frames for 6gurTiDtUac
-[11:41:43] [L2] release: upload failed for 6gurTiDtUac.zip
-[11:41:43] [L2] frames: release upload failed for 6gurTiDtUac; pack kept in packs_pending/
-[11:41:43] [L2] done 6gurTiDtUac (frames=88 fps=10, cuts=0, release=no, audio=yes)
-[11:41:44] clean; gap->10s
-[11:41:46] [L5] building frames for 6dWqBCN__uA
-[11:41:50] lane 2: start 6ZXSUjMg81g
-[11:41:51] [L2] download start
-[11:41:59] [L5] release: upload failed for 6dWqBCN__uA.zip
-[11:41:59] [L5] frames: release upload failed for 6dWqBCN__uA; pack kept in packs_pending/
-[11:41:59] [L5] done 6dWqBCN__uA (frames=394 fps=10, cuts=0, release=no, audio=yes)
-[11:42:01] clean; gap->10s
-[11:42:06] lane 3: start 6UbPR6sH7k0
 [11:42:06] [L3] download start
 [11:42:08] [L1] building frames for 6aoBWHBkGNM
 [11:42:17] [L2] building frames for 6ZXSUjMg81g
@@ -58,3 +45,16 @@
 [11:43:38] [L2] download start
 [11:43:48] [L1] building frames for 6PF-bEbmRxc
 [11:43:53] lane 4: start 6IqB0BFNo_g
+[11:43:53] [L4] download start
+[11:43:55] [L1] release: upload failed for 6PF-bEbmRxc.zip
+[11:43:55] [L1] frames: release upload failed for 6PF-bEbmRxc; pack kept in packs_pending/
+[11:43:55] [L1] done 6PF-bEbmRxc (frames=168 fps=10, cuts=0, release=no, audio=yes)
+[11:43:55] [L3] release: upload failed for 6R9kmUeta6c.zip
+[11:43:56] [L3] frames: release upload failed for 6R9kmUeta6c; pack kept in packs_pending/
+[11:43:56] [L3] done 6R9kmUeta6c (frames=1490 fps=10, cuts=0, release=no, audio=yes)
+[11:44:02] clean; gap->10s
+[11:44:02] clean; gap->10s
+[11:44:12] [L2] note: 429 on subtitles only; video kept
+[11:44:12] [L2] building frames for 6Jj6em6qSjE
+[11:44:12] lane 1: start 6HWqgkGajfs
+[11:44:12] [L1] download start
