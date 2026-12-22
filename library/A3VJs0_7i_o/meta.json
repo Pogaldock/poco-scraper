@@ -1,0 +1,42 @@
+{
+  "id": "A3VJs0_7i_o",
+  "title": "17-03-2012 - Lucky Day Rhythm Cover",
+  "uploader": "Oscar FPV",
+  "uploader_id": "@OscarFPV",
+  "channel": "Oscar FPV",
+  "channel_id": "UCQ3OvT0ZSWxoVDjZkVNmnlw",
+  "duration": 168,
+  "view_count": 450,
+  "like_count": 11,
+  "comment_count": 1,
+  "upload_date": "20120317",
+  "webpage_url": "https://www.youtube.com/watch?v=A3VJs0_7i_o",
+  "tags": [
+    "final"
+  ],
+  "categories": [
+    "Music"
+  ],
+  "description": "",
+  "fps": 25,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1623,
+  "n_cuts": 0,
+  "frames_asset": "A3VJs0_7i_o.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 11,
+    "video_bytes": 30404132,
+    "dl_mbps": 8.11
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 20200
+}
