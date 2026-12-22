@@ -1,9 +1,3 @@
-[13:13:39] [L3] building frames for CfGC1EuLMfc
-[13:13:42] lane 2: start CeJeBa9Dojk
-[13:13:43] [L2] download start
-[13:13:46] [L3] release: upload failed for CfGC1EuLMfc.zip
-[13:13:46] [L3] frames: release upload failed for CfGC1EuLMfc; pack kept in packs_pending/
-[13:13:46] [L3] done CfGC1EuLMfc (frames=267 fps=10, cuts=0, release=no, audio=yes)
 [13:13:50] clean; gap->10s
 [13:13:52] [L1] building frames for CexzZDQN0yg
 [13:13:57] lane 3: start CdXgmMcGBC8
@@ -58,3 +52,9 @@
 [13:15:45] [L3] release: upload failed for CZD8qawREqs.zip
 [13:15:45] [L3] frames: release upload failed for CZD8qawREqs; pack kept in packs_pending/
 [13:15:45] [L3] done CZD8qawREqs (frames=230 fps=10, cuts=0, release=no, audio=yes)
+[13:15:46] [L1] release: upload failed for CZKuXgCgtfw.zip
+[13:15:46] [L1] frames: release upload failed for CZKuXgCgtfw; pack kept in packs_pending/
+[13:15:46] [L1] done CZKuXgCgtfw (frames=1025 fps=10, cuts=0, release=no, audio=yes)
+[13:15:48] clean; gap->10s
+[13:15:49] clean; gap->10s
+[13:15:55] lane 1: start G5ARA0Yo8yc
