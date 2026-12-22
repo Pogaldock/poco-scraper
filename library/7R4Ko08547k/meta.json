@@ -1,0 +1,40 @@
+{
+  "id": "7R4Ko08547k",
+  "title": "WAIT FOR THE LAST GAP😱 | FPV FREESTYLE",
+  "uploader": "ItsJackFPV",
+  "uploader_id": "@itsjackfpv",
+  "channel": "ItsJackFPV",
+  "channel_id": "UCpjUH1fu11g5qh6y6lR8Z_A",
+  "duration": 27,
+  "view_count": 81656,
+  "like_count": 1458,
+  "comment_count": 24,
+  "upload_date": "20250427",
+  "webpage_url": "https://www.youtube.com/watch?v=7R4Ko08547k",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 274,
+  "n_cuts": 0,
+  "frames_asset": "7R4Ko08547k.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 3,
+    "video_bytes": 5047043,
+    "dl_mbps": 1.68
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 309000
+}
