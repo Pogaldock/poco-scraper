@@ -1,0 +1,40 @@
+{
+  "id": "1Hyq3ZKFlxo",
+  "title": "Most people quit at the first sign of resistance",
+  "uploader": "Dan Koe",
+  "uploader_id": "@DanKoeTalks",
+  "channel": "Dan Koe",
+  "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+  "duration": 16,
+  "view_count": 22428,
+  "like_count": 2863,
+  "comment_count": 21,
+  "upload_date": "20230210",
+  "webpage_url": "https://www.youtube.com/watch?v=1Hyq3ZKFlxo",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 151,
+  "n_cuts": 0,
+  "frames_asset": "1Hyq3ZKFlxo.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 2,
+    "video_bytes": 608345,
+    "dl_mbps": 0.19
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1460000
+}
