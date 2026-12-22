@@ -1,0 +1,40 @@
+{
+  "id": "9nd6--RTSBA",
+  "title": "Flying With Tree",
+  "uploader": "MCK FPV",
+  "uploader_id": "@MCKFPV",
+  "channel": "MCK FPV",
+  "channel_id": "UCFJdwOewIZBv3dDJmhtVn1g",
+  "duration": 139,
+  "view_count": 1280,
+  "like_count": 43,
+  "comment_count": 6,
+  "upload_date": "20170725",
+  "webpage_url": "https://www.youtube.com/watch?v=9nd6--RTSBA",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Race Setup:\n\n-Vector VX-04 Stretch\n-Cobra 2207-2600KV\n-HobbyWing 40A 4in1\n-Foxeer Arrow V3 (2.1 lens)\n-Raceflight Revolt F4 \n-Tattu 1550 95C\n-Gemfan 5152\n-Futaba 18SZ (2001 sbus receiver)\n\nFreeStyle Setup:\n\n-Vector VX-03(X frame)\n-Cobra 2207-2600KV\n-HW 40A 4in1\n-Foxeer Arrow V3 (2.1 lens)\n-Raceflight Revolt F4 \n-Tattu 1550 95C\n-HQ 5x4.3x3 v1s\n-Futaba 18SZ (2001 sbus receiver)\n-Fatshark Dom HD V2\n-La Forge V2\n\nThanks all my sponsor!!",
+  "fps": 60,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1372,
+  "n_cuts": 0,
+  "frames_asset": "9nd6--RTSBA.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 25,
+    "video_bytes": 61011316,
+    "dl_mbps": 14.79
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 84000
+}
