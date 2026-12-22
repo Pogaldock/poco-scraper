@@ -1,0 +1,18 @@
+[   0.00] Do you want a tiny powerful brain for your DIY drone?
+[   3.28] Check out the Shao ESP32S3 from Seat Studio and their lineup of cute,
+[   7.60] thumb-sized microcontroller boards.
+[   9.68] Size and efficiency are key in a micro drone and this board nails both.
+[  13.60] We'll bridge battery power with short wires and mount it using pin headers,
+[  17.36] keeping orientation in mind.
+[  19.04] I chose it for its small size of 21 by 17 millimeters perfect for flight,
+[  23.84] but despite its size, it runs two cores and packs plenty of processing power to
+[  27.92] juggle running the drones firmware.
+[  30.32] With built-in low latency Wi-Fi, it handles real-time control without extra modules,
+[  34.80] unlike my mini Arduino FPV drone project from 2024.
+[  38.56] Another big plus, the built-in battery management system lets it run directly off a battery
+[  42.80] that you can charge by a USB-C. Plus, it's low 100 milliamp power draw helps
+[  47.60] extend flight time, critical for the lightweight drone.
+[  50.24] It's the perfect fit, minimal, powerful, and efficient.
+[  53.12] You'll see the compact flight controller stack and action in the ESP fly drone
+[  56.96] scene on my page to buy the board I've linked different stores in the
+[  60.24] description below this video, so check it out.

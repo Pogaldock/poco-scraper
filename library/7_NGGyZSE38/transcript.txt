@@ -1,0 +1,6 @@
+[   0.00] Now, power and battery, we're going to make sure that on-board ADC is selected for voltage meter setup.
+[   8.00] And this is a little tip for people that have a long range FPV drum.
+[  14.00] Such as the X7 right here, I can run two different types of batteries.
+[  18.00] I can run, say, a 6s 5000 milliamp LiPo, or I can run something like a 6s 10 AH Lyon.
+[  26.00] Now, Lyon has a low resting voltage bottom end that is lower voltage than a LiPo.
+[  34.00] So, from the factory, you're going to get stuff set up to run on LiPos.
