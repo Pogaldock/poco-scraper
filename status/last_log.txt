@@ -1,9 +1,3 @@
-[13:36:19] [L3] download start
-[13:36:19] [L4] release: upload failed for I-jB2hMFPh0.zip
-[13:36:19] [L4] frames: release upload failed for I-jB2hMFPh0; pack kept in packs_pending/
-[13:36:19] [L4] done I-jB2hMFPh0 (frames=1442 fps=10, cuts=0, release=no, audio=yes)
-[13:36:22] clean; gap->10s
-[13:36:22] [L2] building frames for HyiNjh35luo
 [13:36:33] lane 4: start HvcLWYZ-63Y
 [13:36:34] [L4] download start
 [13:36:34] [L1] note: 429 on subtitles only; video kept
@@ -58,3 +52,9 @@
 [13:38:04] [L3] note: 429 on subtitles only; video kept
 [13:38:05] [L3] building frames for HnoaHx-r7wQ
 [13:38:05] lane 1: start HjbLNSdScGU
+[13:38:05] [L1] download start
+[13:38:15] [L3] release: upload failed for HnoaHx-r7wQ.zip
+[13:38:15] [L3] frames: release upload failed for HnoaHx-r7wQ; pack kept in packs_pending/
+[13:38:15] [L3] done HnoaHx-r7wQ (frames=300 fps=10, cuts=0, release=no, audio=yes)
+[13:38:17] clean; gap->10s
+[13:38:22] lane 2: start HjYyyrRzjGg
