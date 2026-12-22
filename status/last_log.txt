@@ -1,12 +1,3 @@
-[12:16:38] lane 4: start 75uMqYWt544
-[12:16:39] [L4] download start
-[12:16:40] [L3] note: 429 on subtitles only; video kept
-[12:16:40] [L3] building frames for 76dX4wnLs0g
-[12:16:41] clean; gap->10s
-[12:16:49] [L3] release: upload failed for 76dX4wnLs0g.zip
-[12:16:49] [L3] frames: release upload failed for 76dX4wnLs0g; pack kept in packs_pending/
-[12:16:50] [L3] done 76dX4wnLs0g (frames=376 fps=10, cuts=0, release=no, audio=yes)
-[12:16:51] clean; gap->10s
 [12:16:52] [L2] building frames for 76AA0WDObyA
 [12:16:57] lane 1: start 7-uHiNGOuqI
 [12:16:57] [L1] download start
@@ -58,3 +49,12 @@
 [12:18:24] lane 3: start A_elDvJ-pR4
 [12:18:24] [L3] download start
 [12:18:27] clean; gap->10s
+[12:18:37] [L2] note: 429 on subtitles only; video kept
+[12:18:37] [L2] building frames for Aa0R-eHBfnU
+[12:18:38] lane 1: start A_R7mUa7uzM
+[12:18:38] [L1] download start
+[12:18:45] [L2] release: upload failed for Aa0R-eHBfnU.zip
+[12:18:45] [L2] frames: release upload failed for Aa0R-eHBfnU; pack kept in packs_pending/
+[12:18:46] [L2] done Aa0R-eHBfnU (frames=259 fps=10, cuts=0, release=no, audio=yes)
+[12:18:47] clean; gap->10s
+[12:18:52] lane 2: start AZhWy-rJY1Q
