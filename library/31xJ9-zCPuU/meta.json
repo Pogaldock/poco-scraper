@@ -1,0 +1,40 @@
+{
+  "id": "31xJ9-zCPuU",
+  "title": "Almond Harvest is going well...",
+  "uploader": "North Wind Aerial",
+  "uploader_id": "@NorthWindAerial",
+  "channel": "North Wind Aerial",
+  "channel_id": "UCec13hXVI666V1Wd1e3DTMA",
+  "duration": 13,
+  "view_count": 1907,
+  "like_count": 22,
+  "comment_count": 3,
+  "upload_date": "20240829",
+  "webpage_url": "https://www.youtube.com/watch?v=31xJ9-zCPuU",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 133,
+  "n_cuts": 0,
+  "frames_asset": "31xJ9-zCPuU.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 2,
+    "video_bytes": 3669446,
+    "dl_mbps": 1.13
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 18800
+}
