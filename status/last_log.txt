@@ -1,7 +1,3 @@
-[13:27:48] [L2] frames: release upload failed for EtWPS27w7vY; pack kept in packs_pending/
-[13:27:48] [L2] done EtWPS27w7vY (frames=346 fps=10, cuts=0, release=no, audio=yes)
-[13:27:49] [L5] building frames for EsNBhaU4gNg
-[13:27:50] clean; gap->10s
 [13:27:57] lane 2: start EnLdEbBxesc
 [13:27:57] [L5] release: upload failed for EsNBhaU4gNg.zip
 [13:27:57] [L2] download start
@@ -58,3 +54,7 @@
 [13:29:48] [L5] release: upload failed for EjQIWYhkxi0.zip
 [13:29:48] [L5] frames: release upload failed for EjQIWYhkxi0; pack kept in packs_pending/
 [13:29:49] [L5] done EjQIWYhkxi0 (frames=1482 fps=10, cuts=0, release=no, audio=yes)
+[13:29:54] clean; gap->10s
+[13:29:55] clean; gap->10s
+[13:29:59] lane 1: start EadU81PgeIA
+[13:29:59] [L1] download start
