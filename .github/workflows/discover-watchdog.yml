@@ -71,7 +71,9 @@ jobs:
         if: steps.check.outputs.all_done == 'yes'
         run: |
           dirs=""
-          for shard in $(python3 -c "import json;print(' '.join(json.load(open('discovery/shards.json'))))"); do
+          # Merge the live shards AND the archived ones (22 Dec: s1-s10 were stopped and their
+          # remaining work re-split into a pool p1-p10; their finds stay in their branches).
+          for shard in $(python3 -c "import json,os;a=json.load(open('discovery/archived_shards.json')) if os.path.exists('discovery/archived_shards.json') else [];print(' '.join(list(json.load(open('discovery/shards.json')))+a))"); do
             mkdir -p "m/$shard"; git fetch -q --depth=1 origin "discovery-$shard"
             git --work-tree="m/$shard" checkout FETCH_HEAD -- . && git reset -q; dirs="$dirs m/$shard"
           done

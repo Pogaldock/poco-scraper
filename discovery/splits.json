@@ -54,5 +54,90 @@
   "baseline_done": 3292,
   "baseline_channels": 218378,
   "baseline_with_subs": 108916
+ },
+ "pool": {
+  "baseline_done": 20720,
+  "split_at": "2026-12-22T09:20Z",
+  "note": "s1-s10 stopped after saving; their remaining 8,068 phrases re-split by crc32 % 10 into p1-p10"
+ },
+ "p1": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
+ },
+ "p2": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
+ },
+ "p3": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
+ },
+ "p4": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
+ },
+ "p5": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
+ },
+ "p6": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
+ },
+ "p7": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
+ },
+ "p8": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
+ },
+ "p9": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
+ },
+ "p10": {
+  "group": "pool",
+  "parts": 10,
+  "split_at": "2026-12-22T09:20Z",
+  "baseline_done": 20720,
+  "baseline_channels": 0,
+  "baseline_with_subs": 0
  }
 }
