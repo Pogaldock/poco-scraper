@@ -49,7 +49,7 @@
   "frames_asset": "3kDhj7fzWQk.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 33,
     "render_s": 15,
@@ -100,5 +100,6 @@
       "end_time": 105
     }
   ],
-  "channel_follower_count": 16300
+  "channel_follower_count": 16300,
+  "transcript_lang": ""
 }
