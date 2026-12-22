@@ -1,7 +1,3 @@
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-[00:49:23] push failed (will retry next cycle)
-[00:49:24] download start
 [00:49:48] note: 429 on subtitles only; video kept
 [00:49:49] building frames for JWxKDrtUUO4
 [00:49:56] done JWxKDrtUUO4 (frames=120 fps=10, cuts=0, release=yes, audio=yes)
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:00:24] building frames for IV9McJbl6Ds
 [01:00:36] done IV9McJbl6Ds (frames=225 fps=10, cuts=0, release=yes, audio=yes)
 [01:00:36] clean; gap->12s
+[01:00:45] download start
+[01:01:13] building frames for IV10iryjtm0
+[01:01:37] done IV10iryjtm0 (frames=1138 fps=10, cuts=0, release=yes, audio=yes)
+[01:01:37] clean; gap->12s
