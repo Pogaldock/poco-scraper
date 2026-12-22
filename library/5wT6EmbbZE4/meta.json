@@ -1,0 +1,40 @@
+{
+  "id": "5wT6EmbbZE4",
+  "title": "Roided out Phantom",
+  "uploader": "Mr Steele",
+  "uploader_id": "@MrSteeleFPV",
+  "channel": "Mr Steele",
+  "channel_id": "UCQEqPV0AwJ6mQYLmSO0rcNA",
+  "duration": 18,
+  "view_count": 27484,
+  "like_count": 1102,
+  "comment_count": 43,
+  "upload_date": "20221021",
+  "webpage_url": "https://www.youtube.com/watch?v=5wT6EmbbZE4",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 169,
+  "n_cuts": 0,
+  "frames_asset": "5wT6EmbbZE4.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 2,
+    "video_bytes": 3511735,
+    "dl_mbps": 0.97
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 562000
+}
