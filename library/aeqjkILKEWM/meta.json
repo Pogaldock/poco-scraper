@@ -6,7 +6,7 @@
   "channel": "WildDrone",
   "channel_id": "UCVuFY771hjeed1RWqMXHCEw",
   "duration": 14,
-  "view_count": 5639495,
+  "view_count": 5639494,
   "like_count": 14656,
   "comment_count": 239,
   "upload_date": "20260604",
@@ -37,12 +37,12 @@
   "n_frames": 140,
   "n_cuts": 0,
   "frames_asset": "aeqjkILKEWM.zip",
-  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/aeqjkILKEWM.zip",
+  "frames_url": "",
   "video_kept_on_phone": true,
   "transcript_status": "pending",
   "timings": {
     "download_s": 27,
-    "render_s": 2,
+    "render_s": 1,
     "video_bytes": 2368024,
     "dl_mbps": 0.7
   },

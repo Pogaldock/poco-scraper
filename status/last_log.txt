@@ -1,11 +1,3 @@
-[09:25:12] [L2] building frames for bH3-hv0tz4Q
-[09:25:23] lane 4: start cand_b41Nt_nFaww
-[09:25:23] [L4] download start
-[09:25:30] [L3] note: 429 on subtitles only; video kept
-[09:25:30] [L3] building frames for bCDP1ORydAI
-[09:25:37] lane 5: start cand_b-YlyO2lX-M
-[09:25:37] [L2] done bH3-hv0tz4Q (frames=1156 fps=10, cuts=0, release=yes, audio=yes)
-[09:25:38] [L5] download start
 [09:25:39] [L1] building frames for b9VYNqmciio
 [09:25:40] clean; gap->10s
 [09:25:53] [L4] note: 429 on subtitles only; video kept
@@ -58,3 +50,11 @@
 [09:28:01] lane 4: start cand_aAK8sUwsKvE
 [09:28:01] [L4] download start
 [09:28:04] clean; gap->10s
+[09:28:13] [L2] done aCf8scSexoQ (frames=460 fps=10, cuts=0, release=yes, audio=yes)
+[09:28:15] lane 1: start cand_aAJ72lBS-Ks
+[09:28:15] [L1] download start
+[09:28:17] clean; gap->10s
+[09:28:18] [L3] building frames for aeqjkILKEWM
+[09:28:23] [L3] release: upload failed for aeqjkILKEWM.zip
+[09:28:23] [L3] frames: release upload failed for aeqjkILKEWM; pack kept in packs_pending/
+[09:28:23] [L3] done aeqjkILKEWM (frames=140 fps=10, cuts=0, release=no, audio=yes)
