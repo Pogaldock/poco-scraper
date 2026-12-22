@@ -1,0 +1,40 @@
+{
+  "id": "G9cUuVR3WFU",
+  "title": "2023 setup almost there",
+  "uploader": "Mr Steele",
+  "uploader_id": "@MrSteeleFPV",
+  "channel": "Mr Steele",
+  "channel_id": "UCQEqPV0AwJ6mQYLmSO0rcNA",
+  "duration": 19,
+  "view_count": 26392,
+  "like_count": 1273,
+  "comment_count": 69,
+  "upload_date": "20230103",
+  "webpage_url": "https://www.youtube.com/watch?v=G9cUuVR3WFU",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 185,
+  "n_cuts": 0,
+  "frames_asset": "G9cUuVR3WFU.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 3,
+    "video_bytes": 4253974,
+    "dl_mbps": 1.17
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 562000
+}
