@@ -1,0 +1,40 @@
+{
+  "id": "H7hlY3mcE3s",
+  "title": "DJI mini 3 pro - vertical video - Dover Sea Safari",
+  "uploader": "Drone Wilder",
+  "uploader_id": "@dronewilder5234",
+  "channel": "Drone Wilder",
+  "channel_id": "UCfJ6Ro31BEnj5qCd-ayI6LA",
+  "duration": 15,
+  "view_count": 2556,
+  "like_count": 52,
+  "comment_count": 1,
+  "upload_date": "20220718",
+  "webpage_url": "https://www.youtube.com/watch?v=H7hlY3mcE3s",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 149,
+  "n_cuts": 0,
+  "frames_asset": "H7hlY3mcE3s.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 2,
+    "video_bytes": 1915743,
+    "dl_mbps": 0.46
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 38000
+}

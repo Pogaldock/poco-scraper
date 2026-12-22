@@ -1,18 +1,3 @@
-[13:44:30] lane 4: start HGDkTmfuiAg
-[13:44:30] [L4] download start
-[13:44:31] [L3] release: upload failed for HM9O-dkl6Ek.zip
-[13:44:31] [L3] frames: release upload failed for HM9O-dkl6Ek; pack kept in packs_pending/
-[13:44:32] [L3] done HM9O-dkl6Ek (frames=1404 fps=10, cuts=0, release=no, audio=yes)
-[13:44:33] clean; gap->10s
-[13:44:33] [L1] release: upload failed for HLxOIItUM10.zip
-[13:44:33] [L1] frames: release upload failed for HLxOIItUM10; pack kept in packs_pending/
-[13:44:33] [L1] done HLxOIItUM10 (frames=62 fps=10, cuts=0, release=no, audio=yes)
-[13:44:42] clean; gap->10s
-[13:44:44] lane 1: start HFAnE953YTo
-[13:44:44] [L1] download start
-[13:44:47] [L2] building frames for HImTnc8F5G8
-[13:44:54] [L2] release: upload failed for HImTnc8F5G8.zip
-[13:44:54] [L2] frames: release upload failed for HImTnc8F5G8; pack kept in packs_pending/
 [13:44:54] [L4] building frames for HGDkTmfuiAg
 [13:44:54] [L2] done HImTnc8F5G8 (frames=306 fps=10, cuts=0, release=no, audio=yes)
 [13:44:56] clean; gap->10s
@@ -58,3 +43,18 @@
 [13:46:26] [L5] download start
 [13:46:28] clean; gap->10s
 [13:46:30] [L2] building frames for HAmPJ0CGZbU
+[13:46:44] lane 1: start H2bGPhxo0vA
+[13:46:45] [L1] download start
+[13:46:47] [L3] building frames for H7hlY3mcE3s
+[13:46:51] [L2] release: upload failed for HAmPJ0CGZbU.zip
+[13:46:51] [L2] frames: release upload failed for HAmPJ0CGZbU; pack kept in packs_pending/
+[13:46:52] [L2] done HAmPJ0CGZbU (frames=807 fps=10, cuts=0, release=no, audio=yes)
+[13:46:54] clean; gap->10s
+[13:46:54] [L3] release: upload failed for H7hlY3mcE3s.zip
+[13:46:54] [L3] frames: release upload failed for H7hlY3mcE3s; pack kept in packs_pending/
+[13:46:55] [L3] done H7hlY3mcE3s (frames=149 fps=10, cuts=0, release=no, audio=yes)
+[13:46:56] [L4] release: upload failed for HDX9cSK2jyk.zip
+[13:46:56] [L4] frames: release upload failed for HDX9cSK2jyk; pack kept in packs_pending/
+[13:46:56] [L4] done HDX9cSK2jyk (frames=1523 fps=10, cuts=0, release=no, audio=yes)
+[13:46:59] [L5] building frames for H3NPQM6C69w
+[13:47:00] lane 2: start H2Gv6_af7Ww
