@@ -1,0 +1,35 @@
+name: channel-stats
+# Subscriber + video counts for every discovered channel (1.42M), from channel page headers,
+# no API quota. 10 runners, each saves every 2 min to branch stats-out-p<n> and resumes from it.
+on:
+  workflow_dispatch:
+    inputs:
+      threads:
+        default: "12"
+      minutes:
+        description: "Stop searching after this many minutes (saves first)"
+        default: "300"
+permissions:
+  contents: write
+concurrency:
+  group: channel-stats
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: stats
+      - name: Read channel counts (saves every 2 min)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          curl -sfL -o ids.txt "https://raw.githubusercontent.com/${{ github.repository }}/stats-all-ids/ids.txt"
+          wc -l ids.txt
+          python3 stats/channel_stats_run.py ids.txt ${{ matrix.part }} 10 ${{ inputs.threads }} ${{ inputs.minutes }}
