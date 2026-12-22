@@ -1,0 +1,6 @@
+# 2026-12-22T00:35:04Z  find_cookies
+2026-12-22T00:34:57Z  lines=6  login=[]  /data/data/com.termux/files/home/poco-scraper/commands/find_cookies.sh
+2026-12-22T00:35:04Z  lines=0  login=[]  /data/data/com.termux/files/home/poco-scraper/commands/out/find_cookies.out
+2026-12-22T00:34:54Z  lines=20  login=[__Secure-3PSID ]  /data/data/com.termux/files/home/poco-scraper/runner/cookies.txt
+2026-12-20T21:56:02Z  lines=29  login=[APISID HSID LOGIN_INFO SAPISID SID SSID __Secure-1PSID __Secure-3PSID ]  /data/data/com.termux/files/home/storage/shared/Download/www.youtube.com_cookies.txt
+# exit=0
