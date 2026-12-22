@@ -1,4 +1,3 @@
-Please move or remove them before you merge.
 Aborting
 fatal: Cannot fast-forward your working tree.
 After making sure that you saved anything precious from
@@ -58,3 +57,4 @@ Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/l
 [23:58:30] clean; gap->12s
 [23:59:07] running command: proc_diag
 [00:00:51] clean; gap->12s
+[00:01:52] clean; gap->12s
