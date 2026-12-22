@@ -1,0 +1,47 @@
+{
+  "id": "EWZDORJvbwE",
+  "title": "I did NOT expect this drone launch...",
+  "uploader": "NarekFPV",
+  "uploader_id": "@NarekFPV",
+  "channel": "NarekFPV",
+  "channel_id": "UCUGSwFVlensnO5J0XjVqOOw",
+  "duration": 8,
+  "view_count": 42185,
+  "like_count": 622,
+  "comment_count": 5,
+  "upload_date": "20260217",
+  "webpage_url": "https://www.youtube.com/watch?v=EWZDORJvbwE",
+  "tags": [
+    "drone",
+    "fpv drone",
+    "tinywhoop",
+    "DJI",
+    "DJI Drone",
+    "FPV"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "I just wanted to fly my tinywhoop drone on the balcony, but what happened next was the most unexpected thing ever happened to me! I guess it's better to try some DJI drone next time…",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 80,
+  "n_cuts": 0,
+  "frames_asset": "EWZDORJvbwE.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 1,
+    "video_bytes": 2683096,
+    "dl_mbps": 0.72
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 30200
+}
