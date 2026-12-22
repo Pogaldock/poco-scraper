@@ -1,0 +1,40 @@
+{
+  "id": "l64e0oJkqGo",
+  "title": "Worlds fastest drone design",
+  "uploader": "biggsy_fpv",
+  "uploader_id": "@biggsy_fpv",
+  "channel": "biggsy_fpv",
+  "channel_id": "UCk9HwhCSqkDZkiJy8-hHPxA",
+  "duration": 33,
+  "view_count": 46650,
+  "like_count": null,
+  "comment_count": null,
+  "upload_date": "20260923",
+  "webpage_url": "https://www.youtube.com/watch?v=l64e0oJkqGo",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 258,
+  "n_cuts": 0,
+  "frames_asset": "l64e0oJkqGo.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/l64e0oJkqGo.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 3,
+    "video_bytes": 617836,
+    "dl_mbps": 0.19
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 23000
+}
