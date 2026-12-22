@@ -1,0 +1,23 @@
+# 2026-12-22T00:32:13Z  diag_botcheck
+== yt-dlp 2026.12.18.232715
+== PO token server (bgutil on 4416)
+procs: 1   http: 400
+== cookies.txt (names only, never values)
+bytes: 2287  lines: 20  modified: 2026-12-22T00:31:59Z
+youtube lines: 17
+SID:0 HSID:0 SSID:0 APISID:0 SAPISID:0 __Secure-1PSID:0 __Secure-3PSID:1 LOGIN_INFO:0 __Secure-1PSIDTS:1 __Secure-3PSIDTS:1 
+malformed lines: 0
+== test A: WITH cookies (on a copy, so the real file is not rewritten)
+[debug] [youtube] [pot] PO Token Providers: bgutil:http-2.0.2 (external), bgutil:script-node-2.0.2 (external, unavailable), bgutil:script-deno-2.0.2 (external, 
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to
+[youtube] jNQXAC9IVRw: Downloading visionos player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] jNQXAC9IVRw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+== test B: WITHOUT cookies
+[debug] [youtube] [pot] PO Token Providers: bgutil:http-2.0.2 (external), bgutil:script-node-2.0.2 (external, unavailable), bgutil:script-deno-2.0.2 (external, 
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to
+[youtube] jNQXAC9IVRw: Downloading visionos player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] jNQXAC9IVRw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+== processes now: runner 3, yt-dlp 0
+# exit=0
