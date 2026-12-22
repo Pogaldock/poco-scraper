@@ -1,0 +1,4 @@
+[   0.00] I started with a 5kg load cell for motors that barely lived a few grams.
+[   4.40] Noise drowned out the signal, so I dropped to a 100g sensor and designed a new enclosure.
+[   9.84] The biggest surprise came when the 3D printed toroidal props went up against commercial blades.
+[  15.44] The results weren't what I expected. The full video reveals everything.

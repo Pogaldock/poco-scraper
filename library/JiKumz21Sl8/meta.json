@@ -35,7 +35,7 @@
   "frames_asset": "JiKumz21Sl8.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 30,
     "render_s": 9,
@@ -45,5 +45,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 130000
+  "channel_follower_count": 130000,
+  "transcript_lang": ""
 }

@@ -1,0 +1,6 @@
+[   0.05] This will make or break getting your receiver to work with your radio. So if you don't have your
+[   7.41] Serial set up right or serial Rx is not checked on the right port the receiver will not show up
+[  14.45] Inside the receiver menu once we get down there you won't see sticks moving channel maps moving
+[  20.21] So that's very important that we have the right you are selecting and we're gonna go back to the ports
+[  25.19] Because we're gonna talk about that serial Rx right here. The serial Rx is on you are two
+[  30.07] So you can see here in my menu you are two is on
