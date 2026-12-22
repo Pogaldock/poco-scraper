@@ -1,10 +1,3 @@
-[01:05:02] [L4] download start
-[01:05:04] [L1] done HXuV65jT960 (frames=285 fps=10, cuts=0, release=yes, audio=yes)
-[01:05:08] clean; gap->12s
-[01:05:08] [L2] done HbUVa1IUfFs (frames=924 fps=10, cuts=0, release=yes, audio=yes)
-[01:05:18] [L3] note: 429 on subtitles only; video kept
-[01:05:19] [L3] building frames for HUVCzEceIPo
-[01:05:24] clean; gap->12s
 [01:05:25] lane 1: start cand_HMf9XZxAep4
 [01:05:25] [L1] download start
 [01:05:27] [L4] building frames for HMhk4o40cXY
@@ -58,3 +51,10 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:07:11] push failed (will retry next cycle)
 [01:07:17] lane 4: start cand_GzCkfmVwfhU
 [01:07:17] [L4] download start
+[01:07:29] [L1] done H9xEIE0iXcY (frames=377 fps=10, cuts=0, release=yes, audio=yes)
+[01:07:32] clean; gap->12s
+[01:07:32] [L3] note: 429 on subtitles only; video kept
+[01:07:32] [L3] building frames for H3GBM1kWubI
+[01:07:34] [L2] done HCFld4qpMyk (frames=979 fps=10, cuts=0, release=yes, audio=yes)
+[01:07:36] lane 1: start cand_GvdA3Be8-jo
+[01:07:37] [L1] download start
