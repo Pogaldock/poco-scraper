@@ -1,9 +1,3 @@
-[10:34:01] [L1] building frames for zZBdVk3KFTk
-[10:34:10] lane 3: start cand_zHlziqp0nFY
-[10:34:10] [L3] download start
-[10:34:15] [L1] release: upload failed for zZBdVk3KFTk.zip
-[10:34:15] [L1] frames: release upload failed for zZBdVk3KFTk; pack kept in packs_pending/
-[10:34:15] [L1] done zZBdVk3KFTk (frames=1198 fps=10, cuts=0, release=no, audio=yes)
 [10:34:16] clean; gap->10s
 [10:34:20] [L2] note: 429 on subtitles only; video kept
 [10:34:21] [L2] building frames for zV76ndz-ZUA
@@ -58,3 +52,9 @@
 [10:36:00] clean; gap->10s
 [10:36:01] clean; gap->10s
 [10:36:04] [L2] building frames for ykoNC04JrZE
+[10:36:11] lane 1: start cand_yXXXcmF5UZo
+[10:36:11] [L1] download start
+[10:36:12] [L2] release: upload failed for ykoNC04JrZE.zip
+[10:36:12] [L2] frames: release upload failed for ykoNC04JrZE; pack kept in packs_pending/
+[10:36:12] [L2] done ykoNC04JrZE (frames=242 fps=10, cuts=0, release=no, audio=yes)
+[10:36:13] clean; gap->10s
