@@ -1,14 +1,3 @@
-[11:36:52] lane 1: start 3SqBdi5DIaE
-[11:36:52] [L1] download start
-[11:36:55] [L4] building frames for 3UpsYJwIjoE
-[11:37:02] [L5] building frames for 3SrkhXDdqd4
-[11:37:10] lane 2: start 3NZm7KkdWzc
-[11:37:10] [L2] download start
-[11:37:20] [L5] release: upload failed for 3SrkhXDdqd4.zip
-[11:37:20] [L5] frames: release upload failed for 3SrkhXDdqd4; pack kept in packs_pending/
-[11:37:20] [L5] done 3SrkhXDdqd4 (frames=600 fps=10, cuts=0, release=no, audio=yes)
-[11:37:24] clean; gap->10s
-[11:37:25] [L4] release: upload failed for 3UpsYJwIjoE.zip
 [11:37:25] [L4] frames: release upload failed for 3UpsYJwIjoE; pack kept in packs_pending/
 [11:37:25] [L4] done 3UpsYJwIjoE (frames=1633 fps=10, cuts=0, release=no, audio=yes)
 [11:37:30] [L1] building frames for 3SqBdi5DIaE
@@ -58,3 +47,14 @@
 [11:39:02] lane 1: start 36IzsIZc17U
 [11:39:02] [L1] download start
 [11:39:04] clean; gap->10s
+[11:39:13] [L3] building frames for 39Gp2O0iGpY
+[11:39:15] [L5] release: upload failed for 3D6mGVntegE.zip
+[11:39:15] [L5] frames: release upload failed for 3D6mGVntegE; pack kept in packs_pending/
+[11:39:15] [L5] done 3D6mGVntegE (frames=787 fps=10, cuts=0, release=no, audio=yes)
+[11:39:17] lane 2: start 35sv4mK0k2s
+[11:39:17] [L2] download start
+[11:39:19] [L3] release: upload failed for 39Gp2O0iGpY.zip
+[11:39:19] [L3] frames: release upload failed for 39Gp2O0iGpY; pack kept in packs_pending/
+[11:39:19] [L3] done 39Gp2O0iGpY (frames=170 fps=10, cuts=0, release=no, audio=yes)
+[11:39:20] job 39Gp2O0iGpY.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
+[11:39:20] clean; gap->10s
