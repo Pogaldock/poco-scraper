@@ -1,19 +1,3 @@
-[10:38:19] [L4] download start
-[10:38:26] [L3] release: upload failed for xzoLadHRefE.zip
-[10:38:26] [L3] frames: release upload failed for xzoLadHRefE; pack kept in packs_pending/
-[10:38:26] [L3] done xzoLadHRefE (frames=183 fps=10, cuts=0, release=no, audio=yes)
-[10:38:31] clean; gap->10s
-[10:38:36] [L1] release: upload failed for y1jHaEYLJFo.zip
-[10:38:37] [L1] frames: release upload failed for y1jHaEYLJFo; pack kept in packs_pending/
-[10:38:37] [L1] done y1jHaEYLJFo (frames=1775 fps=10, cuts=0, release=no, audio=yes)
-[10:38:37] lane 3: start cand_xmZRZeY4lYs
-[10:38:38] [L3] download start
-[10:38:40] clean; gap->10s
-[10:38:41] [L2] building frames for xyc5gcR3488
-[10:38:48] [L4] building frames for xqkfCKnPjEw
-[10:38:53] lane 1: start cand_xfFegMvhAb0
-[10:38:54] [L1] download start
-[10:38:55] [L2] release: upload failed for xyc5gcR3488.zip
 [10:38:55] [L2] frames: release upload failed for xyc5gcR3488; pack kept in packs_pending/
 [10:38:56] [L2] done xyc5gcR3488 (frames=593 fps=10, cuts=0, release=no, audio=yes)
 [10:39:01] clean; gap->10s
@@ -58,3 +42,19 @@
 [10:40:21] clean; gap->10s
 [10:40:21] clean; gap->10s
 [10:40:23] lane 1: start -4ZBt8pV1FA
+[10:40:23] [L1] download start
+[10:40:26] [L2] note: 429 on subtitles only; video kept
+[10:40:27] [L2] building frames for -930YZ1zRaM
+[10:40:34] [L3] building frames for -76ep-GukTs
+[10:40:37] lane 4: start -4CSIHx_U4U
+[10:40:37] [L4] download start
+[10:40:37] [L2] release: upload failed for -930YZ1zRaM.zip
+[10:40:37] [L2] frames: release upload failed for -930YZ1zRaM; pack kept in packs_pending/
+[10:40:37] [L2] done -930YZ1zRaM (frames=544 fps=10, cuts=0, release=no, audio=yes)
+[10:40:39] clean; gap->10s
+[10:40:41] [L3] release: upload failed for -76ep-GukTs.zip
+[10:40:41] [L3] frames: release upload failed for -76ep-GukTs; pack kept in packs_pending/
+[10:40:41] [L3] done -76ep-GukTs (frames=244 fps=10, cuts=0, release=no, audio=yes)
+[10:40:48] clean; gap->10s
+[10:40:49] [L1] building frames for -4ZBt8pV1FA
+[10:40:51] lane 2: start -367OtQPEMc

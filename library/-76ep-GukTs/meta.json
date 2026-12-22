@@ -1,0 +1,40 @@
+{
+  "id": "-76ep-GukTs",
+  "title": "BMPCC6k FPV",
+  "uploader": "Basil FPV",
+  "uploader_id": "@basilfpv",
+  "channel": "Basil FPV",
+  "channel_id": "UCryBF-ruNkjBnY359NVfITw",
+  "duration": 24,
+  "view_count": 980,
+  "like_count": 22,
+  "comment_count": 3,
+  "upload_date": "20230429",
+  "webpage_url": "https://www.youtube.com/watch?v=-76ep-GukTs",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Ein tutorial Video dazu gibt es bei mit auf TikTok: basil.fpv\n\nInsta: basil.fpv\nHier gibt es CinematicFPV von mir\n\nTikTok: basil.fpv\nHier gibt es Freestyle Videos mit Stick Cam",
+  "fps": 25,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 244,
+  "n_cuts": 0,
+  "frames_asset": "-76ep-GukTs.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 3,
+    "video_bytes": 6944901,
+    "dl_mbps": 2.22
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 119000
+}
