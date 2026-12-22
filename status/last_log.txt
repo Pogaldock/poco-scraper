@@ -1,4 +1,3 @@
-[09:24:13] lane 1: start cand_bIInIBU5Ids
 [09:24:14] [L1] download start
 [09:24:23] [L3] building frames for bSggHgfl9Kk
 [09:24:27] lane 4: start cand_bI8y-PjciNg
@@ -58,3 +57,4 @@
 [09:27:02] [L1] done aqcnfUx_go8 (frames=731 fps=10, cuts=0, release=yes, audio=yes)
 [09:27:02] lane 4: start cand_aeqjkILKEWM
 [09:27:02] [L4] download start
+[09:27:05] clean; gap->10s
