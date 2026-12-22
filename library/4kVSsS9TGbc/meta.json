@@ -1,0 +1,40 @@
+{
+  "id": "4kVSsS9TGbc",
+  "title": "FPV vs DJI Mini 3 Pro | #fpv #fpvdrone #drone #cinematicfpv #dji #mini3pro",
+  "uploader": "RikFPV",
+  "uploader_id": "@RikFPV",
+  "channel": "RikFPV",
+  "channel_id": "UCSYuml3rNhUgkCH4BkBFszQ",
+  "duration": 27,
+  "view_count": 219,
+  "like_count": 10,
+  "comment_count": 1,
+  "upload_date": "20240327",
+  "webpage_url": "https://www.youtube.com/watch?v=4kVSsS9TGbc",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 235,
+  "n_cuts": 0,
+  "frames_asset": "4kVSsS9TGbc.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 37,
+    "render_s": 2,
+    "video_bytes": 7134021,
+    "dl_mbps": 1.54
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 35700
+}
