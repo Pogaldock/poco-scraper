@@ -1,0 +1,40 @@
+{
+  "id": "XbEADeTXUoQ",
+  "title": "FPV Goggle Antenna Test",
+  "uploader": "Alec Searle",
+  "uploader_id": "@alec_searle",
+  "channel": "Alec Searle",
+  "channel_id": "UCiMs_UjXQ49N9G-Sa7bOBqQ",
+  "duration": 130,
+  "view_count": 31878,
+  "like_count": 1361,
+  "comment_count": 83,
+  "upload_date": "20260416",
+  "webpage_url": "https://www.youtube.com/watch?v=XbEADeTXUoQ",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "This went worse than expected… or I’m just too new to FPV to know better 💁‍♂️\n\nNow, I understand analog looks like an old TV and that’s fine. I sped up through the footage so it’s kinda hard to tell, but i feel like I’m getting odd rolls in the video at close range. \n\nWhat do you think the problem is - antenna, goggles, or me? 😂\n\n#fpv #fpvgoggles #fpvdrone #fpvbeginner  #fpvantenna",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1274,
+  "n_cuts": 0,
+  "frames_asset": "XbEADeTXUoQ.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/XbEADeTXUoQ.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 16,
+    "video_bytes": 21310475,
+    "dl_mbps": 6.56
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 15500
+}
