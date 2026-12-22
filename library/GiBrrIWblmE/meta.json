@@ -1,0 +1,49 @@
+{
+  "id": "GiBrrIWblmE",
+  "title": "FMS Ranger is Perfect for Beginner Pilots #fmshobby #rcplane",
+  "uploader": "CAPTAIN DRONE",
+  "uploader_id": "@CAPTAINDRONE798",
+  "channel": "CAPTAIN DRONE",
+  "channel_id": "UCm0rmRuPifODAiW8zSLXs2A",
+  "duration": 27,
+  "view_count": 35238,
+  "like_count": 700,
+  "comment_count": 29,
+  "upload_date": "20231024",
+  "webpage_url": "https://www.youtube.com/watch?v=GiBrrIWblmE",
+  "tags": [
+    "FMS",
+    "RC Plane",
+    "Ranger",
+    "Beginner",
+    "Easy",
+    "Ready To Fly",
+    "RTF",
+    "First RC Plane"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Beginners LOVE this RC Plane.  Full video here: https://youtu.be/n1D3-6vLfOY?si=WtbQg0ysi0ZWZ1LF",
+  "fps": 24,
+  "width": 606,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 265,
+  "n_cuts": 0,
+  "frames_asset": "GiBrrIWblmE.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/GiBrrIWblmE.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 32,
+    "render_s": 3,
+    "video_bytes": 1643086,
+    "dl_mbps": 0.41
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 355000
+}
