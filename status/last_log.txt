@@ -1,20 +1,3 @@
-[12:22:47] [L1] download start
-[12:22:50] [L3] building frames for AHSlmxtAAjs
-[12:22:50] clean; gap->10s
-[12:22:56] [L3] release: upload failed for AHSlmxtAAjs.zip
-[12:22:56] [L3] frames: release upload failed for AHSlmxtAAjs; pack kept in packs_pending/
-[12:22:56] [L3] done AHSlmxtAAjs (frames=123 fps=10, cuts=0, release=no, audio=yes)
-[12:22:57] [L4] building frames for AFx4Q7Q3MLg
-[12:22:57] clean; gap->10s
-[12:23:04] lane 2: start A4aXuLzz1-Q
-[12:23:04] [L2] download start
-[12:23:05] [L4] release: upload failed for AFx4Q7Q3MLg.zip
-[12:23:05] [L4] frames: release upload failed for AFx4Q7Q3MLg; pack kept in packs_pending/
-[12:23:05] [L4] done AFx4Q7Q3MLg (frames=317 fps=10, cuts=0, release=no, audio=yes)
-[12:23:07] clean; gap->10s
-[12:23:16] [L1] building frames for ACfJAXmBCQk
-[12:23:18] lane 3: start A3kdsrk3b14
-[12:23:19] [L3] download start
 [12:23:29] lane 4: start A3VJs0_7i_o
 [12:23:29] [L4] download start
 [12:23:31] [L2] building frames for A4aXuLzz1-Q
@@ -58,3 +41,20 @@
 [12:24:56] clean; gap->10s
 [12:24:57] [L3] building frames for 9xmeRN6tIyA
 [12:25:04] [L1] building frames for 9wrv8xLWY8Q
+[12:25:12] lane 2: start 9wLPxrvUQPs
+[12:25:12] [L2] download start
+[12:25:13] [L1] release: upload failed for 9wrv8xLWY8Q.zip
+[12:25:13] [L1] frames: release upload failed for 9wrv8xLWY8Q; pack kept in packs_pending/
+[12:25:13] [L1] done 9wrv8xLWY8Q (frames=242 fps=10, cuts=0, release=no, audio=yes)
+[12:25:14] clean; gap->10s
+[12:25:23] [L4] note: 429 on subtitles only; video kept
+[12:25:23] [L4] building frames for 9wrUx3bHxaE
+[12:25:32] lane 1: start 9wH4wd3JuWc
+[12:25:33] [L1] download start
+[12:25:41] [L4] release: upload failed for 9wrUx3bHxaE.zip
+[12:25:41] [L4] frames: release upload failed for 9wrUx3bHxaE; pack kept in packs_pending/
+[12:25:42] [L4] done 9wrUx3bHxaE (frames=624 fps=10, cuts=0, release=no, audio=yes)
+[12:25:42] [L3] release: upload failed for 9xmeRN6tIyA.zip
+[12:25:42] [L3] frames: release upload failed for 9xmeRN6tIyA; pack kept in packs_pending/
+[12:25:42] [L3] done 9xmeRN6tIyA (frames=1691 fps=10, cuts=0, release=no, audio=yes)
+[12:25:42] lane 5: start 9oOpQHebp7o
