@@ -1,12 +1,3 @@
-[12:10:13] [L2] download start
-[12:10:17] [L3] release: upload failed for 7gOaLt-3UfE.zip
-[12:10:17] [L3] frames: release upload failed for 7gOaLt-3UfE; pack kept in packs_pending/
-[12:10:17] [L3] done 7gOaLt-3UfE (frames=542 fps=10, cuts=0, release=no, audio=yes)
-[12:10:18] [L4] release: upload failed for 7gA1VM_SblI.zip
-[12:10:18] [L4] frames: release upload failed for 7gA1VM_SblI; pack kept in packs_pending/
-[12:10:18] [L4] done 7gA1VM_SblI (frames=336 fps=10, cuts=0, release=no, audio=yes)
-[12:10:24] clean; gap->10s
-[12:10:24] clean; gap->10s
 [12:10:26] lane 3: start 7dtmH0qSmd4
 [12:10:26] [L3] download start
 [12:10:30] [L1] note: 429 on subtitles only; video kept
@@ -58,3 +49,12 @@
 [12:12:12] lane 4: start 7VZfcnNn4x8
 [12:12:12] [L4] download start
 [12:12:13] [L1] building frames for 7Zjm8xVXrB8
+[12:12:31] [L3] release: upload failed for 7Zvk4vKEWRE.zip
+[12:12:31] [L3] frames: release upload failed for 7Zvk4vKEWRE; pack kept in packs_pending/
+[12:12:31] lane 5: start 7VVI37Z3BQE
+[12:12:32] [L5] download start
+[12:12:32] [L3] done 7Zvk4vKEWRE (frames=1452 fps=10, cuts=0, release=no, audio=yes)
+[12:12:34] clean; gap->10s
+[12:12:36] [L1] release: upload failed for 7Zjm8xVXrB8.zip
+[12:12:36] [L1] frames: release upload failed for 7Zjm8xVXrB8; pack kept in packs_pending/
+[12:12:36] [L1] done 7Zjm8xVXrB8 (frames=1162 fps=10, cuts=0, release=no, audio=yes)
