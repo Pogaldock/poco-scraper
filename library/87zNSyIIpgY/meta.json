@@ -1,0 +1,40 @@
+{
+  "id": "87zNSyIIpgY",
+  "title": "Snow days can be warm.",
+  "uploader": "AVASIANFPV",
+  "uploader_id": "@avasianfpv",
+  "channel": "AVASIANFPV",
+  "channel_id": "UCugdwLPXoYjmmyKHbVwxkOQ",
+  "duration": 58,
+  "view_count": 102,
+  "like_count": 9,
+  "comment_count": 1,
+  "upload_date": "20210225",
+  "webpage_url": "https://www.youtube.com/watch?v=87zNSyIIpgY",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "Just a short flight clip, enjoy!\n\nIG: Instagram.com/avasianfpv",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 546,
+  "n_cuts": 0,
+  "frames_asset": "87zNSyIIpgY.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 6,
+    "video_bytes": 15023970,
+    "dl_mbps": 4.14
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 176000
+}
