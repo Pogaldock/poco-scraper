@@ -1,9 +1,3 @@
-[13:02:39] [L4] note: 429 on subtitles only; video kept
-[13:02:39] [L4] building frames for DiS1hw75DG0
-[13:02:47] lane 2: start Dd7qDiQca00
-[13:02:47] [L2] download start
-[13:02:51] [L4] release: upload failed for DiS1hw75DG0.zip
-[13:02:52] [L4] frames: release upload failed for DiS1hw75DG0; pack kept in packs_pending/
 [13:02:52] [L4] done DiS1hw75DG0 (frames=702 fps=10, cuts=0, release=no, audio=yes)
 [13:02:54] clean; gap->10s
 [13:03:02] [L1] building frames for DhFyQq-wMzU
@@ -58,3 +52,9 @@
 [13:04:45] clean; gap->10s
 [13:04:46] [L2] building frames for DUmVEz0zx5w
 [13:04:52] lane 3: start DSB7eEZLJXM
+[13:04:52] [L3] download start
+[13:04:52] [L2] release: upload failed for DUmVEz0zx5w.zip
+[13:04:52] [L2] frames: release upload failed for DUmVEz0zx5w; pack kept in packs_pending/
+[13:04:52] [L2] done DUmVEz0zx5w (frames=150 fps=10, cuts=0, release=no, audio=yes)
+[13:04:55] clean; gap->10s
+[13:05:01] [L1] building frames for DUJ0E8wzQHw
