@@ -53,7 +53,7 @@
   "frames_asset": "JXBGO1EQ0-s.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/JXBGO1EQ0-s.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 26,
     "render_s": 2,
@@ -63,5 +63,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 56200
+  "channel_follower_count": 56200,
+  "transcript_lang": "en"
 }
