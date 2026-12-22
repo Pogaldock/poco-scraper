@@ -1,10 +1,3 @@
-[08:44:35] [L1] download start
-[08:44:41] [L5] done RNtPPvohoBg (frames=513 fps=10, cuts=0, release=yes, audio=yes)
-[08:44:44] clean; gap->10s
-[08:44:47] [L2] building frames for RG1CiBZ6jck
-[08:44:49] [L4] done RXY_MgVlKT4 (frames=1714 fps=10, cuts=0, release=yes, audio=yes)
-[08:44:50] lane 3: start cand_R3UC_X8myjM
-[08:44:50] [L3] download start
 [08:44:53] clean; gap->10s
 [08:44:57] [L2] done RG1CiBZ6jck (frames=217 fps=10, cuts=0, release=yes, audio=yes)
 [08:45:00] [L1] note: 429 on subtitles only; video kept
@@ -58,3 +51,10 @@
 [08:47:23] clean; gap->10s
 [08:47:29] [L4] done QVLrdyA7o7g (frames=114 fps=10, cuts=0, release=yes, audio=yes)
 [08:47:29] lane 3: start cand__wUXUUbMPoA
+[08:47:29] [L3] download start
+[08:47:32] clean; gap->10s
+[08:47:41] [L1] building frames for QNMH7ZRAKo8
+[08:47:44] lane 4: start cand__tE6LMg2HbA
+[08:47:44] [L4] download start
+[08:47:54] lane 5: start cand__sXhCFeQuJs
+[08:47:54] [L5] download start
