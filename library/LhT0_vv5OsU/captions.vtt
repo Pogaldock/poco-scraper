@@ -1,0 +1,248 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.510 align:start position:0%
+ 
+How<00:00:00.160><c> to</c><00:00:00.240><c> make</c><00:00:00.560><c> Doom</c><00:00:00.920><c> run</c><00:00:01.200><c> on</c><00:00:01.320><c> an</c><00:00:01.440><c> Arduino?</c><00:00:02.200><c> Doom</c>
+
+00:00:02.510 --> 00:00:02.520 align:start position:0%
+How to make Doom run on an Arduino? Doom
+ 
+
+00:00:02.520 --> 00:00:04.910 align:start position:0%
+How to make Doom run on an Arduino? Doom
+is<00:00:02.640><c> an</c><00:00:02.800><c> early</c><00:00:03.120><c> FPS</c><00:00:03.640><c> game</c><00:00:03.920><c> involving</c><00:00:04.400><c> Doom</c><00:00:04.640><c> guy</c>
+
+00:00:04.910 --> 00:00:04.920 align:start position:0%
+is an early FPS game involving Doom guy
+ 
+
+00:00:04.920 --> 00:00:06.550 align:start position:0%
+is an early FPS game involving Doom guy
+shooting<00:00:05.280><c> down</c><00:00:05.520><c> the</c><00:00:05.680><c> oncoming</c><00:00:06.200><c> horde</c><00:00:06.440><c> of</c>
+
+00:00:06.550 --> 00:00:06.560 align:start position:0%
+shooting down the oncoming horde of
+ 
+
+00:00:06.560 --> 00:00:08.310 align:start position:0%
+shooting down the oncoming horde of
+demons.<00:00:07.240><c> Enough</c><00:00:07.520><c> of</c><00:00:07.640><c> you</c><00:00:07.760><c> in</c><00:00:07.840><c> the</c><00:00:07.960><c> comments</c>
+
+00:00:08.310 --> 00:00:08.320 align:start position:0%
+demons. Enough of you in the comments
+ 
+
+00:00:08.320 --> 00:00:10.070 align:start position:0%
+demons. Enough of you in the comments
+have<00:00:08.480><c> asked</c><00:00:08.760><c> me</c><00:00:08.880><c> to</c><00:00:09.000><c> make</c><00:00:09.240><c> the</c><00:00:09.320><c> game,</c><00:00:09.680><c> so</c><00:00:09.840><c> here</c>
+
+00:00:10.070 --> 00:00:10.080 align:start position:0%
+have asked me to make the game, so here
+ 
+
+00:00:10.080 --> 00:00:12.470 align:start position:0%
+have asked me to make the game, so here
+you<00:00:10.200><c> have</c><00:00:10.440><c> it.</c><00:00:10.760><c> Taking</c><00:00:11.080><c> an</c><00:00:11.200><c> Uno</c><00:00:11.520><c> R3</c><00:00:12.000><c> board,</c><00:00:12.400><c> a</c>
+
+00:00:12.470 --> 00:00:12.480 align:start position:0%
+you have it. Taking an Uno R3 board, a
+ 
+
+00:00:12.480 --> 00:00:14.670 align:start position:0%
+you have it. Taking an Uno R3 board, a
+few<00:00:12.720><c> components,</c><00:00:13.360><c> jumper</c><00:00:13.720><c> wires,</c><00:00:14.160><c> and</c><00:00:14.280><c> a</c><00:00:14.320><c> tiny</c>
+
+00:00:14.670 --> 00:00:14.680 align:start position:0%
+few components, jumper wires, and a tiny
+ 
+
+00:00:14.680 --> 00:00:16.590 align:start position:0%
+few components, jumper wires, and a tiny
+breadboard<00:00:15.240><c> will</c><00:00:15.360><c> get</c><00:00:15.560><c> us</c><00:00:15.680><c> started.</c><00:00:16.320><c> The</c><00:00:16.400><c> full</c>
+
+00:00:16.590 --> 00:00:16.600 align:start position:0%
+breadboard will get us started. The full
+ 
+
+00:00:16.600 --> 00:00:18.030 align:start position:0%
+breadboard will get us started. The full
+list<00:00:16.840><c> of</c><00:00:16.960><c> parts</c><00:00:17.240><c> for</c><00:00:17.320><c> this</c><00:00:17.440><c> project</c><00:00:17.920><c> with</c>
+
+00:00:18.030 --> 00:00:18.040 align:start position:0%
+list of parts for this project with
+ 
+
+00:00:18.040 --> 00:00:19.910 align:start position:0%
+list of parts for this project with
+diagrams<00:00:18.640><c> and</c><00:00:18.760><c> code</c><00:00:19.080><c> can</c><00:00:19.160><c> be</c><00:00:19.280><c> found</c><00:00:19.560><c> linked</c><00:00:19.800><c> in</c>
+
+00:00:19.910 --> 00:00:19.920 align:start position:0%
+diagrams and code can be found linked in
+ 
+
+00:00:19.920 --> 00:00:21.950 align:start position:0%
+diagrams and code can be found linked in
+my<00:00:20.080><c> bio</c><00:00:20.560><c> or</c><00:00:20.760><c> in</c><00:00:20.800><c> the</c><00:00:20.920><c> comments.</c><00:00:21.560><c> Let's</c><00:00:21.760><c> take</c>
+
+00:00:21.950 --> 00:00:21.960 align:start position:0%
+my bio or in the comments. Let's take
+ 
+
+00:00:21.960 --> 00:00:23.950 align:start position:0%
+my bio or in the comments. Let's take
+the<00:00:22.120><c> Arduino</c><00:00:22.680><c> Uno</c><00:00:22.960><c> compatible</c><00:00:23.520><c> board</c><00:00:23.840><c> and</c>
+
+00:00:23.950 --> 00:00:23.960 align:start position:0%
+the Arduino Uno compatible board and
+ 
+
+00:00:23.960 --> 00:00:25.870 align:start position:0%
+the Arduino Uno compatible board and
+snap<00:00:24.280><c> in</c><00:00:24.400><c> the</c><00:00:24.520><c> small</c><00:00:24.840><c> breadboard</c><00:00:25.440><c> followed</c><00:00:25.760><c> by</c>
+
+00:00:25.870 --> 00:00:25.880 align:start position:0%
+snap in the small breadboard followed by
+ 
+
+00:00:25.880 --> 00:00:27.910 align:start position:0%
+snap in the small breadboard followed by
+the<00:00:26.000><c> jumper</c><00:00:26.360><c> wires.</c><00:00:26.920><c> Then</c><00:00:27.160><c> some</c><00:00:27.320><c> push</c><00:00:27.560><c> buttons</c>
+
+00:00:27.910 --> 00:00:27.920 align:start position:0%
+the jumper wires. Then some push buttons
+ 
+
+00:00:27.920 --> 00:00:29.630 align:start position:0%
+the jumper wires. Then some push buttons
+for<00:00:28.040><c> movement</c><00:00:28.440><c> control</c><00:00:28.920><c> and</c><00:00:29.080><c> firing,</c><00:00:29.600><c> a</c>
+
+00:00:29.630 --> 00:00:29.640 align:start position:0%
+for movement control and firing, a
+ 
+
+00:00:29.640 --> 00:00:32.710 align:start position:0%
+for movement control and firing, a
+passive<00:00:30.080><c> buzzer,</c><00:00:30.680><c> the</c><00:00:30.960><c> 128</c><00:00:31.680><c> by</c><00:00:31.800><c> 64</c><00:00:32.400><c> OLED</c>
+
+00:00:32.710 --> 00:00:32.720 align:start position:0%
+passive buzzer, the 128 by 64 OLED
+ 
+
+00:00:32.720 --> 00:00:35.310 align:start position:0%
+passive buzzer, the 128 by 64 OLED
+display,<00:00:33.440><c> and</c><00:00:33.640><c> lastly</c><00:00:34.160><c> a</c><00:00:34.240><c> one-cell</c><00:00:34.720><c> battery.</c>
+
+00:00:35.310 --> 00:00:35.320 align:start position:0%
+display, and lastly a one-cell battery.
+ 
+
+00:00:35.320 --> 00:00:37.470 align:start position:0%
+display, and lastly a one-cell battery.
+Plugging<00:00:35.680><c> it</c><00:00:35.800><c> all</c><00:00:35.960><c> into</c><00:00:36.200><c> a</c><00:00:36.280><c> PC</c><00:00:36.800><c> will</c><00:00:37.000><c> program</c>
+
+00:00:37.470 --> 00:00:37.480 align:start position:0%
+Plugging it all into a PC will program
+ 
+
+00:00:37.480 --> 00:00:39.230 align:start position:0%
+Plugging it all into a PC will program
+the<00:00:37.560><c> board</c><00:00:37.840><c> with</c><00:00:37.960><c> the</c><00:00:38.080><c> Doom</c><00:00:38.320><c> game</c><00:00:38.600><c> code</c><00:00:39.000><c> after</c>
+
+00:00:39.230 --> 00:00:39.240 align:start position:0%
+the board with the Doom game code after
+ 
+
+00:00:39.240 --> 00:00:41.390 align:start position:0%
+the board with the Doom game code after
+having<00:00:39.480><c> defined</c><00:00:39.920><c> the</c><00:00:40.000><c> necessary</c><00:00:40.680><c> IO</c><00:00:41.000><c> pins.</c>
+
+00:00:41.390 --> 00:00:41.400 align:start position:0%
+having defined the necessary IO pins.
+ 
+
+00:00:41.400 --> 00:00:43.550 align:start position:0%
+having defined the necessary IO pins.
+The<00:00:41.520><c> Arduino</c><00:00:42.040><c> coded</c><00:00:42.400><c> version</c><00:00:42.800><c> of</c><00:00:42.960><c> Doom</c><00:00:43.280><c> seems</c>
+
+00:00:43.550 --> 00:00:43.560 align:start position:0%
+The Arduino coded version of Doom seems
+ 
+
+00:00:43.560 --> 00:00:45.390 align:start position:0%
+The Arduino coded version of Doom seems
+to<00:00:43.680><c> be</c><00:00:43.800><c> simplified</c><00:00:44.400><c> in</c><00:00:44.520><c> a</c><00:00:44.560><c> number</c><00:00:44.880><c> of</c><00:00:45.000><c> ways,</c>
+
+00:00:45.390 --> 00:00:45.400 align:start position:0%
+to be simplified in a number of ways,
+ 
+
+00:00:45.400 --> 00:00:47.070 align:start position:0%
+to be simplified in a number of ways,
+but<00:00:45.600><c> it</c><00:00:45.720><c> is</c><00:00:45.840><c> fun</c><00:00:46.120><c> playing</c><00:00:46.480><c> it</c><00:00:46.600><c> in</c><00:00:46.680><c> this</c><00:00:46.800><c> form</c>
+
+00:00:47.070 --> 00:00:47.080 align:start position:0%
+but it is fun playing it in this form
+ 
+
+00:00:47.080 --> 00:00:49.350 align:start position:0%
+but it is fun playing it in this form
+factor<00:00:47.520><c> all</c><00:00:47.640><c> the</c><00:00:47.760><c> same.</c><00:00:48.280><c> New</c><00:00:48.520><c> to</c><00:00:48.640><c> Arduino?</c><00:00:49.160><c> Try</c>
+
+00:00:49.350 --> 00:00:49.360 align:start position:0%
+factor all the same. New to Arduino? Try
+ 
+
+00:00:49.360 --> 00:00:51.110 align:start position:0%
+factor all the same. New to Arduino? Try
+making<00:00:49.760><c> one</c><00:00:49.880><c> of</c><00:00:49.960><c> my</c><00:00:50.120><c> mini</c><00:00:50.400><c> circuits</c><00:00:50.840><c> using</c>
+
+00:00:51.110 --> 00:00:51.120 align:start position:0%
+making one of my mini circuits using
+ 
+
+00:00:51.120 --> 00:00:53.430 align:start position:0%
+making one of my mini circuits using
+Elektor's<00:00:51.720><c> Arduino</c><00:00:52.320><c> Uno</c><00:00:52.640><c> Beginners</c><00:00:53.120><c> Kit</c>
+
+00:00:53.430 --> 00:00:53.440 align:start position:0%
+Elektor's Arduino Uno Beginners Kit
+ 
+
+00:00:53.440 --> 00:00:55.430 align:start position:0%
+Elektor's Arduino Uno Beginners Kit
+filled<00:00:53.720><c> with</c><00:00:53.920><c> handy</c><00:00:54.320><c> parts</c><00:00:54.720><c> and</c><00:00:54.840><c> a</c><00:00:54.920><c> project</c>
+
+00:00:55.430 --> 00:00:55.440 align:start position:0%
+filled with handy parts and a project
+ 
+
+00:00:55.440 --> 00:00:56.670 align:start position:0%
+filled with handy parts and a project
+book.<00:00:55.720><c> Tap</c><00:00:55.920><c> the</c><00:00:56.040><c> purchase</c><00:00:56.400><c> link</c><00:00:56.560><c> in</c><00:00:56.640><c> the</c>
+
+00:00:56.670 --> 00:00:56.680 align:start position:0%
+book. Tap the purchase link in the
+ 
+
+00:00:56.680 --> 00:00:58.510 align:start position:0%
+book. Tap the purchase link in the
+comments<00:00:57.080><c> below</c><00:00:57.400><c> and</c><00:00:57.520><c> begin</c><00:00:57.880><c> your</c><00:00:58.200><c> maker</c>
+
+00:00:58.510 --> 00:00:58.520 align:start position:0%
+comments below and begin your maker
+ 
+
+00:00:58.520 --> 00:00:59.070 align:start position:0%
+comments below and begin your maker
+journey.
+
+00:00:59.070 --> 00:00:59.080 align:start position:0%
+journey.
+ 
+
+00:00:59.080 --> 00:01:01.680 align:start position:0%
+journey.
+And<00:00:59.280><c> did</c><00:00:59.480><c> you</c>
+

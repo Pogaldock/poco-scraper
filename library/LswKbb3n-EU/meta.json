@@ -1,0 +1,40 @@
+{
+  "id": "LswKbb3n-EU",
+  "title": "High Flight (Uncut)",
+  "uploader": "J-TRUE FPV",
+  "uploader_id": "@JTRUEFPV",
+  "channel": "J-TRUE FPV",
+  "channel_id": "UCJErXu852ZhujloM3ixJ4_g",
+  "duration": 170,
+  "view_count": 35849,
+  "like_count": 2137,
+  "comment_count": 305,
+  "upload_date": "20200607",
+  "webpage_url": "https://www.youtube.com/watch?v=LswKbb3n-EU",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "FLiP FLoP in a raw. Big up to Hiflite for the inspiration\n\n|||  MY DRONE BUILD AND TUNE BY MYSELF |||\nhttps://www.studiosport.fr/sloop-j-true-edition-arf-monte-piratframes-a19393.html\n\n__FREESTYLE Setup__\n- Frame: https://bit.ly/frame5inch  (aka my love )\n- Flight Controler: https://bit.ly/flight_controller\n- Motors: https://bit.ly/2207_motors  \n- ESC: https://bit.ly/ESC_30A\n- Propeller: https://bit.ly/5inchprop\n- FPV Cam: https://bit.ly/FPV_Cam\n- Video TX: https://bit.ly/Video_TX\n- Antenna: https://bit.ly/Kwad_antenna\n- Lipos : https://bit.ly/4s_lipo\n- Radio RX: https://bit.ly/Radio_rx\n\n__Long Range Setup__\n- Frame: https://bit.ly/frame5inch\n- Flight Controler: https://bit.ly/flight_controller\n- Motors: https://bit.ly/2207_motors_smoother  \n- ESC: https://bit.ly/ESC_30A\n- Propeller: https://bit.ly/5inchprop_smoother\n- FPV Cam: https://bit.ly/FPV_Cam\n- Video TX: https://bit.ly/Video_TX\n- Antenna: https://bit.ly/Kwad_antenna\n- Lipos : https://bit.ly/6S_lipo\n- Radio RX: https://bit.ly/Radio_rx\n\n__Ground Setup__\n- FPV Goggles: https://bit.ly/FPV_goggles\n- Antennas: https://bit.ly/Antenna_combo\n- Radio : https://bit.ly/Radio_controller\n- Ultimate range module: https://bit.ly/Ultimate_range\n- Backpack: https://bit.ly/FPV_Backpack\n- ND filters: https://bit.ly/GoPro_Filters\n\n__Camera Setup__\n- GoPro Session 5 ||2.7k-30p-Superview||\n- GoPro Hero 6 ||4k-30p-Wide & RSGO||\n\nThanks to all my sponsors to trust me and allow me to do all these videos:\n- Piratframes: https://www.piratframes.com/\n- StudioSport: https://www.studiosport.fr/\n- Xnova: https://www.xnovamotors.com/\n- HQprop: https://hqprop.com/\n- TeamBlackSheep: https://www.team-blacksheep.com/\n\n#FPVfreestyle #JTRUEFPV",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1555,
+  "n_cuts": 0,
+  "frames_asset": "LswKbb3n-EU.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/LswKbb3n-EU.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 27,
+    "video_bytes": 44079180,
+    "dl_mbps": 12.16
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 16800
+}
