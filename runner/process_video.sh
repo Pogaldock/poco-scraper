@@ -36,7 +36,7 @@ timeout -k 30 "${DL_TIMEOUT:-1200}" yt-dlp \
       --ignore-errors \
       --write-info-json \
       --write-auto-subs --write-subs --sub-langs 'en,en-orig' --sub-format vtt \
-      -f 'bv*[height<=1080]+ba/b[height<=1080]/bv*+ba/b' \
+      -f 'bv*+ba/b' -S 'res:720' \
       --merge-output-format mp4 \
       -o 'v.%(ext)s' "$URL" >"$DL_LOG" 2>&1
 DLRC=$?
