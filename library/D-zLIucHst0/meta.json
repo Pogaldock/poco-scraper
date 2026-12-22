@@ -1,0 +1,40 @@
+{
+  "id": "D-zLIucHst0",
+  "title": "Review Protek25 - Flying",
+  "uploader": "NordFPV",
+  "uploader_id": "@NordFPV",
+  "channel": "NordFPV",
+  "channel_id": "UC1ESy39HRAfOrTbr4BSmR8A",
+  "duration": 135,
+  "view_count": 143,
+  "like_count": 6,
+  "comment_count": 2,
+  "upload_date": "20210116",
+  "webpage_url": "https://www.youtube.com/watch?v=D-zLIucHst0",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Published January 2021\n\nThis is a short video showing how the iFlight Protek25 flights out of the box. \nThere's no color editing, or stabilisation in this video. The clip is imported directly form the goggles DVR since the drone has a vista unit.\n\nA full review of this drone can be found at: https://nordfpv.com/blogs/news",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1328,
+  "n_cuts": 0,
+  "frames_asset": "D-zLIucHst0.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 12,
+    "video_bytes": 34276543,
+    "dl_mbps": 10.16
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10100
+}
