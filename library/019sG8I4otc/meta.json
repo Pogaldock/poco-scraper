@@ -1,0 +1,49 @@
+{
+  "id": "019sG8I4otc",
+  "title": "I Attached a Hot Wheels to an FPV Drone and This Happened!",
+  "uploader": "NarekFPV",
+  "uploader_id": "@NarekFPV",
+  "channel": "NarekFPV",
+  "channel_id": "UCUGSwFVlensnO5J0XjVqOOw",
+  "duration": 39,
+  "view_count": 71916,
+  "like_count": 858,
+  "comment_count": 12,
+  "upload_date": "20251110",
+  "webpage_url": "https://www.youtube.com/watch?v=019sG8I4otc",
+  "tags": [
+    "drone",
+    "fpv drone",
+    "dji",
+    "hot wheels",
+    "drone experiment",
+    "fpv",
+    "rc",
+    "drone upgrade"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "What will happen if we attach a Hot Wheels toy car to an FPV Drone? Will the drone fly or drive? Today I tested it out and the result was really interesting!",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 392,
+  "n_cuts": 0,
+  "frames_asset": "019sG8I4otc.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 23,
+    "render_s": 7,
+    "video_bytes": 15711671,
+    "dl_mbps": 5.46
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 30200
+}
