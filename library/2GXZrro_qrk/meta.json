@@ -1,0 +1,40 @@
+{
+  "id": "2GXZrro_qrk",
+  "title": "Check description link to order your PCB on JLCPCB! #JLCPCB #pcbs #esp32drone",
+  "uploader": "Max Imagination",
+  "uploader_id": "@MaxImagination",
+  "channel": "Max Imagination",
+  "channel_id": "UCZFZjTtu-8X3H0Ymcy4-uEA",
+  "duration": 66,
+  "view_count": 3761,
+  "like_count": 172,
+  "comment_count": 17,
+  "upload_date": "20250326",
+  "webpage_url": "https://www.youtube.com/watch?v=2GXZrro_qrk",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Order your PCBs on JLCPCB: https://jlcpcb.com/?from=MaxImagination\n\nI'm ordering PCBs for my ESP-FLY (ESP32) micro drone's flight controller. Combining a motion sensor, motor driver, and microcontroller all on one board!\n\nTaking the PCB gerber file from my YouTube video's description, you can order the same PCBs too.",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 661,
+  "n_cuts": 0,
+  "frames_asset": "2GXZrro_qrk.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 7,
+    "video_bytes": 15012183,
+    "dl_mbps": 4.0
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 290000
+}

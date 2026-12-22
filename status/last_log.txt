@@ -1,12 +1,4 @@
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]          main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [11:10:17] push failed (will retry next cycle)
 [11:10:22] [L3] building frames for 2SRlmNt3wSk
 [11:10:25] lane 1: start 2NZyQgaHwRk
@@ -58,3 +50,11 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [11:11:53] [L4] building frames for 2N6YRDHT9x0
 [11:11:53] clean; gap->10s
 [11:12:00] lane 2: start 2Fmsj3AV6Cc
+[11:12:00] [L2] download start
+[11:12:10] [L4] release: upload failed for 2N6YRDHT9x0.zip
+[11:12:10] [L4] frames: release upload failed for 2N6YRDHT9x0; pack kept in packs_pending/
+[11:12:10] [L4] done 2N6YRDHT9x0 (frames=1477 fps=10, cuts=0, release=no, audio=yes)
+[11:12:12] lane 3: start 2F73jAEmCNk
+[11:12:12] [L3] download start
+[11:12:14] [L1] building frames for 2GXZrro_qrk
+[11:12:15] clean; gap->10s
