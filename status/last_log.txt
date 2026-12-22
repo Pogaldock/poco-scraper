@@ -1,9 +1,3 @@
-[10:05:07] [L3] download start
-[10:05:09] clean; gap->10s
-[10:05:13] [L4] release: upload failed for nsWW2JGOPNo.zip
-[10:05:13] [L4] frames: release upload failed for nsWW2JGOPNo; pack kept in packs_pending/
-[10:05:13] [L4] done nsWW2JGOPNo (frames=150 fps=10, cuts=0, release=no, audio=yes)
-[10:05:18] clean; gap->10s
 [10:05:21] [L1] note: 429 on subtitles only; video kept
 [10:05:21] [L1] building frames for nhdhCaQGUGs
 [10:05:23] lane 2: start cand_ngGbQisoh_s
@@ -58,3 +52,9 @@
 [10:07:04] [L3] building frames for nDOZd8WoHig
 [10:07:07] lane 1: start cand_n7-5z_tuMBk
 [10:07:08] [L1] download start
+[10:07:10] [L3] release: upload failed for nDOZd8WoHig.zip
+[10:07:10] [L3] frames: release upload failed for nDOZd8WoHig; pack kept in packs_pending/
+[10:07:11] [L3] done nDOZd8WoHig (frames=185 fps=10, cuts=0, release=no, audio=yes)
+[10:07:15] clean; gap->10s
+[10:07:17] [L2] building frames for nA_cMq2m_lM
+[10:07:21] lane 3: start cand_n6aL2Yr4JL4
