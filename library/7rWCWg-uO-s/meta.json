@@ -1,0 +1,44 @@
+{
+  "id": "7rWCWg-uO-s",
+  "title": "Castries - Aqueduc",
+  "uploader": "MeeKaaH",
+  "uploader_id": "@MeeKaaH",
+  "channel": "MeeKaaH",
+  "channel_id": "UCqjZEcyB-6zeF78blSd7UHg",
+  "duration": 42,
+  "view_count": 252,
+  "like_count": 8,
+  "comment_count": null,
+  "upload_date": "20191109",
+  "webpage_url": "https://www.youtube.com/watch?v=7rWCWg-uO-s",
+  "tags": [
+    "fpv",
+    "freestyle",
+    "mattyflip"
+  ],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 960,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 416,
+  "n_cuts": 0,
+  "frames_asset": "7rWCWg-uO-s.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 3,
+    "video_bytes": 8247646,
+    "dl_mbps": 2.44
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 12900
+}
