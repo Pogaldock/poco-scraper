@@ -19,3 +19,7 @@
 [00:06:09] building frames for 7jKjCNWJ0D4
 [00:06:29] done 7jKjCNWJ0D4 (frames=572 fps=10, cuts=0, release=yes, audio=yes)
 [00:06:30] clean; gap->12s
+[00:06:38] download start
+[00:06:54] building frames for 7cw8l4Et88A
+[00:07:06] done 7cw8l4Et88A (frames=341 fps=10, cuts=0, release=yes, audio=yes)
+[00:07:06] clean; gap->12s
