@@ -1,5 +1,3 @@
-[00:34:56] no-video (rc=10), only 111 attempts/last-hr: this video's issue, not an IP block; moving on
-[00:34:56] job cand_BEXY8MKelXQ.json: no-video rc=10 (try 1/5); moved to back of queue
 [00:35:04] running command: find_cookies
 [00:35:06] download start
 [00:35:11] rate-limited (429): no video produced, backing off (see status/last_error.txt)
@@ -58,3 +56,5 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [00:37:30] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [00:37:30] no-video (rc=10), only 120 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:37:30] job cand_KJ_Q1gFQlwU.json: no-video rc=10 (try 1/5); moved to back of queue
+[00:37:38] runner code updated; reloading
+[00:37:39] runner starting (v1, single-instance)
