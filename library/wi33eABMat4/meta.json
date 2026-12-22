@@ -1,0 +1,557 @@
+{
+  "id": "wi33eABMat4",
+  "title": "World's fastest shotgun reload by Kim Leppänen (12 shells)",
+  "uploader": "Kim Leppänen | Mr Dronewall",
+  "uploader_id": "@ShotgunKim",
+  "channel": "Kim Leppänen | Mr Dronewall",
+  "channel_id": "UCZUm8EpbGT0ivqzQUvhETjw",
+  "duration": 139,
+  "view_count": 3489415,
+  "like_count": 55686,
+  "comment_count": 2000,
+  "upload_date": "20231118",
+  "webpage_url": "https://www.youtube.com/watch?v=wi33eABMat4",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "Kim Leppänen load 12 shells to shotgun in 4,3s. \n\nHere are the online courses available now:\n\n-Shotgun loading course VOL 1 Starting from the basics By Kim Leppanen \n\nhttps://vimeo.com/ondemand/kimloadingcoursevol1\n\n-Shotgun loading course VOL2 Advanced techniques By Kim Leppanen \n\nhttps://vimeo.com/ondemand/kimloadingcoursevol2\n\nRange: Leppänen coaching indoor range\nRange partners: Uronen Precision and @kingcompetitionproducts6614",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1385,
+  "n_cuts": 0,
+  "frames_asset": "wi33eABMat4.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 10,
+    "video_bytes": 10458464,
+    "dl_mbps": 2.89
+  },
+  "most_replayed": [
+    {
+      "start_time": 0.0,
+      "end_time": 1.39,
+      "value": 0.14674229332339817
+    },
+    {
+      "start_time": 1.39,
+      "end_time": 2.78,
+      "value": 0.027441004980724035
+    },
+    {
+      "start_time": 2.78,
+      "end_time": 4.17,
+      "value": 0.02041017118942146
+    },
+    {
+      "start_time": 4.17,
+      "end_time": 5.56,
+      "value": 0.01545716787458677
+    },
+    {
+      "start_time": 5.56,
+      "end_time": 6.95,
+      "value": 0.009198185760347899
+    },
+    {
+      "start_time": 6.95,
+      "end_time": 8.34,
+      "value": 0.005320020094356294
+    },
+    {
+      "start_time": 8.34,
+      "end_time": 9.73,
+      "value": 0.002248853161036269
+    },
+    {
+      "start_time": 9.73,
+      "end_time": 11.12,
+      "value": 0.0007272509811192806
+    },
+    {
+      "start_time": 11.12,
+      "end_time": 12.51,
+      "value": 0.000547763411674681
+    },
+    {
+      "start_time": 12.51,
+      "end_time": 13.9,
+      "value": 0.0
+    },
+    {
+      "start_time": 13.9,
+      "end_time": 15.29,
+      "value": 0.003860528118049947
+    },
+    {
+      "start_time": 15.29,
+      "end_time": 16.68,
+      "value": 0.00428527327842274
+    },
+    {
+      "start_time": 16.68,
+      "end_time": 18.07,
+      "value": 0.003380650949077913
+    },
+    {
+      "start_time": 18.07,
+      "end_time": 19.46,
+      "value": 0.004166715096715293
+    },
+    {
+      "start_time": 19.46,
+      "end_time": 20.85,
+      "value": 0.005444653075798434
+    },
+    {
+      "start_time": 20.85,
+      "end_time": 22.24,
+      "value": 0.011538502358139092
+    },
+    {
+      "start_time": 22.24,
+      "end_time": 23.63,
+      "value": 0.011608664872405092
+    },
+    {
+      "start_time": 23.63,
+      "end_time": 25.02,
+      "value": 0.013592392859774288
+    },
+    {
+      "start_time": 25.02,
+      "end_time": 26.41,
+      "value": 0.016939070455769176
+    },
+    {
+      "start_time": 26.41,
+      "end_time": 27.8,
+      "value": 0.02363721293139063
+    },
+    {
+      "start_time": 27.8,
+      "end_time": 29.19,
+      "value": 0.024353164358202457
+    },
+    {
+      "start_time": 29.19,
+      "end_time": 30.58,
+      "value": 0.02431572680433396
+    },
+    {
+      "start_time": 30.58,
+      "end_time": 31.97,
+      "value": 0.025085440920132703
+    },
+    {
+      "start_time": 31.97,
+      "end_time": 33.36,
+      "value": 0.02739026190823288
+    },
+    {
+      "start_time": 33.36,
+      "end_time": 34.75,
+      "value": 0.034912941077586676
+    },
+    {
+      "start_time": 34.75,
+      "end_time": 36.14,
+      "value": 0.035117969125306944
+    },
+    {
+      "start_time": 36.14,
+      "end_time": 37.53,
+      "value": 0.03461719649471821
+    },
+    {
+      "start_time": 37.53,
+      "end_time": 38.92,
+      "value": 0.03464179445429967
+    },
+    {
+      "start_time": 38.92,
+      "end_time": 40.31,
+      "value": 0.03588182895517869
+    },
+    {
+      "start_time": 40.31,
+      "end_time": 41.7,
+      "value": 0.04204410865139261
+    },
+    {
+      "start_time": 41.7,
+      "end_time": 43.09,
+      "value": 0.04502436698915128
+    },
+    {
+      "start_time": 43.09,
+      "end_time": 44.48,
+      "value": 0.05378353821176362
+    },
+    {
+      "start_time": 44.48,
+      "end_time": 45.87,
+      "value": 0.057478133246193865
+    },
+    {
+      "start_time": 45.87,
+      "end_time": 47.26,
+      "value": 0.06146105364086578
+    },
+    {
+      "start_time": 47.26,
+      "end_time": 48.65,
+      "value": 0.065679248041656
+    },
+    {
+      "start_time": 48.65,
+      "end_time": 50.04,
+      "value": 0.09810117267393464
+    },
+    {
+      "start_time": 50.04,
+      "end_time": 51.43,
+      "value": 0.09557549288072595
+    },
+    {
+      "start_time": 51.43,
+      "end_time": 52.82,
+      "value": 0.11029231409935553
+    },
+    {
+      "start_time": 52.82,
+      "end_time": 54.21,
+      "value": 0.13954426738576742
+    },
+    {
+      "start_time": 54.21,
+      "end_time": 55.6,
+      "value": 0.16015747132861688
+    },
+    {
+      "start_time": 55.6,
+      "end_time": 56.99,
+      "value": 0.18399980833793436
+    },
+    {
+      "start_time": 56.99,
+      "end_time": 58.38,
+      "value": 0.1747681187055134
+    },
+    {
+      "start_time": 58.38,
+      "end_time": 59.77,
+      "value": 0.1690903860916507
+    },
+    {
+      "start_time": 59.77,
+      "end_time": 61.16,
+      "value": 0.1681813001360371
+    },
+    {
+      "start_time": 61.16,
+      "end_time": 62.55,
+      "value": 0.19743712308410669
+    },
+    {
+      "start_time": 62.55,
+      "end_time": 63.94,
+      "value": 0.2185891774127906
+    },
+    {
+      "start_time": 63.94,
+      "end_time": 65.33,
+      "value": 0.22280491770830158
+    },
+    {
+      "start_time": 65.33,
+      "end_time": 66.72,
+      "value": 0.23142461750421817
+    },
+    {
+      "start_time": 66.72,
+      "end_time": 68.11,
+      "value": 0.2934523347240831
+    },
+    {
+      "start_time": 68.11,
+      "end_time": 69.5,
+      "value": 0.34461702961555923
+    },
+    {
+      "start_time": 69.5,
+      "end_time": 70.89,
+      "value": 0.3812517140502706
+    },
+    {
+      "start_time": 70.89,
+      "end_time": 72.28,
+      "value": 0.43956688925709797
+    },
+    {
+      "start_time": 72.28,
+      "end_time": 73.67,
+      "value": 0.6041073214809486
+    },
+    {
+      "start_time": 73.67,
+      "end_time": 75.06,
+      "value": 0.726328877735664
+    },
+    {
+      "start_time": 75.06,
+      "end_time": 76.45,
+      "value": 0.703180390978948
+    },
+    {
+      "start_time": 76.45,
+      "end_time": 77.84,
+      "value": 0.6225768182256171
+    },
+    {
+      "start_time": 77.84,
+      "end_time": 79.23,
+      "value": 0.5966857656757967
+    },
+    {
+      "start_time": 79.23,
+      "end_time": 80.62,
+      "value": 0.7160325047595771
+    },
+    {
+      "start_time": 80.62,
+      "end_time": 82.01,
+      "value": 0.7451662199649701
+    },
+    {
+      "start_time": 82.01,
+      "end_time": 83.4,
+      "value": 0.7787091300953646
+    },
+    {
+      "start_time": 83.4,
+      "end_time": 84.79,
+      "value": 0.8722734516896856
+    },
+    {
+      "start_time": 84.79,
+      "end_time": 86.18,
+      "value": 0.9040427479247054
+    },
+    {
+      "start_time": 86.18,
+      "end_time": 87.57,
+      "value": 1.0
+    },
+    {
+      "start_time": 87.57,
+      "end_time": 88.96,
+      "value": 0.9973367622708785
+    },
+    {
+      "start_time": 88.96,
+      "end_time": 90.35,
+      "value": 0.8921615208726349
+    },
+    {
+      "start_time": 90.35,
+      "end_time": 91.74,
+      "value": 0.7782013508163699
+    },
+    {
+      "start_time": 91.74,
+      "end_time": 93.13,
+      "value": 0.8444515517862522
+    },
+    {
+      "start_time": 93.13,
+      "end_time": 94.52,
+      "value": 0.7882424399366269
+    },
+    {
+      "start_time": 94.52,
+      "end_time": 95.91,
+      "value": 0.6921983481011904
+    },
+    {
+      "start_time": 95.91,
+      "end_time": 97.3,
+      "value": 0.6693783273310661
+    },
+    {
+      "start_time": 97.3,
+      "end_time": 98.69,
+      "value": 0.6436996509181064
+    },
+    {
+      "start_time": 98.69,
+      "end_time": 100.08,
+      "value": 0.6665066400335307
+    },
+    {
+      "start_time": 100.08,
+      "end_time": 101.47,
+      "value": 0.6181681923685065
+    },
+    {
+      "start_time": 101.47,
+      "end_time": 102.86,
+      "value": 0.5388438273269901
+    },
+    {
+      "start_time": 102.86,
+      "end_time": 104.25,
+      "value": 0.457326729888497
+    },
+    {
+      "start_time": 104.25,
+      "end_time": 105.64,
+      "value": 0.37203295648566886
+    },
+    {
+      "start_time": 105.64,
+      "end_time": 107.03,
+      "value": 0.34077579289900867
+    },
+    {
+      "start_time": 107.03,
+      "end_time": 108.42,
+      "value": 0.2899376007099008
+    },
+    {
+      "start_time": 108.42,
+      "end_time": 109.81,
+      "value": 0.2488477406646084
+    },
+    {
+      "start_time": 109.81,
+      "end_time": 111.2,
+      "value": 0.22065734084846286
+    },
+    {
+      "start_time": 111.2,
+      "end_time": 112.59,
+      "value": 0.21524357037576536
+    },
+    {
+      "start_time": 112.59,
+      "end_time": 113.98,
+      "value": 0.19437449928249786
+    },
+    {
+      "start_time": 113.98,
+      "end_time": 115.37,
+      "value": 0.17260339867546318
+    },
+    {
+      "start_time": 115.37,
+      "end_time": 116.76,
+      "value": 0.17122386429449388
+    },
+    {
+      "start_time": 116.76,
+      "end_time": 118.15,
+      "value": 0.14780403174072904
+    },
+    {
+      "start_time": 118.15,
+      "end_time": 119.54,
+      "value": 0.13213803373357633
+    },
+    {
+      "start_time": 119.54,
+      "end_time": 120.93,
+      "value": 0.13233379308802456
+    },
+    {
+      "start_time": 120.93,
+      "end_time": 122.32,
+      "value": 0.12130724910120351
+    },
+    {
+      "start_time": 122.32,
+      "end_time": 123.71,
+      "value": 0.11579477380284015
+    },
+    {
+      "start_time": 123.71,
+      "end_time": 125.1,
+      "value": 0.11607932197495638
+    },
+    {
+      "start_time": 125.1,
+      "end_time": 126.49,
+      "value": 0.11244518329057902
+    },
+    {
+      "start_time": 126.49,
+      "end_time": 127.88,
+      "value": 0.12739203597738258
+    },
+    {
+      "start_time": 127.88,
+      "end_time": 129.27,
+      "value": 0.12147853853634571
+    },
+    {
+      "start_time": 129.27,
+      "end_time": 130.66,
+      "value": 0.1089246447839102
+    },
+    {
+      "start_time": 130.66,
+      "end_time": 132.05,
+      "value": 0.09783292829689091
+    },
+    {
+      "start_time": 132.05,
+      "end_time": 133.44,
+      "value": 0.09265248988613421
+    },
+    {
+      "start_time": 133.44,
+      "end_time": 134.83,
+      "value": 0.09204116870440157
+    },
+    {
+      "start_time": 134.83,
+      "end_time": 136.22,
+      "value": 0.08093467067891777
+    },
+    {
+      "start_time": 136.22,
+      "end_time": 137.61,
+      "value": 0.07538763873288327
+    },
+    {
+      "start_time": 137.61,
+      "end_time": 139.0,
+      "value": 0.08851733671731452
+    }
+  ],
+  "has_heatmap": true,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Introduction to new range",
+      "end_time": 29
+    },
+    {
+      "start_time": 29,
+      "title": "Shotgun speed test",
+      "end_time": 104
+    },
+    {
+      "start_time": 104,
+      "title": "Results and conclusion",
+      "end_time": 139
+    }
+  ],
+  "channel_follower_count": 14400
+}
