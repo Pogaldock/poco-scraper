@@ -1,8 +1,3 @@
-[12:02:30] clean; gap->10s
-[12:02:35] [L1] release: upload failed for 8Nulbb35sIs.zip
-[12:02:35] [L1] frames: release upload failed for 8Nulbb35sIs; pack kept in packs_pending/
-[12:02:35] [L1] done 8Nulbb35sIs (frames=496 fps=10, cuts=0, release=no, audio=yes)
-[12:02:38] clean; gap->10s
 [12:02:43] [L2] building frames for 8NKsA0q6f4Y
 [12:02:44] lane 1: start 8LV8BD6wln0
 [12:02:44] [L1] download start
@@ -58,3 +53,8 @@
 [12:04:37] [L4] release: upload failed for 8EkTYlVQhLw.zip
 [12:04:37] [L4] frames: release upload failed for 8EkTYlVQhLw; pack kept in packs_pending/
 [12:04:37] [L4] done 8EkTYlVQhLw (frames=220 fps=10, cuts=0, release=no, audio=yes)
+[12:04:54] clean; gap->10s
+[12:04:55] [L1] building frames for 8IHO9W_NYMc
+[12:04:58] [L2] building frames for 8EROWyhSgTk
+[12:05:06] lane 3: start 87zNSyIIpgY
+[12:05:06] [L3] download start
