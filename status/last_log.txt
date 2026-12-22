@@ -1,5 +1,3 @@
-[12:10:51] clean; gap->10s
-[12:10:51] clean; gap->10s
 [12:10:56] [L3] building frames for 7dtmH0qSmd4
 [12:10:57] lane 1: start 7bB3BfptOos
 [12:10:57] [L1] download start
@@ -58,3 +56,5 @@
 [12:13:02] [L4] done 7VZfcnNn4x8 (frames=636 fps=10, cuts=0, release=no, audio=yes)
 [12:13:02] [L5] building frames for 7VVI37Z3BQE
 [12:13:07] lane 2: start 7UAaUganI_s
+[12:13:07] [L2] download start
+[12:13:10] clean; gap->10s
