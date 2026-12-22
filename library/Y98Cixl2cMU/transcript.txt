@@ -1,0 +1,14 @@
+[   0.00] Joan props come in a range of different number of blades, for why do FPV punnets is only
+[   4.24] three-bladed ones?
+[   5.72] Well, propellers work like this, the more blades that you have, the more thrust it produces.
+[  10.12] But each blade that you add also adds more wind resistance, but this isn't necessarily
+[  14.12] a bad thing.
+[  15.12] In FPV, this wind resistance is referred to how well the drone grips the air.
+[  19.32] A high-bladed prop like this will feel like you're cornering on a road, and a blade like
+[  22.96] this will feel like you're cornering on ice, but this grip does come at a cost.
+[  27.56] The more the propellers grip the air, the more power is needed to spin the motors, meaning
+[  31.28] you end up decreasing your flight time.
+[  33.44] If you don't closely at any DJI drones, you'll notice that they only use two props.
+[  37.76] This is because they're any crazy thrust, and they also prioritize efficiency.
+[  41.68] If you've ever seen videos like these, they're likely using three-bladed props, because
+[  45.08] three-bladed props are the perfect balance between grip in the air and efficiency.

@@ -33,7 +33,7 @@
   "frames_asset": "ZNNEoRkulHg.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/ZNNEoRkulHg.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 28,
     "render_s": 5,
@@ -544,5 +544,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 257000
+  "channel_follower_count": 257000,
+  "transcript_lang": ""
 }

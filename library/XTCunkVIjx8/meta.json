@@ -66,7 +66,7 @@
   "frames_asset": "XTCunkVIjx8.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/XTCunkVIjx8.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 33,
     "render_s": 19,
@@ -76,5 +76,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 27200
+  "channel_follower_count": 27200,
+  "transcript_lang": ""
 }

@@ -1,0 +1,6 @@
+[   0.00] bad crash and boom, the UFL connector snaps off or the camera plug breaks.
+[   4.36] The leverage on that camera plug is way too high, so let's lock it down with some solid
+[   8.84] reinforcement.
+[   9.84] We're pushing glue into every weak spot, locking everything down so nothing comes loose
+[  14.32] in a crash.
+[  15.32] The UFL connector is getting extra support too, no weak links here.

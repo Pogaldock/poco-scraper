@@ -42,7 +42,7 @@
   "frames_asset": "YUn__Mp8CV8.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/YUn__Mp8CV8.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 27,
     "render_s": 4,
@@ -553,5 +553,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 18300
+  "channel_follower_count": 18300,
+  "transcript_lang": ""
 }

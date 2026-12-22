@@ -35,7 +35,7 @@
   "frames_asset": "YjiLeOTJrVA.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/YjiLeOTJrVA.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 24,
     "render_s": 1,
@@ -546,5 +546,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 35700
+  "channel_follower_count": 35700,
+  "transcript_lang": ""
 }

@@ -68,7 +68,7 @@
   "frames_asset": "Zg-CAThDfmA.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Zg-CAThDfmA.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 26,
     "render_s": 5,
@@ -78,5 +78,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 12400
+  "channel_follower_count": 12400,
+  "transcript_lang": ""
 }
