@@ -1,0 +1,40 @@
+{
+  "id": "D-xaBzn505w",
+  "title": "Favorite Setup!",
+  "uploader": "MCK FPV",
+  "uploader_id": "@MCKFPV",
+  "channel": "MCK FPV",
+  "channel_id": "UCFJdwOewIZBv3dDJmhtVn1g",
+  "duration": 160,
+  "view_count": 4956,
+  "like_count": 137,
+  "comment_count": 33,
+  "upload_date": "20171225",
+  "webpage_url": "https://www.youtube.com/watch?v=D-xaBzn505w",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Race Setup\n-XBEE Air Hybrid (MinChan)\n-Cobra 2207-2600KV\n-Furious Fortini F4 OSD\n-RaceFlight Revolt RF1 420\n-RaceFlight Bolt V2\n- Emax bullet 35A Pro\n-Foxeer Arrow Mini (2.1 lens)\n-Super Nova 1550, Pulse 1550\n-Tbs Unify Pro -RACE \n-Furious VTX\n\n-Taranis X9D Special Edition\n-TBS CrossFire \n-TBS Micro V2 receiver\n-FatShark Dom HD3\n-Laforge V2\n-Ture D 3.6\n-Clear view(For Long Range)",
+  "fps": 60,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1508,
+  "n_cuts": 0,
+  "frames_asset": "D-xaBzn505w.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 34,
+    "render_s": 29,
+    "video_bytes": 69851334,
+    "dl_mbps": 16.44
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 84000
+}

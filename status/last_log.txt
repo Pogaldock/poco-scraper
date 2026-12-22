@@ -1,8 +1,3 @@
-[youtube] D57tjmNozd8: Downloading tv downgraded player API JSON
-ERROR: [youtube] D57tjmNozd8: Video unavailable. This video has been removed by the uploader
-[13:08:27] [L2] note: 429 on subtitles only; video kept
-[13:08:27] [L2] building frames for D5g34FhkQwY
-[13:08:27] job D57tjmNozd8.json: error rc=1 (try 1/5); moved to back of queue
 [13:08:33] lane 1: start D06Vx6fc2-I
 [13:08:33] [L1] download start
 [13:08:34] [L2] release: upload failed for D5g34FhkQwY.zip
@@ -58,3 +53,8 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:10:02] [L4] frames: release upload failed for CyBpAe_0Gqo; pack kept in packs_pending/
 [13:10:02] [L4] done CyBpAe_0Gqo (frames=148 fps=10, cuts=0, release=no, audio=yes)
 [13:10:06] lane 1: start CwXYHbrzRm8
+[13:10:06] [L1] download start
+[13:10:09] [L3] release: upload failed for D-xaBzn505w.zip
+[13:10:09] [L3] frames: release upload failed for D-xaBzn505w; pack kept in packs_pending/
+[13:10:09] [L3] done D-xaBzn505w (frames=1508 fps=10, cuts=0, release=no, audio=yes)
+[13:10:09] clean; gap->10s
