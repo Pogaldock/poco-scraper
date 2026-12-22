@@ -1,0 +1,10 @@
+# 2026-12-22T00:46:50Z  test_node
+node: v26.15.1  ejs: Version: 0.9.0
+[debug] Optional libraries: Cryptodome-3.24.2, brotli-1.2.1, certifi-2026.11.20, mutagen-1.48.1, requests-2.34.2, sqlite3-3.55.0, urllib3-2.8.1, websockets-17.4
+[debug] JS runtimes: node-26.15.1
+[youtube] [jsc:node] Solving JS challenges using node
+[debug] [youtube] [jsc:node] Using challenge solver lib script v0.9.0 (source: python package, variant: minified)
+[debug] [youtube] [jsc:node] Using challenge solver core script v0.9.0 (source: python package, variant: minified)
+[info] JuhkgUvfuYI: Downloading 1 format(s): 788+251
+RESULT=OK
+# exit=0
