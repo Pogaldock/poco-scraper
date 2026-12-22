@@ -1,0 +1,40 @@
+{
+  "id": "-E7HDgQZ3bM",
+  "title": "Comet Tschinshan timelapse over Northern California",
+  "uploader": "North Wind Aerial",
+  "uploader_id": "@NorthWindAerial",
+  "channel": "North Wind Aerial",
+  "channel_id": "UCec13hXVI666V1Wd1e3DTMA",
+  "duration": 11,
+  "view_count": 197,
+  "like_count": 4,
+  "comment_count": null,
+  "upload_date": "20241014",
+  "webpage_url": "https://www.youtube.com/watch?v=-E7HDgQZ3bM",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 107,
+  "n_cuts": 0,
+  "frames_asset": "-E7HDgQZ3bM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 2,
+    "video_bytes": 929828,
+    "dl_mbps": 0.29
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 18800
+}
