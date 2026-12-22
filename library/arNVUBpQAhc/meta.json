@@ -1,0 +1,40 @@
+{
+  "id": "arNVUBpQAhc",
+  "title": "Another grand wedding in ahmedabad #wedding #marriage #fpv #fpvdrone #drone #weddingday #couple",
+  "uploader": "Fpv.skydiver",
+  "uploader_id": "@Moksh_fpv",
+  "channel": "Fpv.skydiver",
+  "channel_id": "UC-CQ3wI-TBi0veD8H7AzhVA",
+  "duration": 16,
+  "view_count": 90331,
+  "like_count": 1058,
+  "comment_count": 3,
+  "upload_date": "20250111",
+  "webpage_url": "https://www.youtube.com/watch?v=arNVUBpQAhc",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 155,
+  "n_cuts": 0,
+  "frames_asset": "arNVUBpQAhc.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/arNVUBpQAhc.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 2,
+    "video_bytes": 2821335,
+    "dl_mbps": 0.78
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 144000
+}
