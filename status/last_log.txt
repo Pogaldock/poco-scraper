@@ -1,6 +1,3 @@
-[10:42:01] [L3] done --zGvOFe1Wo (frames=533 fps=10, cuts=0, release=no, audio=yes)
-[10:42:03] clean; gap->10s
-[10:42:04] [L2] building frames for 0DvZHQ9_oWI
 [10:42:07] lane 3: start 0DVzz63OZQI
 [10:42:07] [L3] download start
 [10:42:16] [L2] release: upload failed for 0DvZHQ9_oWI.zip
@@ -58,3 +55,6 @@
 [10:44:05] [L1] frames: release upload failed for 0Av8YO8aDIU; pack kept in packs_pending/
 [10:44:05] [L1] done 0Av8YO8aDIU (frames=344 fps=10, cuts=0, release=no, audio=yes)
 [10:44:11] lane 2: start 02bATW4AJxQ
+[10:44:11] [L2] download start
+[10:44:14] clean; gap->10s
+[10:44:18] [L3] building frames for 05il8Clv8_c
