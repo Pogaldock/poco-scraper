@@ -1,0 +1,40 @@
+{
+  "id": "ANVeowGn2fU",
+  "title": "Life as a factory worker",
+  "uploader": "OpenDrone",
+  "uploader_id": "@opendrone",
+  "channel": "OpenDrone",
+  "channel_id": "UCJuc0U-Yqd0rbOBfmNn9Hlw",
+  "duration": 10,
+  "view_count": 6752,
+  "like_count": 89,
+  "comment_count": 4,
+  "upload_date": "20261024",
+  "webpage_url": "https://www.youtube.com/watch?v=ANVeowGn2fU",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 104,
+  "n_cuts": 0,
+  "frames_asset": "ANVeowGn2fU.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 2,
+    "video_bytes": 1453179,
+    "dl_mbps": 0.39
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 31100
+}
