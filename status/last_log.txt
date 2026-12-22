@@ -1,6 +1,3 @@
-[09:41:32] [L2] done jU9o9tWdcNc (frames=1732 fps=10, cuts=0, release=no, audio=yes)
-[09:41:35] lane 4: start cand_iwoGKKrdL1Q
-[09:41:35] [L4] download start
 [09:41:37] [L1] note: 429 on subtitles only; video kept
 [09:41:37] [L1] building frames for jEquY-tmoQw
 [09:41:37] clean; gap->10s
@@ -58,3 +55,6 @@
 [09:43:29] [L4] frames: release upload failed for ipeXRtl-I1A; pack kept in packs_pending/
 [09:43:29] [L4] done ipeXRtl-I1A (frames=383 fps=10, cuts=0, release=no, audio=yes)
 [09:43:31] lane 2: start cand_ijXk2A4cci8
+[09:43:31] [L2] download start
+[09:43:34] clean; gap->10s
+[09:43:38] [L1] building frames for incWm5HTvdY
