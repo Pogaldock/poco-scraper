@@ -1,6 +1,3 @@
-[11:17:13] clean; gap->10s
-[11:17:14] [L2] release: upload failed for 1ke8DKt92ug.zip
-[11:17:14] [L2] frames: release upload failed for 1ke8DKt92ug; pack kept in packs_pending/
 [11:17:14] [L2] done 1ke8DKt92ug (frames=102 fps=10, cuts=0, release=no, audio=yes)
 [11:17:24] [L3] building frames for 1fQ-wYW57yU
 [11:17:24] clean; gap->10s
@@ -58,3 +55,6 @@
 [11:19:17] [L1] release: upload failed for 1ZJtR6csGLI.zip
 [11:19:17] [L1] frames: release upload failed for 1ZJtR6csGLI; pack kept in packs_pending/
 [11:19:17] [L1] done 1ZJtR6csGLI (frames=1668 fps=10, cuts=0, release=no, audio=yes)
+[11:19:22] clean; gap->10s
+[11:19:25] [L3] building frames for 1VI5tPt0A_Q
+[11:19:27] lane 1: start 1TwfRF73Zkg
