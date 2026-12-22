@@ -1,6 +1,3 @@
-[12:19:38] lane 2: start ATehwiVv3TQ
-[12:19:38] [L2] download start
-[12:19:38] [L1] release: upload failed for A_R7mUa7uzM.zip
 [12:19:39] [L1] frames: release upload failed for A_R7mUa7uzM; pack kept in packs_pending/
 [12:19:39] [L1] done A_R7mUa7uzM (frames=1724 fps=10, cuts=0, release=no, audio=yes)
 [12:19:41] clean; gap->10s
@@ -58,3 +55,6 @@
 [12:21:41] [L3] release: upload failed for ANVeowGn2fU.zip
 [12:21:41] [L3] frames: release upload failed for ANVeowGn2fU; pack kept in packs_pending/
 [12:21:41] [L3] done ANVeowGn2fU (frames=104 fps=10, cuts=0, release=no, audio=yes)
+[12:21:45] clean; gap->10s
+[12:21:50] [L2] building frames for AMiDb20tryA
+[12:21:50] lane 1: start AJx2c3TL5tw
