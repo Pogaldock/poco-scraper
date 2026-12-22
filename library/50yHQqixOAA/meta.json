@@ -1,0 +1,40 @@
+{
+  "id": "50yHQqixOAA",
+  "title": "PRAGUE #ESK8 WAS CRAZY   #fpvdrone",
+  "uploader": "TOZ FPV",
+  "uploader_id": "@TOZFPV",
+  "channel": "TOZ FPV",
+  "channel_id": "UCPliV6m1QOQ8hegymlYBb0Q",
+  "duration": 26,
+  "view_count": 596,
+  "like_count": 8,
+  "comment_count": 2,
+  "upload_date": "20250526",
+  "webpage_url": "https://www.youtube.com/watch?v=50yHQqixOAA",
+  "tags": [],
+  "categories": [
+    "Autos & Vehicles"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 262,
+  "n_cuts": 0,
+  "frames_asset": "50yHQqixOAA.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 3,
+    "video_bytes": 6974793,
+    "dl_mbps": 1.92
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 14000
+}
