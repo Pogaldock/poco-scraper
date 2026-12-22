@@ -1,5 +1,3 @@
-[11:06:33] [L2] release: upload failed for 2wYlY7eJLiQ.zip
-[11:06:33] [L2] frames: release upload failed for 2wYlY7eJLiQ; pack kept in packs_pending/
 [11:06:33] [L2] done 2wYlY7eJLiQ (frames=198 fps=10, cuts=0, release=no, audio=yes)
 [11:06:34] clean; gap->10s
 [11:06:39] lane 2: start 2m2k6HkvI8I
@@ -58,3 +56,5 @@
 [11:08:15] [L3] release: upload failed for 2c3BGlUq9cM.zip
 [11:08:15] [L3] frames: release upload failed for 2c3BGlUq9cM; pack kept in packs_pending/
 [11:08:15] [L3] done 2c3BGlUq9cM (frames=13 fps=10, cuts=0, release=no, audio=yes)
+[11:08:21] clean; gap->10s
+[11:08:27] lane 2: start 2Whc2nHF-Sw
