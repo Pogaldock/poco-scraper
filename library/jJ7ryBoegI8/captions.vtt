@@ -1,0 +1,248 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.110 align:start position:0%
+ 
+The<00:00:00.240><c> Star</c><00:00:00.560><c> Wars</c><00:00:00.880><c> Death</c><00:00:01.160><c> Star</c><00:00:01.440><c> game,</c><00:00:01.880><c> one</c><00:00:02.040><c> of</c>
+
+00:00:02.110 --> 00:00:02.120 align:start position:0%
+The Star Wars Death Star game, one of
+ 
+
+00:00:02.120 --> 00:00:03.830 align:start position:0%
+The Star Wars Death Star game, one of
+the<00:00:02.200><c> smallest</c><00:00:02.760><c> and</c><00:00:02.880><c> coolest</c><00:00:03.280><c> games</c><00:00:03.640><c> you</c><00:00:03.720><c> can</c>
+
+00:00:03.830 --> 00:00:03.840 align:start position:0%
+the smallest and coolest games you can
+ 
+
+00:00:03.840 --> 00:00:05.710 align:start position:0%
+the smallest and coolest games you can
+make<00:00:04.080><c> on</c><00:00:04.200><c> a</c><00:00:04.280><c> breadboard.</c><00:00:05.040><c> To</c><00:00:05.120><c> make</c><00:00:05.400><c> it,</c><00:00:05.520><c> we'll</c>
+
+00:00:05.710 --> 00:00:05.720 align:start position:0%
+make on a breadboard. To make it, we'll
+ 
+
+00:00:05.720 --> 00:00:07.550 align:start position:0%
+make on a breadboard. To make it, we'll
+need<00:00:05.920><c> some</c><00:00:06.080><c> components</c><00:00:06.560><c> and</c><00:00:06.680><c> modules,</c><00:00:07.240><c> a</c><00:00:07.320><c> few</c>
+
+00:00:07.550 --> 00:00:07.560 align:start position:0%
+need some components and modules, a few
+ 
+
+00:00:07.560 --> 00:00:09.190 align:start position:0%
+need some components and modules, a few
+jumper<00:00:07.880><c> wires,</c><00:00:08.280><c> and</c><00:00:08.440><c> one</c><00:00:08.560><c> of</c><00:00:08.640><c> these</c><00:00:08.840><c> tiny</c>
+
+00:00:09.190 --> 00:00:09.200 align:start position:0%
+jumper wires, and one of these tiny
+ 
+
+00:00:09.200 --> 00:00:11.070 align:start position:0%
+jumper wires, and one of these tiny
+solderless<00:00:09.720><c> breadboards.</c><00:00:10.520><c> All</c><00:00:10.680><c> parts</c><00:00:11.000><c> for</c>
+
+00:00:11.070 --> 00:00:11.080 align:start position:0%
+solderless breadboards. All parts for
+ 
+
+00:00:11.080 --> 00:00:12.590 align:start position:0%
+solderless breadboards. All parts for
+this<00:00:11.240><c> project</c><00:00:11.680><c> can</c><00:00:11.800><c> be</c><00:00:11.880><c> found</c><00:00:12.160><c> linked</c><00:00:12.440><c> with</c>
+
+00:00:12.590 --> 00:00:12.600 align:start position:0%
+this project can be found linked with
+ 
+
+00:00:12.600 --> 00:00:14.390 align:start position:0%
+this project can be found linked with
+purchase<00:00:12.960><c> links</c><00:00:13.280><c> in</c><00:00:13.400><c> my</c><00:00:13.560><c> bio</c><00:00:14.040><c> or</c><00:00:14.240><c> in</c><00:00:14.320><c> the</c>
+
+00:00:14.390 --> 00:00:14.400 align:start position:0%
+purchase links in my bio or in the
+ 
+
+00:00:14.400 --> 00:00:16.310 align:start position:0%
+purchase links in my bio or in the
+comments<00:00:14.840><c> below.</c><00:00:15.520><c> To</c><00:00:15.640><c> keep</c><00:00:15.840><c> things</c><00:00:16.120><c> more</c>
+
+00:00:16.310 --> 00:00:16.320 align:start position:0%
+comments below. To keep things more
+ 
+
+00:00:16.320 --> 00:00:18.070 align:start position:0%
+comments below. To keep things more
+compact,<00:00:17.000><c> we'll</c><00:00:17.080><c> start</c><00:00:17.360><c> by</c><00:00:17.520><c> pushing</c><00:00:17.880><c> in</c><00:00:17.960><c> the</c>
+
+00:00:18.070 --> 00:00:18.080 align:start position:0%
+compact, we'll start by pushing in the
+ 
+
+00:00:18.080 --> 00:00:20.070 align:start position:0%
+compact, we'll start by pushing in the
+jumper<00:00:18.440><c> wires.</c><00:00:19.000><c> You</c><00:00:19.080><c> can</c><00:00:19.200><c> take</c><00:00:19.400><c> a</c><00:00:19.440><c> screenshot</c>
+
+00:00:20.070 --> 00:00:20.080 align:start position:0%
+jumper wires. You can take a screenshot
+ 
+
+00:00:20.080 --> 00:00:22.070 align:start position:0%
+jumper wires. You can take a screenshot
+of<00:00:20.160><c> the</c><00:00:20.280><c> wiring</c><00:00:20.760><c> for</c><00:00:20.880><c> later</c><00:00:21.200><c> reference.</c><00:00:21.880><c> We'll</c>
+
+00:00:22.070 --> 00:00:22.080 align:start position:0%
+of the wiring for later reference. We'll
+ 
+
+00:00:22.080 --> 00:00:23.950 align:start position:0%
+of the wiring for later reference. We'll
+then<00:00:22.280><c> extend</c><00:00:22.640><c> the</c><00:00:22.680><c> microcontrollers</c><00:00:23.560><c> data</c>
+
+00:00:23.950 --> 00:00:23.960 align:start position:0%
+then extend the microcontrollers data
+ 
+
+00:00:23.960 --> 00:00:26.230 align:start position:0%
+then extend the microcontrollers data
+pins<00:00:24.280><c> by</c><00:00:24.440><c> soldering</c><00:00:24.920><c> on</c><00:00:25.080><c> a</c><00:00:25.120><c> couple</c><00:00:25.480><c> of</c><00:00:25.600><c> wires.</c>
+
+00:00:26.230 --> 00:00:26.240 align:start position:0%
+pins by soldering on a couple of wires.
+ 
+
+00:00:26.240 --> 00:00:27.830 align:start position:0%
+pins by soldering on a couple of wires.
+Pushing<00:00:26.560><c> in</c><00:00:26.680><c> the</c><00:00:26.760><c> beetle</c><00:00:27.080><c> board</c><00:00:27.400><c> and</c><00:00:27.520><c> shoving</c>
+
+00:00:27.830 --> 00:00:27.840 align:start position:0%
+Pushing in the beetle board and shoving
+ 
+
+00:00:27.840 --> 00:00:29.710 align:start position:0%
+Pushing in the beetle board and shoving
+in<00:00:27.920><c> its</c><00:00:28.040><c> communication</c><00:00:28.840><c> wires,</c><00:00:29.240><c> we</c><00:00:29.360><c> can</c><00:00:29.480><c> now</c>
+
+00:00:29.710 --> 00:00:29.720 align:start position:0%
+in its communication wires, we can now
+ 
+
+00:00:29.720 --> 00:00:32.350 align:start position:0%
+in its communication wires, we can now
+insert<00:00:30.040><c> the</c><00:00:30.320><c> 1-in</c><00:00:30.760><c> OLED</c><00:00:31.560><c> display</c><00:00:31.800><c> followed</c><00:00:32.200><c> by</c>
+
+00:00:32.350 --> 00:00:32.360 align:start position:0%
+insert the 1-in OLED display followed by
+ 
+
+00:00:32.360 --> 00:00:34.190 align:start position:0%
+insert the 1-in OLED display followed by
+a<00:00:32.439><c> passive</c><00:00:32.880><c> buzzer</c><00:00:33.200><c> with</c><00:00:33.400><c> three</c><00:00:33.680><c> little</c><00:00:33.960><c> push</c>
+
+00:00:34.190 --> 00:00:34.200 align:start position:0%
+a passive buzzer with three little push
+ 
+
+00:00:34.200 --> 00:00:36.750 align:start position:0%
+a passive buzzer with three little push
+buttons.<00:00:35.000><c> Hooking</c><00:00:35.320><c> it</c><00:00:35.440><c> all</c><00:00:35.640><c> up</c><00:00:35.800><c> to</c><00:00:35.960><c> a</c><00:00:36.040><c> PC,</c><00:00:36.600><c> we</c>
+
+00:00:36.750 --> 00:00:36.760 align:start position:0%
+buttons. Hooking it all up to a PC, we
+ 
+
+00:00:36.760 --> 00:00:38.870 align:start position:0%
+buttons. Hooking it all up to a PC, we
+can<00:00:36.880><c> now</c><00:00:37.080><c> program</c><00:00:37.600><c> it</c><00:00:37.720><c> with</c><00:00:37.840><c> the</c><00:00:37.920><c> game's</c><00:00:38.360><c> code.</c>
+
+00:00:38.870 --> 00:00:38.880 align:start position:0%
+can now program it with the game's code.
+ 
+
+00:00:38.880 --> 00:00:40.830 align:start position:0%
+can now program it with the game's code.
+I've<00:00:39.040><c> also</c><00:00:39.320><c> linked</c><00:00:39.600><c> it</c><00:00:39.720><c> for</c><00:00:39.840><c> you</c><00:00:39.960><c> to</c><00:00:40.080><c> download.</c>
+
+00:00:40.830 --> 00:00:40.840 align:start position:0%
+I've also linked it for you to download.
+ 
+
+00:00:40.840 --> 00:00:42.190 align:start position:0%
+I've also linked it for you to download.
+We<00:00:40.960><c> can</c><00:00:41.120><c> make</c><00:00:41.280><c> the</c><00:00:41.400><c> game</c><00:00:41.680><c> portable</c><00:00:42.080><c> by</c>
+
+00:00:42.190 --> 00:00:42.200 align:start position:0%
+We can make the game portable by
+ 
+
+00:00:42.200 --> 00:00:45.190 align:start position:0%
+We can make the game portable by
+plugging<00:00:42.600><c> in</c><00:00:42.720><c> a</c><00:00:42.800><c> tiny</c><00:00:43.160><c> 3.7-V</c><00:00:44.240><c> battery.</c><00:00:44.880><c> Once</c>
+
+00:00:45.190 --> 00:00:45.200 align:start position:0%
+plugging in a tiny 3.7-V battery. Once
+ 
+
+00:00:45.200 --> 00:00:46.950 align:start position:0%
+plugging in a tiny 3.7-V battery. Once
+built,<00:00:45.560><c> you</c><00:00:45.680><c> can</c><00:00:45.800><c> enjoy</c><00:00:46.200><c> what</c><00:00:46.360><c> is</c><00:00:46.440><c> possibly</c>
+
+00:00:46.950 --> 00:00:46.960 align:start position:0%
+built, you can enjoy what is possibly
+ 
+
+00:00:46.960 --> 00:00:48.990 align:start position:0%
+built, you can enjoy what is possibly
+the<00:00:47.200><c> most</c><00:00:47.560><c> compact</c><00:00:48.120><c> shooting</c><00:00:48.480><c> game</c><00:00:48.760><c> at</c><00:00:48.880><c> the</c>
+
+00:00:48.990 --> 00:00:49.000 align:start position:0%
+the most compact shooting game at the
+ 
+
+00:00:49.000 --> 00:00:51.270 align:start position:0%
+the most compact shooting game at the
+tips<00:00:49.240><c> of</c><00:00:49.360><c> your</c><00:00:49.480><c> fingers.</c><00:00:50.280><c> The</c><00:00:50.400><c> Star</c><00:00:50.680><c> Wars</c><00:00:51.000><c> game</c>
+
+00:00:51.270 --> 00:00:51.280 align:start position:0%
+tips of your fingers. The Star Wars game
+ 
+
+00:00:51.280 --> 00:00:52.870 align:start position:0%
+tips of your fingers. The Star Wars game
+involves<00:00:51.680><c> shooting</c><00:00:52.000><c> down</c><00:00:52.240><c> the</c><00:00:52.320><c> Death</c><00:00:52.600><c> Star</c>
+
+00:00:52.870 --> 00:00:52.880 align:start position:0%
+involves shooting down the Death Star
+ 
+
+00:00:52.880 --> 00:00:54.670 align:start position:0%
+involves shooting down the Death Star
+with<00:00:53.040><c> a</c><00:00:53.120><c> Jedi</c><00:00:53.520><c> starfighter.</c><00:00:54.360><c> It</c><00:00:54.480><c> gets</c>
+
+00:00:54.670 --> 00:00:54.680 align:start position:0%
+with a Jedi starfighter. It gets
+ 
+
+00:00:54.680 --> 00:00:56.590 align:start position:0%
+with a Jedi starfighter. It gets
+increasingly<00:00:55.360><c> harder</c><00:00:55.720><c> as</c><00:00:55.880><c> you</c><00:00:55.960><c> progress</c><00:00:56.400><c> up</c>
+
+00:00:56.590 --> 00:00:56.600 align:start position:0%
+increasingly harder as you progress up
+ 
+
+00:00:56.600 --> 00:00:58.390 align:start position:0%
+increasingly harder as you progress up
+in<00:00:56.720><c> levels.</c><00:00:57.280><c> And</c><00:00:57.400><c> with</c><00:00:57.520><c> that,</c><00:00:57.880><c> this</c><00:00:58.080><c> is</c><00:00:58.200><c> how</c>
+
+00:00:58.390 --> 00:00:58.400 align:start position:0%
+in levels. And with that, this is how
+ 
+
+00:00:58.400 --> 00:01:01.080 align:start position:0%
+in levels. And with that, this is how
+you<00:00:58.520><c> make</c>
+
