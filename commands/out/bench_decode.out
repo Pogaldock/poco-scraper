@@ -1,0 +1,18 @@
+# 2026-12-22T01:20:08Z  bench_decode
+mediacodec decoders: av1_mediacodec h264_mediacodec hevc_mediacodec mpeg2_mediacodec mpeg4_mediacodec vp8_mediacodec vp9_mediacodec aac_mediacodec amrnb_mediacodec amrwb_mediacodec mp3_mediacodec 
+3246633 av1.mp4
+3865416 avc.mp4
+/data/data/com.termux/files/home/poco-scraper/commands/bench_decode.sh: line 9: bc: command not found
+/data/data/com.termux/files/home/poco-scraper/commands/bench_decode.sh: line 9: printf: : invalid number
+AV1 software                 rc=0  0.0 s  
+/data/data/com.termux/files/home/poco-scraper/commands/bench_decode.sh: line 9: bc: command not found
+/data/data/com.termux/files/home/poco-scraper/commands/bench_decode.sh: line 9: printf: : invalid number
+H.264 software               rc=0  0.0 s  
+/data/data/com.termux/files/home/poco-scraper/commands/bench_decode.sh: line 9: bc: command not found
+/data/data/com.termux/files/home/poco-scraper/commands/bench_decode.sh: line 9: printf: : invalid number
+H.264 hardware (MediaCodec)  rc=0  0.0 s  [h264_mediacodec @ 0xb4000075a3a21e00] No Java virtual machine has been registered 
+/data/data/com.termux/files/home/poco-scraper/commands/bench_decode.sh: line 9: bc: command not found
+/data/data/com.termux/files/home/poco-scraper/commands/bench_decode.sh: line 9: printf: : invalid number
+AV1 hardware (MediaCodec)    rc=0  0.0 s  [av1_mediacodec @ 0xb400007d4b421e00] No Java virtual machine has been registered 
+frames H.264 hw: 776  sw: 776
+# exit=0
