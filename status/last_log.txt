@@ -1,13 +1,3 @@
-[10:01:47] [L2] download start
-[10:01:51] [L4] release: upload failed for oro9B0hXGto.zip
-[10:01:51] [L4] frames: release upload failed for oro9B0hXGto; pack kept in packs_pending/
-[10:01:51] [L4] done oro9B0hXGto (frames=1188 fps=10, cuts=0, release=no, audio=yes)
-[10:01:55] clean; gap->10s
-[10:02:00] [L1] note: 429 on subtitles only; video kept
-[10:02:00] [L5] release: upload failed for orghXpxYx3I.zip
-[10:02:00] [L5] frames: release upload failed for orghXpxYx3I; pack kept in packs_pending/
-[10:02:00] [L1] building frames for opzYTwKPGtw
-[10:02:00] [L5] done orghXpxYx3I (frames=487 fps=10, cuts=0, release=no, audio=yes)
 [10:02:00] lane 3: start cand_ojIz5Mai2Rw
 [10:02:00] [L3] download start
 [10:02:03] clean; gap->10s
@@ -58,3 +48,13 @@
 [10:03:32] lane 2: start cand_oC0hnDq8QB4
 [10:03:33] [L2] download start
 [10:03:35] clean; gap->10s
+[10:03:46] [L1] building frames for oE1b3Ml4z2U
+[10:03:50] lane 3: start cand_o-cc-37gGC8
+[10:03:50] [L3] download start
+[10:03:56] [L1] release: upload failed for oE1b3Ml4z2U.zip
+[10:03:56] [L1] frames: release upload failed for oE1b3Ml4z2U; pack kept in packs_pending/
+[10:03:57] [L1] done oE1b3Ml4z2U (frames=1131 fps=10, cuts=0, release=no, audio=yes)
+[10:03:59] [L2] note: 429 on subtitles only; video kept
+[10:03:59] [L2] building frames for oC0hnDq8QB4
+[10:03:59] clean; gap->10s
+[10:04:09] lane 1: start cand_nzISDYnDVLE
