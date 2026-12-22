@@ -77,7 +77,7 @@ Analysis Node on a Retired Android Phone}\\[3pt]
 \large\color{softgray} Architecture, measured performance, and the failure that
 nearly killed it}
 \author{\textbf{SYMBIOZE}}
-\date{21 December 2026, updated 22 December 2026}
+\date{21 December 2026, updated 22 December 2026 (09:50)}
 
 \begin{document}
 \maketitle
@@ -353,6 +353,7 @@ next. Dead code and unused dependencies were removed, shrinking what the startup
 self-test must satisfy.
 
 \section{The real cause: Android's phantom process killer}
+\label{sec:phantom}
 All of that hardening was necessary and, it turned out, not enough. The node kept
 dying about nine minutes after it was backgrounded, with the terminal showing
 \texttt{[Process completed (signal 9) - press Enter]}. Signal~9 is \texttt{SIGKILL},
@@ -598,6 +599,43 @@ yt-dlp no longer supports YouTube password login.
   \item Before any change to how the runner starts, stops or locks, simulate every
   path: boot, manual restart, supervisor relaunch, self-update, watchdog kill,
   crash. Newest start wins.
+\end{itemize}
+
+
+\section{Parallel lanes, the low-memory kill, and the black box (22 December 2026)}
+\label{sec:lanes}
+\subsection{Parallel lanes}
+One download at a time left the phone mostly idle: per video, the median download took 18~s (network and polite waits) and the median render 4~s. The runner now keeps several downloads (\emph{lanes}) going at once. Each rule below answers a failure already met:
+\begin{itemize}
+  \item \textbf{Starts are spaced and capped:} at least \texttt{MIN\_GAP\_SECONDS} between starts and at most \texttt{MAX\_PER\_HOUR} starts in any rolling hour, so the rate stays below YouTube's limits however many lanes run.
+  \item \textbf{Each run gets its own cookie copy} (Section~\ref{sec:login}), so lanes never share a file yt-dlp rewrites.
+  \item \textbf{Lanes run a snapshot of the code.} Bash reads a script from disk while running it; a git pull changing a running script would execute half-old, half-new code.
+  \item \textbf{Lanes never write the git-tracked tree.} Each builds its results in its own scratch folder; the coordinator moves them into \texttt{library/} when the lane ends, so a pull or commit never sees a half-written video.
+  \item \textbf{Jobs are claimed by moving them} to \texttt{queue/inflight/}. A lane that dies without an exit code puts its job back with no try counted; stray claims are requeued at start, and scratch folders of dead jobs are swept.
+  \item \textbf{Code reloads and yt-dlp updates wait} until no lane is running.
+\end{itemize}
+These rules were simulated on the real runner code against a fake YouTube before deployment (kill mid-run, \texttt{poco} restart mid-run, code update mid-run, dead login, hourly cap). The simulation caught two bugs: a missing folder made \texttt{git add} refuse every commit silently, and killed jobs left their downloaded video behind.
+
+\subsection{More lanes were not faster}
+Measured, not assumed: 4 lanes gave about 240 videos an hour; 8 lanes gave about 210. Renders went from 4~s to 10--44~s and downloads from 18~s to 23--58~s, because the phone's 6 cores were saturated. Past about 4 lanes the CPU, not YouTube, is the limit. Two cuts in CPU per video followed:
+\begin{itemize}
+  \item \textbf{720p instead of 1080p}, selected with \texttt{-S res:720} (the \emph{short} side, so a vertical Short comes as 720$\times$1280, not 404$\times$720). Frames are scaled to 640~px wide anyway.
+  \item \textbf{H.264 instead of AV1:} \texttt{-S res:720,vcodec:h264}. On the phone, decoding the same Short took 15--17 CPU-seconds in AV1 and about 10 in H.264. \texttt{-S} only ranks formats, so videos without H.264 or 720p still download.
+\end{itemize}
+Rejected after measurement: hardware decoding through Android's MediaCodec (lower CPU but 2--4$\times$ slower, a Java error on every run, and a \texttt{FORTIFY} mutex crash warning), and QuickJS instead of Node for YouTube's challenge (13--15 CPU-seconds against 8--13 for Node on this phone). The challenge is solved from scratch for every video, about 8--17 CPU-seconds, now the largest CPU cost per video.
+
+\subsection{The low-memory kill}
+At 02:36:57 CET the whole Termux app died. The runner's own log simply stops: a killed app cannot record its death. Android does: \texttt{adb shell dumpsys activity exit-info com.termux} (through the wireless-debugging pairing already set up for Section~\ref{sec:phantom}) returned \texttt{reason=3 (LOW\_MEMORY)}. The last heartbeat showed free memory down from 2.6~GB to 804~MB. With starts only 3~s apart, four lanes had started within 15~s, and each free-memory check ran before the previous lane had used its memory (a busy lane takes 300--500~MB: yt-dlp about 140, Node 120--245, ffmpeg about 120). The crash screen seen at 02:45 (\texttt{BackgroundServiceStartNotAllowedException}) was a side effect: Android refusing to reopen Termux in the background. Settings since: 5 lanes, starts at least 10~s apart, no new start below 1{,}200~MB free.
+
+\subsection{The black box}
+Every 5~s the runner appends one line to \texttt{logs/blackbox.log} on the phone: free memory, swap used, lanes running, and memory per process kind (yt-dlp, Node, ffmpeg, git, bash). On each start it publishes the last 200 lines to \texttt{status/blackbox\_last.txt}, so the minutes before any death can be read afterwards. For the kill reason itself, read Android's record with the \texttt{exit-info} command above.
+
+\subsection{Rules that came out of it}
+\begin{itemize}
+  \item Start spacing must be long enough for the memory check to see the previous lane's real usage.
+  \item Measure before adding parallelism: more lanes past the CPU's limit only slow each other down.
+  \item After any death, read Android's \texttt{exit-info} first; it names the cause.
+  \item Changes to settings are proposed and agreed first, including fixes after an incident.
 \end{itemize}
 
 \section{Limits and next steps}
