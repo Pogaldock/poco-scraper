@@ -1,8 +1,3 @@
-[11:03:04] [L2] download start
-[11:03:04] [L1] building frames for 0RB0uxgdd5c
-[11:03:15] [L1] release: upload failed for 0RB0uxgdd5c.zip
-[11:03:16] [L1] frames: release upload failed for 0RB0uxgdd5c; pack kept in packs_pending/
-[11:03:16] [L1] done 0RB0uxgdd5c (frames=592 fps=10, cuts=0, release=no, audio=yes)
 [11:03:16] lane 4: start 0KlJkNpzC7k
 [11:03:16] [L4] download start
 [11:03:18] [L3] building frames for 0R8N4ZrkK4s
@@ -58,3 +53,8 @@
 [11:05:18] clean; gap->10s
 [11:05:19] [L3] building frames for 31xJ9-zCPuU
 [11:05:24] lane 1: start 3-2co_GRu04
+[11:05:24] [L1] download start
+[11:05:25] [L3] release: upload failed for 31xJ9-zCPuU.zip
+[11:05:26] [L3] frames: release upload failed for 31xJ9-zCPuU; pack kept in packs_pending/
+[11:05:26] [L3] done 31xJ9-zCPuU (frames=133 fps=10, cuts=0, release=no, audio=yes)
+[11:05:27] clean; gap->10s
