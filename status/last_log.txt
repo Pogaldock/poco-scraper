@@ -1,12 +1,3 @@
-[01:01:54] [L1] download start
-[01:02:08] lane 2: start cand_IGZO3xAJjS0
-[01:02:08] [L2] download start
-To https://github.com/Pogaldock/poco-scraper.git
- ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at 675647199ff3e879731fa255c4a719f283ea4514 but expected 3b91fc91883efb8b14915b96d6546f4b4b4aff05)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-[01:02:20] [L1] note: 429 on subtitles only; video kept
-[01:02:21] [L1] building frames for IPgFvqXYHfo
-To https://github.com/Pogaldock/poco-scraper.git
  ! [rejected]          main -> main (fetch first)
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 hint: Updates were rejected because the remote contains work that you do not
@@ -58,3 +49,12 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:04:23] clean; gap->12s
 [01:04:24] lane 1: start cand_HXuV65jT960
 [01:04:24] [L1] download start
+[01:04:33] [L2] building frames for HbUVa1IUfFs
+[01:04:37] [L4] done HcALMo1drSI (frames=419 fps=10, cuts=0, release=yes, audio=yes)
+[01:04:38] clean; gap->12s
+[01:04:49] lane 3: start cand_HUVCzEceIPo
+[01:04:49] [L3] download start
+[01:04:50] [L1] building frames for HXuV65jT960
+[01:05:02] lane 4: start cand_HMhk4o40cXY
+[01:05:02] [L4] download start
+[01:05:04] [L1] done HXuV65jT960 (frames=285 fps=10, cuts=0, release=yes, audio=yes)
