@@ -29,7 +29,7 @@
   "frames_asset": "HjbLNSdScGU.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 32,
     "render_s": 6,
@@ -45,5 +45,6 @@
       "end_time": 40
     }
   ],
-  "channel_follower_count": 6720000
+  "channel_follower_count": 6720000,
+  "transcript_lang": "en"
 }

@@ -1,0 +1,16 @@
+[   1.52] Okay, so here we are in track editor and what I'm going to show you is how we can change the way in which rotation works for multiple objects
+[   9.52] So I'm just going to lay down two lines of cones here just to demonstrate this.
+[  13.52] There's a couple of lines of cones, just line them up a little bit and see it.
+[  20.54] Okay, so I'm going to multiple select by pressing control.
+[  23.54] So I've now got both of these objects selected and I'm going to go to the rotation gizmo
+[  30.54] and grab the central thing here and rotate.
+[  33.54] And you can see that the compound object is rotating as one object.
+[  38.54] But what if I wanted to make this like two parallel lines of cones,
+[  43.54] and I wanted these to rotate individually around their center point?
+[  47.54] What you do that you press the P key and then it rotates around the individual origin of all the objects you've selected.
+[  54.54] So now if I grab this from rotate, you can see it's rotating around the center points of each object
+[  60.54] or the origin point of each object.
+[  63.54] If I rotate it like that and then press P again, you can see the gizmo goes to the middle now of the compound object
+[  69.54] and I can now rotate the compound object.
+[  72.54] Okay, so that's how rotation modes can be changed for multiple selections.
+[  77.54] And I'll see you on the next video.

@@ -45,7 +45,7 @@
   "frames_asset": "H_3QuAM86x8.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 27,
     "render_s": 8,
@@ -55,5 +55,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 260000
+  "channel_follower_count": 260000,
+  "transcript_lang": ""
 }

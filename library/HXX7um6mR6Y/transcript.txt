@@ -1,0 +1,6 @@
+[   0.00] This is ESP Flutter, an ESP32 Bionic RC Butterfly that actually flies.
+[   7.00] And you can build it too.
+[   8.64] Inspired by real butterflies and other makers around the world,
+[  12.08] this servo-driven ornithopper can be flown with your phone or a standard RC transmitter.
+[  17.68] And uses lightweight plastic film wings that glow at night creating a stunning display for special events and personal entertainment.
+[  25.52] I'm Max and I've made most of the files freely available including the code so you can build one yourself following this step-by-step tutorial.
