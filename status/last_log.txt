@@ -1,4 +1,3 @@
-[10:55:32] lane 3: start 1Hyq3ZKFlxo
 [10:55:32] [L3] download start
 [10:55:36] [L1] release: upload failed for 1Jwd2eVlVvo.zip
 [10:55:37] [L1] frames: release upload failed for 1Jwd2eVlVvo; pack kept in packs_pending/
@@ -58,3 +57,4 @@
 [10:57:10] [L1] building frames for 16LpNfKJdWs
 [10:57:10] lane 2: start 107caL7_AIM
 [10:57:10] [L2] download start
+[10:57:13] clean; gap->10s
