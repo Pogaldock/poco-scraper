@@ -1,0 +1,40 @@
+{
+  "id": "Cch0RxMLw2Y",
+  "title": "They Said Y3 Is Unstable… Watch This Hover Test",
+  "uploader": "Han_Fpv",
+  "uploader_id": "@Han_Fpv-UAV",
+  "channel": "Han_Fpv",
+  "channel_id": "UCJwH9dvNMiMA7nT4s5NarWQ",
+  "duration": 104,
+  "view_count": 1949,
+  "like_count": 56,
+  "comment_count": 9,
+  "upload_date": "20260408",
+  "webpage_url": "https://www.youtube.com/watch?v=Cch0RxMLw2Y",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Insane Stability! Y3 VTOL Hover Test Looks Unreal!\n\nThis is my DIY Y3 VTOL fixed wing aircraft.\nIn this video, I test its hover performance and stability.\n\nThe aircraft uses a 3-motor Y3 configuration with 6 servos, and is tuned for stable hovering without using a full VTOL mode.\n\n🔧 Key Features:\n • Custom flight controller tuning\n • Y3 VTOL configuration\n • Stable hover control\n • Smooth and precise attitude response\n\n🚀 In this test, you will see:\n • Hover stability performance\n • Vibration control\n • Real flight behavior\n\nThis build focuses on achieving rock-solid hover stability with a unique configuration.\n\nIf you like DIY drones and VTOL aircraft, don’t forget to subscribe!\n\n#VTOL #Drone #DIYDrone #FixedWing #RCPlane #INAV #UAV",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1040,
+  "n_cuts": 0,
+  "frames_asset": "Cch0RxMLw2Y.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 11,
+    "video_bytes": 25935157,
+    "dl_mbps": 7.98
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 70100
+}
