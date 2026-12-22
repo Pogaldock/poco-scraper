@@ -1,7 +1,3 @@
-[00:26:47] runner starting (v1, single-instance)
-[00:26:48] selftest: deps_ok=1 youtube=skipped cookies=yes
-[00:26:54] download start
-[00:26:59] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [00:26:59] no-video (rc=10), only 81 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:26:59] job cand_Ci1BM6P0boo.json: no-video rc=10 (try 1/5); moved to back of queue
 [00:27:09] download start
@@ -58,3 +54,7 @@
 [00:30:16] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [00:30:16] no-video (rc=10), only 94 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:30:16] job cand_Bw4Z6fWMzW0.json: no-video rc=10 (try 1/5); moved to back of queue
+[00:30:25] download start
+[00:30:30] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[00:30:30] no-video (rc=10), only 95 attempts/last-hr: this video's issue, not an IP block; moving on
+[00:30:30] job cand_BuKFVK-B_7Y.json: no-video rc=10 (try 1/5); moved to back of queue
