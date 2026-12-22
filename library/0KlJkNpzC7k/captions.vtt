@@ -1,0 +1,408 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.590 align:start position:0%
+ 
+This<00:00:00.240><c> is</c><00:00:00.400><c> the</c><00:00:00.560><c> single</c><00:00:01.160><c> most</c><00:00:01.640><c> important</c><00:00:02.200><c> thing</c>
+
+00:00:02.590 --> 00:00:02.600 align:start position:0%
+This is the single most important thing
+ 
+
+00:00:02.600 --> 00:00:04.430 align:start position:0%
+This is the single most important thing
+I've<00:00:02.880><c> ever</c><00:00:03.200><c> learned</c><00:00:03.560><c> about</c><00:00:03.880><c> electrical</c>
+
+00:00:04.430 --> 00:00:04.440 align:start position:0%
+I've ever learned about electrical
+ 
+
+00:00:04.440 --> 00:00:06.950 align:start position:0%
+I've ever learned about electrical
+motors.<00:00:05.040><c> Along</c><00:00:05.400><c> this</c><00:00:05.640><c> line,</c><00:00:06.040><c> we</c><00:00:06.160><c> have</c><00:00:06.320><c> the</c><00:00:06.480><c> RPM</c>
+
+00:00:06.950 --> 00:00:06.960 align:start position:0%
+motors. Along this line, we have the RPM
+ 
+
+00:00:06.960 --> 00:00:09.030 align:start position:0%
+motors. Along this line, we have the RPM
+of<00:00:07.080><c> the</c><00:00:07.200><c> motor.</c><00:00:07.220><c> [music]</c><00:00:07.640><c> The</c><00:00:07.840><c> max</c><00:00:08.200><c> RPM,</c><00:00:08.840><c> which</c>
+
+00:00:09.030 --> 00:00:09.040 align:start position:0%
+of the motor. [music] The max RPM, which
+ 
+
+00:00:09.040 --> 00:00:11.590 align:start position:0%
+of the motor. [music] The max RPM, which
+is<00:00:09.160><c> the</c><00:00:09.320><c> RPM</c><00:00:09.840><c> we</c><00:00:09.960><c> get</c><00:00:10.160><c> at</c><00:00:10.280><c> no</c><00:00:10.560><c> load,</c><00:00:10.960><c> is</c><00:00:11.160><c> given</c>
+
+00:00:11.590 --> 00:00:11.600 align:start position:0%
+is the RPM we get at no load, is given
+ 
+
+00:00:11.600 --> 00:00:13.630 align:start position:0%
+is the RPM we get at no load, is given
+by<00:00:11.760><c> the</c><00:00:11.920><c> voltage</c><00:00:12.560><c> times</c><00:00:12.960><c> KV,</c><00:00:13.100><c> [music]</c><00:00:13.520><c> the</c>
+
+00:00:13.630 --> 00:00:13.640 align:start position:0%
+by the voltage times KV, [music] the
+ 
+
+00:00:13.640 --> 00:00:15.870 align:start position:0%
+by the voltage times KV, [music] the
+constant<00:00:14.280><c> that</c><00:00:14.400><c> depends</c><00:00:14.960><c> on</c><00:00:15.160><c> how</c><00:00:15.400><c> the</c><00:00:15.560><c> motor</c>
+
+00:00:15.870 --> 00:00:15.880 align:start position:0%
+constant that depends on how the motor
+ 
+
+00:00:15.880 --> 00:00:17.950 align:start position:0%
+constant that depends on how the motor
+is<00:00:16.040><c> made.</c><00:00:16.480><c> Since</c><00:00:16.720><c> there</c><00:00:16.880><c> is</c><00:00:17.000><c> no</c><00:00:17.240><c> load,</c><00:00:17.840><c> the</c>
+
+00:00:17.950 --> 00:00:17.960 align:start position:0%
+is made. Since there is no load, the
+ 
+
+00:00:17.960 --> 00:00:20.350 align:start position:0%
+is made. Since there is no load, the
+generated<00:00:18.640><c> torque</c><00:00:19.000><c> here</c><00:00:19.400><c> is</c><00:00:19.600><c> zero.</c><00:00:20.080><c> On</c><00:00:20.200><c> the</c>
+
+00:00:20.350 --> 00:00:20.360 align:start position:0%
+generated torque here is zero. On the
+ 
+
+00:00:20.360 --> 00:00:22.950 align:start position:0%
+generated torque here is zero. On the
+other<00:00:20.640><c> side,</c><00:00:21.040><c> we</c><00:00:21.120><c> have</c><00:00:21.320><c> zero</c><00:00:21.760><c> RPM.</c><00:00:22.360><c> Here,</c><00:00:22.840><c> the</c>
+
+00:00:22.950 --> 00:00:22.960 align:start position:0%
+other side, we have zero RPM. Here, the
+ 
+
+00:00:22.960 --> 00:00:26.190 align:start position:0%
+other side, we have zero RPM. Here, the
+generated<00:00:23.560><c> torque</c><00:00:23.920><c> is</c><00:00:24.080><c> given</c><00:00:24.400><c> by</c><00:00:24.560><c> 9.55</c><00:00:25.920><c> times</c>
+
+00:00:26.190 --> 00:00:26.200 align:start position:0%
+generated torque is given by 9.55 times
+ 
+
+00:00:26.200 --> 00:00:28.550 align:start position:0%
+generated torque is given by 9.55 times
+the<00:00:26.280><c> voltage</c><00:00:26.855><c> [music]</c><00:00:26.920><c> divided</c><00:00:27.400><c> by</c><00:00:27.600><c> KV</c><00:00:28.200><c> times</c>
+
+00:00:28.550 --> 00:00:28.560 align:start position:0%
+the voltage [music] divided by KV times
+ 
+
+00:00:28.560 --> 00:00:30.710 align:start position:0%
+the voltage [music] divided by KV times
+the<00:00:28.640><c> internal</c><00:00:29.240><c> resistance.</c><00:00:30.080><c> The</c><00:00:30.160><c> usable</c>
+
+00:00:30.710 --> 00:00:30.720 align:start position:0%
+the internal resistance. The usable
+ 
+
+00:00:30.720 --> 00:00:32.740 align:start position:0%
+the internal resistance. The usable
+power<00:00:31.080><c> generated</c><00:00:31.680><c> by</c><00:00:31.840><c> the</c><00:00:31.960><c> motor,</c><00:00:32.439><c> meaning</c>
+
+00:00:32.740 --> 00:00:32.750 align:start position:0%
+power generated by the motor, meaning
+ 
+
+00:00:32.750 --> 00:00:34.390 align:start position:0%
+power generated by the motor, meaning
+[music]<00:00:32.800><c> the</c><00:00:32.920><c> power</c><00:00:33.280><c> that</c><00:00:33.480><c> is</c><00:00:33.640><c> actually</c><00:00:34.080><c> used</c>
+
+00:00:34.390 --> 00:00:34.400 align:start position:0%
+[music] the power that is actually used
+ 
+
+00:00:34.400 --> 00:00:36.350 align:start position:0%
+[music] the power that is actually used
+for<00:00:34.520><c> the</c><00:00:34.640><c> rotation</c><00:00:35.280><c> and</c><00:00:35.440><c> not</c><00:00:35.680><c> just</c><00:00:35.960><c> heat,</c><00:00:36.240><c> is</c>
+
+00:00:36.350 --> 00:00:36.360 align:start position:0%
+for the rotation and not just heat, is
+ 
+
+00:00:36.360 --> 00:00:38.430 align:start position:0%
+for the rotation and not just heat, is
+given<00:00:36.680><c> by</c><00:00:36.840><c> the</c><00:00:37.000><c> RPM</c><00:00:37.640><c> multiplied</c><00:00:37.990><c> [music]</c><00:00:38.320><c> with</c>
+
+00:00:38.430 --> 00:00:38.440 align:start position:0%
+given by the RPM multiplied [music] with
+ 
+
+00:00:38.440 --> 00:00:41.310 align:start position:0%
+given by the RPM multiplied [music] with
+the<00:00:38.560><c> torque.</c><00:00:39.040><c> So,</c><00:00:39.400><c> at</c><00:00:39.640><c> zero</c><00:00:40.080><c> RPM,</c><00:00:40.640><c> we</c><00:00:40.760><c> have</c><00:00:41.040><c> no</c>
+
+00:00:41.310 --> 00:00:41.320 align:start position:0%
+the torque. So, at zero RPM, we have no
+ 
+
+00:00:41.320 --> 00:00:43.190 align:start position:0%
+the torque. So, at zero RPM, we have no
+RPM,<00:00:41.960><c> so</c><00:00:42.120><c> the</c><00:00:42.280><c> usable</c><00:00:42.575><c> [music]</c><00:00:42.720><c> power</c><00:00:43.040><c> is</c>
+
+00:00:43.190 --> 00:00:43.200 align:start position:0%
+RPM, so the usable [music] power is
+ 
+
+00:00:43.200 --> 00:00:45.830 align:start position:0%
+RPM, so the usable [music] power is
+zero.<00:00:43.640><c> At</c><00:00:43.800><c> the</c><00:00:43.920><c> max</c><00:00:44.360><c> RPM,</c><00:00:44.960><c> the</c><00:00:45.040><c> motor</c><00:00:45.400><c> doesn't</c>
+
+00:00:45.830 --> 00:00:45.840 align:start position:0%
+zero. At the max RPM, the motor doesn't
+ 
+
+00:00:45.840 --> 00:00:48.230 align:start position:0%
+zero. At the max RPM, the motor doesn't
+generate<00:00:46.360><c> any</c><00:00:46.600><c> torque,</c><00:00:47.120><c> so</c><00:00:47.280><c> the</c><00:00:47.400><c> usable</c><00:00:47.880><c> power</c>
+
+00:00:48.230 --> 00:00:48.240 align:start position:0%
+generate any torque, so the usable power
+ 
+
+00:00:48.240 --> 00:00:50.630 align:start position:0%
+generate any torque, so the usable power
+is<00:00:48.480><c> also</c><00:00:48.880><c> zero.</c><00:00:49.320><c> But,</c><00:00:49.520><c> between</c><00:00:50.120><c> those</c><00:00:50.440><c> two</c>
+
+00:00:50.630 --> 00:00:50.640 align:start position:0%
+is also zero. But, between those two
+ 
+
+00:00:50.640 --> 00:00:52.630 align:start position:0%
+is also zero. But, between those two
+points,<00:00:51.080><c> the</c><00:00:51.240><c> usable</c><00:00:51.745><c> [music]</c><00:00:51.760><c> power</c><00:00:52.200><c> follows</c>
+
+00:00:52.630 --> 00:00:52.640 align:start position:0%
+points, the usable [music] power follows
+ 
+
+00:00:52.640 --> 00:00:55.470 align:start position:0%
+points, the usable [music] power follows
+a<00:00:52.720><c> parabola</c><00:00:53.360><c> that</c><00:00:53.480><c> peaks</c><00:00:54.040><c> at</c><00:00:54.280><c> exactly</c><00:00:55.000><c> KV</c>
+
+00:00:55.470 --> 00:00:55.480 align:start position:0%
+a parabola that peaks at exactly KV
+ 
+
+00:00:55.480 --> 00:00:57.830 align:start position:0%
+a parabola that peaks at exactly KV
+times<00:00:55.800><c> the</c><00:00:55.880><c> voltage</c><00:00:56.440><c> divided</c><00:00:56.880><c> by</c><00:00:57.040><c> two.</c><00:00:57.400><c> So,</c><00:00:57.680><c> if</c>
+
+00:00:57.830 --> 00:00:57.840 align:start position:0%
+times the voltage divided by two. So, if
+ 
+
+00:00:57.840 --> 00:01:00.190 align:start position:0%
+times the voltage divided by two. So, if
+you<00:00:57.960><c> want</c><00:00:58.240><c> your</c><00:00:58.400><c> motor</c><00:00:58.800><c> to</c><00:00:58.960><c> generate</c><00:00:59.440><c> as</c><00:00:59.600><c> much</c>
+
+00:01:00.190 --> 00:01:00.200 align:start position:0%
+you want your motor to generate as much
+ 
+
+00:01:00.200 --> 00:01:01.710 align:start position:0%
+you want your motor to generate as much
+power<00:01:00.360><c> as</c><00:01:00.520><c> possible,</c><00:01:01.040><c> you</c><00:01:01.160><c> should</c><00:01:01.320><c> target</c>
+
+00:01:01.710 --> 00:01:01.720 align:start position:0%
+power as possible, you should target
+ 
+
+00:01:01.720 --> 00:01:04.310 align:start position:0%
+power as possible, you should target
+this<00:01:02.040><c> RPM.</c><00:01:02.560><c> However,</c><00:01:03.320><c> this</c><00:01:03.520><c> is</c><00:01:03.680><c> not</c><00:01:03.920><c> the</c><00:01:04.040><c> most</c>
+
+00:01:04.310 --> 00:01:04.320 align:start position:0%
+this RPM. However, this is not the most
+ 
+
+00:01:04.320 --> 00:01:05.990 align:start position:0%
+this RPM. However, this is not the most
+efficient<00:01:04.760><c> point.</c><00:01:05.199><c> That's</c><00:01:05.440><c> because,</c>
+
+00:01:05.990 --> 00:01:06.000 align:start position:0%
+efficient point. That's because,
+ 
+
+00:01:06.000 --> 00:01:08.150 align:start position:0%
+efficient point. That's because,
+assuming<00:01:06.480><c> voltage</c><00:01:07.000><c> doesn't</c><00:01:07.400><c> change,</c><00:01:07.960><c> the</c>
+
+00:01:08.150 --> 00:01:08.160 align:start position:0%
+assuming voltage doesn't change, the
+ 
+
+00:01:08.160 --> 00:01:09.670 align:start position:0%
+assuming voltage doesn't change, the
+energy<00:01:08.640><c> used</c><00:01:08.775><c> [music]</c><00:01:08.880><c> by</c><00:01:09.000><c> the</c><00:01:09.120><c> motor</c><00:01:09.480><c> is</c>
+
+00:01:09.670 --> 00:01:09.680 align:start position:0%
+energy used [music] by the motor is
+ 
+
+00:01:09.680 --> 00:01:11.470 align:start position:0%
+energy used [music] by the motor is
+proportional<00:01:10.440><c> to</c><00:01:10.560><c> the</c><00:01:10.680><c> current,</c><00:01:11.280><c> and</c><00:01:11.360><c> the</c>
+
+00:01:11.470 --> 00:01:11.480 align:start position:0%
+proportional to the current, and the
+ 
+
+00:01:11.480 --> 00:01:14.150 align:start position:0%
+proportional to the current, and the
+current<00:01:12.080><c> is</c><00:01:12.280><c> actually</c><00:01:12.720><c> smaller</c><00:01:13.520><c> the</c><00:01:13.640><c> faster</c>
+
+00:01:14.150 --> 00:01:14.160 align:start position:0%
+current is actually smaller the faster
+ 
+
+00:01:14.160 --> 00:01:16.070 align:start position:0%
+current is actually smaller the faster
+the<00:01:14.320><c> motor</c><00:01:14.640><c> spins.</c><00:01:15.200><c> If</c><00:01:15.440><c> we</c><00:01:15.560><c> compare</c><00:01:15.980><c> [music]</c>
+
+00:01:16.070 --> 00:01:16.080 align:start position:0%
+the motor spins. If we compare [music]
+ 
+
+00:01:16.080 --> 00:01:18.950 align:start position:0%
+the motor spins. If we compare [music]
+these<00:01:16.440><c> two</c><00:01:16.680><c> RPMs,</c><00:01:17.440><c> the</c><00:01:17.600><c> power</c><00:01:18.000><c> generated</c><00:01:18.720><c> at</c>
+
+00:01:18.950 --> 00:01:18.960 align:start position:0%
+these two RPMs, the power generated at
+ 
+
+00:01:18.960 --> 00:01:21.030 align:start position:0%
+these two RPMs, the power generated at
+both<00:01:19.360><c> RPMs</c><00:01:20.000><c> will</c><00:01:20.120><c> be</c><00:01:20.240><c> the</c><00:01:20.360><c> same,</c><00:01:20.760><c> but</c><00:01:20.920><c> the</c>
+
+00:01:21.030 --> 00:01:21.040 align:start position:0%
+both RPMs will be the same, but the
+ 
+
+00:01:21.040 --> 00:01:23.350 align:start position:0%
+both RPMs will be the same, but the
+lower<00:01:21.220><c> [music]</c><00:01:21.480><c> RPM</c><00:01:22.000><c> will</c><00:01:22.200><c> use</c><00:01:22.480><c> more</c><00:01:22.920><c> energy</c>
+
+00:01:23.350 --> 00:01:23.360 align:start position:0%
+lower [music] RPM will use more energy
+ 
+
+00:01:23.360 --> 00:01:25.750 align:start position:0%
+lower [music] RPM will use more energy
+to<00:01:23.480><c> generate</c><00:01:24.000><c> the</c><00:01:24.120><c> same</c><00:01:24.680><c> output</c><00:01:25.120><c> power,</c><00:01:25.560><c> so</c>
+
+00:01:25.750 --> 00:01:25.760 align:start position:0%
+to generate the same output power, so
+ 
+
+00:01:25.760 --> 00:01:27.270 align:start position:0%
+to generate the same output power, so
+the<00:01:25.920><c> higher</c><00:01:26.360><c> RPM</c><00:01:26.880><c> is</c><00:01:27.080><c> more</c><00:01:27.115><c> [music]</c>
+
+00:01:27.270 --> 00:01:27.280 align:start position:0%
+the higher RPM is more [music]
+ 
+
+00:01:27.280 --> 00:01:29.430 align:start position:0%
+the higher RPM is more [music]
+efficient.<00:01:27.920><c> For</c><00:01:28.080><c> an</c><00:01:28.240><c> ideal</c><00:01:28.720><c> theoretical</c>
+
+00:01:29.430 --> 00:01:29.440 align:start position:0%
+efficient. For an ideal theoretical
+ 
+
+00:01:29.440 --> 00:01:31.870 align:start position:0%
+efficient. For an ideal theoretical
+motor,<00:01:30.000><c> the</c><00:01:30.080><c> efficiency</c><00:01:30.680><c> scales</c><00:01:31.160><c> linearly</c>
+
+00:01:31.870 --> 00:01:31.880 align:start position:0%
+motor, the efficiency scales linearly
+ 
+
+00:01:31.880 --> 00:01:33.990 align:start position:0%
+motor, the efficiency scales linearly
+with<00:01:32.080><c> the</c><00:01:32.200><c> RPM,</c><00:01:32.355><c> [music]</c><00:01:32.760><c> so</c><00:01:32.920><c> the</c><00:01:33.080><c> higher</c><00:01:33.480><c> RPM,</c>
+
+00:01:33.990 --> 00:01:34.000 align:start position:0%
+with the RPM, [music] so the higher RPM,
+ 
+
+00:01:34.000 --> 00:01:36.070 align:start position:0%
+with the RPM, [music] so the higher RPM,
+the<00:01:34.120><c> better.</c><00:01:34.520><c> But,</c><00:01:34.760><c> for</c><00:01:34.960><c> real</c><00:01:35.280><c> motors</c><00:01:35.840><c> with</c>
+
+00:01:36.070 --> 00:01:36.080 align:start position:0%
+the better. But, for real motors with
+ 
+
+00:01:36.080 --> 00:01:38.270 align:start position:0%
+the better. But, for real motors with
+friction<00:01:36.720><c> and</c><00:01:36.960><c> whatnot,</c><00:01:37.480><c> the</c><00:01:37.640><c> curve</c><00:01:38.040><c> looks</c>
+
+00:01:38.270 --> 00:01:38.280 align:start position:0%
+friction and whatnot, the curve looks
+ 
+
+00:01:38.280 --> 00:01:39.990 align:start position:0%
+friction and whatnot, the curve looks
+something<00:01:38.640><c> like</c><00:01:38.880><c> this,</c><00:01:39.280><c> with</c><00:01:39.440><c> the</c><00:01:39.560><c> best</c>
+
+00:01:39.990 --> 00:01:40.000 align:start position:0%
+something like this, with the best
+ 
+
+00:01:40.000 --> 00:01:42.150 align:start position:0%
+something like this, with the best
+efficiency<00:01:40.640><c> reached</c><00:01:41.240><c> at</c><00:01:41.480><c> RPM</c><00:01:41.526><c> [music]</c>
+
+00:01:42.150 --> 00:01:42.160 align:start position:0%
+efficiency reached at RPM [music]
+ 
+
+00:01:42.160 --> 00:01:46.390 align:start position:0%
+efficiency reached at RPM [music]
+somewhere<00:01:42.680><c> between</c><00:01:43.160><c> 0.7</c><00:01:44.320><c> and</c><00:01:44.560><c> 0.9</c><00:01:45.600><c> times</c><00:01:45.960><c> KV</c>
+
+00:01:46.390 --> 00:01:46.400 align:start position:0%
+somewhere between 0.7 and 0.9 times KV
+ 
+
+00:01:46.400 --> 00:01:48.710 align:start position:0%
+somewhere between 0.7 and 0.9 times KV
+times<00:01:46.760><c> voltage.</c><00:01:47.400><c> I</c><00:01:47.520><c> made</c><00:01:47.720><c> a</c><00:01:47.760><c> paper</c><00:01:48.200><c> explaining</c>
+
+00:01:48.710 --> 00:01:48.720 align:start position:0%
+times voltage. I made a paper explaining
+ 
+
+00:01:48.720 --> 00:01:50.350 align:start position:0%
+times voltage. I made a paper explaining
+this<00:01:48.740><c> [music]</c><00:01:48.920><c> in</c><00:01:49.040><c> more</c><00:01:49.240><c> detail</c><00:01:49.880><c> with</c><00:01:50.120><c> all</c><00:01:50.280><c> the</c>
+
+00:01:50.350 --> 00:01:50.360 align:start position:0%
+this [music] in more detail with all the
+ 
+
+00:01:50.360 --> 00:01:52.350 align:start position:0%
+this [music] in more detail with all the
+formulas.<00:01:51.040><c> Comment</c><00:01:51.480><c> motor,</c><00:01:51.880><c> and</c><00:01:52.040><c> I'll</c><00:01:52.160><c> send</c>
+
+00:01:52.350 --> 00:01:52.360 align:start position:0%
+formulas. Comment motor, and I'll send
+ 
+
+00:01:52.360 --> 00:01:54.920 align:start position:0%
+formulas. Comment motor, and I'll send
+it<00:01:52.520><c> to</c><00:01:52.600><c> you.</c>
+
