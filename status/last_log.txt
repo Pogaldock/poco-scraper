@@ -1,7 +1,3 @@
-[00:37:03] no-video (rc=10), only 119 attempts/last-hr: this video's issue, not an IP block; moving on
-[00:37:03] job cand_KNEGlLjVC7g.json: no-video rc=10 (try 1/5); moved to back of queue
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]          main -> main (fetch first)
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 hint: Updates were rejected because the remote contains work that you do not
 hint: have locally. This is usually caused by another repository pushing to
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [00:45:24] extraction miss (format/SABR/nsig): keeping job queued to retry
 [00:45:24] no-video (rc=11), only 119 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:45:25] job cand_JuhkgUvfuYI.json: no-video rc=11 (try 1/5); moved to back of queue
+[00:45:32] download start
+[00:45:45] extraction miss (format/SABR/nsig): keeping job queued to retry
+[00:45:46] no-video (rc=11), only 118 attempts/last-hr: this video's issue, not an IP block; moving on
+[00:45:46] job cand_JuG1ycXbXIw.json: no-video rc=11 (try 1/5); moved to back of queue

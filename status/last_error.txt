@@ -1,13 +1,14 @@
-# https://www.youtube.com/watch?v=JuhkgUvfuYI @ 2026-12-22T00:45:23Z  [2026.12.18.232715]
-[youtube] Extracting URL: https://www.youtube.com/watch?v=JuhkgUvfuYI
-[youtube] JuhkgUvfuYI: Downloading webpage
+# https://www.youtube.com/watch?v=JuG1ycXbXIw @ 2026-12-22T00:45:44Z  [2026.12.18.232715]
+[youtube] Extracting URL: https://www.youtube.com/watch?v=JuG1ycXbXIw
+[youtube] JuG1ycXbXIw: Downloading webpage
 [youtube] Sleeping 2.0 seconds ...
-[youtube] JuhkgUvfuYI: Downloading tv downgraded client config
+[youtube] JuG1ycXbXIw: Downloading tv downgraded client config
 [youtube] Sleeping 2.0 seconds ...
-[youtube] JuhkgUvfuYI: Downloading player e03ac44d-tcl
+[youtube] JuG1ycXbXIw: Downloading player e03ac44d-tcl
 [youtube] Sleeping 2.0 seconds ...
-[youtube] JuhkgUvfuYI: Downloading tv downgraded player API JSON
-WARNING: [youtube] JuhkgUvfuYI: n challenge solving failed: Some (or all) formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] JuG1ycXbXIw: Downloading tv downgraded player API JSON
+WARNING: [youtube] JuG1ycXbXIw: n challenge solving failed: Some (or all) formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
 [youtube] [pot:bgutil:http] Generating a gvs PO Token for web client via bgutil HTTP server
+[info] JuG1ycXbXIw: Downloading subtitles: en, en-orig
 WARNING: Only images are available for download. use --list-formats to see them
-ERROR: [youtube] JuhkgUvfuYI: Requested format is not available. Use --list-formats for a list of available formats
+ERROR: [youtube] JuG1ycXbXIw: Requested format is not available. Use --list-formats for a list of available formats
