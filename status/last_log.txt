@@ -43,3 +43,7 @@
 [00:11:03] building frames for 7MmjtmW3jEw
 [00:11:12] done 7MmjtmW3jEw (frames=249 fps=10, cuts=0, release=yes, audio=yes)
 [00:11:12] clean; gap->12s
+[00:11:21] download start
+[00:11:46] building frames for 7K2kOTm_aDw
+[00:12:40] done 7K2kOTm_aDw (frames=1502 fps=10, cuts=0, release=yes, audio=yes)
+[00:12:40] clean; gap->12s
