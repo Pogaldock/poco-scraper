@@ -1,0 +1,40 @@
+{
+  "id": "7VZfcnNn4x8",
+  "title": "Tap the link in pinned comment to try Flux | Designing ESP32 Drone PCB #Flux #pcbdesign #esp32drone",
+  "uploader": "Max Imagination",
+  "uploader_id": "@MaxImagination",
+  "channel": "Max Imagination",
+  "channel_id": "UCZFZjTtu-8X3H0Ymcy4-uEA",
+  "duration": 68,
+  "view_count": 3645,
+  "like_count": 175,
+  "comment_count": 24,
+  "upload_date": "20250325",
+  "webpage_url": "https://www.youtube.com/watch?v=7VZfcnNn4x8",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 636,
+  "n_cuts": 0,
+  "frames_asset": "7VZfcnNn4x8.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 35,
+    "render_s": 8,
+    "video_bytes": 14982193,
+    "dl_mbps": 3.42
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 290000
+}
