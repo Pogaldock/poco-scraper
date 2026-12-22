@@ -52,10 +52,18 @@ def git(*a, cwd=None):
 done = set()
 url = os.environ.get("SAVE_URL") or f"https://x-access-token:{TOKEN}@github.com/{REPO}.git"
 if git("clone", "-q", "--depth=1", "-b", BRANCH, url, "prev").returncode == 0 and os.path.exists("prev/out.jsonl.gz"):
+    redo = 0
     with gzip.open("prev/out.jsonl.gz", "rt") as f, open(OUT, "w") as o:
         for line in f:
-            o.write(line); done.add(json.loads(line)["id"])
-    print(f"resumed: {len(done)} channels already done", flush=True)
+            r = json.loads(line)
+            # Redo (22 Dec audit): rows saved before the K/M/B fix with subscribers but no video
+            # count, and pages that came back without channel data (a glitch; a retry loads them).
+            # A row from the fixed parser carries "v": 2 and is never redone.
+            if r.get("v") != 2 and ((r.get("subs") is not None and r.get("videos") is None and not r.get("note"))
+                                    or r.get("note") in ("no_initial_data", "bad_json")):
+                redo += 1; continue
+            o.write(line); done.add(r["id"])
+    print(f"resumed: {len(done)} channels kept, {redo} to read again", flush=True)
 prev_prog = {}
 try: prev_prog = json.load(open("prev/progress.json"))
 except Exception: pass
@@ -65,7 +73,7 @@ todo = [i for i in ids if i not in done]
 q = queue.Queue(); [q.put(i) for i in todo]
 start = time.time(); deadline = start + MINUTES * 60
 lock = threading.Lock(); state = {"in_row": 0, "stopped": None, "new": 0, "subs": 0, "vids": 0, "refused": 0}
-for line in open(OUT) if os.path.exists(OUT) else []:
+for line in (open(OUT) if os.path.exists(OUT) else []):
     r = json.loads(line); state["subs"] += r.get("subs") is not None; state["vids"] += r.get("videos") is not None
 outf = open(OUT, "a")
 
@@ -73,16 +81,19 @@ def work():
     while state["stopped"] is None and time.time() < deadline:
         try: cid = q.get_nowait()
         except queue.Empty: return
-        rec = {"id": cid}; refused = False
+        rec = {"id": cid, "v": 2}; refused = False
         try:
-            req = urllib.request.Request(f"https://www.youtube.com/channel/{cid}?hl=en&gl=US", headers=HDR)
-            with urllib.request.urlopen(req, timeout=20) as r:
-                html = r.read().decode("utf-8", "replace"); final = r.geturl()
-            if "google.com/sorry" in final or "consent." in final:
-                refused = True
-            else:
+            for attempt in range(3):
+                req = urllib.request.Request(f"https://www.youtube.com/channel/{cid}?hl=en&gl=US", headers=HDR)
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    html = r.read().decode("utf-8", "replace"); final = r.geturl()
+                if "google.com/sorry" in final or "consent." in final:
+                    refused = True; break
                 rec["subs"], rec["videos"], why = header_counts(html)
+                rec.pop("note", None)
                 if why: rec["note"] = why
+                if why not in ("no_initial_data", "bad_json"): break
+                time.sleep(1)
         except urllib.error.HTTPError as e:
             if e.code == 404: rec["note"] = "gone"
             else: refused = True; rec["note"] = f"http{e.code}"
@@ -100,14 +111,33 @@ def work():
             state["subs"] += rec.get("subs") is not None; state["vids"] += rec.get("videos") is not None
             done.add(cid); outf.write(json.dumps(rec) + "\n")
 
+SUB_EDGES = [1, 10, 100, 1000, 10000, 100000, 1000000, 10000000]   # bins: 1-9, 10-99, ... 10M+
+VID_EDGES = [1, 10, 50, 100, 500, 1000, 5000]                      # bins: 1-9, 10-49, ... 5k+
+
+def bins(vals, edges):
+    c = [0] * len(edges)
+    for v in vals:
+        if v is None or v < edges[0]: continue
+        i = 0
+        while i + 1 < len(edges) and v >= edges[i + 1]: i += 1
+        c[i] += 1
+    return c
+
 def save(final=False):
     with lock:
         outf.flush(); n_done = len(done); st = dict(state)
+    subs_vals, vid_vals, zero_s, zero_v = [], [], 0, 0
+    for line in open(OUT):
+        r = json.loads(line); s, v = r.get("subs"), r.get("videos")
+        if s is not None: subs_vals.append(s); zero_s += s == 0
+        if v is not None: vid_vals.append(v); zero_v += v == 0
     el = max(time.time() - start, 1)
     hist = (prev_prog.get("history") or [])[-200:] + [{"t": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "done": n_done}]
     prog = {"saved_at": hist[-1]["t"], "part": f"{PART}/{NPARTS}", "total": len(ids), "done": n_done,
             "todo": len(ids) - n_done, "with_subs": st["subs"], "with_videos": st["vids"],
             "refused": st["refused"], "per_hour_now": round(st["new"] / el * 3600), "threads": THREADS,
+            "hist": {"subs_edges": SUB_EDGES, "subs": bins(subs_vals, SUB_EDGES), "subs_zero": zero_s,
+                     "videos_edges": VID_EDGES, "videos": bins(vid_vals, VID_EDGES), "videos_zero": zero_v},
             "state": ("stopped: " + st["stopped"]) if st["stopped"] else ("finished" if n_done >= len(ids) else ("ended" if final else "running")),
             "history": hist}
     prev_prog["history"] = hist
