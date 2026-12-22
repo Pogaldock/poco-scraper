@@ -1,0 +1,45 @@
+{
+  "id": "Mck-WX1hoA0",
+  "title": "S99 MAX $30 Drone - Obstacle Avoidance is Insane!",
+  "uploader": "CAPTAIN DRONE",
+  "uploader_id": "@CAPTAINDRONE798",
+  "channel": "CAPTAIN DRONE",
+  "channel_id": "UCm0rmRuPifODAiW8zSLXs2A",
+  "duration": 16,
+  "view_count": 57695,
+  "like_count": 645,
+  "comment_count": 24,
+  "upload_date": "20231101",
+  "webpage_url": "https://www.youtube.com/watch?v=Mck-WX1hoA0",
+  "tags": [
+    "S99 MAX",
+    "Drone",
+    "Obstacle Avoidance",
+    "Beginner"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Full review video here: https://youtu.be/Cl0eDQ-rNxc?si=9I_tFRi2pIaYmDbf",
+  "fps": 24,
+  "width": 720,
+  "height": 1278,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 162,
+  "n_cuts": 0,
+  "frames_asset": "Mck-WX1hoA0.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Mck-WX1hoA0.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 2,
+    "video_bytes": 4552655,
+    "dl_mbps": 1.3
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 355000
+}
