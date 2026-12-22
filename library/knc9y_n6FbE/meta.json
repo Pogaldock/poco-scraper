@@ -1,0 +1,60 @@
+{
+  "id": "knc9y_n6FbE",
+  "title": "Wymiana oleju w amortyzatorach",
+  "uploader": "Drony_Macieja ",
+  "uploader_id": "@DronyMacieja",
+  "channel": "Drony_Macieja ",
+  "channel_id": "UCtWXIS07qFORAYXuUtRTW4A",
+  "duration": 37,
+  "view_count": 92756,
+  "like_count": 475,
+  "comment_count": 33,
+  "upload_date": "20250727",
+  "webpage_url": "https://www.youtube.com/watch?v=knc9y_n6FbE",
+  "tags": [
+    "#drony macieja",
+    "#dron",
+    "#fpv",
+    "#fpvdrone",
+    "#fpv drone build",
+    "#speedbee",
+    "#pierwszydronfpv",
+    "#najtanszy dron fpv",
+    "#cheap drone",
+    "#JoshuaBardell",
+    "#test",
+    "#crashtest",
+    "#RCStunts"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Dzisiaj porównam 2 autka rc.\n\nSpedyfikacja 1 autka \nrama : wltoys 144001\nsilnik 3470 kv bezszczotkowy \nregulator obrotow 60 amperów\nopony: custom\n================================\nSpecyfikacja 2 autka \nrama : Heng long mad truck\nsilnik 3300 kv bezsczotkowy\nregulator obrotow 60 amperow \nopony : druk 3d + guma \n\n0:00 - PRZEDSTAWIENIE AUTEK\n01:24 - TEST PRĘDKOŚCI \n03:03 - PIERWSZE USTERKI \n03:44 - CIĘŻKI TEREN\n06:25 - TEST HAMULCA\n06:59 - PODSUMOWANIE",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 365,
+  "n_cuts": 0,
+  "frames_asset": "knc9y_n6FbE.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/knc9y_n6FbE.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 4,
+    "video_bytes": 5639358,
+    "dl_mbps": 1.5
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "PRZEDSTAWIENIE AUTEK",
+      "end_time": 37
+    }
+  ],
+  "channel_follower_count": 17300
+}
