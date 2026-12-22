@@ -1,0 +1,40 @@
+{
+  "id": "HXm6n6VWRm4",
+  "title": "I Invited Strangers to a Sleepover | Official Trailer",
+  "uploader": "Jenny Hoyos",
+  "uploader_id": "@JennyHoyos",
+  "channel": "Jenny Hoyos",
+  "channel_id": "UC6YjT1TJaANveVGQ4vl1CIg",
+  "duration": 28,
+  "view_count": 46279,
+  "like_count": 692,
+  "comment_count": 83,
+  "upload_date": "20261119",
+  "webpage_url": "https://www.youtube.com/watch?v=HXm6n6VWRm4",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 250,
+  "n_cuts": 0,
+  "frames_asset": "HXm6n6VWRm4.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 34,
+    "render_s": 2,
+    "video_bytes": 3339516,
+    "dl_mbps": 0.79
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 12400000
+}
