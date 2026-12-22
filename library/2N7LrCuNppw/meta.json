@@ -1,0 +1,40 @@
+{
+  "id": "2N7LrCuNppw",
+  "title": "Simple, mais TELLEMENT efficace pour rester organisé !@pgytechglobal #PGYTECH #techgear",
+  "uploader": "wissofpv",
+  "uploader_id": "@wissofpv",
+  "channel": "wissofpv",
+  "channel_id": "UCxIV-wtL4iQnNw8de3lKAaQ",
+  "duration": 43,
+  "view_count": 1208,
+  "like_count": 26,
+  "comment_count": 3,
+  "upload_date": "20261121",
+  "webpage_url": "https://www.youtube.com/watch?v=2N7LrCuNppw",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 422,
+  "n_cuts": 0,
+  "frames_asset": "2N7LrCuNppw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 8,
+    "video_bytes": 19178780,
+    "dl_mbps": 5.11
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 111000
+}
