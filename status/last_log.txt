@@ -1,7 +1,3 @@
-[09:27:45] [L1] building frames for ae7Oed6pLlc
-[09:27:50] lane 3: start cand_aeqjkILKEWM
-[09:27:50] [L3] download start
-[09:27:59] [L1] done ae7Oed6pLlc (frames=492 fps=10, cuts=0, release=yes, audio=yes)
 [09:28:01] [L2] building frames for aCf8scSexoQ
 [09:28:01] lane 4: start cand_aAK8sUwsKvE
 [09:28:01] [L4] download start
@@ -58,3 +54,7 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [09:29:50] push failed (will retry next cycle)
+[09:29:54] clean; gap->10s
+[09:29:54] [L2] note: 429 on subtitles only; video kept
+[09:29:54] [L2] building frames for a2_K0E4Rk6c
+[09:30:00] lane 1: start cand__zu_80DuSXw
