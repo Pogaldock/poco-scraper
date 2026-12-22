@@ -1,0 +1,49 @@
+{
+  "id": "BREGjGRbNKw",
+  "title": "First flight with CL Racing F7 FC",
+  "uploader": "Oscar FPV",
+  "uploader_id": "@OscarFPV",
+  "channel": "Oscar FPV",
+  "channel_id": "UCQ3OvT0ZSWxoVDjZkVNmnlw",
+  "duration": 117,
+  "view_count": 4365,
+  "like_count": 43,
+  "comment_count": 24,
+  "upload_date": "20181124",
+  "webpage_url": "https://www.youtube.com/watch?v=BREGjGRbNKw",
+  "tags": [
+    "quadcopter",
+    "multirotor",
+    "fpv",
+    "betaflight",
+    "raceflight",
+    "drone",
+    "racing",
+    "kiss"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Video was from a couple of weeks ago, only just had time to upload it. The goal is to see how CL Racing F7 flight controller performs: video noise filtering, 32K gyro etc... All seem good apart form a tiny bit of lines when doing punch-outs. Adding a low ESR cap should solve it.\n\nSee my full review here:\nhttps://oscarliang.com/cl-racing-f7-fc/\n\n\nWhere to buy:\nBanggood: http://bit.ly/2zA5OYM (11% off coupon: 11F7)\nAmazon: https://amzn.to/2Qj8IYZ\nRDQ: http://bit.ly/2AOoOEW\n\n\nThe rest of the mini quad setup:\nhttps://oscarliang.com/build-racing-drone-fpv-quadcopter/",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1171,
+  "n_cuts": 0,
+  "frames_asset": "BREGjGRbNKw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 10,
+    "video_bytes": 32662666,
+    "dl_mbps": 10.05
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 20200
+}
