@@ -5,3 +5,9 @@
 [00:01:44] building frames for 8-O3ywzwGZM
 [00:01:51] done 8-O3ywzwGZM (frames=92 fps=10, cuts=0, release=yes, audio=yes)
 [00:02:30] runner starting (v1, single-instance)
+[00:02:31] selftest: deps_ok=1 youtube=skipped cookies=yes
+[00:02:36] running command: proc_cleanup2
+[00:03:26] download start
+[00:03:46] building frames for 7o_e76MZlQ0
+[00:03:57] done 7o_e76MZlQ0 (frames=363 fps=10, cuts=0, release=yes, audio=yes)
+[00:03:57] clean; gap->12s
