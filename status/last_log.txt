@@ -1,9 +1,3 @@
-[11:12:10] [L4] frames: release upload failed for 2N6YRDHT9x0; pack kept in packs_pending/
-[11:12:10] [L4] done 2N6YRDHT9x0 (frames=1477 fps=10, cuts=0, release=no, audio=yes)
-[11:12:12] lane 3: start 2F73jAEmCNk
-[11:12:12] [L3] download start
-[11:12:14] [L1] building frames for 2GXZrro_qrk
-[11:12:15] clean; gap->10s
 [11:12:26] [L1] release: upload failed for 2GXZrro_qrk.zip
 [11:12:26] [L1] frames: release upload failed for 2GXZrro_qrk; pack kept in packs_pending/
 [11:12:26] [L1] done 2GXZrro_qrk (frames=661 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +52,9 @@
 [11:14:09] [L2] building frames for 22anr4PKwiM
 [11:14:13] lane 4: start 1yIQm-MY984
 [11:14:13] [L4] download start
+[11:14:17] [L2] release: upload failed for 22anr4PKwiM.zip
+[11:14:17] [L2] frames: release upload failed for 22anr4PKwiM; pack kept in packs_pending/
+[11:14:17] [L1] release: upload failed for 27bnQVel4vI.zip
+[11:14:17] [L2] done 22anr4PKwiM (frames=250 fps=10, cuts=0, release=no, audio=yes)
+[11:14:17] [L1] frames: release upload failed for 27bnQVel4vI; pack kept in packs_pending/
+[11:14:17] [L1] done 27bnQVel4vI (frames=757 fps=10, cuts=0, release=no, audio=yes)
