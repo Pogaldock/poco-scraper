@@ -1,0 +1,44 @@
+{
+  "id": "GZYb5pEAReo",
+  "title": "FPV Drone in the middle of Dubai Desert",
+  "uploader": "wissofpv",
+  "uploader_id": "@wissofpv",
+  "channel": "wissofpv",
+  "channel_id": "UCxIV-wtL4iQnNw8de3lKAaQ",
+  "duration": 129,
+  "view_count": 866,
+  "like_count": 25,
+  "comment_count": 21,
+  "upload_date": "20210828",
+  "webpage_url": "https://www.youtube.com/watch?v=GZYb5pEAReo",
+  "tags": [
+    "drone",
+    "fpv",
+    "dubai"
+  ],
+  "categories": [
+    "Travel & Events"
+  ],
+  "description": "IG : Wissofpv",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1271,
+  "n_cuts": 0,
+  "frames_asset": "GZYb5pEAReo.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 10,
+    "video_bytes": 31879610,
+    "dl_mbps": 8.23
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 111000
+}
