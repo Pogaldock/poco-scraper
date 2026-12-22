@@ -1,0 +1,40 @@
+{
+  "id": "GY_3LWuL55o",
+  "title": "Mental mastery is how you fight back",
+  "uploader": "Dan Koe",
+  "uploader_id": "@DanKoeTalks",
+  "channel": "Dan Koe",
+  "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+  "duration": 15,
+  "view_count": 29189,
+  "like_count": 4276,
+  "comment_count": 47,
+  "upload_date": "20221221",
+  "webpage_url": "https://www.youtube.com/watch?v=GY_3LWuL55o",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 142,
+  "n_cuts": 0,
+  "frames_asset": "GY_3LWuL55o.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 22,
+    "render_s": 1,
+    "video_bytes": 458532,
+    "dl_mbps": 0.17
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1460000
+}

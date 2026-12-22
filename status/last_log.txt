@@ -1,11 +1,3 @@
-[13:48:57] clean; gap->10s
-[13:49:04] [L3] release: upload failed for GlLEvVfmNqM.zip
-[13:49:04] [L3] frames: release upload failed for GlLEvVfmNqM; pack kept in packs_pending/
-[13:49:05] [L3] done GlLEvVfmNqM (frames=589 fps=10, cuts=0, release=no, audio=yes)
-[13:49:07] clean; gap->10s
-[13:49:08] lane 1: start G_OY29B4F-k
-[13:49:08] [L1] download start
-[13:49:10] [L2] building frames for Gl1Z4YZDTWo
 [13:49:15] [L2] release: upload failed for Gl1Z4YZDTWo.zip
 [13:49:15] [L2] frames: release upload failed for Gl1Z4YZDTWo; pack kept in packs_pending/
 [13:49:15] [L2] done Gl1Z4YZDTWo (frames=28 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +50,11 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:50:37] push failed (will retry next cycle)
+[13:50:40] [L1] building frames for GY_lUOcEKOM
+[13:50:41] clean; gap->10s
+[13:50:44] [L2] building frames for GY_3LWuL55o
+[13:50:47] [L1] release: upload failed for GY_lUOcEKOM.zip
+[13:50:47] [L1] frames: release upload failed for GY_lUOcEKOM; pack kept in packs_pending/
+[13:50:47] [L1] done GY_lUOcEKOM (frames=244 fps=10, cuts=0, release=no, audio=yes)
+[13:50:48] lane 3: start GYUu25vEAAQ
+[13:50:48] [L3] download start
