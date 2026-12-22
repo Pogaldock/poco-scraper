@@ -1,9 +1,3 @@
-[12:45:23] [L4] release: upload failed for BeeRe5PTYQ4.zip
-[12:45:24] [L4] frames: release upload failed for BeeRe5PTYQ4; pack kept in packs_pending/
-[12:45:24] [L4] done BeeRe5PTYQ4 (frames=599 fps=10, cuts=0, release=no, audio=yes)
-[12:45:24] clean; gap->10s
-[12:45:25] clean; gap->10s
-[12:45:30] [L3] building frames for B_AmoVxeLiY
 [12:45:31] lane 2: start BSUv0N7I3L8
 [12:45:31] [L2] download start
 [12:45:42] [L3] release: upload failed for B_AmoVxeLiY.zip
@@ -58,3 +52,9 @@
 [12:47:16] [L5] done BQY0CYoScM0 (frames=806 fps=10, cuts=0, release=no, audio=yes)
 [12:47:21] clean; gap->10s
 [12:47:28] lane 4: start BMXh3-Kcmjw
+[12:47:28] [L4] download start
+[12:47:29] [L2] release: upload failed for BNUEjUPqBZY.zip
+[12:47:29] [L2] frames: release upload failed for BNUEjUPqBZY; pack kept in packs_pending/
+[12:47:30] [L2] done BNUEjUPqBZY (frames=1236 fps=10, cuts=0, release=no, audio=yes)
+[12:47:31] [L1] building frames for BN8ClaeH35w
+[12:47:31] clean; gap->10s
