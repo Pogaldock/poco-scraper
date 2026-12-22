@@ -1,9 +1,3 @@
-[11:57:29] [L2] building frames for 54330_n_K4c
-[11:57:34] lane 1: start 527pta9R4HY
-[11:57:34] [L1] download start
-[11:57:40] [L3] building frames for 53mP6utTV60
-[11:57:44] lane 4: start 527hcKAYHeg
-[11:57:45] [L4] download start
 [11:57:46] [L3] release: upload failed for 53mP6utTV60.zip
 [11:57:46] [L3] frames: release upload failed for 53mP6utTV60; pack kept in packs_pending/
 [11:57:47] [L3] done 53mP6utTV60 (frames=139 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +52,9 @@
 [11:59:37] [L1] frames: release upload failed for 8ix5aciUgME; pack kept in packs_pending/
 [11:59:38] [L1] done 8ix5aciUgME (frames=90 fps=10, cuts=0, release=no, audio=yes)
 [11:59:40] lane 5: start 8gPSqg8DRL8
+[11:59:40] [L5] download start
+[11:59:41] [L4] building frames for 8ivL3fL-nss
+[11:59:43] clean; gap->10s
+[11:59:48] [L4] release: upload failed for 8ivL3fL-nss.zip
+[11:59:48] [L4] frames: release upload failed for 8ivL3fL-nss; pack kept in packs_pending/
+[11:59:49] [L4] done 8ivL3fL-nss (frames=160 fps=10, cuts=0, release=no, audio=yes)
