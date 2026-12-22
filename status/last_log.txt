@@ -1,15 +1,3 @@
-[09:48:06] [L2] download start
-[09:48:07] [L1] building frames for guUK7ZsoNes
-[09:48:07] [L3] release: upload failed for h7AkQtuDug4.zip
-[09:48:07] [L3] frames: release upload failed for h7AkQtuDug4; pack kept in packs_pending/
-[09:48:07] [L3] done h7AkQtuDug4 (frames=1767 fps=10, cuts=0, release=no, audio=yes)
-[09:48:09] clean; gap->10s
-[09:48:11] [L4] building frames for gsE6QtgsOQQ
-[09:48:12] [L1] release: upload failed for guUK7ZsoNes.zip
-[09:48:12] [L1] frames: release upload failed for guUK7ZsoNes; pack kept in packs_pending/
-[09:48:12] [L1] done guUK7ZsoNes (frames=86 fps=10, cuts=0, release=no, audio=yes)
-[09:48:17] [L4] release: upload failed for gsE6QtgsOQQ.zip
-[09:48:17] [L4] frames: release upload failed for gsE6QtgsOQQ; pack kept in packs_pending/
 [09:48:17] [L4] done gsE6QtgsOQQ (frames=114 fps=10, cuts=0, release=no, audio=yes)
 [09:48:17] clean; gap->10s
 [09:48:18] clean; gap->10s
@@ -58,3 +46,15 @@
 [09:49:48] [L4] download start
 [09:49:51] clean; gap->10s
 [09:49:51] clean; gap->10s
+[09:50:00] [L3] building frames for gOLyGfz91Js
+[09:50:03] lane 1: start cand_g8rwGb292Pw
+[09:50:03] [L1] download start
+[09:50:10] [L3] release: upload failed for gOLyGfz91Js.zip
+[09:50:11] [L3] frames: release upload failed for gOLyGfz91Js; pack kept in packs_pending/
+[09:50:10] [L4] building frames for g9hb4x9x6CE
+[09:50:11] [L3] done gOLyGfz91Js (frames=282 fps=10, cuts=0, release=no, audio=yes)
+[09:50:12] clean; gap->10s
+[09:50:17] [L4] release: upload failed for g9hb4x9x6CE.zip
+[09:50:17] [L4] frames: release upload failed for g9hb4x9x6CE; pack kept in packs_pending/
+[09:50:18] [L4] done g9hb4x9x6CE (frames=221 fps=10, cuts=0, release=no, audio=yes)
+[09:50:18] lane 2: start cand_g15iZ_dtf54
