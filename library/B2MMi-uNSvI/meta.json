@@ -1,0 +1,48 @@
+{
+  "id": "B2MMi-uNSvI",
+  "title": "Vlog Teaser | Team iFlight in Thailand",
+  "uploader": "iFlight FPV",
+  "uploader_id": "@iflightfpv",
+  "channel": "iFlight FPV",
+  "channel_id": "UCsr1MpUk4UGjcbyVl-8kWZA",
+  "duration": 61,
+  "view_count": 165,
+  "like_count": 10,
+  "comment_count": null,
+  "upload_date": "20250609",
+  "webpage_url": "https://www.youtube.com/watch?v=B2MMi-uNSvI",
+  "tags": [
+    "iflight",
+    "iflightgo",
+    "iflightfpv",
+    "FPV",
+    "FPVPilot",
+    "Thailand",
+    "Vlog"
+  ],
+  "categories": [
+    "Travel & Events"
+  ],
+  "description": "Team iFlight had an unforgettable trip in Thailand, more interesting content coming soon. Stay tuned for the full adventure!\n\nFollow us\nInstagram:\nhttps://www.instagram.com/iflightgo/\nFacebook: \nhttps://www.facebook.com/iflightrc\nTik Tok:\nhttps://www.tiktok.com/@iflightgo",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 588,
+  "n_cuts": 0,
+  "frames_asset": "B2MMi-uNSvI.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 9,
+    "video_bytes": 18185394,
+    "dl_mbps": 5.02
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 56700
+}
