@@ -1,9 +1,3 @@
-[12:53:44] [L1] download start
-[12:53:57] [L3] building frames for ArMBW1dYIVM
-[12:53:57] lane 2: start ApcE3Rcq4_Y
-[12:53:57] [L2] download start
-[12:54:08] [L1] note: 429 on subtitles only; video kept
-[12:54:08] [L1] building frames for ApkL97PRY7s
 [12:54:09] [L3] release: upload failed for ArMBW1dYIVM.zip
 [12:54:09] [L3] frames: release upload failed for ArMBW1dYIVM; pack kept in packs_pending/
 [12:54:09] [L3] done ArMBW1dYIVM (frames=940 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +52,9 @@
 [12:55:49] lane 2: start Ac8nK-6HGAQ
 [12:55:49] [L2] download start
 [12:55:52] clean; gap->10s
+[12:56:02] lane 3: start EEKwysdloQU
+[12:56:02] [L3] download start
+[12:56:02] [L1] building frames for AcnNFyHEmE8
+[12:56:15] [L2] building frames for Ac8nK-6HGAQ
+[12:56:21] lane 4: start ED51kKJ22OA
+[12:56:22] [L4] download start
