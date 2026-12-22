@@ -1,9 +1,3 @@
-[11:24:13] clean; gap->10s
-[11:24:21] [L1] building frames for 4ffnHmRdlfc
-[11:24:27] [L3] release: upload failed for 4gHRNIj-BYA.zip
-[11:24:27] [L3] frames: release upload failed for 4gHRNIj-BYA; pack kept in packs_pending/
-[11:24:27] [L3] done 4gHRNIj-BYA (frames=1252 fps=10, cuts=0, release=no, audio=yes)
-[11:24:32] lane 4: start 4d5gYRBsMtM
 [11:24:32] [L1] release: upload failed for 4ffnHmRdlfc.zip
 [11:24:32] [L4] download start
 [11:24:32] [L1] frames: release upload failed for 4ffnHmRdlfc; pack kept in packs_pending/
@@ -58,3 +52,9 @@
 [11:26:19] [L1] building frames for 4VHTZJbp9CE
 [11:26:19] lane 2: start 4RRu-GeKRs8
 [11:26:19] [L2] download start
+[11:26:22] clean; gap->10s
+[11:26:30] [L1] release: upload failed for 4VHTZJbp9CE.zip
+[11:26:31] [L1] frames: release upload failed for 4VHTZJbp9CE; pack kept in packs_pending/
+[11:26:31] [L1] done 4VHTZJbp9CE (frames=583 fps=10, cuts=0, release=no, audio=yes)
+[11:26:32] clean; gap->10s
+[11:26:34] lane 1: start 4Q5hoduX2Os
