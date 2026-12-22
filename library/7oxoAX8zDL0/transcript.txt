@@ -1,0 +1,7 @@
+[   0.00] Think you're drone crashed because of bad motors? Think again.
+[   3.16] Most of the time, you lose video signal before you lose power.
+[   6.44] You have no idea where you're flying, then boom.
+[   9.00] The fix? Crank your VTX to max power and switch to a long antenna.
+[  13.00] That's your lifeline when things go far or noisy.
+[  15.80] Trust your link, not just your throttle.
+[  18.60] Fly better, spend smarter.

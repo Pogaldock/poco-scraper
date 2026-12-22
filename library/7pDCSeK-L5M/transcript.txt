@@ -1,0 +1,8 @@
+[   0.00] Here's how you get a third person shot of an FPV drone using the Osmo 360.
+[   5.12] Step 1. Remove the top plate from an old drone.
+[   7.76] Next, 3D print an action camera mount for that plate and then attach them together.
+[  12.40] From here, you can mount the Osmo 360 to this plate and now you'll have this.
+[  16.40] Place it on top of the drone so the camera is facing back, put the battery on top of that,
+[  20.56] and then strap it all down as usual.
+[  22.32] Now, before you send it, make sure to do a hover test to make sure the balance isn't
+[  25.60] during off the drone. If all is good, then you'll get a shot like this.

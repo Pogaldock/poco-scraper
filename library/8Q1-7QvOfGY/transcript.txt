@@ -1,0 +1,17 @@
+[   0.00] Here's how you can make a 4 channel unidirectional motor driver for that knee drone you've always wanted to build.
+[   5.40] To make it, you'll only need 4 diodes, MOSFETs and resistors, a perford with a 2x8 space of pads,
+[  11.04] thin electrical wires, and some solid copper wire.
+[  13.88] So we can begin by placing all of the MOSFETs first and soldering in one at a time,
+[  19.16] followed by placing all of the diodes on the board and checking that they sit with the right polarity
+[  24.12] using a multimeter in diode testing mode.
+[  26.64] Now we can solder them in, followed by the pull down resistors to pull all of the MOSFET gates low by default.
+[  32.56] Then we can come in with some .3mm copper wire and connect all of the diode cathode pins together with wire
+[  39.12] hopping from one to another, forming the power rail.
+[  42.24] Afterward, we'll do the same thing but to connect all of the MOSFETs source pins together forming the ground rail.
+[  47.92] With that, we can extend the ground and power rails via their unique wires
+[  51.92] and give each MOSFET gate pin a wire each of different colors.
+[  56.00] From here we can trim the board, sand it down to make it lighter in weight,
+[  59.68] and it is complete.
+[  61.20] To connect up 4 motors, it's really the same as with a tiny driver board where they connect across each diode.
+[  67.04] Then we can hook it up to a power supply and test each motor through supplying a voltage to each individual signal wire.
+[  73.60] With its 4 channels, it is ideally used in RC vehicles such as small drones and planes with 4 motors.

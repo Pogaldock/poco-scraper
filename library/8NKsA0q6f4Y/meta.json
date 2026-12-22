@@ -36,7 +36,7 @@
   "frames_asset": "8NKsA0q6f4Y.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 29,
     "render_s": 14,
@@ -46,5 +46,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 562000
+  "channel_follower_count": 562000,
+  "transcript_lang": "en"
 }
