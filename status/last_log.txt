@@ -1,14 +1,3 @@
-[13:40:34] [L1] release: upload failed for H_3QuAM86x8.zip
-[13:40:34] [L1] frames: release upload failed for H_3QuAM86x8; pack kept in packs_pending/
-[13:40:34] [L1] done H_3QuAM86x8 (frames=950 fps=10, cuts=0, release=no, audio=yes)
-[13:40:38] lane 3: start HVu5xt8-9UI
-[13:40:38] [L3] download start
-[13:40:41] clean; gap->10s
-[13:40:42] [L2] note: 429 on subtitles only; video kept
-[13:40:43] [L2] building frames for HXm6n6VWRm4
-[13:40:49] [L2] release: upload failed for HXm6n6VWRm4.zip
-[13:40:49] [L2] frames: release upload failed for HXm6n6VWRm4; pack kept in packs_pending/
-[13:40:49] [L2] done HXm6n6VWRm4 (frames=250 fps=10, cuts=0, release=no, audio=yes)
 [13:40:50] lane 1: start HSjFNgNOZ7s
 [13:40:50] [L4] note: 429 on subtitles only; video kept
 [13:40:50] [L1] download start
@@ -58,3 +47,14 @@
 [13:42:32] clean; gap->10s
 [13:42:38] [L2] note: 429 on subtitles only; video kept
 [13:42:38] [L2] building frames for HRoEEauVQh8
+[13:42:41] [L1] note: 429 on subtitles only; video kept
+[13:42:41] [L1] building frames for HRbyqEfZbkI
+[13:42:47] lane 3: start HQo6h7aKfwc
+[13:42:47] [L3] download start
+[13:42:48] [L2] release: upload failed for HRoEEauVQh8.zip
+[13:42:48] [L2] frames: release upload failed for HRoEEauVQh8; pack kept in packs_pending/
+[13:42:49] [L2] done HRoEEauVQh8 (frames=335 fps=10, cuts=0, release=no, audio=yes)
+[13:42:49] clean; gap->10s
+[13:42:51] [L1] release: upload failed for HRbyqEfZbkI.zip
+[13:42:51] [L1] frames: release upload failed for HRbyqEfZbkI; pack kept in packs_pending/
+[13:42:51] [L1] done HRbyqEfZbkI (frames=347 fps=10, cuts=0, release=no, audio=yes)
