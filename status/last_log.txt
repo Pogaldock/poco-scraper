@@ -1,6 +1,3 @@
-[01:27:51] clean; gap->3s
-[01:27:51] [L5] building frames for M4YSp_U3qWY
-[01:27:56] lane 3: start cand_LhT0_vv5OsU
 [01:27:56] [L6] building frames for LswKbb3n-EU
 [01:27:56] [L3] download start
 [01:27:59] [L4] done M6I-ootze20 (frames=306 fps=10, cuts=0, release=yes, audio=yes)
@@ -58,3 +55,6 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:29:38] [L6] building frames for LVCm9SQiLXU
 [01:29:43] lane 3: start cand_LSmPS9X0DD0
 [01:29:43] [L3] download start
+[01:29:47] clean; gap->3s
+[01:29:47] clean; gap->3s
+[01:29:53] lane 4: start cand_LMhkS0Afnew
