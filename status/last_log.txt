@@ -1,21 +1,3 @@
-[09:26:49] [L2] download start
-[09:26:59] [L3] building frames for aoQtCw1PiK0
-[09:27:02] [L1] done aqcnfUx_go8 (frames=731 fps=10, cuts=0, release=yes, audio=yes)
-[09:27:02] lane 4: start cand_aeqjkILKEWM
-[09:27:02] [L4] download start
-[09:27:05] clean; gap->10s
-[09:27:14] [L2] building frames for af-bT93A2iU
-[09:27:15] [L3] done aoQtCw1PiK0 (frames=391 fps=10, cuts=0, release=yes, audio=yes)
-[09:27:17] lane 1: start cand_ae7Oed6pLlc
-[09:27:17] [L1] download start
-[09:27:19] clean; gap->10s
-[09:27:22] [L2] done af-bT93A2iU (frames=181 fps=10, cuts=0, release=yes, audio=yes)
-[09:27:28] clean; gap->10s
-[09:27:29] [L4] building frames for aeqjkILKEWM
-[09:27:34] lane 2: start cand_aCf8scSexoQ
-[09:27:34] [L2] download start
-[09:27:37] [L4] done aeqjkILKEWM (frames=140 fps=10, cuts=0, release=yes, audio=yes)
-[09:27:37] job cand_aeqjkILKEWM.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
 [09:27:45] [L1] building frames for ae7Oed6pLlc
 [09:27:50] lane 3: start cand_aeqjkILKEWM
 [09:27:50] [L3] download start
@@ -58,3 +40,21 @@
 [09:29:24] [L3] done a7OrsBZK75Q (frames=453 fps=10, cuts=0, release=yes, audio=yes)
 [09:29:24] [L4] building frames for a6qWtvkELBE
 [09:29:25] clean; gap->10s
+[09:29:36] lane 3: start cand_a1UM7m5dyIk
+[09:29:36] [L3] download start
+[09:29:37] [L4] done a6qWtvkELBE (frames=142 fps=10, cuts=0, release=yes, audio=yes)
+[09:29:37] [L1] building frames for a62CFR9wXRI
+[09:29:39] clean; gap->10s
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at 1556c254203bc6319e99bc896a2bf69e7c68de79 but expected 5cf377771b10d011b7ea5b563fd01293b9cd1cb1)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+[09:29:48] [L1] done a62CFR9wXRI (frames=379 fps=10, cuts=0, release=yes, audio=yes)
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [rejected]          main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[09:29:50] push failed (will retry next cycle)
