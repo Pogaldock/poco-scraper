@@ -1,15 +1,3 @@
-[01:03:25] [L4] done I8PfgbmtmKs (frames=636 fps=10, cuts=0, release=yes, audio=yes)
-[01:03:27] clean; gap->12s
-[01:03:29] lane 3: start cand_HgQ2DJ3wk0k
-[01:03:29] [L3] download start
-[01:03:30] [L1] done I03s7aHbDVA (frames=292 fps=10, cuts=0, release=yes, audio=yes)
-[01:03:32] clean; gap->12s
-[01:03:36] [L2] building frames for Hqv2VH6N5l0
-[01:03:43] lane 1: start cand_HcOFfHcm87U
-[01:03:43] [L1] download start
-[01:03:55] [L3] building frames for HgQ2DJ3wk0k
-[01:03:56] lane 4: start cand_HcALMo1drSI
-[01:03:56] [L4] download start
 [01:03:57] [L2] done Hqv2VH6N5l0 (frames=555 fps=10, cuts=0, release=yes, audio=yes)
 [01:03:58] clean; gap->12s
 [01:04:08] lane 2: start cand_HbUVa1IUfFs
@@ -58,3 +46,15 @@
 [01:06:16] [L2] done HLx-FBr_rzw (frames=517 fps=10, cuts=0, release=yes, audio=yes)
 [01:06:19] clean; gap->12s
 [01:06:20] [L3] building frames for HJ7V3gyvvaE
+[01:06:27] lane 2: start cand_HCFld4qpMyk
+[01:06:27] [L2] download start
+[01:06:32] [L1] building frames for HH-p2cA5PiY
+[01:06:36] [L3] done HJ7V3gyvvaE (frames=245 fps=10, cuts=0, release=yes, audio=yes)
+[01:06:38] clean; gap->12s
+[01:06:40] [L1] done HH-p2cA5PiY (frames=166 fps=10, cuts=0, release=yes, audio=yes)
+[01:06:44] clean; gap->12s
+[01:06:45] lane 1: start cand_H9xEIE0iXcY
+[01:06:45] [L1] download start
+[01:06:56] [L2] building frames for HCFld4qpMyk
+[01:06:58] lane 3: start cand_H3GBM1kWubI
+[01:06:58] [L3] download start
