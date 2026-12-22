@@ -1,0 +1,66 @@
+{
+  "id": "7A8NshIpqlU",
+  "title": "Check links in the pinned comment to buy the XIAO ESP32S3!#XIAOESP32S3 #esp32drone #microdrone",
+  "uploader": "Max Imagination",
+  "uploader_id": "@MaxImagination",
+  "channel": "Max Imagination",
+  "channel_id": "UCZFZjTtu-8X3H0Ymcy4-uEA",
+  "duration": 63,
+  "view_count": 16530,
+  "like_count": 537,
+  "comment_count": 21,
+  "upload_date": "20250328",
+  "webpage_url": "https://www.youtube.com/watch?v=7A8NshIpqlU",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Seeed Studio XIAO ESP32-S3 - 10% OFF (ON OFFICIAL SITE) | Code: MaxImagination (expires on April 12):\nOn Seeed Studio Website: https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?utm_source=youtube&utm_medium=MaxImagination&utm_campaign=ESP32drone\nOn Amazon: https://amzn.to/4byrbve\nOn AliExpress: https://s.click.aliexpress.com/e/_ok4s5cv",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 616,
+  "n_cuts": 0,
+  "frames_asset": "7A8NshIpqlU.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 6,
+    "video_bytes": 13119225,
+    "dl_mbps": 3.89
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Introduction to the board",
+      "end_time": 9
+    },
+    {
+      "start_time": 9,
+      "title": "Size and mounting",
+      "end_time": 20
+    },
+    {
+      "start_time": 20,
+      "title": "Processing power",
+      "end_time": 38
+    },
+    {
+      "start_time": 38,
+      "title": "Battery and efficiency",
+      "end_time": 51
+    },
+    {
+      "start_time": 51,
+      "title": "Final application",
+      "end_time": 63
+    }
+  ],
+  "channel_follower_count": 290000
+}

@@ -1,0 +1,232 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.120 --> 00:00:02.149 align:start position:0%
+ 
+do<00:00:00.280><c> you</c><00:00:00.399><c> want</c><00:00:00.640><c> a</c><00:00:00.880><c> tiny</c><00:00:01.280><c> powerful</c><00:00:01.680><c> brain</c><00:00:02.000><c> for</c>
+
+00:00:02.149 --> 00:00:02.159 align:start position:0%
+do you want a tiny powerful brain for
+ 
+
+00:00:02.159 --> 00:00:04.870 align:start position:0%
+do you want a tiny powerful brain for
+your<00:00:02.320><c> DIY</c><00:00:02.760><c> drone</c><00:00:03.320><c> check</c><00:00:03.480><c> out</c><00:00:03.639><c> the</c><00:00:03.760><c> Shia</c><00:00:04.160><c> esp32</c>
+
+00:00:04.870 --> 00:00:04.880 align:start position:0%
+your DIY drone check out the Shia esp32
+ 
+
+00:00:04.880 --> 00:00:07.190 align:start position:0%
+your DIY drone check out the Shia esp32
+S3<00:00:05.319><c> from</c><00:00:05.480><c> Seed</c><00:00:05.799><c> Studio</c><00:00:06.240><c> and</c><00:00:06.359><c> their</c><00:00:06.520><c> lineup</c><00:00:06.960><c> of</c>
+
+00:00:07.190 --> 00:00:07.200 align:start position:0%
+S3 from Seed Studio and their lineup of
+ 
+
+00:00:07.200 --> 00:00:09.750 align:start position:0%
+S3 from Seed Studio and their lineup of
+cute<00:00:07.560><c> thumb</c><00:00:07.919><c> sized</c><00:00:08.280><c> microcontroller</c><00:00:09.000><c> boards</c>
+
+00:00:09.750 --> 00:00:09.760 align:start position:0%
+cute thumb sized microcontroller boards
+ 
+
+00:00:09.760 --> 00:00:11.589 align:start position:0%
+cute thumb sized microcontroller boards
+size<00:00:10.000><c> and</c><00:00:10.200><c> efficiency</c><00:00:10.639><c> are</c><00:00:10.840><c> key</c><00:00:11.080><c> in</c><00:00:11.160><c> a</c><00:00:11.280><c> Micro</c>
+
+00:00:11.589 --> 00:00:11.599 align:start position:0%
+size and efficiency are key in a Micro
+ 
+
+00:00:11.599 --> 00:00:13.829 align:start position:0%
+size and efficiency are key in a Micro
+Drone<00:00:11.960><c> and</c><00:00:12.120><c> this</c><00:00:12.280><c> board</c><00:00:12.519><c> Nails</c><00:00:13.040><c> both</c><00:00:13.639><c> will</c>
+
+00:00:13.829 --> 00:00:13.839 align:start position:0%
+Drone and this board Nails both will
+ 
+
+00:00:13.839 --> 00:00:15.789 align:start position:0%
+Drone and this board Nails both will
+Bridge<00:00:14.160><c> battery</c><00:00:14.559><c> power</c><00:00:14.839><c> with</c><00:00:14.960><c> short</c><00:00:15.360><c> wires</c>
+
+00:00:15.789 --> 00:00:15.799 align:start position:0%
+Bridge battery power with short wires
+ 
+
+00:00:15.799 --> 00:00:17.710 align:start position:0%
+Bridge battery power with short wires
+and<00:00:16.119><c> mount</c><00:00:16.359><c> it</c><00:00:16.480><c> using</c><00:00:16.800><c> pin</c><00:00:17.000><c> headers</c><00:00:17.400><c> keeping</c>
+
+00:00:17.710 --> 00:00:17.720 align:start position:0%
+and mount it using pin headers keeping
+ 
+
+00:00:17.720 --> 00:00:20.070 align:start position:0%
+and mount it using pin headers keeping
+orientation<00:00:18.359><c> in</c><00:00:18.560><c> mind</c><00:00:19.160><c> I</c><00:00:19.279><c> chose</c><00:00:19.560><c> it</c><00:00:19.680><c> for</c><00:00:19.880><c> its</c>
+
+00:00:20.070 --> 00:00:20.080 align:start position:0%
+orientation in mind I chose it for its
+ 
+
+00:00:20.080 --> 00:00:23.390 align:start position:0%
+orientation in mind I chose it for its
+small<00:00:20.480><c> size</c><00:00:20.720><c> of</c><00:00:20.920><c> 21x</c><00:00:21.720><c> 17</c><00:00:22.240><c> mm</c><00:00:22.960><c> perfect</c><00:00:23.199><c> for</c>
+
+00:00:23.390 --> 00:00:23.400 align:start position:0%
+small size of 21x 17 mm perfect for
+ 
+
+00:00:23.400 --> 00:00:25.790 align:start position:0%
+small size of 21x 17 mm perfect for
+flight<00:00:24.000><c> but</c><00:00:24.199><c> despite</c><00:00:24.519><c> its</c><00:00:24.760><c> size</c><00:00:25.119><c> it</c><00:00:25.240><c> runs</c><00:00:25.560><c> two</c>
+
+00:00:25.790 --> 00:00:25.800 align:start position:0%
+flight but despite its size it runs two
+ 
+
+00:00:25.800 --> 00:00:27.589 align:start position:0%
+flight but despite its size it runs two
+cores<00:00:26.160><c> and</c><00:00:26.359><c> packs</c><00:00:26.679><c> plenty</c><00:00:26.960><c> of</c><00:00:27.160><c> processing</c>
+
+00:00:27.589 --> 00:00:27.599 align:start position:0%
+cores and packs plenty of processing
+ 
+
+00:00:27.599 --> 00:00:29.150 align:start position:0%
+cores and packs plenty of processing
+power<00:00:27.840><c> to</c><00:00:27.960><c> juggle</c><00:00:28.320><c> running</c><00:00:28.599><c> the</c><00:00:28.760><c> drone's</c>
+
+00:00:29.150 --> 00:00:29.160 align:start position:0%
+power to juggle running the drone's
+ 
+
+00:00:29.160 --> 00:00:32.269 align:start position:0%
+power to juggle running the drone's
+firmware<00:00:30.439><c> with</c><00:00:30.599><c> built-in</c><00:00:31.039><c> low</c><00:00:31.279><c> latency</c><00:00:31.800><c> Wi-Fi</c>
+
+00:00:32.269 --> 00:00:32.279 align:start position:0%
+firmware with built-in low latency Wi-Fi
+ 
+
+00:00:32.279 --> 00:00:34.030 align:start position:0%
+firmware with built-in low latency Wi-Fi
+it<00:00:32.439><c> handles</c><00:00:32.840><c> real-time</c><00:00:33.320><c> control</c><00:00:33.760><c> without</c>
+
+00:00:34.030 --> 00:00:34.040 align:start position:0%
+it handles real-time control without
+ 
+
+00:00:34.040 --> 00:00:36.470 align:start position:0%
+it handles real-time control without
+extra<00:00:34.399><c> modules</c><00:00:34.920><c> unlike</c><00:00:35.200><c> my</c><00:00:35.320><c> mini</c><00:00:35.559><c> Arduino</c><00:00:36.040><c> fpv</c>
+
+00:00:36.470 --> 00:00:36.480 align:start position:0%
+extra modules unlike my mini Arduino fpv
+ 
+
+00:00:36.480 --> 00:00:39.470 align:start position:0%
+extra modules unlike my mini Arduino fpv
+drone<00:00:36.920><c> project</c><00:00:37.320><c> from</c><00:00:37.640><c> 2024</c><00:00:38.640><c> another</c><00:00:38.920><c> big</c><00:00:39.200><c> plus</c>
+
+00:00:39.470 --> 00:00:39.480 align:start position:0%
+drone project from 2024 another big plus
+ 
+
+00:00:39.480 --> 00:00:41.150 align:start position:0%
+drone project from 2024 another big plus
+the<00:00:39.600><c> built-in</c><00:00:40.039><c> battery</c><00:00:40.360><c> management</c><00:00:40.840><c> system</c>
+
+00:00:41.150 --> 00:00:41.160 align:start position:0%
+the built-in battery management system
+ 
+
+00:00:41.160 --> 00:00:42.950 align:start position:0%
+the built-in battery management system
+lets<00:00:41.360><c> it</c><00:00:41.480><c> run</c><00:00:41.760><c> directly</c><00:00:42.120><c> off</c><00:00:42.280><c> a</c><00:00:42.480><c> battery</c><00:00:42.840><c> that</c>
+
+00:00:42.950 --> 00:00:42.960 align:start position:0%
+lets it run directly off a battery that
+ 
+
+00:00:42.960 --> 00:00:45.830 align:start position:0%
+lets it run directly off a battery that
+you<00:00:43.079><c> can</c><00:00:43.239><c> charge</c><00:00:43.600><c> via</c><00:00:44.079><c> USBC</c><00:00:45.079><c> plus</c><00:00:45.360><c> it's</c><00:00:45.520><c> low</c>
+
+00:00:45.830 --> 00:00:45.840 align:start position:0%
+you can charge via USBC plus it's low
+ 
+
+00:00:45.840 --> 00:00:47.950 align:start position:0%
+you can charge via USBC plus it's low
+100<00:00:46.160><c> milliamp</c><00:00:46.719><c> power</c><00:00:46.960><c> draw</c><00:00:47.399><c> helps</c><00:00:47.680><c> extend</c>
+
+00:00:47.950 --> 00:00:47.960 align:start position:0%
+100 milliamp power draw helps extend
+ 
+
+00:00:47.960 --> 00:00:49.709 align:start position:0%
+100 milliamp power draw helps extend
+flight<00:00:48.360><c> time</c><00:00:48.680><c> critical</c><00:00:49.000><c> for</c><00:00:49.160><c> the</c><00:00:49.280><c> lightweight</c>
+
+00:00:49.709 --> 00:00:49.719 align:start position:0%
+flight time critical for the lightweight
+ 
+
+00:00:49.719 --> 00:00:51.990 align:start position:0%
+flight time critical for the lightweight
+drone<00:00:50.360><c> it's</c><00:00:50.520><c> the</c><00:00:50.680><c> perfect</c><00:00:51.000><c> fit</c><00:00:51.480><c> minimal</c>
+
+00:00:51.990 --> 00:00:52.000 align:start position:0%
+drone it's the perfect fit minimal
+ 
+
+00:00:52.000 --> 00:00:53.709 align:start position:0%
+drone it's the perfect fit minimal
+powerful<00:00:52.480><c> and</c><00:00:52.719><c> efficient</c><00:00:53.160><c> you'll</c><00:00:53.359><c> see</c><00:00:53.559><c> the</c>
+
+00:00:53.709 --> 00:00:53.719 align:start position:0%
+powerful and efficient you'll see the
+ 
+
+00:00:53.719 --> 00:00:55.310 align:start position:0%
+powerful and efficient you'll see the
+compact<00:00:54.120><c> flight</c><00:00:54.399><c> controller</c><00:00:54.840><c> stack</c><00:00:55.120><c> in</c>
+
+00:00:55.310 --> 00:00:55.320 align:start position:0%
+compact flight controller stack in
+ 
+
+00:00:55.320 --> 00:00:57.630 align:start position:0%
+compact flight controller stack in
+action<00:00:55.559><c> in</c><00:00:55.719><c> the</c><00:00:55.840><c> ESP</c><00:00:56.280><c> fly</c><00:00:56.600><c> drone</c><00:00:56.960><c> seen</c><00:00:57.199><c> on</c><00:00:57.359><c> my</c>
+
+00:00:57.630 --> 00:00:57.640 align:start position:0%
+action in the ESP fly drone seen on my
+ 
+
+00:00:57.640 --> 00:00:59.349 align:start position:0%
+action in the ESP fly drone seen on my
+page<00:00:58.079><c> to</c><00:00:58.239><c> buy</c><00:00:58.440><c> the</c><00:00:58.519><c> board</c><00:00:58.879><c> I've</c><00:00:59.039><c> linked</c>
+
+00:00:59.349 --> 00:00:59.359 align:start position:0%
+page to buy the board I've linked
+ 
+
+00:00:59.359 --> 00:01:00.790 align:start position:0%
+page to buy the board I've linked
+different<00:00:59.559><c> stores</c><00:01:00.120><c> in</c><00:01:00.199><c> the</c><00:01:00.359><c> description</c>
+
+00:01:00.790 --> 00:01:00.800 align:start position:0%
+different stores in the description
+ 
+
+00:01:00.800 --> 00:01:04.680 align:start position:0%
+different stores in the description
+below<00:01:01.079><c> this</c><00:01:01.239><c> video</c><00:01:01.680><c> so</c><00:01:01.960><c> check</c><00:01:02.120><c> it</c><00:01:02.280><c> out</c>
+
