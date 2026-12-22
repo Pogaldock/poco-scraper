@@ -1,0 +1,6 @@
+[   0.00] This is the speedy B Master 3X. It's a 3.5 inch freestyle drone that uses a modular camera mount
+[   7.84] that can be moved from one drone to another. You just have to remove four screws, unplug the air
+[  13.20] unit and this camera module pops right out and it can go right into a B25. But there's a lot more
+[  19.76] to this drone than just a camera mount. It is pre-wired for GPS and it's full of smart details
+[  26.00] like a captured XT30, a USB-C extension for your flight controller and even a cool little niche
+[  32.40] for your balance lead so it doesn't get chopped up in the props.

@@ -1,0 +1,35 @@
+[   0.02] If drones use flight controllers, then what do submarines use?
+[   4.66] Dive controllers.
+[   5.98] Here's how I assembled mine.
+[   7.64] Let's start assembling the board by adding solder paste
+[  10.22] to the pads we'll be using.
+[  11.70] Then we can place the latching switch circuit parts.
+[  14.62] Once they're in position, we'll solder them into place
+[  16.98] using tweezers for precision.
+[  18.82] Next, let's install the through hole components.
+[  21.30] After that, we'll push in the JST battery connector
+[  24.46] and the 47 microfarad capacitor, solder them
+[  27.58] and trim any excess paints.
+[  29.78] Back on the underside, we can install and solder
+[  32.50] the DRV dual channel motor driver.
+[  35.26] With the motor driver installed,
+[  36.82] it's time to bring in the brain of the sub.
+[  38.98] This little ESP camera board does it all.
+[  41.86] Finally, we can clip on the Wi-Fi antenna,
+[  44.38] snap the camera board back into place,
+[  46.74] and just like that, the brain of the sub is ready.
+[  49.34] To program the board, let's bring it to the computer,
+[  51.94] plug it in, and once we've made these changes,
+[  54.34] we just need to prepare the board.
+[  55.90] Then click upload.
+[  57.26] Starting on the string will also reveal a controller icon.
+[  60.86] Tapping it brings up sliders for driving the submarine
+[  63.78] and a button to control the headlights manually.
+[  66.34] JLC PCB made the dive controller PCBs for this sub,
+[  70.06] fast, affordable, and super high quality.
+[  72.62] Ordering is as simple as uploading your Gerber file
+[  75.22] and getting an instant quote.
+[  76.70] Prices start at just $2.
+[  79.06] Need PCBs?
+[  80.06] Check the comments section for the link to sign up
+[  82.46] and get new user coupons.

@@ -46,7 +46,7 @@
   "frames_asset": "n7-5z_tuMBk.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 27,
     "render_s": 12,
@@ -557,5 +557,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 25400
+  "channel_follower_count": 25400,
+  "transcript_lang": ""
 }

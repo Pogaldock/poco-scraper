@@ -75,7 +75,7 @@
   "frames_asset": "o-cc-37gGC8.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 28,
     "render_s": 18,
@@ -586,5 +586,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 112000
+  "channel_follower_count": 112000,
+  "transcript_lang": ""
 }

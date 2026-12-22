@@ -47,7 +47,7 @@
   "frames_asset": "msR60AGpvuk.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 32,
     "render_s": 12,
@@ -558,5 +558,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 130000
+  "channel_follower_count": 130000,
+  "transcript_lang": ""
 }
