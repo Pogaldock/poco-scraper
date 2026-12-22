@@ -1,0 +1,45 @@
+{
+  "id": "8KSNn9O8XlM",
+  "title": "BayangToys X8 Camera Sample Conversion - YouTube compatible",
+  "uploader": "Nick Burns",
+  "uploader_id": "@NickBurnsFPV",
+  "channel": "Nick Burns",
+  "channel_id": "UCBGpbEe0G9EchyGYCRRd4hg",
+  "duration": 131,
+  "view_count": 285,
+  "like_count": 5,
+  "comment_count": 6,
+  "upload_date": "20151213",
+  "webpage_url": "https://www.youtube.com/watch?v=8KSNn9O8XlM",
+  "tags": [
+    "Bayangtoy x8 camera",
+    "Toy (Interest)",
+    "quad",
+    "quadcopter"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "I finally found a conversion YouTube could play\n\nMany reports the camera isn't as described. Specifications list a 2mp camera, this looks much less.\n\nPurchase for the flight characteristics not the camera.\n\nProduct can be found at the link below.\nhttp://www.gearbest.com/rc-quadcopters/pp_252339.html",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1240,
+  "n_cuts": 0,
+  "frames_asset": "8KSNn9O8XlM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 10,
+    "video_bytes": 27767954,
+    "dl_mbps": 7.93
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 71000
+}
