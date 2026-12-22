@@ -1,0 +1,40 @@
+{
+  "id": "4PMS5BKh5s0",
+  "title": "Put a 360 cam on my drone! #shorts #360 #rc",
+  "uploader": "Peter FPV",
+  "uploader_id": "@Peter_FPV",
+  "channel": "Peter FPV",
+  "channel_id": "UC-908unXbM2bfx6MRMcAhaw",
+  "duration": 48,
+  "view_count": 30711,
+  "like_count": 1473,
+  "comment_count": 25,
+  "upload_date": "20221217",
+  "webpage_url": "https://www.youtube.com/watch?v=4PMS5BKh5s0",
+  "tags": [],
+  "categories": [
+    "Gaming"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 480,
+  "n_cuts": 0,
+  "frames_asset": "4PMS5BKh5s0.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 9,
+    "video_bytes": 13601232,
+    "dl_mbps": 3.75
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 181000
+}
