@@ -1,17 +1,3 @@
-[11:12:56] [L2] download start
-[11:12:59] [L3] release: upload failed for 2F73jAEmCNk.zip
-[11:12:59] [L3] frames: release upload failed for 2F73jAEmCNk; pack kept in packs_pending/
-[11:12:59] [L3] done 2F73jAEmCNk (frames=1486 fps=10, cuts=0, release=no, audio=yes)
-[11:13:08] [L4] release: upload failed for 2DviZE8XGbc.zip
-[11:13:08] [L4] frames: release upload failed for 2DviZE8XGbc; pack kept in packs_pending/
-[11:13:08] [L4] done 2DviZE8XGbc (frames=963 fps=10, cuts=0, release=no, audio=yes)
-[11:13:08] clean; gap->10s
-[11:13:09] clean; gap->10s
-[11:13:15] lane 3: start 28FVWJ4htaA
-[11:13:15] [L3] download start
-[11:13:16] [L1] building frames for 2Blx4e266c4
-[11:13:23] [L1] release: upload failed for 2Blx4e266c4.zip
-[11:13:23] [L1] frames: release upload failed for 2Blx4e266c4; pack kept in packs_pending/
 [11:13:23] [L2] building frames for 2AMl7GNCftk
 [11:13:23] [L1] done 2Blx4e266c4 (frames=143 fps=10, cuts=0, release=no, audio=yes)
 [11:13:26] clean; gap->10s
@@ -58,3 +44,17 @@
 [11:14:57] [L3] frames: release upload failed for 21BKyNd6I2A; pack kept in packs_pending/
 [11:14:58] [L3] done 21BKyNd6I2A (frames=1456 fps=10, cuts=0, release=no, audio=yes)
 [11:14:59] clean; gap->10s
+[11:15:07] [L1] building frames for 1xfa1EqQivA
+[11:15:11] lane 3: start 1wb1iIR2OdU
+[11:15:11] [L3] download start
+[11:15:16] [L1] release: upload failed for 1xfa1EqQivA.zip
+[11:15:16] [L1] frames: release upload failed for 1xfa1EqQivA; pack kept in packs_pending/
+[11:15:16] [L1] done 1xfa1EqQivA (frames=355 fps=10, cuts=0, release=no, audio=yes)
+[11:15:18] clean; gap->10s
+[11:15:28] lane 1: start 1ryeA2TrmRQ
+[11:15:28] [L1] download start
+[11:15:30] [L2] note: 429 on subtitles only; video kept
+[11:15:30] [L2] building frames for 1wi_4qH2dwo
+[11:15:37] [L3] building frames for 1wb1iIR2OdU
+[11:15:44] lane 4: start 1rZft0l08sc
+[11:15:44] [L4] download start
