@@ -38,6 +38,18 @@ if [ -z "${POCO_SUPERVISED:-}" ]; then
     echo "$(date -u +%FT%TZ) [supervisor] another supervisor is alive (pid $(cat "$LOCK_BASE/supervisor/pid")); exiting" >> "$ROOT/logs/boot.log" 2>/dev/null
     exit 0
   fi
+  # A NEW supervisor always wins over an OLD orphaned loop. If the previous
+  # supervisor died (killed by a manual restart, crash), its loop can be left
+  # running stuck with no watchdog; without this, the new loop would see that
+  # loop's lock, treat ITSELF as the duplicate and exit -> restarts never work.
+  OLD_LOOP=$(cat "$LOCK_BASE/loop/pid" 2>/dev/null)
+  if [ -n "$OLD_LOOP" ] && [ "$OLD_LOOP" != "$$" ] && kill -0 "$OLD_LOOP" 2>/dev/null \
+     && tr '\0' ' ' < "/proc/$OLD_LOOP/cmdline" 2>/dev/null | grep -q "run.sh"; then
+    echo "$(date -u +%FT%TZ) [supervisor] replacing orphaned loop $OLD_LOOP" >> "$ROOT/logs/boot.log" 2>/dev/null
+    pkill -9 -P "$OLD_LOOP" 2>/dev/null; kill -9 "$OLD_LOOP" 2>/dev/null
+    pkill -9 -f 'process_video.sh' 2>/dev/null; pkill -9 -f 'yt-dlp' 2>/dev/null; pkill -9 -f 'ffmpeg' 2>/dev/null
+  fi
+  rm -f "$LOCK_BASE/loop/pid"; rmdir "$LOCK_BASE/loop" 2>/dev/null
   export POCO_SUPERVISED=1
   command -v termux-wake-lock >/dev/null 2>&1 && termux-wake-lock
   SUP_LOG="$ROOT/logs/boot.log"
