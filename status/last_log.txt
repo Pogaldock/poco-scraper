@@ -1,8 +1,3 @@
-[13:04:52] lane 3: start DSB7eEZLJXM
-[13:04:52] [L3] download start
-[13:04:52] [L2] release: upload failed for DUmVEz0zx5w.zip
-[13:04:52] [L2] frames: release upload failed for DUmVEz0zx5w; pack kept in packs_pending/
-[13:04:52] [L2] done DUmVEz0zx5w (frames=150 fps=10, cuts=0, release=no, audio=yes)
 [13:04:55] clean; gap->10s
 [13:05:01] [L1] building frames for DUJ0E8wzQHw
 [13:05:07] lane 2: start DS9ThmQGQY8
@@ -58,3 +53,8 @@
 [13:06:52] [L3] release: upload failed for DG6fXU6SlSg.zip
 [13:06:53] [L3] frames: release upload failed for DG6fXU6SlSg; pack kept in packs_pending/
 [13:06:53] [L3] done DG6fXU6SlSg (frames=225 fps=10, cuts=0, release=no, audio=yes)
+[13:06:58] clean; gap->10s
+[13:07:01] [L1] release: upload failed for DIuqbyaS1Hs.zip
+[13:07:01] [L1] frames: release upload failed for DIuqbyaS1Hs; pack kept in packs_pending/
+[13:07:01] [L1] done DIuqbyaS1Hs (frames=797 fps=10, cuts=0, release=no, audio=yes)
+[13:07:04] lane 3: start DACjl7X-fbs
