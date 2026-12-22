@@ -1,0 +1,40 @@
+{
+  "id": "2Tyiy9FZe1w",
+  "title": "UCBL Audition 2017: UCSBreakin'",
+  "uploader": "Kai Vertigoh",
+  "uploader_id": "@KaiVertigoh",
+  "channel": "Kai Vertigoh",
+  "channel_id": "UCizB5yDLNSOQ_AL-L2oC6Gg",
+  "duration": 91,
+  "view_count": 366,
+  "like_count": 6,
+  "comment_count": null,
+  "upload_date": "20161221",
+  "webpage_url": "https://www.youtube.com/watch?v=2Tyiy9FZe1w",
+  "tags": [],
+  "categories": [
+    "Travel & Events"
+  ],
+  "description": "UCSB's audition video for admission into the Unified Collegiate Breaking League.",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 882,
+  "n_cuts": 0,
+  "frames_asset": "2Tyiy9FZe1w.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 8,
+    "video_bytes": 23216511,
+    "dl_mbps": 6.63
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 260000
+}
