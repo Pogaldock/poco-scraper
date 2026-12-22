@@ -1,0 +1,40 @@
+{
+  "id": "I40yQNcX8qg",
+  "title": "DJI Air 3 Hyperlapse Testing 📸",
+  "uploader": "DimmyV",
+  "uploader_id": "@DimmyV",
+  "channel": "DimmyV",
+  "channel_id": "UCLTOYJ4fnD-gkQCdg9xJlSw",
+  "duration": 10,
+  "view_count": 1641,
+  "like_count": 29,
+  "comment_count": null,
+  "upload_date": "20231028",
+  "webpage_url": "https://www.youtube.com/watch?v=I40yQNcX8qg",
+  "tags": [],
+  "categories": [
+    "Film & Animation"
+  ],
+  "description": "DJI Air 3 Hyperlapse Testing 📸\n\n#djiair3 #hyperlapse #dronestagram",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 100,
+  "n_cuts": 0,
+  "frames_asset": "I40yQNcX8qg.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 2,
+    "video_bytes": 2703326,
+    "dl_mbps": 0.77
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 19800
+}

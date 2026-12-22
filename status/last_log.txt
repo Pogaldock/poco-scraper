@@ -1,5 +1,3 @@
-[13:32:41] [L3] building frames for EU8w96jYEr8
-[13:32:47] [L3] release: upload failed for EU8w96jYEr8.zip
 [13:32:48] [L3] frames: release upload failed for EU8w96jYEr8; pack kept in packs_pending/
 [13:32:48] [L3] done EU8w96jYEr8 (frames=248 fps=10, cuts=0, release=no, audio=yes)
 [13:32:49] clean; gap->10s
@@ -58,3 +56,5 @@
 [13:34:47] [L2] frames: release upload failed for EK5SrB_MtUo; pack kept in packs_pending/
 [13:34:47] lane 3: start I3rBzkbG1ZM
 [13:34:47] [L2] done EK5SrB_MtUo (frames=322 fps=10, cuts=0, release=no, audio=yes)
+[13:34:47] [L3] download start
+[13:34:50] clean; gap->10s
