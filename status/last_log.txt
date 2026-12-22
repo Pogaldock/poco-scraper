@@ -1,8 +1,3 @@
-[13:39:21] [L2] download start
-[13:39:24] clean; gap->10s
-[13:39:31] [L5] release: upload failed for HhUX8PwKZRY.zip
-[13:39:31] [L5] frames: release upload failed for HhUX8PwKZRY; pack kept in packs_pending/
-[13:39:32] [L5] done HhUX8PwKZRY (frames=600 fps=10, cuts=0, release=no, audio=yes)
 [13:39:33] clean; gap->10s
 [13:39:34] [L1] building frames for HfJxZTVPmnA
 [13:39:38] lane 3: start HcBAruowmek
@@ -58,3 +53,8 @@
 [13:41:13] [L3] done HVu5xt8-9UI (frames=296 fps=10, cuts=0, release=no, audio=yes)
 [13:41:16] clean; gap->10s
 [13:41:21] lane 3: start HS3ydTEz_0c
+[13:41:21] [L3] download start
+[13:41:29] [L1] building frames for HSjFNgNOZ7s
+[13:41:30] [L2] building frames for HS_Ea_zMwZk
+[13:41:35] lane 4: start HRpKr6IUXjQ
+[13:41:35] [L4] download start
