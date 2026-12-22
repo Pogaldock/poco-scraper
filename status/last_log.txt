@@ -1,6 +1,3 @@
-[08:40:10] [L5] building frames for SI24I6U_gRw
-[08:40:11] [L4] done SKkBuzz-5Cc (frames=461 fps=10, cuts=0, release=yes, audio=yes)
-[08:40:12] lane 2: start cand_SCebidd3Xu4
 [08:40:12] [L2] download start
 [08:40:14] clean; gap->10s
 [08:40:21] [L5] done SI24I6U_gRw (frames=260 fps=10, cuts=0, release=yes, audio=yes)
@@ -58,3 +55,6 @@
 [08:42:53] clean; gap->10s
 [08:42:53] [L3] note: 429 on subtitles only; video kept
 [08:42:53] [L3] building frames for RbuZFMmkzAo
+[08:42:59] [L1] done Rg8BSJr5gXE (frames=451 fps=10, cuts=0, release=yes, audio=yes)
+[08:43:02] clean; gap->10s
+[08:43:09] lane 1: start cand_RTRgQuLFgI4
