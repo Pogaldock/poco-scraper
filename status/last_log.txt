@@ -1,6 +1,3 @@
-[13:29:46] [L2] done EgNHc43z374 (frames=111 fps=10, cuts=0, release=no, audio=yes)
-[13:29:48] [L5] release: upload failed for EjQIWYhkxi0.zip
-[13:29:48] [L5] frames: release upload failed for EjQIWYhkxi0; pack kept in packs_pending/
 [13:29:49] [L5] done EjQIWYhkxi0 (frames=1482 fps=10, cuts=0, release=no, audio=yes)
 [13:29:54] clean; gap->10s
 [13:29:55] clean; gap->10s
@@ -58,3 +55,6 @@
 [13:31:51] [L5] frames: release upload failed for EWZDORJvbwE; pack kept in packs_pending/
 [13:31:51] [L5] done EWZDORJvbwE (frames=80 fps=10, cuts=0, release=no, audio=yes)
 [13:31:57] lane 1: start EV31lRMQTqg
+[13:31:57] [L1] download start
+[13:32:00] clean; gap->10s
+[13:32:05] [L2] building frames for EVdwILmv2AY
