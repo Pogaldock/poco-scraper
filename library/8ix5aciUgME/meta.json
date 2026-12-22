@@ -1,0 +1,40 @@
+{
+  "id": "8ix5aciUgME",
+  "title": "New longform! Click 👇 #droneflying",
+  "uploader": "Chase Momo",
+  "uploader_id": "@chasemomo",
+  "channel": "Chase Momo",
+  "channel_id": "UCfAsccWBSJ29Qrl0jBmON9w",
+  "duration": 9,
+  "view_count": 269,
+  "like_count": 23,
+  "comment_count": 4,
+  "upload_date": "20240909",
+  "webpage_url": "https://www.youtube.com/watch?v=8ix5aciUgME",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 90,
+  "n_cuts": 0,
+  "frames_asset": "8ix5aciUgME.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 2,
+    "video_bytes": 2511259,
+    "dl_mbps": 0.72
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 34600
+}
