@@ -1,0 +1,40 @@
+{
+  "id": "Gl1Z4YZDTWo",
+  "title": "The only bird call I can definitively identify",
+  "uploader": "Joshua Bardwell",
+  "uploader_id": "@JoshuaBardwell",
+  "channel": "Joshua Bardwell",
+  "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+  "duration": 23,
+  "view_count": 238,
+  "like_count": 3,
+  "comment_count": 3,
+  "upload_date": "20150414",
+  "webpage_url": "https://www.youtube.com/watch?v=Gl1Z4YZDTWo",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 28,
+  "n_cuts": 0,
+  "frames_asset": "Gl1Z4YZDTWo.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 1,
+    "video_bytes": 1075159,
+    "dl_mbps": 0.31
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 451000
+}
