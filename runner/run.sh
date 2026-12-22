@@ -88,6 +88,17 @@ if ! lock_take loop; then
   if tr '\0' ' ' < "/proc/$PPID/cmdline" 2>/dev/null | grep -q "run.sh"; then kill "$PPID" 2>/dev/null; fi
   exit 0
 fi
+# Keep the one-word restart command installed and current:  poco  /  poco status
+install_poco_cmd() {
+  local pre="${PREFIX:-/data/data/com.termux/files/usr}" want
+  [ -d "$pre/bin" ] || return 0
+  want="#!$pre/bin/bash
+exec bash \"$RUNNER/restart.sh\" \"\$@\""
+  [ "$(cat "$pre/bin/poco" 2>/dev/null)" = "$want" ] || { printf '%s\n' "$want" > "$pre/bin/poco" && chmod +x "$pre/bin/poco"; }
+  # Home-screen button if the Termux:Widget app is installed (harmless otherwise)
+  mkdir -p "$HOME/.shortcuts" 2>/dev/null && printf '%s\n' "$want" > "$HOME/.shortcuts/poco-restart" && chmod +x "$HOME/.shortcuts/poco-restart"
+}
+install_poco_cmd
 log "runner starting (v1, single-instance)"
 heartbeat "starting"
 LAST_DL=0
