@@ -1,22 +1,3 @@
-[12:50:00] [L1] download start
-[12:50:09] [L4] release: upload failed for B7gNnte5EaQ.zip
-[12:50:09] [L4] frames: release upload failed for B7gNnte5EaQ; pack kept in packs_pending/
-[12:50:09] [L4] done B7gNnte5EaQ (frames=256 fps=10, cuts=0, release=no, audio=yes)
-[12:50:12] lane 5: start B59wrRsOx_U
-[12:50:12] [L5] download start
-[12:50:15] clean; gap->10s
-[12:50:18] [L2] building frames for B74niQ96kXM
-[12:50:28] [L3] release: upload failed for BDLdGrNoa9o.zip
-[12:50:28] [L3] frames: release upload failed for BDLdGrNoa9o; pack kept in packs_pending/
-[12:50:29] [L3] done BDLdGrNoa9o (frames=1158 fps=10, cuts=0, release=no, audio=yes)
-[12:50:29] lane 4: start B4GQ1RIPEKw
-[12:50:30] [L4] download start
-[12:50:30] [L1] building frames for B5wfcgSzlUg
-[12:50:31] [L2] release: upload failed for B74niQ96kXM.zip
-[12:50:31] [L2] frames: release upload failed for B74niQ96kXM; pack kept in packs_pending/
-[12:50:32] [L2] done B74niQ96kXM (frames=480 fps=10, cuts=0, release=no, audio=yes)
-[12:50:32] job B74niQ96kXM.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
-[12:50:33] clean; gap->10s
 [12:50:39] [L5] building frames for B59wrRsOx_U
 [12:50:43] [L1] release: upload failed for B5wfcgSzlUg.zip
 [12:50:43] [L1] frames: release upload failed for B5wfcgSzlUg; pack kept in packs_pending/
@@ -58,3 +39,22 @@
 [12:51:55] lane 2: start B-nRvHSVMdM
 [12:51:55] [L2] download start
 [12:51:58] [L4] building frames for B2MMi-uNSvI
+[12:52:09] [L1] building frames for B1sKeo-nqEU
+[12:52:13] [L3] release: upload failed for B3AwuxBd--A.zip
+[12:52:13] [L4] release: upload failed for B2MMi-uNSvI.zip
+[12:52:13] [L4] frames: release upload failed for B2MMi-uNSvI; pack kept in packs_pending/
+[12:52:13] [L3] frames: release upload failed for B3AwuxBd--A; pack kept in packs_pending/
+[12:52:14] [L4] done B2MMi-uNSvI (frames=588 fps=10, cuts=0, release=no, audio=yes)
+[12:52:14] [L3] done B3AwuxBd--A (frames=614 fps=10, cuts=0, release=no, audio=yes)
+[12:52:15] lane 5: start B-ULWNx8b98
+[12:52:15] [L5] download start
+[12:52:17] clean; gap->10s
+[12:52:18] clean; gap->10s
+[12:52:26] [L1] release: upload failed for B1sKeo-nqEU.zip
+[12:52:26] [L1] frames: release upload failed for B1sKeo-nqEU; pack kept in packs_pending/
+[12:52:26] [L1] done B1sKeo-nqEU (frames=914 fps=10, cuts=0, release=no, audio=yes)
+[12:52:27] clean; gap->10s
+[12:52:28] [L2] note: 429 on subtitles only; video kept
+[12:52:28] [L2] building frames for B-nRvHSVMdM
+[12:52:30] lane 1: start AzxphFIAc1o
+[12:52:30] [L1] download start

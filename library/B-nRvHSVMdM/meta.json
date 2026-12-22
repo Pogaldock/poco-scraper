@@ -1,0 +1,46 @@
+{
+  "id": "B-nRvHSVMdM",
+  "title": "Porque postar vídeos POLÊMICOS com DRONE impede canais pequenos de crescerem?",
+  "uploader": "DroneMood Brasil",
+  "uploader_id": "@dronemoodbr",
+  "channel": "DroneMood Brasil",
+  "channel_id": "UC0H-X2_DHqtM_ilIxWVtiUA",
+  "duration": 90,
+  "view_count": 3505,
+  "like_count": 230,
+  "comment_count": 4,
+  "upload_date": "20251004",
+  "webpage_url": "https://www.youtube.com/watch?v=B-nRvHSVMdM",
+  "tags": [
+    "drone",
+    "drones",
+    "dronemodelismo",
+    "melhores drones",
+    "flypro"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "Esqueçam a ideia de tentar fazer canal de drone crescer com vídeos polêmicos. No início até parece que funciona mas é só ilusão. Fiz esse vídeo para explicar o motivo.",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 894,
+  "n_cuts": 0,
+  "frames_asset": "B-nRvHSVMdM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 32,
+    "render_s": 10,
+    "video_bytes": 12721603,
+    "dl_mbps": 3.18
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 257000
+}
