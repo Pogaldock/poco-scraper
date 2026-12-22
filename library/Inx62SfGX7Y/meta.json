@@ -26,7 +26,7 @@
   "frames_asset": "Inx62SfGX7Y.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Inx62SfGX7Y.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 24,
     "render_s": 2,
@@ -36,5 +36,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 302000
+  "channel_follower_count": 302000,
+  "transcript_lang": ""
 }
