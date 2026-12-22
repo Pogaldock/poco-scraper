@@ -1,0 +1,49 @@
+{
+  "id": "do99i1mrVt8",
+  "title": "How To NAIL Prop Direction On Any FPV Drone",
+  "uploader": "Brodie Reed",
+  "uploader_id": "@BrodieReed",
+  "channel": "Brodie Reed",
+  "channel_id": "UCaOiOeTQMYfJGj_n88Mgywg",
+  "duration": 39,
+  "view_count": 56520,
+  "like_count": 859,
+  "comment_count": 28,
+  "upload_date": "20230313",
+  "webpage_url": "https://www.youtube.com/watch?v=do99i1mrVt8",
+  "tags": [
+    "FPV",
+    "FPV Drone",
+    "FPV Controller",
+    "First Person View",
+    "FPV Racing",
+    "FPV Quad",
+    "cinematic FPV",
+    "racing drone"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1278,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 344,
+  "n_cuts": 0,
+  "frames_asset": "do99i1mrVt8.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/do99i1mrVt8.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 6,
+    "video_bytes": 7776383,
+    "dl_mbps": 2.22
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 46500
+}
