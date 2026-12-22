@@ -1,9 +1,3 @@
-[10:16:19] [L2] release: upload failed for wMOlR1qNMuk.zip
-[10:16:19] [L2] frames: release upload failed for wMOlR1qNMuk; pack kept in packs_pending/
-[10:16:20] [L2] done wMOlR1qNMuk (frames=1459 fps=10, cuts=0, release=no, audio=yes)
-[10:16:22] clean; gap->10s
-[10:16:27] lane 2: start cand_wBj11PptHfM
-[10:16:27] [L2] download start
 [10:16:31] [L3] release: upload failed for wFeZ__w8XWo.zip
 [10:16:31] [L3] frames: release upload failed for wFeZ__w8XWo; pack kept in packs_pending/
 [10:16:31] [L3] done wFeZ__w8XWo (frames=558 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +52,9 @@
 [10:18:26] [L1] done vntz6ZmVCfg (frames=149 fps=10, cuts=0, release=no, audio=yes)
 [10:18:27] clean; gap->10s
 [10:18:30] [L3] building frames for vj9aEuZvIXE
+[10:18:36] lane 1: start cand_vhOa02_p_p8
+[10:18:37] [L1] download start
+[10:18:37] [L3] release: upload failed for vj9aEuZvIXE.zip
+[10:18:37] [L3] frames: release upload failed for vj9aEuZvIXE; pack kept in packs_pending/
+[10:18:37] [L3] done vj9aEuZvIXE (frames=203 fps=10, cuts=0, release=no, audio=yes)
+[10:18:39] clean; gap->10s
