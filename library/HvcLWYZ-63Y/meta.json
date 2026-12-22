@@ -1,0 +1,40 @@
+{
+  "id": "HvcLWYZ-63Y",
+  "title": "GoPro Mission One Pro Ağır Çekim",
+  "uploader": "Brodrone",
+  "uploader_id": "@BrodroneTV",
+  "channel": "Brodrone",
+  "channel_id": "UCWLwycoQgBlXQF-GWChDT8w",
+  "duration": 88,
+  "view_count": 920,
+  "like_count": 10,
+  "comment_count": 1,
+  "upload_date": "20260702",
+  "webpage_url": "https://www.youtube.com/watch?v=HvcLWYZ-63Y",
+  "tags": [],
+  "categories": [
+    "Film & Animation"
+  ],
+  "description": "",
+  "fps": 50,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 874,
+  "n_cuts": 0,
+  "frames_asset": "HvcLWYZ-63Y.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 12,
+    "video_bytes": 20680612,
+    "dl_mbps": 5.01
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 79100
+}
