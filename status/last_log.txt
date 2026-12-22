@@ -1,16 +1,3 @@
-[10:12:28] lane 3: start cand_xKa1H-XafBw
-[10:12:28] [L3] download start
-[10:12:31] [L2] release: upload failed for xNneNnocce4.zip
-[10:12:31] [L2] frames: release upload failed for xNneNnocce4; pack kept in packs_pending/
-[10:12:31] [L2] done xNneNnocce4 (frames=89 fps=10, cuts=0, release=no, audio=yes)
-[10:12:36] clean; gap->10s
-[10:12:41] lane 2: start cand_xKPGeySCqPk
-[10:12:42] [L2] download start
-[10:12:47] [L1] building frames for xNHIt_GY6gs
-[10:12:52] [L3] building frames for xKa1H-XafBw
-[10:12:53] lane 4: start cand_xGyFFNVawWI
-[10:12:53] [L4] download start
-[10:13:02] [L3] release: upload failed for xKa1H-XafBw.zip
 [10:13:03] [L3] frames: release upload failed for xKa1H-XafBw; pack kept in packs_pending/
 [10:13:03] [L3] done xKa1H-XafBw (frames=133 fps=10, cuts=0, release=no, audio=yes)
 [10:13:09] lane 5: start cand_xGGDNJDHMuc
@@ -58,3 +45,16 @@
 [10:14:33] [L2] done xGyFFNVawWI (frames=893 fps=10, cuts=0, release=no, audio=yes)
 [10:14:33] [L4] download start
 [10:14:36] clean; gap->10s
+[10:14:48] [L1] building frames for x0leeKFjIx0
+[10:14:49] lane 2: start cand_wgfqhGwz45g
+[10:14:49] [L2] download start
+[10:14:52] [L3] release: upload failed for x910r2zdEbs.zip
+[10:14:53] [L3] frames: release upload failed for x910r2zdEbs; pack kept in packs_pending/
+[10:14:53] [L3] done x910r2zdEbs (frames=1032 fps=10, cuts=0, release=no, audio=yes)
+[10:14:57] clean; gap->10s
+[10:15:01] [L1] release: upload failed for x0leeKFjIx0.zip
+[10:15:01] [L1] frames: release upload failed for x0leeKFjIx0; pack kept in packs_pending/
+[10:15:01] [L1] done x0leeKFjIx0 (frames=486 fps=10, cuts=0, release=no, audio=yes)
+[10:15:03] [L4] building frames for wi33eABMat4
+[10:15:03] lane 3: start cand_wS3vM2R-bFU
+[10:15:03] [L3] download start
