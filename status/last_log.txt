@@ -1,5 +1,3 @@
-[13:29:10] [L4] done ElEKcLYEhVk (frames=530 fps=10, cuts=0, release=no, audio=yes)
-[13:29:12] lane 2: start EgNHc43z374
 [13:29:12] [L2] download start
 [13:29:14] clean; gap->10s
 [13:29:14] [L3] release: upload failed for EmKCLIO0WRI.zip
@@ -58,3 +56,5 @@
 [13:31:14] [L2] done E_iL4cz2LQY (frames=1565 fps=10, cuts=0, release=no, audio=yes)
 [13:31:15] lane 5: start EWZDORJvbwE
 [13:31:15] [L5] download start
+[13:31:18] clean; gap->10s
+[13:31:20] [L1] building frames for EYUxNumMDZQ
