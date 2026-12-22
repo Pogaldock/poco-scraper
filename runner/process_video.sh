@@ -30,7 +30,6 @@ DL_LOG="$JOBDIR/dl.log"
 T_DL0=$(date +%s)
 timeout -k 30 "${DL_TIMEOUT:-1200}" yt-dlp \
       --no-playlist \
-      --no-warnings \
       --retries 10 --fragment-retries 10 --extractor-retries 3 --socket-timeout 30 \
       $(cookies_arg) \
       --sleep-requests 2 --min-sleep-interval 2 --max-sleep-interval 6 \
