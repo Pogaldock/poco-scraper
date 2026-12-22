@@ -1,0 +1,25 @@
+[   9.52] Hey guys, this is the check and welcome to this video where I'll be showing you how to connect
+[  13.36] your free sky tyrannis radio to the liftoff FPV simulator.
+[  17.52] Now this is really easy because all we're basically going to do is create a new model
+[  21.32] and then change some of the input values for the struttle, elurons, elevator and yore.
+[  25.44] Finally we'll then select the tyrannis preset in the game and then we're good to go.
+[  30.00] So firstly we're just going to switch on the tyrannis and then we're going to go on to page
+[  33.80] 5 of the settings. So we're going to hit many ones and then page a few times until
+[  38.76] we're on page 5 which is the inputs section. Then we're going to change the struttle first
+[  44.28] so just hold enter, click edit, scroll down to weight and bring that up to 50.
+[  49.40] The same with offset and then our curve will stay at 0. Then we're going to exit this
+[  55.32] and then move over to the elurons. Then for the elurons we want to change the weight
+[  61.88] to 50, the offset to 50 and the curve to exponential curve for the value of 25.
+[  68.20] Then moving on we're going to go on to the elevator and just basically copy what we did for the
+[  73.32] elurons and then finally we're going to do the rudder and for the rudder we're going to also have
+[  81.83] 50 as the weight, 50 as the offset but then the curve is only 15 to start mod 25 and then that's
+[  88.23] about it. That's all we need to change on with tyrannis itself. Then we're going to move on over
+[  92.71] on to the game and then bring up the control setup. Then in the control setup we have a few presets
+[  99.19] there and the tyrannis is one of them. So once you click the tyrannis you should be able to have
+[ 103.83] full control over your quad. As you can see you can move it in all the accesses just to
+[ 107.75] play around with it for a little bit go through the full range of motion and then see that everything
+[ 111.51] works as it's supposed to be. Now that about covers it for this video. Now my next video I'll be
+[ 116.23] covering a freestyle practice routine. I'll have a course that you can download which is pretty
+[ 121.11] cool and then you can practice the freestyle routine for yourself. Now if you like this video
+[ 124.95] and you want to see more then don't forget to subscribe. Thanks a lot for watching and I'll catch
+[ 129.11] you guys in my next video. This is Jack signing off.

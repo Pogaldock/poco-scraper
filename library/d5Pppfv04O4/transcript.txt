@@ -1,0 +1,15 @@
+[   0.00] The LED Pong Game, a fun two-player Arduino-based Matrix display game you can assemble all on a breadboard.
+[   6.16] Let's make it.
+[   6.96] Taking a few modules and parts, jump wires, and a mini solderless breadboard, this should get us started.
+[  12.16] The full items list for the project can be found pinned in the comments below.
+[  15.60] First, we'll take the breadboard removing its power rails, then snapping the underlying wires into place.
+[  22.96] Followed by the passive buzzer potentialometers, Arduino Nano, and the 8x8 LED Matrix display.
+[  28.24] You may screenshot the diagram to recreate this project.
+[  31.04] With the circuit complete, let's give the potentialometer control knobs a plastic gear
+[  34.96] each for better grip, and then a 2-cell battery down here.
+[  38.00] Next, we'll program the board with a Pong Game Code.
+[  40.72] Tap the link in my bio or in the comment section to download it.
+[  44.08] Once uploaded, we should be greeted with a smiley face startup screen.
+[  48.08] You can now enjoy a cool game of LED Pong next time you're with a friend.
+[  53.60] For additional project guidance, you can hire me through email or by DMing me.
+[  58.24] And that's how you can make...

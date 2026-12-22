@@ -1,0 +1,12 @@
+[   1.36] ¿Cuál es el nivel de precisión de los drones para los trabajos de topografía?
+[   5.56] Pues bien, aquí tengo el dejota iMavic 3 Multi-Espetral, un drone industrial que trae
+[  10.74] MOLO-RTK y sirve para topografía profesional y agricultura de precisión por su cámara
+[  15.96] Multi-Espetral.
+[  16.96] Pero si me siguen aquí en pantalla, les voy a mostrar primero la precisión a las
+[  21.04] viaciones estándar con el MOLO-RTK desactiva o decir, solo satélites y como pueden ver
+[  26.68] X y Y es de metros, igualmente la vertical set de varios metros, pero miren lo que pasa
+[  32.08] cuando activo el MOLO-RTK, eso sí estoy conectado en servicio N3.
+[  37.12] ¿Señal-RTK-DV?
+[  43.16] Como pueden ver, ahora la precisión viene a ser de centímetros, desviaciones estándar
+[  47.60] X y Y de un centímetro y la vertical de 3 centímetros. Eso sí, con drones con
+[  53.88] RTK, menos puntos de control, pero hay que utilizarlos para los trabajos profesionales.

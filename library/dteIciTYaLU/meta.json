@@ -38,7 +38,7 @@
   "frames_asset": "dteIciTYaLU.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/dteIciTYaLU.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 26,
     "render_s": 25,
@@ -549,5 +549,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 112000
+  "channel_follower_count": 112000,
+  "transcript_lang": ""
 }

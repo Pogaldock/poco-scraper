@@ -43,7 +43,7 @@
   "frames_asset": "dl3KKtFJt18.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/dl3KKtFJt18.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 29,
     "render_s": 34,
@@ -554,5 +554,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 281000
+  "channel_follower_count": 281000,
+  "transcript_lang": "hi"
 }

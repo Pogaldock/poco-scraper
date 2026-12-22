@@ -60,7 +60,7 @@
   "frames_asset": "dGuOWbvaLYM.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/dGuOWbvaLYM.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 25,
     "render_s": 1,
@@ -571,5 +571,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 24100
+  "channel_follower_count": 24100,
+  "transcript_lang": "en"
 }
