@@ -1,0 +1,40 @@
+{
+  "id": "DQseVzG3jV8",
+  "title": "Loop⭕",
+  "uploader": "Scarce FPV",
+  "uploader_id": "@scarce_fpv",
+  "channel": "Scarce FPV",
+  "channel_id": "UC1EN7_RuqBMUDBDs0dXUraQ",
+  "duration": 21,
+  "view_count": 19180,
+  "like_count": 123,
+  "comment_count": 11,
+  "upload_date": "20240823",
+  "webpage_url": "https://www.youtube.com/watch?v=DQseVzG3jV8",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "#fpv #fpvdronefreestyle #fettec #hdzero",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 213,
+  "n_cuts": 0,
+  "frames_asset": "DQseVzG3jV8.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 3,
+    "video_bytes": 10067119,
+    "dl_mbps": 2.88
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 329000
+}
