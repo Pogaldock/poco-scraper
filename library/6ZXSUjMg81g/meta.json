@@ -1,0 +1,45 @@
+{
+  "id": "6ZXSUjMg81g",
+  "title": "New Whoop Rip",
+  "uploader": "AVASIANFPV",
+  "uploader_id": "@avasianfpv",
+  "channel": "AVASIANFPV",
+  "channel_id": "UCugdwLPXoYjmmyKHbVwxkOQ",
+  "duration": 60,
+  "view_count": 165,
+  "like_count": 11,
+  "comment_count": 11,
+  "upload_date": "20210228",
+  "webpage_url": "https://www.youtube.com/watch?v=6ZXSUjMg81g",
+  "tags": [
+    "fpv",
+    "fpvfamily",
+    "fpvfreestyle",
+    "tinywhoop"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 556,
+  "n_cuts": 0,
+  "frames_asset": "6ZXSUjMg81g.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 6,
+    "video_bytes": 15005535,
+    "dl_mbps": 4.62
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 176000
+}
