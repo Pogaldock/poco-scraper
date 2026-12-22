@@ -1,11 +1,3 @@
-[11:54:34] lane 2: start 5DROOfffe30
-[11:54:34] [L2] download start
-[11:54:34] [L5] release: upload failed for 5GKl9SR2nkY.zip
-[11:54:34] [L5] frames: release upload failed for 5GKl9SR2nkY; pack kept in packs_pending/
-[11:54:35] [L5] done 5GKl9SR2nkY (frames=559 fps=10, cuts=0, release=no, audio=yes)
-[11:54:37] clean; gap->10s
-[11:54:40] [L1] building frames for 5DYBR15E5mM
-[11:54:49] [L1] release: upload failed for 5DYBR15E5mM.zip
 [11:54:49] [L1] frames: release upload failed for 5DYBR15E5mM; pack kept in packs_pending/
 [11:54:49] [L1] done 5DYBR15E5mM (frames=249 fps=10, cuts=0, release=no, audio=yes)
 [11:54:53] clean; gap->10s
@@ -58,3 +50,11 @@
 [11:56:51] [L3] building frames for 55sHz2TMo_k
 [11:56:57] lane 2: start 54330_n_K4c
 [11:56:58] [L2] download start
+[11:56:58] [L3] release: upload failed for 55sHz2TMo_k.zip
+[11:56:59] [L3] frames: release upload failed for 55sHz2TMo_k; pack kept in packs_pending/
+[11:56:59] [L3] done 55sHz2TMo_k (frames=183 fps=10, cuts=0, release=no, audio=yes)
+[11:57:01] clean; gap->10s
+[11:57:08] [L1] note: 429 on subtitles only; video kept
+[11:57:09] [L1] building frames for 559lao4xGBU
+[11:57:14] lane 3: start 53mP6utTV60
+[11:57:14] [L3] download start
