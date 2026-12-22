@@ -1,0 +1,40 @@
+{
+  "id": "CFPzTuja2KI",
+  "title": "The brand new Insta360 X6 is awesome!",
+  "uploader": "Sam Reynolds",
+  "uploader_id": "@SamReynolds26",
+  "channel": "Sam Reynolds",
+  "channel_id": "UCMWiyxWqrBPboOgrcy2qauA",
+  "duration": 53,
+  "view_count": 4297,
+  "like_count": 212,
+  "comment_count": 1,
+  "upload_date": "20260815",
+  "webpage_url": "https://www.youtube.com/watch?v=CFPzTuja2KI",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 25,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 534,
+  "n_cuts": 0,
+  "frames_asset": "CFPzTuja2KI.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 39,
+    "render_s": 7,
+    "video_bytes": 15082156,
+    "dl_mbps": 3.09
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 302000
+}
