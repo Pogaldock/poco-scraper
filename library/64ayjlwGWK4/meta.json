@@ -1,0 +1,66 @@
+{
+  "id": "64ayjlwGWK4",
+  "title": "DJI Mavic 3 Update: Quick TIPS for Best Features!",
+  "uploader": "Cyberhawk365",
+  "uploader_id": "@cyberhawk365",
+  "channel": "Cyberhawk365",
+  "channel_id": "UCuuV2CRLADOOZzWJrwhoCTw",
+  "duration": 137,
+  "view_count": 1081,
+  "like_count": 28,
+  "comment_count": 9,
+  "upload_date": "20220131",
+  "webpage_url": "https://www.youtube.com/watch?v=64ayjlwGWK4",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "The Newest January 2022 Firmware 1.5.9 has problems that still need to be fixed.  6 Best features are explained in this Cinematic 4K aerial footage.\n\nMusic: Calmness Serenity Lounge by Archimusic, Envato Elements.\n\nThanks for watching!",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1238,
+  "n_cuts": 0,
+  "frames_asset": "64ayjlwGWK4.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 32,
+    "render_s": 11,
+    "video_bytes": 30391933,
+    "dl_mbps": 7.6
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "end_time": 35,
+      "title": "<Untitled Chapter 1>"
+    },
+    {
+      "start_time": 35,
+      "title": "Aperture",
+      "end_time": 43
+    },
+    {
+      "start_time": 43,
+      "title": "Burst shot",
+      "end_time": 69
+    },
+    {
+      "start_time": 69,
+      "title": "Master Shot",
+      "end_time": 92
+    },
+    {
+      "start_time": 92,
+      "title": "Color Assist",
+      "end_time": 137
+    }
+  ],
+  "channel_follower_count": 98300
+}
