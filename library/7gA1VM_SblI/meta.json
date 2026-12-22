@@ -1,0 +1,40 @@
+{
+  "id": "7gA1VM_SblI",
+  "title": "Exploring Newfoundland with the DJI Air 3",
+  "uploader": "Air Photography",
+  "uploader_id": "@AirPhotography",
+  "channel": "Air Photography",
+  "channel_id": "UCoKMBuQ8YejlCbNm77ZL8jg",
+  "duration": 34,
+  "view_count": 2535,
+  "like_count": 133,
+  "comment_count": 5,
+  "upload_date": "20240807",
+  "webpage_url": "https://www.youtube.com/watch?v=7gA1VM_SblI",
+  "tags": [],
+  "categories": [
+    "Howto & Style"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 336,
+  "n_cuts": 0,
+  "frames_asset": "7gA1VM_SblI.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 6,
+    "video_bytes": 9435999,
+    "dl_mbps": 3.15
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 514000
+}
