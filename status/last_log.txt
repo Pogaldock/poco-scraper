@@ -1,13 +1,3 @@
-[10:28:37] [L1] done sJTcMA3e7LI (frames=319 fps=10, cuts=0, release=no, audio=yes)
-[10:28:45] clean; gap->10s
-[10:28:47] lane 1: start cand_s8yvm0sEgDE
-[10:28:47] [L1] download start
-[10:28:48] [L4] release: upload failed for sGN-CV4U7Es.zip
-[10:28:48] [L4] frames: release upload failed for sGN-CV4U7Es; pack kept in packs_pending/
-[10:28:48] [L4] done sGN-CV4U7Es (frames=319 fps=10, cuts=0, release=no, audio=yes)
-[10:28:50] clean; gap->10s
-[10:28:55] [L2] note: 429 on subtitles only; video kept
-[10:28:55] [L2] building frames for s9cj6SY7SfM
 [10:29:02] lane 3: start cand_s3WMtpdOeTs
 [10:29:02] [L3] download start
 [10:29:05] [L2] release: upload failed for s9cj6SY7SfM.zip
@@ -58,3 +48,13 @@
 [10:30:37] [L1] building frames for roO3p_Ai-x0
 [10:30:38] clean; gap->10s
 [10:30:44] lane 2: start cand_rQnJloGtfyo
+[10:30:45] [L2] download start
+[10:30:46] [L1] release: upload failed for roO3p_Ai-x0.zip
+[10:30:47] [L1] frames: release upload failed for roO3p_Ai-x0; pack kept in packs_pending/
+[10:30:47] [L1] done roO3p_Ai-x0 (frames=277 fps=10, cuts=0, release=no, audio=yes)
+[10:30:47] clean; gap->10s
+[10:30:57] [L3] building frames for rZwPaMunpaY
+[10:30:59] lane 1: start cand_rLFXMi_RTlk
+[10:31:00] [L1] download start
+[10:31:12] lane 4: start cand_rETi6VlW2jk
+[10:31:12] [L3] release: upload failed for rZwPaMunpaY.zip
