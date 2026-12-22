@@ -1,0 +1,40 @@
+{
+  "id": "LLsD_xYCufk",
+  "title": "Are You Flying the Wrong FPV Drone?",
+  "uploader": "NordFPV",
+  "uploader_id": "@NordFPV",
+  "channel": "NordFPV",
+  "channel_id": "UC1ESy39HRAfOrTbr4BSmR8A",
+  "duration": 40,
+  "view_count": 43394,
+  "like_count": 644,
+  "comment_count": 74,
+  "upload_date": "20261024",
+  "webpage_url": "https://www.youtube.com/watch?v=LLsD_xYCufk",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "When you first got into FPV, what kind of flying did you imagine yourself doing?\n\nCinewhoops are a popular starting point, and they're great for smooth, controlled flying. But what if the flying that really excites you is freestyle?\n\nThere's no wrong choice. It's about finding the drone that matches the way you actually want to fly.\n\nWhat did you think you'd be flying when you started FPV?\n\n#FPV #FPVDrone #FPVFreestyle",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 398,
+  "n_cuts": 0,
+  "frames_asset": "LLsD_xYCufk.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/LLsD_xYCufk.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 44,
+    "render_s": 11,
+    "video_bytes": 6778050,
+    "dl_mbps": 1.23
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10100
+}
