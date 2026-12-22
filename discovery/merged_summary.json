@@ -1,0 +1,23 @@
+{
+ "channels": 1415396,
+ "with_subs": 764779,
+ "with_handle": 1371846,
+ "videos_recorded": 1512293,
+ "per_niche": {
+  "science_curiosity": 212901,
+  "tech_explainer": 207959,
+  "cogsci_psych": 167005,
+  "ai": 151805,
+  "engineering": 147790,
+  "electronics": 145594,
+  "art_aesthetics_essay": 108823,
+  "maker_builds": 107441,
+  "neuroscience": 96702,
+  "philosophy": 89974,
+  "math": 87301,
+  "robotics": 68381,
+  "vfx_debunk_internet": 50361,
+  "fpv": 33420
+ },
+ "merged_at": "2026-12-22T12:40:43Z"
+}
