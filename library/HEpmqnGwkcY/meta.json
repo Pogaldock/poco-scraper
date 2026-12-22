@@ -1,0 +1,40 @@
+{
+  "id": "HEpmqnGwkcY",
+  "title": "kawalis",
+  "uploader": "fpv morocco",
+  "uploader_id": "@fpvmorocco",
+  "channel": "fpv morocco",
+  "channel_id": "UC6YWxgthek8MdiJYiRyrczA",
+  "duration": 79,
+  "view_count": 3303,
+  "like_count": 18,
+  "comment_count": 1,
+  "upload_date": "20260406",
+  "webpage_url": "https://www.youtube.com/watch?v=HEpmqnGwkcY",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 787,
+  "n_cuts": 0,
+  "frames_asset": "HEpmqnGwkcY.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 9,
+    "video_bytes": 13980803,
+    "dl_mbps": 3.61
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 18400
+}
