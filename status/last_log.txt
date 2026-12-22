@@ -1,16 +1,3 @@
-[13:30:27] clean; gap->10s
-[13:30:30] [L1] release: upload failed for EadU81PgeIA.zip
-[13:30:30] [L1] frames: release upload failed for EadU81PgeIA; pack kept in packs_pending/
-[13:30:30] [L1] done EadU81PgeIA (frames=278 fps=10, cuts=0, release=no, audio=yes)
-[13:30:33] lane 3: start E_ZqS7BAWjw
-[13:30:34] [L3] download start
-[13:30:36] clean; gap->10s
-[13:30:47] lane 1: start EYUxNumMDZQ
-[13:30:47] [L1] download start
-[13:30:48] [L2] building frames for E_iL4cz2LQY
-[13:30:58] lane 4: start EXhRMrS9pZg
-[13:30:58] [L4] download start
-[13:31:05] [L3] building frames for E_ZqS7BAWjw
 [13:31:13] [L2] release: upload failed for E_iL4cz2LQY.zip
 [13:31:13] [L2] frames: release upload failed for E_iL4cz2LQY; pack kept in packs_pending/
 [13:31:14] [L2] done E_iL4cz2LQY (frames=1565 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +45,16 @@
 [13:32:40] clean; gap->10s
 [13:32:41] [L3] note: 429 on subtitles only; video kept
 [13:32:41] [L3] building frames for EU8w96jYEr8
+[13:32:47] [L3] release: upload failed for EU8w96jYEr8.zip
+[13:32:48] [L3] frames: release upload failed for EU8w96jYEr8; pack kept in packs_pending/
+[13:32:48] [L3] done EU8w96jYEr8 (frames=248 fps=10, cuts=0, release=no, audio=yes)
+[13:32:49] clean; gap->10s
+[13:32:54] lane 1: start EQDi4CFJw8M
+[13:32:54] [L1] download start
+[13:32:58] [L2] building frames for ETBZijpCC_Y
+[13:33:03] [L4] building frames for ET7JYixe1X4
+[13:33:07] [L2] release: upload failed for ETBZijpCC_Y.zip
+[13:33:07] [L2] frames: release upload failed for ETBZijpCC_Y; pack kept in packs_pending/
+[13:33:07] [L2] done ETBZijpCC_Y (frames=380 fps=10, cuts=0, release=no, audio=yes)
+[13:33:09] lane 3: start EPOaWPSBteY
+[13:33:09] [L3] download start
