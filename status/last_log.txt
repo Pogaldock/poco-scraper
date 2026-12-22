@@ -1,7 +1,3 @@
-[00:10:48] download start
-[00:11:03] building frames for 7MmjtmW3jEw
-[00:11:12] done 7MmjtmW3jEw (frames=249 fps=10, cuts=0, release=yes, audio=yes)
-[00:11:12] clean; gap->12s
 [00:11:21] download start
 [00:11:46] building frames for 7K2kOTm_aDw
 [00:12:40] done 7K2kOTm_aDw (frames=1502 fps=10, cuts=0, release=yes, audio=yes)
@@ -58,3 +54,7 @@
 [00:17:21] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [00:17:21] no-video (rc=10), only 44 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:17:21] job cand_6KHhF8J6SkY.json: no-video rc=10 (try 1/5); moved to back of queue
+[00:17:30] download start
+[00:17:35] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[00:17:36] no-video (rc=10), only 45 attempts/last-hr: this video's issue, not an IP block; moving on
+[00:17:36] job cand_6BnpPTIy4WE.json: no-video rc=10 (try 1/5); moved to back of queue
