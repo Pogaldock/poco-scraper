@@ -1,0 +1,29 @@
+[   0.00] Hello everyone, this is the E-Shine Wizard X140HV, featuring 1507-2500KV motors,
+[   6.08] Dow, 3056 props, Foxy or Arrow micro camera, and F4 flight controller with an OSD,
+[  11.12] 20-amp 4-in-1 ESC, VTX supporting smart audio with millawatts from 2500, 200, and 300.
+[  17.40] This pink line lights up, it also has a buzzer and two LEDs.
+[  20.64] Stuff my receiver right in there, and unfortunately, every flight on 6S results in this.
+[  29.21] Yep, every flight on 6S, somewhere along the line before the end of the battery,
+[  33.69] it will desync and freak out. And surprisingly enough, I didn't break it, but look at all this flex.
+[  41.85] So this carbon is very, very weak, and you guys probably all know this. So what I did,
+[  47.77] I've had this since, when it come out June, it's now late July. I've been trying to add value to
+[  55.21] this quad by trying to figure out what the problem is, and I can't do it. I've played with ESC settings,
+[  59.93] I've done everything I know how to fix something like this outside of replacing parts,
+[  65.21] and I think that's what this needs is a new ESC. On 4S, as you can see in the flight footage,
+[  69.85] it's okay, you know, it flies fine, it doesn't desync. The thrust, the boost that you might get,
+[  76.09] like when I do that move over the top of the house is pretty mild. I would say that reminds me a lot
+[  81.45] of a 2S that's just slightly overweight. But unfortunately, this is a machine that you should probably
+[  85.77] avoid. Maybe you already know that by now, and I had hoped to be able to bring you a much happier
+[  90.17] video where I could say, oh, we just need to change these settings. So if you have one of these,
+[  94.09] this is how you fix that. My understanding is the ESC desync or freak out, whatever you want to call it,
+[  99.69] is kind of a 5050 or a coin toss. I know on Banker's website they said there's no flying problem.
+[ 105.69] Maybe they're meaning a version since I got mine that could be. I did not update my beta flight
+[ 110.81] version. It is still running 3.5.5, which it shipped with. I haven't changed that any of the hardware.
+[ 116.81] I just, I just tried to fix it through software settings and I wasn't able to do that. So often
+[ 122.17] on over the last month or so, I've been trying to resolve that issue and now I bring you this video
+[ 127.13] today. So that's all I have to say about that. It comes with various other things. It didn't really
+[ 130.81] go into that. I don't want to waste a lot of your time looking at a machine that's probably been
+[ 135.05] reviewed to death. Hopefully if you have one, you've got one that's working well and are
+[ 140.49] flying it and enjoying it. I would say that if you break the frame, just look for a different frame.
+[ 145.29] I wouldn't buy this frame again. If you have any comments, questions, suggestions, or otherwise,
+[ 149.85] please let me know in the section down below. I appreciate your time and thanks for watching.
