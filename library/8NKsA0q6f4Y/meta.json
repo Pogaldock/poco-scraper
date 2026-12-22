@@ -1,0 +1,50 @@
+{
+  "id": "8NKsA0q6f4Y",
+  "title": "Just Wing It",
+  "uploader": "Mr Steele",
+  "uploader_id": "@MrSteeleFPV",
+  "channel": "Mr Steele",
+  "channel_id": "UCQEqPV0AwJ6mQYLmSO0rcNA",
+  "duration": 89,
+  "view_count": 10935,
+  "like_count": 223,
+  "comment_count": 68,
+  "upload_date": "20151231",
+  "webpage_url": "https://www.youtube.com/watch?v=8NKsA0q6f4Y",
+  "tags": [
+    "flying wing",
+    "fpv",
+    "sweepwings",
+    "team black sheep",
+    "trappy",
+    "juggarnaut",
+    "ripping balls",
+    "booom",
+    "proximity"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Ruben at SweepWings and Trappy from TBS just changed my life.\n\n-Setup-\nSweepwings _ Juggernaut \nTurnigy 85A ESC\nservos ?\nMotor?\nProp - 9x6\n3300mAh 4S = 15-20 minutes\n\n-FPV gear-\nTBS Ground Station \nVAS - Crosshair/airblade\nTBS Crossfire/diversity Rx\nTBS Core Pro/GPS/current sensor\nTBS Unify 2.4 800mW\nTBS CHip Chip Cam 2.8mm Lens \nTiny Mic\n\nTHANKS TRAPPY AND RUBEN!!",
+  "fps": 30,
+  "width": 1920,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 886,
+  "n_cuts": 0,
+  "frames_asset": "8NKsA0q6f4Y.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 14,
+    "video_bytes": 32948717,
+    "dl_mbps": 9.09
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 562000
+}
