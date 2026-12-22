@@ -1,0 +1,40 @@
+{
+  "id": "CxIdw2eMSxI",
+  "title": "Might not be as strong as a CF frame, but at least it looks good 😍",
+  "uploader": "Manafish ROV",
+  "uploader_id": "@ManafishROV",
+  "channel": "Manafish ROV",
+  "channel_id": "UC4LElAhvqMrrSUS1EQ_8QBw",
+  "duration": 7,
+  "view_count": 2732,
+  "like_count": 30,
+  "comment_count": null,
+  "upload_date": "20260804",
+  "webpage_url": "https://www.youtube.com/watch?v=CxIdw2eMSxI",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Might not be as strong as a CF frame, but at least it looks good 😍\n\nThis is Manafly, a 3D-printable drone frame designed using generative optimization. Instead of drawing the shape by hand, we tell the software where the loads and mounting points are, and it removes material from everywhere that isn't carrying stress — what's left is the lightest, strongest shape for the job, ready to print straight off the arm mounts. We made it completely free - link in bio for the MakerWorld page where you can download the files.\n\n#3dprint #fpvdrone #fpvbuild",
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 52,
+  "n_cuts": 0,
+  "frames_asset": "CxIdw2eMSxI.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 1,
+    "video_bytes": 2104142,
+    "dl_mbps": 0.62
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 16400
+}
