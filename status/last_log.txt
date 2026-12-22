@@ -1,7 +1,3 @@
-[01:35:22] lane 1: start cand_VO2IollfouY
-[01:35:22] [L1] download start
-[01:35:25] clean; gap->3s
-[01:35:26] clean; gap->3s
 [01:35:26] clean; gap->3s
 [01:35:27] clean; gap->3s
 [01:35:56] [L1] building frames for VO2IollfouY
@@ -58,3 +54,7 @@
 [08:32:05] [L1] done UzJvsaav2Jg (frames=241 fps=10, cuts=0, release=yes, audio=yes)
 [08:32:06] clean; gap->10s
 [08:32:06] clean; gap->10s
+[08:32:12] [L2] building frames for UyGwHegs0pY
+[08:32:15] clean; gap->10s
+[08:32:22] lane 1: start cand_Uth_6Kya2aA
+[08:32:22] [L1] download start
