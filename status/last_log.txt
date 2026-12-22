@@ -23,3 +23,7 @@
 [00:06:54] building frames for 7cw8l4Et88A
 [00:07:06] done 7cw8l4Et88A (frames=341 fps=10, cuts=0, release=yes, audio=yes)
 [00:07:06] clean; gap->12s
+[00:07:14] download start
+[00:07:30] building frames for 7c42RI6zuLA
+[00:08:24] done 7c42RI6zuLA (frames=1754 fps=10, cuts=0, release=yes, audio=yes)
+[00:08:24] clean; gap->12s
