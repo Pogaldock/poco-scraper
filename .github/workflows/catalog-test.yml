@@ -1,0 +1,26 @@
+name: catalog-test
+# One runner: list full catalogues (Videos/Shorts/Live tabs) for ~200 channels with yt-dlp flat-playlist, keep raw JSON (22 Dec 2026).
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: stats
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: yt-dlp (current)
+        run: pip install -q -U --pre "yt-dlp[default]" && yt-dlp --version
+      - name: List catalogues (adaptive 2 -> 16 at a time)
+        run: timeout 40m python3 stats/catalog_test.py stats/catalog_test_channels.json || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: catalog-test
+          path: |
+            catalog_summary.json
+            catalog_results.jsonl
+            raw/
