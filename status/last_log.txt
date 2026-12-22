@@ -1,14 +1,3 @@
-[13:16:03] [L2] building frames for G9cZ-GHIN2g
-[13:16:08] lane 3: start G4KLWoG0-os
-[13:16:08] [L3] download start
-[13:16:10] [L4] building frames for G9cUuVR3WFU
-[13:16:18] [L4] release: upload failed for G9cUuVR3WFU.zip
-[13:16:18] [L4] frames: release upload failed for G9cUuVR3WFU; pack kept in packs_pending/
-[13:16:18] [L4] done G9cUuVR3WFU (frames=185 fps=10, cuts=0, release=no, audio=yes)
-[13:16:20] [L1] building frames for G5ARA0Yo8yc
-[13:16:20] clean; gap->10s
-[13:16:22] [L2] release: upload failed for G9cZ-GHIN2g.zip
-[13:16:22] [L2] frames: release upload failed for G9cZ-GHIN2g; pack kept in packs_pending/
 [13:16:22] [L2] done G9cZ-GHIN2g (frames=1215 fps=10, cuts=0, release=no, audio=yes)
 [13:16:27] [L1] release: upload failed for G5ARA0Yo8yc.zip
 [13:16:28] [L1] frames: release upload failed for G5ARA0Yo8yc; pack kept in packs_pending/
@@ -58,3 +47,14 @@
 [13:18:11] clean; gap->10s
 [13:18:11] [L4] building frames for FxG9pcHsXMU
 [13:18:21] lane 2: start FuUCNkx7vb4
+[13:18:21] [L2] download start
+[13:18:25] [L4] release: upload failed for FxG9pcHsXMU.zip
+[13:18:25] [L4] frames: release upload failed for FxG9pcHsXMU; pack kept in packs_pending/
+[13:18:25] [L4] done FxG9pcHsXMU (frames=446 fps=10, cuts=0, release=no, audio=yes)
+[13:18:25] [L1] release: upload failed for G-QC4mT8bXA.zip
+[13:18:25] [L1] frames: release upload failed for G-QC4mT8bXA; pack kept in packs_pending/
+[13:18:26] [L1] done G-QC4mT8bXA (frames=1430 fps=10, cuts=0, release=no, audio=yes)
+[13:18:29] clean; gap->10s
+[13:18:29] clean; gap->10s
+[13:18:36] lane 1: start Fs0-lX2zIR4
+[13:18:36] [L1] download start
