@@ -22,10 +22,10 @@ BRANCH = f"stats-out-p{PART + 1}"
 REPO, TOKEN = os.environ["REPO"], os.environ["GH_TOKEN"]
 OUT = "out.jsonl"
 
-MULT = {"thousand": 1e3, "million": 1e6, "billion": 1e9}
+MULT = {"thousand": 1e3, "million": 1e6, "billion": 1e9, "K": 1e3, "M": 1e6, "B": 1e9}
 LABEL = re.compile(r'"accessibilityLabel":\s*"([^"]*\b(?:subscribers?|videos?)\b[^"]*)"')
-SUB_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion)?\s+subscribers?")
-VID_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion)?\s+videos?")
+SUB_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion|K|M|B)?\s+subscribers?")
+VID_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion|K|M|B)?\s+videos?")
 INIT = re.compile(r"var ytInitialData = (\{.*?\});</script>", re.S)
 HDR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
        "Accept-Language": "en-US,en;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"}

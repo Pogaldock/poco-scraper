@@ -22,8 +22,11 @@ jobs:
         with:
           sparse-checkout: stats
       - name: Save raw pages (dump mode)
-        if: inputs.dump != '' && matrix.part == 0
+        if: inputs.dump != '' && inputs.dump != 'probe' && matrix.part == 0
         run: python3 stats/dump_pages.py ${{ inputs.dump }}
+      - name: Probe problem channels (dump=probe)
+        if: inputs.dump == 'probe' && matrix.part == 0
+        run: python3 stats/label_probe.py stats/probe_ids.json
       - name: Fetch channel pages
         if: inputs.dump == ''
         run: |
@@ -37,3 +40,4 @@ jobs:
           path: |
             out-*
             page-*
+            probe.json

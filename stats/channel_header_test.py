@@ -16,10 +16,10 @@ deadline = time.time() + minutes * 60
 lock = threading.Lock(); fails_in_row = [0]; stop = [False]
 outf = open(out, "w")
 
-MULT = {"thousand": 1e3, "million": 1e6, "billion": 1e9}
+MULT = {"thousand": 1e3, "million": 1e6, "billion": 1e9, "K": 1e3, "M": 1e6, "B": 1e9}
 LABEL = re.compile(r'"accessibilityLabel":\s*"([^"]*\b(?:subscribers?|videos?)\b[^"]*)"')
-SUB_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion)?\s+subscribers?")
-VID_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion)?\s+videos?")
+SUB_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion|K|M|B)?\s+subscribers?")
+VID_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion|K|M|B)?\s+videos?")
 INIT = re.compile(r"var ytInitialData = (\{.*?\});</script>", re.S)
 
 def to_num(m):
