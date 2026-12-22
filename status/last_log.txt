@@ -1,5 +1,3 @@
-[11:29:02] [L1] building frames for 497Kw3lQQ-E
-[11:29:06] lane 2: start 479ruUbdSWs
 [11:29:06] [L2] download start
 [11:29:16] [L1] release: upload failed for 497Kw3lQQ-E.zip
 [11:29:16] [L1] frames: release upload failed for 497Kw3lQQ-E; pack kept in packs_pending/
@@ -58,3 +56,5 @@
 [11:31:05] [L1] frames: release upload failed for 41d9QL_6l-M; pack kept in packs_pending/
 [11:31:06] [L1] done 41d9QL_6l-M (frames=316 fps=10, cuts=0, release=no, audio=yes)
 [11:31:08] lane 4: start 404F4H5Pnlk
+[11:31:08] [L4] download start
+[11:31:11] clean; gap->10s
