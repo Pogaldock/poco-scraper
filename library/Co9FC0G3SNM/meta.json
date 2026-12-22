@@ -1,0 +1,40 @@
+{
+  "id": "Co9FC0G3SNM",
+  "title": "How to Structure Your Offer",
+  "uploader": "Alex Hormozi",
+  "uploader_id": "@AlexHormozi",
+  "channel": "Alex Hormozi",
+  "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+  "duration": 57,
+  "view_count": 6128,
+  "like_count": 189,
+  "comment_count": null,
+  "upload_date": "20261022",
+  "webpage_url": "https://www.youtube.com/watch?v=Co9FC0G3SNM",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "How to Structure Your Offer",
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 573,
+  "n_cuts": 0,
+  "frames_asset": "Co9FC0G3SNM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 6,
+    "video_bytes": 8069046,
+    "dl_mbps": 2.15
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 4730000
+}
