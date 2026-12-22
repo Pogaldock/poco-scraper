@@ -6,12 +6,9 @@ A variant stops after 5 walls in a row."""
 import json, os, re, subprocess, time, urllib.request
 ids = json.load(open("stats/dl_test_ids.json"))[:10]
 VARIANTS = {
-    "default+pot":      [],
-    "mweb+pot":         ["--extractor-args", "youtube:player_client=mweb"],
-    "tv":               ["--extractor-args", "youtube:player_client=tv"],
-    "android_vr":       ["--extractor-args", "youtube:player_client=android_vr"],
-    "web_embedded":     ["--extractor-args", "youtube:player_client=web_embedded"],
-    "tv_simply":        ["--extractor-args", "youtube:player_client=tv_simply"],
+    "web+pot_always":   ["--extractor-args", "youtube:player_client=web;fetch_pot=always"],
+    "mweb+pot_always":  ["--extractor-args", "youtube:player_client=mweb;fetch_pot=always"],
+    "default+pot_always": ["--extractor-args", "youtube:fetch_pot=always"],
 }
 WALL = re.compile(r"Sign in to confirm|not a bot|LOGIN_REQUIRED|HTTP Error 429|HTTP Error 403", re.I)
 try: ip = urllib.request.urlopen("https://api.ipify.org", timeout=10).read().decode()
