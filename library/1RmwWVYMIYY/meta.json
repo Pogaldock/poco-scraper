@@ -1,0 +1,40 @@
+{
+  "id": "1RmwWVYMIYY",
+  "title": "Who’s coming 🤓",
+  "uploader": "NickFPV",
+  "uploader_id": "@Nick_FPV",
+  "channel": "NickFPV",
+  "channel_id": "UCSLpjTdwmAM701Dz9semGuA",
+  "duration": 55,
+  "view_count": 68923,
+  "like_count": 4927,
+  "comment_count": 74,
+  "upload_date": "20260726",
+  "webpage_url": "https://www.youtube.com/watch?v=1RmwWVYMIYY",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 549,
+  "n_cuts": 0,
+  "frames_asset": "1RmwWVYMIYY.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 6,
+    "video_bytes": 6920906,
+    "dl_mbps": 1.79
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 354000
+}
