@@ -59,7 +59,7 @@
   "frames_asset": "Dp3IDKyk-ik.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 33,
     "render_s": 13,
@@ -69,5 +69,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 16300
+  "channel_follower_count": 16300,
+  "transcript_lang": ""
 }

@@ -1,0 +1,69 @@
+[   0.00] What is up guys?
+[   0.84] This week's drone tip of the week
+[   2.84] is removing prop shadows from your drone shots.
+[   6.52] Now prop shadows happen when you're flying forward
+[   9.44] with your drone with the sun either coming in from the front
+[  12.64] here or more likely coming in a little bit from the side,
+[  15.92] shining through the spinning props and onto the lens.
+[  19.36] And that causes rapidly pulsating shadows
+[  21.72] as the sun shines between the spinning props and onto the lens
+[  24.84] and kind of gives you a banding effect on your shot.
+[  27.80] Now you can minimize this by simply not shooting
+[  30.48] with the sun at that exact angle,
+[  33.22] but sometimes you'll want to get a shot
+[  35.56] from that angle nonetheless.
+[  37.08] And another thing that can help in camera is to slow down
+[  39.92] your shutter speed to 180 degree shutter speed
+[  42.08] in other words shutter speed double the frame rate.
+[  44.36] So for 30 frames per second, that would be 16th of a second.
+[  47.76] But even as much as you might try to prevent it,
+[  49.64] sometimes you do end up with prop shadows in your shot.
+[  52.72] But even if you do end up with that banding
+[  54.80] in your footage, all hope is not lost
+[  56.76] because you can fix it into venture resolve quite easily.
+[  59.52] So to start with, we'll want to bring the footage
+[  61.28] into resolve, trim the clip, put it on your timeline
+[  64.12] and then we'll put the playhead right over that clip
+[  66.84] and go ahead and come over here
+[  68.52] into the color tab in resolve.
+[  70.48] And if we play the clip back,
+[  71.64] you can see that towards the end of the clip,
+[  73.16] there is some banding from prop shadows.
+[  75.72] So to fix that, we're going to use one of the OFX effects
+[  79.00] that are included in resolve.
+[  80.40] Now this particular effect that we're going to use
+[  82.52] is called deflicker.
+[  83.76] And it's only available in the studio version
+[  86.16] of resolve, not in the free version.
+[  88.12] But I would say that this effect along
+[  89.92] with noise reduction, motion blur
+[  91.68] and a whole bunch of other effects
+[  92.88] are definitely worth paying for the upgrade.
+[  95.20] So to apply the effect, we'll just click on the OFX panel
+[  98.20] in the upper right hand corner
+[ 100.12] and then we'll click on our search bar
+[ 101.96] and type in deflicker.
+[ 103.88] And then we'll just click on that effect
+[ 105.24] and drag it onto our first node here.
+[ 107.72] And the default settings for timelapse deflicker
+[ 110.56] will work just fine.
+[ 112.00] Even though this is not typical flickering,
+[ 113.76] like you might find in the timelapse
+[ 115.32] where each frame is a different brightness,
+[ 117.28] it is also able to fix banding issues
+[ 119.40] from the flickering light coming through the props
+[ 121.68] and hitting the lens.
+[ 123.00] And one more tip from editing here,
+[ 124.88] sometimes just adding one instance of deflicker
+[ 127.92] won't get rid of all the flicker in your shot.
+[ 130.00] So if that's the case, what you can do
+[ 131.52] is just add another node,
+[ 132.80] either by clicking option S on your keyboard
+[ 135.04] or by right clicking on your last node,
+[ 137.64] can be down here to add node,
+[ 138.84] add serial node that will add another node
+[ 140.84] where you can then add another instance of deflicker
+[ 143.64] and that should get rid of any flickering that is left.
+[ 146.92] Anyways, that's it for this week's drone tip.
+[ 149.24] As always, make sure to subscribe
+[ 150.96] to get next week's drone tip of the week.
