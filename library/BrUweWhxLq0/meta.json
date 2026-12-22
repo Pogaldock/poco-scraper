@@ -1,0 +1,40 @@
+{
+  "id": "BrUweWhxLq0",
+  "title": "DJI mini 3 pro - Folkestone harbour - d-cinelike colour graded",
+  "uploader": "Drone Wilder",
+  "uploader_id": "@dronewilder5234",
+  "channel": "Drone Wilder",
+  "channel_id": "UCfJ6Ro31BEnj5qCd-ayI6LA",
+  "duration": 42,
+  "view_count": 721,
+  "like_count": 30,
+  "comment_count": 3,
+  "upload_date": "20220703",
+  "webpage_url": "https://www.youtube.com/watch?v=BrUweWhxLq0",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 421,
+  "n_cuts": 0,
+  "frames_asset": "BrUweWhxLq0.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 5,
+    "video_bytes": 5255928,
+    "dl_mbps": 1.45
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 38000
+}
