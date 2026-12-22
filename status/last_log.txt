@@ -1,4 +1,3 @@
-[10:12:26] [L2] building frames for xNneNnocce4
 [10:12:28] lane 3: start cand_xKa1H-XafBw
 [10:12:28] [L3] download start
 [10:12:31] [L2] release: upload failed for xNneNnocce4.zip
@@ -58,3 +57,4 @@
 [10:14:33] [L3] building frames for x910r2zdEbs
 [10:14:33] [L2] done xGyFFNVawWI (frames=893 fps=10, cuts=0, release=no, audio=yes)
 [10:14:33] [L4] download start
+[10:14:36] clean; gap->10s
