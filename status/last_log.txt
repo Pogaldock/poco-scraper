@@ -1,14 +1,3 @@
-[12:37:30] clean; gap->10s
-[12:37:30] [L3] building frames for CXfchzSsHts
-[12:37:41] lane 2: start CUPbioL_A34
-[12:37:42] [L2] download start
-[12:37:43] [L1] building frames for CWRjdLNthHo
-[12:37:48] [L1] release: upload failed for CWRjdLNthHo.zip
-[12:37:48] [L1] frames: release upload failed for CWRjdLNthHo; pack kept in packs_pending/
-[12:37:49] [L1] done CWRjdLNthHo (frames=47 fps=10, cuts=0, release=no, audio=yes)
-[12:37:50] clean; gap->10s
-[12:37:57] lane 1: start CQ8a6wRyA0w
-[12:37:57] [L1] download start
 [12:37:58] [L4] building frames for CV-a8j378sU
 [12:38:01] [L3] release: upload failed for CXfchzSsHts.zip
 [12:38:02] [L3] frames: release upload failed for CXfchzSsHts; pack kept in packs_pending/
@@ -58,3 +47,14 @@
 [12:39:32] [L4] frames: release upload failed for CAEJrG6tLIs; pack kept in packs_pending/
 [12:39:33] [L4] done CAEJrG6tLIs (frames=539 fps=10, cuts=0, release=no, audio=yes)
 [12:39:34] clean; gap->10s
+[12:39:43] [L3] note: 429 on subtitles only; video kept
+[12:39:43] [L3] building frames for C7WoRc8-N78
+[12:39:46] [L1] release: upload failed for C88NznSss9M.zip
+[12:39:46] [L1] frames: release upload failed for C88NznSss9M; pack kept in packs_pending/
+[12:39:46] [L1] done C88NznSss9M (frames=1011 fps=10, cuts=0, release=no, audio=yes)
+[12:39:47] lane 4: start C5RcAOsI_FI
+[12:39:47] [L4] download start
+[12:39:49] clean; gap->10s
+[12:39:51] [L3] release: upload failed for C7WoRc8-N78.zip
+[12:39:51] [L3] frames: release upload failed for C7WoRc8-N78; pack kept in packs_pending/
+[12:39:51] [L3] done C7WoRc8-N78 (frames=253 fps=10, cuts=0, release=no, audio=yes)
