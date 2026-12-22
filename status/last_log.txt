@@ -1,7 +1,3 @@
-[13:31:13] [L2] release: upload failed for E_iL4cz2LQY.zip
-[13:31:13] [L2] frames: release upload failed for E_iL4cz2LQY; pack kept in packs_pending/
-[13:31:14] [L2] done E_iL4cz2LQY (frames=1565 fps=10, cuts=0, release=no, audio=yes)
-[13:31:15] lane 5: start EWZDORJvbwE
 [13:31:15] [L5] download start
 [13:31:18] clean; gap->10s
 [13:31:20] [L1] building frames for EYUxNumMDZQ
@@ -58,3 +54,7 @@
 [13:33:07] [L2] done ETBZijpCC_Y (frames=380 fps=10, cuts=0, release=no, audio=yes)
 [13:33:09] lane 3: start EPOaWPSBteY
 [13:33:09] [L3] download start
+[13:33:11] clean; gap->10s
+[13:33:13] [L4] release: upload failed for ET7JYixe1X4.zip
+[13:33:13] [L4] frames: release upload failed for ET7JYixe1X4; pack kept in packs_pending/
+[13:33:13] [L4] done ET7JYixe1X4 (frames=253 fps=10, cuts=0, release=no, audio=yes)
