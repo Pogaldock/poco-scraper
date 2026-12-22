@@ -1,17 +1,3 @@
-[09:44:03] [L2] building frames for ijXk2A4cci8
-[09:44:06] lane 1: start cand_iWY9pC7c7sE
-[09:44:06] [L1] download start
-[09:44:14] [L3] building frames for igSbmhlQ6ms
-[09:44:14] [L2] release: upload failed for ijXk2A4cci8.zip
-[09:44:15] [L2] frames: release upload failed for ijXk2A4cci8; pack kept in packs_pending/
-[09:44:15] [L2] done ijXk2A4cci8 (frames=589 fps=10, cuts=0, release=no, audio=yes)
-[09:44:18] lane 4: start cand_iMmjQc3vIiA
-[09:44:18] [L4] download start
-[09:44:21] clean; gap->10s
-[09:44:22] [L3] release: upload failed for igSbmhlQ6ms.zip
-[09:44:22] [L3] frames: release upload failed for igSbmhlQ6ms; pack kept in packs_pending/
-[09:44:22] [L3] done igSbmhlQ6ms (frames=239 fps=10, cuts=0, release=no, audio=yes)
-[09:44:31] clean; gap->10s
 [09:44:33] [L1] building frames for iWY9pC7c7sE
 [09:44:33] lane 2: start cand_iMb6jl33y7w
 [09:44:33] [L2] download start
@@ -58,3 +44,17 @@
 [09:46:13] [L3] note: 429 on subtitles only; video kept
 [09:46:13] [L3] building frames for hs87xk8rwjU
 [09:46:15] lane 5: start cand_hgZT9x_TOSg
+[09:46:15] [L5] download start
+[09:46:16] [L2] release: upload failed for i3fDmOe7Vak.zip
+[09:46:17] [L2] frames: release upload failed for i3fDmOe7Vak; pack kept in packs_pending/
+[09:46:17] [L2] done i3fDmOe7Vak (frames=513 fps=10, cuts=0, release=no, audio=yes)
+[09:46:19] clean; gap->10s
+[09:46:24] [L4] release: upload failed for i58cC2hntqQ.zip
+[09:46:24] [L4] frames: release upload failed for i58cC2hntqQ; pack kept in packs_pending/
+[09:46:24] [L4] done i58cC2hntqQ (frames=1772 fps=10, cuts=0, release=no, audio=yes)
+[09:46:28] [L3] release: upload failed for hs87xk8rwjU.zip
+[09:46:28] [L3] frames: release upload failed for hs87xk8rwjU; pack kept in packs_pending/
+[09:46:28] [L3] done hs87xk8rwjU (frames=330 fps=10, cuts=0, release=no, audio=yes)
+[09:46:29] clean; gap->10s
+[09:46:29] clean; gap->10s
+[09:46:31] lane 2: start cand_hEHGFmoOlgI
