@@ -1,13 +1,3 @@
-[13:50:02] [L2] done GZt4KcMskRY (frames=306 fps=10, cuts=0, release=no, audio=yes)
-[13:50:05] clean; gap->10s
-[13:50:06] [L3] building frames for GZYb5pEAReo
-[13:50:11] lane 1: start GY_lUOcEKOM
-[13:50:11] [L1] download start
-[13:50:18] [L5] building frames for GZTO7odrebw
-[13:50:21] [L3] release: upload failed for GZYb5pEAReo.zip
-[13:50:21] [L3] frames: release upload failed for GZYb5pEAReo; pack kept in packs_pending/
-[13:50:21] [L3] done GZYb5pEAReo (frames=1271 fps=10, cuts=0, release=no, audio=yes)
-[13:50:22] lane 2: start GY_3LWuL55o
 [13:50:22] [L2] download start
 [13:50:25] clean; gap->10s
 [13:50:31] [L5] release: upload failed for GZTO7odrebw.zip
@@ -58,3 +48,13 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:51:45] [L1] done GX0UmKJSJrA (frames=321 fps=10, cuts=0, release=no, audio=yes)
 [13:51:49] lane 3: start GOPc_R8bm-k
 [13:51:49] [L3] download start
+[13:51:52] clean; gap->10s
+[13:51:53] [L2] release: upload failed for GS-mQLPaXjU.zip
+[13:51:53] [L2] frames: release upload failed for GS-mQLPaXjU; pack kept in packs_pending/
+[13:51:54] [L2] done GS-mQLPaXjU (frames=284 fps=10, cuts=0, release=no, audio=yes)
+[13:51:58] [L4] building frames for GR-HXq9DksY
+[13:52:02] clean; gap->10s
+[13:52:03] [L4] release: upload failed for GR-HXq9DksY.zip
+[13:52:03] [L4] frames: release upload failed for GR-HXq9DksY; pack kept in packs_pending/
+[13:52:03] [L4] done GR-HXq9DksY (frames=80 fps=10, cuts=0, release=no, audio=yes)
+[13:52:04] lane 1: start GMr-hZhrptg
