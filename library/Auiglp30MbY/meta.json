@@ -1,0 +1,40 @@
+{
+  "id": "Auiglp30MbY",
+  "title": "Clubbing: UCSBreakin' PREVIEW",
+  "uploader": "Kai Vertigoh",
+  "uploader_id": "@KaiVertigoh",
+  "channel": "Kai Vertigoh",
+  "channel_id": "UCizB5yDLNSOQ_AL-L2oC6Gg",
+  "duration": 23,
+  "view_count": 254,
+  "like_count": 3,
+  "comment_count": null,
+  "upload_date": "20151103",
+  "webpage_url": "https://www.youtube.com/watch?v=Auiglp30MbY",
+  "tags": [],
+  "categories": [
+    "Travel & Events"
+  ],
+  "description": "Here's a preview for the first episode of \"Clubbing\" featuring UCSBreakin'! Click below to see the full video and subscribe for more!\nhttps://www.youtube.com/watch?v=PjZbMImC23s",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 219,
+  "n_cuts": 0,
+  "frames_asset": "Auiglp30MbY.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 3,
+    "video_bytes": 5409584,
+    "dl_mbps": 1.66
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 260000
+}
