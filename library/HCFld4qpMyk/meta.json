@@ -55,7 +55,7 @@
   "frames_asset": "HCFld4qpMyk.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/HCFld4qpMyk.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 29,
     "render_s": 28,
@@ -566,5 +566,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 27200
+  "channel_follower_count": 27200,
+  "transcript_lang": ""
 }
