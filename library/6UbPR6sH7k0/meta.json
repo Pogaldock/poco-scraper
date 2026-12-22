@@ -1,0 +1,47 @@
+{
+  "id": "6UbPR6sH7k0",
+  "title": "This is the Weirdest Drone Launch Ever!",
+  "uploader": "NarekFPV",
+  "uploader_id": "@NarekFPV",
+  "channel": "NarekFPV",
+  "channel_id": "UCUGSwFVlensnO5J0XjVqOOw",
+  "duration": 27,
+  "view_count": 16891,
+  "like_count": 261,
+  "comment_count": 6,
+  "upload_date": "20251015",
+  "webpage_url": "https://www.youtube.com/watch?v=6UbPR6sH7k0",
+  "tags": [
+    "shorts",
+    "drone",
+    "fpv",
+    "tinywhoop",
+    "fpv drone freestyle",
+    "drone racing"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "Check out this experimental FPV drone llaunch! I'm testing a new way to take off, using my foot to launch my TinyWhoop. It's crazy what you can do with FPV Drones!",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 258,
+  "n_cuts": 0,
+  "frames_asset": "6UbPR6sH7k0.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 5,
+    "video_bytes": 8767670,
+    "dl_mbps": 2.51
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 30200
+}
