@@ -1,0 +1,40 @@
+{
+  "id": "LkOQQ1y-DNk",
+  "title": "Accessorize your DJI FPV Drone",
+  "uploader": "Xavier Arthur",
+  "uploader_id": "@droneXfactor",
+  "channel": "Xavier Arthur",
+  "channel_id": "UCRVKAqx91HRNk5RzF93uWwA",
+  "duration": 13,
+  "view_count": 45200,
+  "like_count": 1684,
+  "comment_count": 57,
+  "upload_date": "20210628",
+  "webpage_url": "https://www.youtube.com/watch?v=LkOQQ1y-DNk",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 131,
+  "n_cuts": 0,
+  "frames_asset": "LkOQQ1y-DNk.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/LkOQQ1y-DNk.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 3,
+    "video_bytes": 3945454,
+    "dl_mbps": 1.09
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 92900
+}
