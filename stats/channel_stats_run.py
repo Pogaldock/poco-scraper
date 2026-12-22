@@ -68,6 +68,13 @@ prev_prog = {}
 try: prev_prog = json.load(open("prev/progress.json"))
 except Exception: pass
 
+# This runner's public IP (GitHub hands each job a different machine/address), so a throttled
+# runner can be matched to its address range afterwards.
+RUNNER_IP = None
+try: RUNNER_IP = urllib.request.urlopen("https://api.ipify.org", timeout=10).read().decode().strip()
+except Exception: pass
+print("runner IP:", RUNNER_IP, flush=True)
+
 ids = [l.strip() for l in open(ids_file) if l.strip()][PART::NPARTS]
 todo = [i for i in ids if i not in done]
 q = queue.Queue(); [q.put(i) for i in todo]
@@ -123,6 +130,8 @@ def bins(vals, edges):
         c[i] += 1
     return c
 
+ips = [x for x in (prev_prog.get("ip_history") or []) if x] + ([RUNNER_IP] if RUNNER_IP else [])
+
 def save(final=False):
     with lock:
         outf.flush(); n_done = len(done); st = dict(state)
@@ -135,7 +144,7 @@ def save(final=False):
     hist = (prev_prog.get("history") or [])[-200:] + [{"t": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "done": n_done}]
     prog = {"saved_at": hist[-1]["t"], "part": f"{PART}/{NPARTS}", "total": len(ids), "done": n_done,
             "todo": len(ids) - n_done, "with_subs": st["subs"], "with_videos": st["vids"],
-            "refused": st["refused"], "per_hour_now": round(st["new"] / el * 3600), "threads": THREADS,
+            "refused": st["refused"], "ip": RUNNER_IP, "ip_history": ips, "per_hour_now": round(st["new"] / el * 3600), "threads": THREADS,
             "hist": {"subs_edges": SUB_EDGES, "subs": bins(subs_vals, SUB_EDGES), "subs_zero": zero_s,
                      "videos_edges": VID_EDGES, "videos": bins(vid_vals, VID_EDGES), "videos_zero": zero_v},
             "state": ("stopped: " + st["stopped"]) if st["stopped"] else ("finished" if n_done >= len(ids) else ("ended" if final else "running")),
