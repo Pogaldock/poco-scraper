@@ -1,0 +1,40 @@
+{
+  "id": "7ouvj42FU90",
+  "title": "After PID Tuning: 2.2m VTOL UAV Stability Demonstration",
+  "uploader": "Han_Fpv",
+  "uploader_id": "@Han_Fpv-UAV",
+  "channel": "Han_Fpv",
+  "channel_id": "UCJwH9dvNMiMA7nT4s5NarWQ",
+  "duration": 25,
+  "view_count": 17913,
+  "like_count": 395,
+  "comment_count": 9,
+  "upload_date": "20260607",
+  "webpage_url": "https://www.youtube.com/watch?v=7ouvj42FU90",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 247,
+  "n_cuts": 0,
+  "frames_asset": "7ouvj42FU90.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 5,
+    "video_bytes": 6182783,
+    "dl_mbps": 1.9
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 70100
+}
