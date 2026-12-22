@@ -1,7 +1,3 @@
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-[00:49:12] push failed (will retry next cycle)
 To https://github.com/Pogaldock/poco-scraper.git
  ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at aade41b60d8b75b5026a67be6a4a37b614dc1987 but expected 09b782e7634bc82e4d9615967f4b97fbac513233)
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [00:58:11] building frames for Inx62SfGX7Y
 [00:58:21] done Inx62SfGX7Y (frames=150 fps=10, cuts=0, release=yes, audio=yes)
 [00:58:21] clean; gap->12s
+[00:58:30] download start
+[00:58:55] building frames for IYQLM3pprvM
+[00:59:06] done IYQLM3pprvM (frames=187 fps=10, cuts=0, release=yes, audio=yes)
+[00:59:06] clean; gap->12s
