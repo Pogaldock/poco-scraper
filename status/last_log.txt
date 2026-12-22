@@ -1,5 +1,3 @@
-[09:56:08] [L3] release: upload failed for qAeYZVnH7c4.zip
-[09:56:08] [L3] frames: release upload failed for qAeYZVnH7c4; pack kept in packs_pending/
 [09:56:09] [L3] done qAeYZVnH7c4 (frames=582 fps=10, cuts=0, release=no, audio=yes)
 [09:56:10] clean; gap->10s
 [09:56:13] [L1] release: upload failed for q4-iyXffDoY.zip
@@ -58,3 +56,5 @@
 [09:58:03] [L1] done pWGeoAYPt_I (frames=359 fps=10, cuts=0, release=no, audio=yes)
 [09:58:04] lane 4: start cand_pJVVLaXnFMk
 [09:58:04] [L4] download start
+[09:58:06] clean; gap->10s
+[09:58:07] [L2] building frames for pL8kYqk6Kw4
