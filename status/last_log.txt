@@ -1,4 +1,3 @@
-[13:49:46] [L4] release: upload failed for GfSSJ1QWTOM.zip
 [13:49:46] [L4] frames: release upload failed for GfSSJ1QWTOM; pack kept in packs_pending/
 [13:49:46] [L4] done GfSSJ1QWTOM (frames=1423 fps=10, cuts=0, release=no, audio=yes)
 [13:49:47] [L1] release: upload failed for G_OY29B4F-k.zip
@@ -58,3 +57,4 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:51:12] [L2] download start
 [13:51:15] [L3] note: 429 on subtitles only; video kept
 [13:51:15] [L3] building frames for GYUu25vEAAQ
+[13:51:31] lane 4: start GR-HXq9DksY
