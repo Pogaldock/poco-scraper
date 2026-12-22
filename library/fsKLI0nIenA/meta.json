@@ -1,0 +1,40 @@
+{
+  "id": "fsKLI0nIenA",
+  "title": "Sound on 🔊 ASMR unboxing of the DJI Mavic 4 #xm2 #dji",
+  "uploader": "XM2",
+  "uploader_id": "@XM2_official",
+  "channel": "XM2",
+  "channel_id": "UCV_DsErln4SOXRZXL0KOoMA",
+  "duration": 31,
+  "view_count": 47644,
+  "like_count": 575,
+  "comment_count": 2,
+  "upload_date": "20260312",
+  "webpage_url": "https://www.youtube.com/watch?v=fsKLI0nIenA",
+  "tags": [],
+  "categories": [
+    "Film & Animation"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 313,
+  "n_cuts": 0,
+  "frames_asset": "fsKLI0nIenA.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/fsKLI0nIenA.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 4,
+    "video_bytes": 7674604,
+    "dl_mbps": 2.27
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 13800
+}
