@@ -40,7 +40,7 @@
   "frames_asset": "R3UC_X8myjM.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/R3UC_X8myjM.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 36,
     "render_s": 5,
@@ -551,5 +551,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 17000
+  "channel_follower_count": 17000,
+  "transcript_lang": "en"
 }

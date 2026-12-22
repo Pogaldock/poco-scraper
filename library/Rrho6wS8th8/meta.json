@@ -65,7 +65,7 @@
   "frames_asset": "Rrho6wS8th8.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Rrho6wS8th8.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 26,
     "render_s": 9,
@@ -75,5 +75,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 20200
+  "channel_follower_count": 20200,
+  "transcript_lang": ""
 }
