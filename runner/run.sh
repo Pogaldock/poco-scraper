@@ -334,9 +334,30 @@ sweep_scratch() {   # remove job scratch dirs whose process is gone (a killed jo
   done
 }
 
+# ---- Black box (22 Dec 2026): a killed app can't log its own death, so record the
+# lead-up. Every BLACKBOX_SECONDS: free memory, swap, lanes, and memory (RSS, MB) per
+# process kind. Local only (logs/ is gitignored); the tail is published on each start.
+BLACKBOX="$ROOT/logs/blackbox.log"; LAST_BB=0
+blackbox() {
+  [ $(( $(date +%s) - LAST_BB )) -ge "${BLACKBOX_SECONDS:-5}" ] || return 0
+  LAST_BB=$(date +%s)
+  local mem swap procs
+  mem=$(awk '/MemAvailable/{print int($2/1024)}' /proc/meminfo 2>/dev/null)
+  swap=$(awk '/SwapFree/{f=$2} /SwapTotal/{t=$2} END{print int((t-f)/1024)}' /proc/meminfo 2>/dev/null)
+  procs=$(for d in /proc/[0-9]*; do
+            n=$(cat "$d/comm" 2>/dev/null) || continue
+            r=$(awk '/VmRSS/{print $2}' "$d/status" 2>/dev/null); [ -n "$r" ] && echo "$n $r"
+          done | awk '{k=$1; if(k~/python|yt-dlp/)k="ytdlp"; else if(k~/node/)k="node"; else if(k~/ffmpeg|ffprobe/)k="ffmpeg"; else if(k~/git/)k="git"; else if(k~/bash/)k="bash"; else k="other";
+                       s[k]+=$2; c[k]++} END{for(k in s) printf "%s=%dx%dMB ", k, c[k], s[k]/1024}')
+  echo "$(date -u +%FT%TZ) mem_free=${mem}MB swap_used=${swap}MB lanes=${LANES_ACTIVE:-0} $procs" >> "$BLACKBOX"
+  if [ "$(wc -l < "$BLACKBOX")" -gt 20000 ]; then tail -n 10000 "$BLACKBOX" > "$BLACKBOX.tmp" && mv -f "$BLACKBOX.tmp" "$BLACKBOX"; fi
+}
+
 free_lane() { local n; for n in $(seq 1 "$MAX_LANES"); do [ -f "$LANES_DIR/$n/job" ] || { echo "$n"; return; }; done; }
 
 sweep_scratch
+# Publish the black box's last minutes before this start (i.e. what led up to any death).
+[ -f "$BLACKBOX" ] && { echo "# last 200 black-box lines before start at $(date -u +%FT%TZ)"; tail -n 200 "$BLACKBOX"; } > "$ROOT/status/blackbox_last.txt"
 # Startup: put back any claimed job no lane owns (left by a crash between steps).
 for f in "$ROOT"/queue/inflight/*.json; do
   [ -f "$f" ] || continue
@@ -348,6 +369,7 @@ while true; do
   MIN_GAP="${MIN_GAP_SECONDS:-12}"   # re-read live, so pacing changes need no restart
   [ "$CUR_GAP" -lt "$MIN_GAP" ] && CUR_GAP="$MIN_GAP"
   reap_lanes
+  blackbox
   NOW=$(date +%s)
   if [ $((NOW - LAST_SYNC)) -ge "${SYNC_SECONDS:-20}" ] || { [ "$REAPED" = 1 ] && [ $((NOW - LAST_SYNC)) -ge 5 ]; }; then
     sync_repo; LAST_SYNC=$(date +%s)
