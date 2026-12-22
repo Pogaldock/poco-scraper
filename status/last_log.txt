@@ -1,7 +1,3 @@
-[08:39:47] [L1] done S_sCyX0Sz_A (frames=882 fps=10, cuts=0, release=yes, audio=yes)
-[08:39:48] [L2] done SVK6RvcPtss (frames=567 fps=10, cuts=0, release=yes, audio=yes)
-[08:39:50] [L3] done STm0qfzKM3w (frames=136 fps=10, cuts=0, release=yes, audio=yes)
-[08:39:51] clean; gap->10s
 [08:39:52] clean; gap->10s
 [08:39:52] clean; gap->10s
 [08:39:57] [L4] note: 429 on subtitles only; video kept
@@ -58,3 +54,7 @@
 [08:42:20] clean; gap->10s
 [08:42:21] [L1] building frames for Rg8BSJr5gXE
 [08:42:23] lane 3: start cand_RbuZFMmkzAo
+[08:42:23] [L3] download start
+[08:42:32] [L2] building frames for Req0CfpJBVY
+[08:42:37] lane 4: start cand_RXY_MgVlKT4
+[08:42:38] [L4] download start
