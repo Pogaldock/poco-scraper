@@ -99,7 +99,12 @@ ntfy() {
 COOKIE_MASTER="${COOKIE_MASTER:-$HOME/storage/shared/Download/www.youtube.com_cookies.txt}"
 COOKIE_DEAD="$RUNNER/state/cookies_dead"     # holds the master's mtime when YouTube rejected it
 cookies_master() {
-  if [ -f "$COOKIE_MASTER" ]; then echo "$COOKIE_MASTER"
+  # Newest cookie export in Download that holds YouTube cookies, whatever the
+  # export app named it; else the configured path; else the legacy runner copy.
+  local dl newest; dl="$(dirname "$COOKIE_MASTER")"
+  newest="$(ls -1t "$dl"/*ookie*.txt 2>/dev/null | while read -r f; do grep -q 'youtube.com' "$f" 2>/dev/null && { echo "$f"; break; }; done)"
+  if [ -n "$newest" ]; then echo "$newest"
+  elif [ -f "$COOKIE_MASTER" ]; then echo "$COOKIE_MASTER"
   elif [ -f "$RUNNER/cookies.txt" ]; then echo "$RUNNER/cookies.txt"; fi
 }
 cookies_arg() {
