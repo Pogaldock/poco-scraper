@@ -1,13 +1,3 @@
-[01:23:54] clean; gap->3s
-[01:23:59] lane 1: start cand_NMbpZUWBZPg
-[01:23:59] [L1] download start
-[01:24:03] lane 3: start cand_NEcgs2CbRj8
-[01:24:03] [L3] download start
-[01:24:06] lane 4: start cand_NBLuB-AcbpA
-[01:24:06] [L4] download start
-[01:24:10] lane 5: start cand_N5c-ZGyLXnA
-[01:24:10] [L5] download start
-[01:24:13] lane 6: start cand_N3Q7i93nVRg
 [01:24:13] [L6] download start
 [01:24:16] [L2] building frames for NO4EHL0s_us
 [01:24:26] [L1] building frames for NMbpZUWBZPg
@@ -58,3 +48,13 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:26:05] clean; gap->3s
 [01:26:05] runner code updated; reloading
 [01:26:06] runner starting (v1, single-instance)
+[01:26:07] selftest: deps_ok=1 youtube=skipped cookies=yes
+[01:26:13] lane 1: start cand_Mt0jm5MCM7Q
+[01:26:14] [L1] download start
+[01:26:17] lane 2: start cand_MqAEIQTPYLE
+[01:26:17] [L2] download start
+[01:26:21] lane 3: start cand_MmBrHP-qGQs
+[01:26:21] [L3] download start
+[01:26:24] lane 4: start cand_MiIgaPRIoX0
+[01:26:24] [L4] download start
+[01:26:30] lane 5: start cand_Mck-WX1hoA0
