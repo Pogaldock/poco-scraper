@@ -1,6 +1,3 @@
-[12:27:22] [L4] done 9k_C2-ZFtbQ (frames=103 fps=10, cuts=0, release=no, audio=yes)
-[12:27:25] clean; gap->10s
-[12:27:32] [L1] note: 429 on subtitles only; video kept
 [12:27:32] [L1] building frames for 9hlRE0iYnFE
 [12:27:36] lane 3: start 9gduUBtX9dA
 [12:27:36] [L3] download start
@@ -58,3 +55,6 @@
 [12:29:31] [L3] frames: release upload failed for 9ZWF7MvXcLw; pack kept in packs_pending/
 [12:29:31] [L3] done 9ZWF7MvXcLw (frames=372 fps=10, cuts=0, release=no, audio=yes)
 [12:29:34] lane 4: start 9SFkerYoSuc
+[12:29:34] [L4] download start
+[12:29:37] clean; gap->10s
+[12:29:40] [L2] building frames for 9YzQAvtCS_M

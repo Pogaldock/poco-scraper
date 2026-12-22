@@ -1,0 +1,40 @@
+{
+  "id": "9YzQAvtCS_M",
+  "title": "Cinematic FPV Schweden | Blackmagic 6k + Samyang 12mm  FPV",
+  "uploader": "Basil FPV",
+  "uploader_id": "@basilfpv",
+  "channel": "Basil FPV",
+  "channel_id": "UCryBF-ruNkjBnY359NVfITw",
+  "duration": 100,
+  "view_count": 1018,
+  "like_count": 26,
+  "comment_count": 1,
+  "upload_date": "20240421",
+  "webpage_url": "https://www.youtube.com/watch?v=9YzQAvtCS_M",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Insta: basil.fpv\nHier gibt es CinematicFPV von mir\n\nTikTok: basil.fpv\nHier gibt es Freestyle Videos mit Stick Cam\n\nFrame: Le Pigeon\nCam: Naked Blackmagic 6k E\nObjektiv: Samyang 12mm e mount",
+  "fps": 25,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 995,
+  "n_cuts": 0,
+  "frames_asset": "9YzQAvtCS_M.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 9,
+    "video_bytes": 28201551,
+    "dl_mbps": 8.06
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 119000
+}
