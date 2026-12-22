@@ -1,0 +1,40 @@
+{
+  "id": "7jKjCNWJ0D4",
+  "title": "Voilà pourquoi les pilotes pro mettent des Filtres ND sur les drones #fpv #tuto #drone #filmer #nd",
+  "uploader": "KETMO",
+  "uploader_id": "@KETMO",
+  "channel": "KETMO",
+  "channel_id": "UC2uIugiiG84x87lMkGVQ-ww",
+  "duration": 60,
+  "view_count": 38774,
+  "like_count": 1624,
+  "comment_count": 25,
+  "upload_date": "20240703",
+  "webpage_url": "https://www.youtube.com/watch?v=7jKjCNWJ0D4",
+  "tags": [],
+  "categories": [
+    "Music"
+  ],
+  "description": "",
+  "fps": 25,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 572,
+  "n_cuts": 0,
+  "frames_asset": "7jKjCNWJ0D4.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/7jKjCNWJ0D4.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 18,
+    "render_s": 7,
+    "video_bytes": 9345545,
+    "dl_mbps": 4.15
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 33400
+}
