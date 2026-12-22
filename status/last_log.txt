@@ -1,11 +1,3 @@
-[11:31:08] [L4] download start
-[11:31:11] clean; gap->10s
-[11:31:18] [L3] release: upload failed for 41Bw0_S4puw.zip
-[11:31:18] [L3] frames: release upload failed for 41Bw0_S4puw; pack kept in packs_pending/
-[11:31:18] [L3] done 41Bw0_S4puw (frames=651 fps=10, cuts=0, release=no, audio=yes)
-[11:31:20] clean; gap->10s
-[11:31:25] lane 1: start 3vXartbMj0Q
-[11:31:25] [L1] download start
 [11:31:31] [L2] note: 429 on subtitles only; video kept
 [11:31:31] [L2] building frames for 40ukIio9_c4
 [11:31:33] [L4] note: 429 on subtitles only; video kept
@@ -58,3 +50,11 @@
 [11:33:14] clean; gap->10s
 [11:33:16] lane 1: start 3la_9NAvH8w
 [11:33:16] [L1] download start
+[11:33:16] [L3] building frames for 3oRuZ_sZueA
+[11:33:24] [L3] release: upload failed for 3oRuZ_sZueA.zip
+[11:33:24] [L3] frames: release upload failed for 3oRuZ_sZueA; pack kept in packs_pending/
+[11:33:24] [L3] done 3oRuZ_sZueA (frames=192 fps=10, cuts=0, release=no, audio=yes)
+[11:33:26] clean; gap->10s
+[11:33:29] [L4] building frames for 3no1gzsWfts
+[11:33:32] lane 2: start 3kDhj7fzWQk
+[11:33:32] [L2] download start
