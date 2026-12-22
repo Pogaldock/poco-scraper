@@ -1,11 +1,3 @@
-[12:25:46] [L2] building frames for 9wLPxrvUQPs
-[12:25:58] lane 3: start 9nd6--RTSBA
-[12:25:58] [L3] download start
-[12:25:58] [L2] release: upload failed for 9wLPxrvUQPs.zip
-[12:25:58] [L2] frames: release upload failed for 9wLPxrvUQPs; pack kept in packs_pending/
-[12:25:58] [L2] done 9wLPxrvUQPs (frames=540 fps=10, cuts=0, release=no, audio=yes)
-[12:26:00] clean; gap->10s
-[12:26:02] [L1] building frames for 9wH4wd3JuWc
 [12:26:08] [L1] release: upload failed for 9wH4wd3JuWc.zip
 [12:26:08] [L1] frames: release upload failed for 9wH4wd3JuWc; pack kept in packs_pending/
 [12:26:08] [L1] done 9wH4wd3JuWc (frames=150 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +50,11 @@
 [12:27:51] [L1] download start
 [12:27:52] [L2] building frames for 9hZSJiagfiU
 [12:28:04] lane 4: start 9d6HgaWawMY
+[12:28:04] [L4] download start
+[12:28:06] [L3] building frames for 9gduUBtX9dA
+[12:28:07] [L2] release: upload failed for 9hZSJiagfiU.zip
+[12:28:07] [L2] frames: release upload failed for 9hZSJiagfiU; pack kept in packs_pending/
+[12:28:07] [L2] done 9hZSJiagfiU (frames=596 fps=10, cuts=0, release=no, audio=yes)
+[12:28:16] clean; gap->10s
+[12:28:21] [L1] building frames for 9eWxnvkZqz0
+[12:28:23] lane 2: start 9_mA8B9NlSI
