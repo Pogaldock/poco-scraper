@@ -1,0 +1,40 @@
+{
+  "id": "0qF3CHvJDNM",
+  "title": "Velocidrone - complex gate behaviour",
+  "uploader": "VelociDrone",
+  "uploader_id": "@Velocidrone",
+  "channel": "VelociDrone",
+  "channel_id": "UCaAJnlb-2sw2C5FsJwUbSeA",
+  "duration": 69,
+  "view_count": 109,
+  "like_count": 2,
+  "comment_count": null,
+  "upload_date": "20160518",
+  "webpage_url": "https://www.youtube.com/watch?v=0qF3CHvJDNM",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Velocidrone supports building gates that in a single lap could be required to be flown through once, twice or many times. In this track we have a simple two way gate for both gates to demonstrate this Velocidrone track builder functionality.\n\nMore to come on our track builder soon.",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 655,
+  "n_cuts": 0,
+  "frames_asset": "0qF3CHvJDNM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 7,
+    "video_bytes": 19558594,
+    "dl_mbps": 6.26
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 15300
+}
