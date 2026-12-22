@@ -1,0 +1,40 @@
+{
+  "id": "_KjwnQr2h_0",
+  "title": "O cara que ferrou o FPV (e fez muito por ele tb)",
+  "uploader": "DroneMood Brasil",
+  "uploader_id": "@dronemoodbr",
+  "channel": "DroneMood Brasil",
+  "channel_id": "UC0H-X2_DHqtM_ilIxWVtiUA",
+  "duration": 102,
+  "view_count": 44774,
+  "like_count": 1514,
+  "comment_count": 34,
+  "upload_date": "20250204",
+  "webpage_url": "https://www.youtube.com/watch?v=_KjwnQr2h_0",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 821,
+  "n_cuts": 0,
+  "frames_asset": "_KjwnQr2h_0.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/_KjwnQr2h_0.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 10,
+    "video_bytes": 20703222,
+    "dl_mbps": 6.13
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 257000
+}
