@@ -1,9 +1,3 @@
-[01:36:27] [L6] download start
-[01:36:29] clean; gap->3s
-[01:36:52] [L2] building frames for VC7BsuXn9qg
-[08:30:07] runner starting (v1, single-instance)
-[08:30:09] POT server down; starting it
-[08:30:13] POT server failed to start
 [08:30:13] selftest: deps_ok=1 youtube=skipped cookies=yes
 [08:30:26] job cand_VC7BsuXn9qg.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
 [08:30:26] job cand_V73P3mxQ2p0.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
@@ -58,3 +52,9 @@
 [08:33:10] [L4] download start
 [08:33:20] [L1] done Uth_6Kya2aA (frames=986 fps=10, cuts=0, release=yes, audio=yes)
 [08:33:22] [L2] done Upcwpl-7frg (frames=300 fps=10, cuts=0, release=yes, audio=yes)
+[08:33:25] [L3] building frames for UfYYE2susQg
+[08:33:27] clean; gap->10s
+[08:33:27] clean; gap->10s
+[08:33:33] [L5] done UvhLrgvfy0w (frames=1705 fps=10, cuts=0, release=yes, audio=yes)
+[08:33:34] lane 1: start cand_Ubny2_SpNp4
+[08:33:34] [L1] download start
