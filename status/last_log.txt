@@ -1,9 +1,3 @@
-[13:45:14] [L1] note: 429 on subtitles only; video kept
-[13:45:14] [L1] building frames for HFAnE953YTo
-[13:45:18] lane 3: start HEpmqnGwkcY
-[13:45:18] [L3] download start
-[13:45:28] lane 4: start HDX9cSK2jyk
-[13:45:28] [L4] download start
 [13:45:29] [L1] release: upload failed for HFAnE953YTo.zip
 [13:45:29] [L1] frames: release upload failed for HFAnE953YTo; pack kept in packs_pending/
 [13:45:29] [L1] done HFAnE953YTo (frames=829 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +52,9 @@
 [13:47:12] clean; gap->10s
 [13:47:14] lane 3: start Gv5Fx2o4sDo
 [13:47:14] [L3] download start
+[13:47:15] [L1] building frames for H2bGPhxo0vA
+[13:47:23] [L1] release: upload failed for H2bGPhxo0vA.zip
+[13:47:23] [L1] frames: release upload failed for H2bGPhxo0vA; pack kept in packs_pending/
+[13:47:23] [L1] done H2bGPhxo0vA (frames=267 fps=10, cuts=0, release=no, audio=yes)
+[13:47:25] clean; gap->10s
+[13:47:30] lane 1: start Guh7Yyg95FM

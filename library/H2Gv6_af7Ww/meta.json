@@ -1,0 +1,40 @@
+{
+  "id": "H2Gv6_af7Ww",
+  "title": "RedRotor Strider frame takes a big fall",
+  "uploader": "Joshua Bardwell",
+  "uploader_id": "@JoshuaBardwell",
+  "channel": "Joshua Bardwell",
+  "channel_id": "UCX3eufnI7A2I7IkKHZn8KSQ",
+  "duration": 98,
+  "view_count": 282,
+  "like_count": 6,
+  "comment_count": null,
+  "upload_date": "20151016",
+  "webpage_url": "https://www.youtube.com/watch?v=H2Gv6_af7Ww",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 488,
+  "n_cuts": 0,
+  "frames_asset": "H2Gv6_af7Ww.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 6,
+    "video_bytes": 20117342,
+    "dl_mbps": 5.36
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 451000
+}
