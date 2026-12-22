@@ -1,0 +1,40 @@
+{
+  "id": "V2dBer13Wos",
+  "title": "5 reasons to upgrade to ELRS 4 X",
+  "uploader": "DimmyV",
+  "uploader_id": "@DimmyV",
+  "channel": "DimmyV",
+  "channel_id": "UCLTOYJ4fnD-gkQCdg9xJlSw",
+  "duration": 67,
+  "view_count": 82917,
+  "like_count": 1084,
+  "comment_count": 65,
+  "upload_date": "20260907",
+  "webpage_url": "https://www.youtube.com/watch?v=V2dBer13Wos",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "5 reasons to upgrade to ELRS 4 X",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 670,
+  "n_cuts": 0,
+  "frames_asset": "V2dBer13Wos.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/V2dBer13Wos.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 35,
+    "render_s": 9,
+    "video_bytes": 17146280,
+    "dl_mbps": 3.92
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 19800
+}
