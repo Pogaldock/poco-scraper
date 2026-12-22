@@ -1,7 +1,3 @@
-[08:50:28] clean; gap->10s
-[08:50:36] [L3] note: 429 on subtitles only; video kept
-[08:50:37] [L3] building frames for _KoIC05kn48
-[08:50:54] [L2] note: 429 on subtitles only; video kept
 [08:50:54] [L2] building frames for _KjwnQr2h_0
 [08:51:17] [L3] done _KoIC05kn48 (frames=810 fps=10, cuts=0, release=yes, audio=yes)
 [08:51:18] lane 1: start cand__HnoJ69JLQc
@@ -58,3 +54,7 @@
 [08:53:42] clean; gap->10s
 [08:53:44] lane 1: start cand_ZItkhODGUWU
 [08:53:44] [L1] download start
+[08:53:48] [L4] done Z_mKVv5fyRo (frames=209 fps=10, cuts=0, release=yes, audio=yes)
+[08:53:50] clean; gap->10s
+[08:53:54] [L5] note: 429 on subtitles only; video kept
+[08:53:55] [L5] building frames for ZNNEoRkulHg
