@@ -1,7 +1,3 @@
-[00:35:47] job cand_KTC6vQADKF8.json: no-video rc=10 (try 1/5); moved to back of queue
-[00:35:56] download start
-[00:36:05] rate-limited (429): no video produced, backing off (see status/last_error.txt)
-[00:36:05] no-video (rc=10), only 115 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:36:05] job cand_KS-VHEFIpcE.json: no-video rc=10 (try 1/5); moved to back of queue
 [00:36:13] download start
 [00:36:18] rate-limited (429): no video produced, backing off (see status/last_error.txt)
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [00:38:23] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [00:38:23] no-video (rc=10), only 123 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:38:23] job cand_K1t5lHj3mlk.json: no-video rc=10 (try 1/5); moved to back of queue
+[00:38:33] download start
+[00:38:38] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[00:38:38] no-video (rc=10), only 124 attempts/last-hr: this video's issue, not an IP block; moving on
+[00:38:38] job cand_K-5d4fyET8M.json: no-video rc=10 (try 1/5); moved to back of queue
