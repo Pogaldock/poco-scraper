@@ -1,7 +1,3 @@
-[01:14:37] [L8] download start
-[01:14:37] [L3] note: 429 on subtitles only; video kept
-[01:14:38] [L3] building frames for Pf6R7ke8PkQ
-[01:14:45] [L6] done PlEqnO08mUE (frames=519 fps=10, cuts=0, release=yes, audio=yes)
 [01:14:46] clean; gap->3s
 [01:14:58] [L2] building frames for PeRkoeJF0Ew
 [01:15:04] running command: set_lanes_6
@@ -58,3 +54,7 @@
 [01:16:47] [L6] note: 429 on subtitles only; video kept
 [01:16:48] [L6] building frames for Oe39mt4bIvg
 [01:16:48] lane 4: start cand_O_cb4tpBQQw
+[01:16:48] [L4] download start
+[01:16:52] clean; gap->3s
+[01:16:57] lane 1: start cand_OTKdJVfgOWQ
+[01:16:57] [L1] download start
