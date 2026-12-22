@@ -35,3 +35,7 @@
 [00:09:43] building frames for 7U6NHgVRLNI
 [00:09:54] done 7U6NHgVRLNI (frames=178 fps=10, cuts=0, release=yes, audio=yes)
 [00:09:54] clean; gap->12s
+[00:10:02] download start
+[00:10:23] building frames for 7SF_gV96UWk
+[00:10:40] done 7SF_gV96UWk (frames=599 fps=10, cuts=0, release=yes, audio=yes)
+[00:10:40] clean; gap->12s
