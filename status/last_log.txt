@@ -1,9 +1,3 @@
-[12:33:15] [L2] release: upload failed for 99OmscrVwSE.zip
-[12:33:15] [L2] frames: release upload failed for 99OmscrVwSE; pack kept in packs_pending/
-[12:33:15] [L2] done 99OmscrVwSE (frames=862 fps=10, cuts=0, release=no, audio=yes)
-[12:33:16] clean; gap->10s
-[12:33:20] [L3] release: upload failed for 96wSnQqKbzE.zip
-[12:33:20] [L3] frames: release upload failed for 96wSnQqKbzE; pack kept in packs_pending/
 [12:33:20] [L3] done 96wSnQqKbzE (frames=254 fps=10, cuts=0, release=no, audio=yes)
 [12:33:25] clean; gap->10s
 [12:33:29] [L1] building frames for 94vOhqN5JYU
@@ -58,3 +52,9 @@
 [12:35:20] [L2] download start
 [12:35:23] clean; gap->10s
 [12:35:25] [L1] building frames for 8zG7p38oaR0
+[12:35:33] lane 3: start 8x30UHGJAEc
+[12:35:33] [L3] download start
+[12:35:33] [L1] release: upload failed for 8zG7p38oaR0.zip
+[12:35:33] [L1] frames: release upload failed for 8zG7p38oaR0; pack kept in packs_pending/
+[12:35:34] [L1] done 8zG7p38oaR0 (frames=598 fps=10, cuts=0, release=no, audio=yes)
+[12:35:35] clean; gap->10s
