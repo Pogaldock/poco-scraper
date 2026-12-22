@@ -1,0 +1,12 @@
+[   0.00] The Star Wars Death Star Game, one of the smallest and coolest games you can make on a breadboard.
+[   4.88] To make it, we'll need some components and modules, a few jumper wires, and one of these tiny,
+[   9.12] solderless breadboards. All parts for this project can be found linked with purchase links in my
+[  13.52] bio or in the comments below. To keep things more compact, we'll start by pushing in the jumper wires.
+[  18.88] You can take a screenshot of the wiring for later reference. We'll then extend the microcontroller's
+[  23.52] data pins by soldering on a couple of wires. Pushing in the beetle board and shoving in its
+[  28.00] communication wires, we can now insert the 1-inch OLED display, followed by a passive buzzer
+[  33.12] with three little push buttons. Hooking it all up to a PC, we can now program it with the game's
+[  38.40] code. I've also linked it for you to download. We can make the game portable by plugging in a
+[  42.80] tiny 3.7 volt battery. Once filled, you can enjoy what is possibly the most compact shooting
+[  48.40] game at the tips of your fingers. The Star Wars Game involves shooting down the Death Star with a
+[  53.12] Jedi Starfighter. It gets increasingly harder as you progress up in levels, and with that, this is

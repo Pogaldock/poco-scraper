@@ -1,0 +1,8 @@
+[   0.00] How to enable ExpressLRS external module on your TXR.
+[   3.24] First of all, you're going to press the MTO button right here, so I'll reset it to the
+[   5.92] model setup page, and if you have a touch screen, you can just scroll it down, but if not
+[   9.24] if you can use the roller to roll it down to external module, and you are going to turn
+[  12.72] it on.
+[  13.72] So, for ExpressLRS, you're actually going to select crossfire in the rest of the settings,
+[  16.64] you should be able to keep it as it is, and I'll just go back.
+[  19.88] Once you've access the page, your external module has been enabled.

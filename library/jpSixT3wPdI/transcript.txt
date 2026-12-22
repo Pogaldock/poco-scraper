@@ -1,0 +1,17 @@
+[   0.00] Hey guys, I'm Jesse P, creator of the Tiny Book, and today I want to introduce you to
+[  11.46] the newest member of the Tiny Book family, the Tiny Book Nano.
+[  16.46] Tiny Book Nano is a cooperation between Team Blacksheep and Tiny Book.com, and the
+[  20.50] goal of the project was to create a tiny book that's even smaller, capable of flipping
+[  25.70] itself over, and it uses smart audio.
+[  30.06] The Tiny Book Nano is really tiny.
+[  32.38] This dry weight is about 18 grams, and it's 55 millimeters motor to motor as opposed
+[  37.02] to the usual 65, and when you get a little bit smaller, the world feels bigger.
+[  42.66] Because this thing is a little bit smaller, it's even better for weaving through trees
+[  46.78] or moving through a crowd of people, or really tight technical race courses.
+[  53.34] This thing is also a brushed, turntable aircraft.
+[  55.70] If you look at the bottom of the board, you can see four large surface mounted components.
+[  60.30] These are h-bridges that allow you to change the direction of any motor at any time, meaning
+[  64.58] that if you land upside down, you can just reverse these motors and flip yourself over
+[  69.38] and fly away.
+[  70.38] This aircraft was made to be an ankle-mode cruiser, perfect for exploration, and perfect for
+[  80.38] making your home feel like a gigantic terrain where it would be a beam team.

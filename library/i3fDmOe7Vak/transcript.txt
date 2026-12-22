@@ -1,0 +1,10 @@
+[   0.00] So the DJI Neo2 has been out for almost a week now, and I've had a lot of questions about this
+[   4.40] transmission module. And whether you need to attach it when flying with a smartphone,
+[   9.44] when flying the DJI Neo2 without a controller, you do not need to connect the digital transceiver,
+[  15.28] or if you're flying it with your smartphone using the built-in virtual joysticks,
+[  20.00] again you do not need to connect the digital transceiver. Attaching it will not enhance your
+[  25.36] range at all. When flying with a smartphone it's rated for 500 meters, you only need to attach
+[  31.44] the digital transceiver when you're going to be flying it with a controller such as the RC2
+[  37.12] or the RCN3. That allows the drone to connect to the O4 transmission system, and again if you're
+[  43.04] flying an FPV style with the Motion3 controller or the FPV3 controller, again you would need that
+[  49.28] transmission module attached.

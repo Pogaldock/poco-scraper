@@ -1,0 +1,8 @@
+[   0.00] This is the smallest ESP32 drone kit you can actually build.
+[   5.04] The ESP fly, a quadcopter small enough to fit in your shirt pocket,
+[   9.44] that you can fly with a real radio controller or even your smartphone.
+[  13.68] And now there's a DIY kit that makes it way easier to get one in the air.
+[  18.40] I designed it to be a simple hands-on way for you to get into drones and learn how they work.
+[  23.68] After the open-source project blew up, seat studio and I turned it into a kit with the hardest parts
+[  29.20] already taken care of for you. I'm Max and in this video I'll show you exactly
+[  33.68] how to build and fly. To build your own watch the full video tutorial linked above the caption.

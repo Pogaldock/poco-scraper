@@ -1,0 +1,15 @@
+[   0.00] Ile kosztuje zbudowanie obecnie najszybszego drona FPV na świecie?
+[   3.12] Najszybszy dron FPV, który posiada obecnie rekordkinesa z prędkością ponad 730 km na godzinę?
+[   8.52] Wyceniany jest obecnie na 10 tysięcy złotych.
+[  11.24] W sporo część tej kwoty stanowią regulatory.
+[  13.48] Do tego drona idziesz cztery sztuki.
+[  15.36] Każda z nich po około 1300 złotych.
+[  17.60] Silniki w tym dronie natomiast nie są już takie drogie,
+[  20.00] bo jedna sztuka chodzi w okolicach 400 złotych.
+[  22.44] Cała elektronika w środku, czyli FC, VTX, kamera, GPS,
+[  26.36] są to też okolice 1000 stu do 1500 złotych.
+[  29.80] W baterie jak i elementy z roku 3D, czyli tak naprawdę cała budowa
+[  33.12] oraz elementy CNC np. radiatory stanowią ułącznie koszt około 2 tysięcy złotych.
+[  38.44] Co daje nam łączą kwotę około 10 tysięcy złotych?
+[  41.40] Czy to duże jak na drona, który masz leci z prędkością w 730 km na godzinę?
+[  45.40] Moim zdaniem wcale nie.

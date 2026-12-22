@@ -1,0 +1,12 @@
+[   0.00] The Arduino LCD Dino Game, resembling the one from Google Chrome with the animated dinosaur dodging obstacles.
+[   6.16] Let's make it. Getting some components together, some jumper wires, and a couple of many
+[  10.00] breadboards we should be good to get started. Let's remove the breadboard power rails,
+[  13.92] then snap these two together. Starting with the wiring will help make things
+[  17.36] both look more compact and tidy. We'll first snap in wires for the display, any inputs and outputs.
+[  23.20] Wires for power and ground. Passive components, a button for jumping,
+[  29.10] the Arduino Nano, a 16x2 LCD, and a tiny 7.4V battery. Next, let's program the Arduino board
+[  36.14] with the Dino Game Code. You may download it from tapping the link in my bio or in the pinned comment
+[  40.94] below. Clicking the button makes the dinosaur with its little animated legs jump up to avoid hitting
+[  45.90] oncoming cacti that keeps coming quicker and quicker as the score progresses. Enjoy a competition
+[  51.02] between a friend to see who can get the highest score. For additional project guidance,
+[  55.42] you can hire me through email or by DMing me. And that's how you can assemble.

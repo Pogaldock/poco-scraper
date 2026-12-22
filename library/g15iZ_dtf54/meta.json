@@ -37,7 +37,7 @@
   "frames_asset": "g15iZ_dtf54.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 27,
     "render_s": 13,
@@ -68,5 +68,6 @@
       "end_time": 173
     }
   ],
-  "channel_follower_count": 99400
+  "channel_follower_count": 99400,
+  "transcript_lang": "en"
 }
