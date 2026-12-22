@@ -1,0 +1,47 @@
+{
+  "id": "DxqrNteQr4c",
+  "title": "Vibe",
+  "uploader": "Le Drib",
+  "uploader_id": "@LeDribFPV",
+  "channel": "Le Drib",
+  "channel_id": "UCHxiKnzTyzE9Qez8ZGpQbPQ",
+  "duration": 142,
+  "view_count": 277,
+  "like_count": 17,
+  "comment_count": 4,
+  "upload_date": "20160516",
+  "webpage_url": "https://www.youtube.com/watch?v=DxqrNteQr4c",
+  "tags": [
+    "fpv",
+    "melvv",
+    "vibe",
+    "drone",
+    "freestyle",
+    "gopro"
+  ],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "I've been working on trying to get longer runs of continuous flow. I like making videos with cuts especially when I want to show different locations but I've always loved the ones I've seen that are only one shot. This is the first clip I've gotten that felt I could share, plus I really liked how this song went with it. Enjoy, and let me know what you think.\n\nMusic by Melvv\nhttps://youtu.be/8-gZLnraxfU\n\nMisfit 210 frame\nCobra 2204 2300kV motors\nDYS sn20a ESC's\nMatek PDB\nNaze 32\nGoPro Session",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1404,
+  "n_cuts": 0,
+  "frames_asset": "DxqrNteQr4c.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 35,
+    "render_s": 20,
+    "video_bytes": 43319589,
+    "dl_mbps": 9.9
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 102000
+}
