@@ -1,0 +1,46 @@
+{
+  "id": "GfSSJ1QWTOM",
+  "title": "Putting some power into those strokes!",
+  "uploader": "Richard Geres | Cinematic FPV",
+  "uploader_id": "@RichardGeresPT",
+  "channel": "Richard Geres | Cinematic FPV",
+  "channel_id": "UCCpCdg8dxQ8YrXWBpNvdGrA",
+  "duration": 143,
+  "view_count": 59,
+  "like_count": 3,
+  "comment_count": 1,
+  "upload_date": "20200629",
+  "webpage_url": "https://www.youtube.com/watch?v=GfSSJ1QWTOM",
+  "tags": [
+    "tennis",
+    "power",
+    "forehand",
+    "backhand",
+    "drill"
+  ],
+  "categories": [
+    "Sports"
+  ],
+  "description": "Doing some drills to increase power on the forehand and backhand.\nWork in progress!",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1423,
+  "n_cuts": 0,
+  "frames_asset": "GfSSJ1QWTOM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 11,
+    "video_bytes": 35464956,
+    "dl_mbps": 9.78
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 69400
+}
