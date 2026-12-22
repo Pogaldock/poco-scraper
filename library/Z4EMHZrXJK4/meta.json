@@ -1,0 +1,46 @@
+{
+  "id": "Z4EMHZrXJK4",
+  "title": "decency",
+  "uploader": "Le Drib",
+  "uploader_id": "@LeDribFPV",
+  "channel": "Le Drib",
+  "channel_id": "UCHxiKnzTyzE9Qez8ZGpQbPQ",
+  "duration": 178,
+  "view_count": 40900,
+  "like_count": 2129,
+  "comment_count": 494,
+  "upload_date": "20191104",
+  "webpage_url": "https://www.youtube.com/watch?v=Z4EMHZrXJK4",
+  "tags": [
+    "fpv",
+    "freestyle",
+    "le drib",
+    "rotor riot",
+    "drone"
+  ],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "From time to time, I do struggle with the \"haters\"...\nBut I have to believe that in the long run hard work and decency will win out against laziness and entitlement.\n\nTalk is cheap. Get out and grind.\n\nBig thanks to all you amazing people who support my work and give me strength when the s*&# talk starts to get to me. You help me bounce back and hit harder.\n\n\nMusic: \"Oblivion Intro\" by Chinoldinho\n\nDrone:\nDJI FPV System\nRotor Riot HD1 Frame\nHypetrain Le Drib Motors\nHobbywing Stack\nGoPro Camera\n\nFlow by yours truly\n\nWith Love,\n     Drew",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1640,
+  "n_cuts": 0,
+  "frames_asset": "Z4EMHZrXJK4.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Z4EMHZrXJK4.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 34,
+    "render_s": 17,
+    "video_bytes": 36797706,
+    "dl_mbps": 8.66
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 102000
+}
