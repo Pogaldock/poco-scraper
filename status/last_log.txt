@@ -1,14 +1,3 @@
-[12:49:32] [L2] release: upload failed for BEUzx023VDA.zip
-[12:49:32] [L2] frames: release upload failed for BEUzx023VDA; pack kept in packs_pending/
-[12:49:32] [L2] done BEUzx023VDA (frames=560 fps=10, cuts=0, release=no, audio=yes)
-[12:49:32] lane 4: start B7gNnte5EaQ
-[12:49:32] [L4] download start
-[12:49:35] clean; gap->10s
-[12:49:36] [L1] building frames for BE4CI9_zYK8
-[12:49:44] [L1] release: upload failed for BE4CI9_zYK8.zip
-[12:49:44] [L1] frames: release upload failed for BE4CI9_zYK8; pack kept in packs_pending/
-[12:49:44] [L1] done BE4CI9_zYK8 (frames=582 fps=10, cuts=0, release=no, audio=yes)
-[12:49:45] lane 2: start B74niQ96kXM
 [12:49:45] [L2] download start
 [12:49:48] clean; gap->10s
 [12:49:57] [L3] building frames for BDLdGrNoa9o
@@ -58,3 +47,14 @@
 [12:51:19] [L2] building frames for B74niQ96kXM
 [12:51:24] [L1] building frames for B4-CfdYVb4U
 [12:51:29] lane 4: start B2MMi-uNSvI
+[12:51:29] [L4] download start
+[12:51:30] [L2] release: upload failed for B74niQ96kXM.zip
+[12:51:30] [L2] frames: release upload failed for B74niQ96kXM; pack kept in packs_pending/
+[12:51:31] [L2] done B74niQ96kXM (frames=480 fps=10, cuts=0, release=no, audio=yes)
+[12:51:32] clean; gap->10s
+[12:51:36] [L1] release: upload failed for B4-CfdYVb4U.zip
+[12:51:36] [L1] frames: release upload failed for B4-CfdYVb4U; pack kept in packs_pending/
+[12:51:36] [L1] done B4-CfdYVb4U (frames=346 fps=10, cuts=0, release=no, audio=yes)
+[12:51:40] clean; gap->10s
+[12:51:42] lane 1: start B1sKeo-nqEU
+[12:51:42] [L1] download start
