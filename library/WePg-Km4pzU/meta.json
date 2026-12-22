@@ -42,7 +42,7 @@
   "frames_asset": "WePg-Km4pzU.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/WePg-Km4pzU.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 40,
     "render_s": 1,
@@ -553,5 +553,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 18300
+  "channel_follower_count": 18300,
+  "transcript_lang": ""
 }

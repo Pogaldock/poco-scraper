@@ -36,7 +36,7 @@
   "frames_asset": "WunRnnUI4Wc.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/WunRnnUI4Wc.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 33,
     "render_s": 16,
@@ -67,5 +67,6 @@
       "end_time": 143
     }
   ],
-  "channel_follower_count": 40400
+  "channel_follower_count": 40400,
+  "transcript_lang": ""
 }

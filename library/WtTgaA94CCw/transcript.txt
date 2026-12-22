@@ -1,0 +1,15 @@
+[   0.11] If your ExpressLIRS keeps stuck on loading, this is how to fix it.
+[   4.11] You're going to hit return, go to the main menu, and you're going to hit the MDO button.
+[   7.11] And you're going to use the page function to select and go to the second page.
+[  10.11] And go to the scroll down all the way to a tab called internal module.
+[  15.11] So you can see our internal module is turned off.
+[  17.11] So you're going to turn it on.
+[  18.11] And for ExpressLIRS, it is actually cross-fired.
+[  21.11] So you're going to select cross-fired.
+[  22.11] And you're just going to hit return.
+[  24.11] You're going to go to system.
+[  25.11] You can expressLIRS, and you can see it's not loaded.
+[  27.11] An additional tip is if you are using only the internal module, you should only enable internal module.
+[  31.11] If you're using external module, you should only enable external module.
+[  34.11] So you can enable them both at the same time.
+[  36.11] Otherwise, you're going to see loading as well.
