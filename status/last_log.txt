@@ -1,11 +1,3 @@
-[11:48:10] [L5] frames: release upload failed for 6-tCLtSFRUM; pack kept in packs_pending/
-[11:48:10] [L5] done 6-tCLtSFRUM (frames=1126 fps=10, cuts=0, release=no, audio=yes)
-[11:48:12] clean; gap->10s
-[11:48:19] [L1] release: upload failed for 6-YlhsyHMrU.zip
-[11:48:19] [L1] frames: release upload failed for 6-YlhsyHMrU; pack kept in packs_pending/
-[11:48:20] [L1] done 6-YlhsyHMrU (frames=682 fps=10, cuts=0, release=no, audio=yes)
-[11:48:21] clean; gap->10s
-[11:48:22] [L2] building frames for 5wT6EmbbZE4
 [11:48:24] lane 1: start 5v8uX3jc9bc
 [11:48:24] [L1] download start
 [11:48:31] [L2] release: upload failed for 5wT6EmbbZE4.zip
@@ -58,3 +50,11 @@
 [11:49:55] [L1] done 5sFUt8Qyz9g (frames=332 fps=10, cuts=0, release=no, audio=yes)
 [11:49:55] [L2] building frames for 5rGuDCaRX-E
 [11:49:58] lane 4: start 5kNTTBT8V_8
+[11:49:58] [L4] download start
+[11:50:01] clean; gap->10s
+[11:50:07] [L2] release: upload failed for 5rGuDCaRX-E.zip
+[11:50:07] [L2] frames: release upload failed for 5rGuDCaRX-E; pack kept in packs_pending/
+[11:50:08] [L2] done 5rGuDCaRX-E (frames=446 fps=10, cuts=0, release=no, audio=yes)
+[11:50:10] clean; gap->10s
+[11:50:12] lane 1: start 5icwRwM3rrQ
+[11:50:12] [L1] download start
