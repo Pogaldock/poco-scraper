@@ -1,15 +1,3 @@
-[11:22:34] [L2] done 4oqYJA9gjzk (frames=584 fps=10, cuts=0, release=no, audio=yes)
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]          main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-[11:22:38] push failed (will retry next cycle)
-[11:22:41] [L1] release: upload failed for 4onybhJpZfo.zip
-[11:22:41] clean; gap->10s
 [11:22:41] [L1] frames: release upload failed for 4onybhJpZfo; pack kept in packs_pending/
 [11:22:41] [L1] done 4onybhJpZfo (frames=1213 fps=10, cuts=0, release=no, audio=yes)
 [11:22:41] clean; gap->10s
@@ -58,3 +46,15 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [11:24:27] [L3] done 4gHRNIj-BYA (frames=1252 fps=10, cuts=0, release=no, audio=yes)
 [11:24:32] lane 4: start 4d5gYRBsMtM
 [11:24:32] [L1] release: upload failed for 4ffnHmRdlfc.zip
+[11:24:32] [L4] download start
+[11:24:32] [L1] frames: release upload failed for 4ffnHmRdlfc; pack kept in packs_pending/
+[11:24:32] [L1] done 4ffnHmRdlfc (frames=412 fps=10, cuts=0, release=no, audio=yes)
+[11:24:34] clean; gap->10s
+[11:24:35] clean; gap->10s
+[11:24:40] [L2] note: 429 on subtitles only; video kept
+[11:24:40] [L2] building frames for 4d9UYKHSVLc
+[11:24:50] lane 1: start 4YNE7cjWCJM
+[11:24:50] [L1] download start
+[11:24:58] [L2] release: upload failed for 4d9UYKHSVLc.zip
+[11:24:58] [L2] frames: release upload failed for 4d9UYKHSVLc; pack kept in packs_pending/
+[11:24:59] [L2] done 4d9UYKHSVLc (frames=1424 fps=10, cuts=0, release=no, audio=yes)
