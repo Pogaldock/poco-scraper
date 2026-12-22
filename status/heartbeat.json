@@ -1,12 +1,12 @@
 {
-  "ts": "2026-12-22T00:42:11Z",
+  "ts": "2026-12-22T00:42:45Z",
   "state": "cookies-expired",
   "current_video_id": "",
   "queue_depth": 3351,
   "last_error": "YouTube login expired; waiting for a new export in Download",
-  "disk_free_mb": 83470,
+  "disk_free_mb": 83417,
   "rate_gap_s": 12,
-  "mem_avail_mb": 2098,
+  "mem_avail_mb": 2238,
   "load1": "0",
   "child_procs": 4,
   "runner_version": "1"
