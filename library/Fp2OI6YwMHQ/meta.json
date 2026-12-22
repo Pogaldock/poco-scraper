@@ -1,0 +1,40 @@
+{
+  "id": "Fp2OI6YwMHQ",
+  "title": "FPV race practice day 1 #drone #fpv #mck",
+  "uploader": "Nokami FPV",
+  "uploader_id": "@NokamiFPV",
+  "channel": "Nokami FPV",
+  "channel_id": "UCMTYFAJuLuH7W7DbuLDGlcQ",
+  "duration": 22,
+  "view_count": 3499,
+  "like_count": 44,
+  "comment_count": 3,
+  "upload_date": "20240826",
+  "webpage_url": "https://www.youtube.com/watch?v=Fp2OI6YwMHQ",
+  "tags": [],
+  "categories": [
+    "Travel & Events"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 221,
+  "n_cuts": 0,
+  "frames_asset": "Fp2OI6YwMHQ.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 7,
+    "video_bytes": 10579106,
+    "dl_mbps": 2.82
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 17700
+}

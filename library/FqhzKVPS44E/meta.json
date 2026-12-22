@@ -1,0 +1,40 @@
+{
+  "id": "FqhzKVPS44E",
+  "title": "How to make a Mic for YT vedios 🎤",
+  "uploader": "Anish Experiment",
+  "uploader_id": "@AnishExperiment",
+  "channel": "Anish Experiment",
+  "channel_id": "UCgLdvn6Z9-y0-EmEz5vy-LA",
+  "duration": 149,
+  "view_count": 79,
+  "like_count": 7,
+  "comment_count": 3,
+  "upload_date": "20200920",
+  "webpage_url": "https://www.youtube.com/watch?v=FqhzKVPS44E",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Hello friends \n                      Aj is video me ma ak mic banaya hu. \n\nYour Quiery\n\nHow to make a mic \n \nHow to make a mic",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1480,
+  "n_cuts": 0,
+  "frames_asset": "FqhzKVPS44E.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 17,
+    "video_bytes": 37703353,
+    "dl_mbps": 9.14
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 492000
+}
