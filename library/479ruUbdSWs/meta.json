@@ -1,0 +1,40 @@
+{
+  "id": "479ruUbdSWs",
+  "title": "2026年1月4日",
+  "uploader": "Han_Fpv",
+  "uploader_id": "@Han_Fpv-UAV",
+  "channel": "Han_Fpv",
+  "channel_id": "UCJwH9dvNMiMA7nT4s5NarWQ",
+  "duration": 45,
+  "view_count": 3264,
+  "like_count": 71,
+  "comment_count": 5,
+  "upload_date": "20260103",
+  "webpage_url": "https://www.youtube.com/watch?v=479ruUbdSWs",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 454,
+  "n_cuts": 0,
+  "frames_asset": "479ruUbdSWs.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 11,
+    "video_bytes": 11989133,
+    "dl_mbps": 3.55
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 70100
+}
