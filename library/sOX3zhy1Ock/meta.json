@@ -1,0 +1,83 @@
+{
+  "id": "sOX3zhy1Ock",
+  "title": "Yuneec Typhoon H Plus - What's New?",
+  "uploader": "CAPTAIN DRONE",
+  "uploader_id": "@CAPTAINDRONE798",
+  "channel": "CAPTAIN DRONE",
+  "channel_id": "UCm0rmRuPifODAiW8zSLXs2A",
+  "duration": 178,
+  "view_count": 35902,
+  "like_count": 394,
+  "comment_count": 202,
+  "upload_date": "20180110",
+  "webpage_url": "https://www.youtube.com/watch?v=sOX3zhy1Ock",
+  "tags": [
+    "Yuneec",
+    "Typhoon H Plus",
+    "H480",
+    "H520",
+    "E90",
+    "Camera",
+    "20 Mega Pixel",
+    "Video",
+    "4K",
+    "60 FPS",
+    "ST16s",
+    "Realsense Gen 2",
+    "Features",
+    "Details",
+    "About",
+    "Typhoon H"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Today Yuneec announced that the Typhoon H Plus will go on sale in 2018.",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1649,
+  "n_cuts": 0,
+  "frames_asset": "sOX3zhy1Ock.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 12,
+    "video_bytes": 10896438,
+    "dl_mbps": 3.23
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Intro",
+      "end_time": 23
+    },
+    {
+      "start_time": 23,
+      "title": "Whats New",
+      "end_time": 48
+    },
+    {
+      "start_time": 48,
+      "title": "Camera",
+      "end_time": 82
+    },
+    {
+      "start_time": 82,
+      "title": "Features",
+      "end_time": 125
+    },
+    {
+      "start_time": 125,
+      "title": "Range",
+      "end_time": 178
+    }
+  ],
+  "channel_follower_count": 355000
+}
