@@ -17,13 +17,14 @@ jobs:
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
           pip install -q -U --pre "yt-dlp[default]"
           yt-dlp --version
-      - name: Try the four modes on 100 videos
-        run: bash stats/dl_test.sh
+      - name: Adaptive test, 100 videos (1 -> 16 at a time)
+        run: python3 stats/dl_adaptive.py stats/dl_test_ids.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: dl-test
           path: |
             dl_results.jsonl
-            dl/*.log
-            dl/ip.txt
+            dl_summary.json
+            dl/*.json
+            dl/*.vtt
