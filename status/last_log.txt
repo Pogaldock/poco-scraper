@@ -1,11 +1,3 @@
-[12:56:41] [L3] release: upload failed for EEKwysdloQU.zip
-[12:56:41] [L3] frames: release upload failed for EEKwysdloQU; pack kept in packs_pending/
-[12:56:41] [L3] done EEKwysdloQU (frames=275 fps=10, cuts=0, release=no, audio=yes)
-[12:56:44] clean; gap->10s
-[12:56:48] [L4] note: 429 on subtitles only; video kept
-[12:56:49] [L4] building frames for ED51kKJ22OA
-[12:56:55] lane 2: start E7T2HgnOZ4I
-[12:56:55] [L2] download start
 [12:56:57] [L4] release: upload failed for ED51kKJ22OA.zip
 [12:56:57] [L4] frames: release upload failed for ED51kKJ22OA; pack kept in packs_pending/
 [12:56:58] [L4] done ED51kKJ22OA (frames=382 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +50,11 @@
 [12:59:12] [L5] done DzS72XAWVLU (frames=484 fps=10, cuts=0, release=no, audio=yes)
 [12:59:14] lane 1: start Dy2UzINFgR0
 [12:59:14] [L1] download start
+[12:59:17] clean; gap->10s
+[12:59:26] lane 2: start DxqrNteQr4c
+[12:59:26] [L2] download start
+[12:59:34] [L3] note: 429 on subtitles only; video kept
+[12:59:35] [L3] building frames for DyxycRgA1xM
+[12:59:40] [L1] building frames for Dy2UzINFgR0
+[12:59:40] lane 4: start DvqGHPCI8ug
+[12:59:41] [L4] download start
