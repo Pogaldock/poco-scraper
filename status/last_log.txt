@@ -1,14 +1,3 @@
-[09:48:58] [L1] release: upload failed for gpWaCCy0g1Q.zip
-[09:48:58] [L1] frames: release upload failed for gpWaCCy0g1Q; pack kept in packs_pending/
-[09:48:58] [L1] done gpWaCCy0g1Q (frames=480 fps=10, cuts=0, release=no, audio=yes)
-[09:49:00] lane 4: start cand_g_6JKA3EDag
-[09:49:00] [L4] download start
-[09:49:02] clean; gap->10s
-[09:49:07] [L3] note: 429 on subtitles only; video kept
-[09:49:07] [L3] building frames for gh1ytvn5jlc
-[09:49:13] lane 1: start cand_gPofzFcNF7Q
-[09:49:13] [L1] download start
-[09:49:18] [L2] building frames for gepPp2OyXUQ
 [09:49:20] [L3] release: upload failed for gh1ytvn5jlc.zip
 [09:49:21] [L3] frames: release upload failed for gh1ytvn5jlc; pack kept in packs_pending/
 [09:49:21] [L3] done gh1ytvn5jlc (frames=378 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +47,14 @@
 [09:50:51] [L1] download start
 [09:50:59] [L3] building frames for rBved_39-xQ
 [09:51:01] lane 4: start cand_qysEKu5wJSc
+[09:51:01] [L4] download start
+[09:51:04] [L3] release: upload failed for rBved_39-xQ.zip
+[09:51:04] [L3] frames: release upload failed for rBved_39-xQ; pack kept in packs_pending/
+[09:51:04] [L3] done rBved_39-xQ (frames=40 fps=10, cuts=0, release=no, audio=yes)
+[09:51:05] [L2] release: upload failed for g15iZ_dtf54.zip
+[09:51:05] [L2] frames: release upload failed for g15iZ_dtf54; pack kept in packs_pending/
+[09:51:05] [L2] done g15iZ_dtf54 (frames=1732 fps=10, cuts=0, release=no, audio=yes)
+[09:51:11] clean; gap->10s
+[09:51:12] clean; gap->10s
+[09:51:17] lane 2: start cand_qyl37buaTag
+[09:51:17] [L2] download start

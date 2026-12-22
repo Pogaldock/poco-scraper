@@ -1,0 +1,40 @@
+{
+  "id": "r3QtCWhR2a4",
+  "title": "Simple hack to get fake drone shots with the @GoPro Max 2 #gopro #max2 #360camera",
+  "uploader": "Danny Mcgee",
+  "uploader_id": "@Mcgeee",
+  "channel": "Danny Mcgee",
+  "channel_id": "UCLZp42Abveb9AjO2uiQ9Ecg",
+  "duration": 18,
+  "view_count": 5739117,
+  "like_count": 2504,
+  "comment_count": 3,
+  "upload_date": "20260424",
+  "webpage_url": "https://www.youtube.com/watch?v=r3QtCWhR2a4",
+  "tags": [],
+  "categories": [
+    "Travel & Events"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 176,
+  "n_cuts": 0,
+  "frames_asset": "r3QtCWhR2a4.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 3,
+    "video_bytes": 3295658,
+    "dl_mbps": 0.98
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 333000
+}
