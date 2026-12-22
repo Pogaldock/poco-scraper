@@ -1,0 +1,40 @@
+{
+  "id": "21BKyNd6I2A",
+  "title": "FPV-полет над Батумским побережьем",
+  "uploader": "DRONOFLY FPV",
+  "uploader_id": "@DRONOFLY_FPV",
+  "channel": "DRONOFLY FPV",
+  "channel_id": "UCKfTINdBK-k7YIXPPNjNj9w",
+  "duration": 146,
+  "view_count": 439,
+  "like_count": 13,
+  "comment_count": 6,
+  "upload_date": "20231210",
+  "webpage_url": "https://www.youtube.com/watch?v=21BKyNd6I2A",
+  "tags": [],
+  "categories": [
+    "Film & Animation"
+  ],
+  "description": "Видео на самом деле из серии \"и выбросить жалко и показать особо нечего\" :)\nНо тем не менее пусть будет",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1456,
+  "n_cuts": 0,
+  "frames_asset": "21BKyNd6I2A.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 37,
+    "render_s": 13,
+    "video_bytes": 39937501,
+    "dl_mbps": 8.64
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10200
+}
