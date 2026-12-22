@@ -1,0 +1,40 @@
+{
+  "id": "6aoBWHBkGNM",
+  "title": "Sending My Drone Straight Back Into It",
+  "uploader": "Brodie Reed",
+  "uploader_id": "@BrodieReed",
+  "channel": "Brodie Reed",
+  "channel_id": "UCaOiOeTQMYfJGj_n88Mgywg",
+  "duration": 49,
+  "view_count": 250,
+  "like_count": 16,
+  "comment_count": 2,
+  "upload_date": "20221027",
+  "webpage_url": "https://www.youtube.com/watch?v=6aoBWHBkGNM",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 482,
+  "n_cuts": 0,
+  "frames_asset": "6aoBWHBkGNM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 4,
+    "video_bytes": 11742994,
+    "dl_mbps": 3.03
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 46500
+}
