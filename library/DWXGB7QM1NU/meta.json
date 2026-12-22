@@ -1,0 +1,40 @@
+{
+  "id": "DWXGB7QM1NU",
+  "title": "The future is here. #Drone #dji #drones",
+  "uploader": "North Wind Aerial",
+  "uploader_id": "@NorthWindAerial",
+  "channel": "North Wind Aerial",
+  "channel_id": "UCec13hXVI666V1Wd1e3DTMA",
+  "duration": 8,
+  "view_count": 1577,
+  "like_count": 29,
+  "comment_count": 2,
+  "upload_date": "20250127",
+  "webpage_url": "https://www.youtube.com/watch?v=DWXGB7QM1NU",
+  "tags": [],
+  "categories": [
+    "Gaming"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 78,
+  "n_cuts": 0,
+  "frames_asset": "DWXGB7QM1NU.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 1,
+    "video_bytes": 1192524,
+    "dl_mbps": 0.4
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 18800
+}
