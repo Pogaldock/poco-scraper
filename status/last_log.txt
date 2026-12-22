@@ -1,11 +1,3 @@
-[12:51:18] [L3] download start
-[12:51:19] [L2] note: 429 on subtitles only; video kept
-[12:51:19] [L2] building frames for B74niQ96kXM
-[12:51:24] [L1] building frames for B4-CfdYVb4U
-[12:51:29] lane 4: start B2MMi-uNSvI
-[12:51:29] [L4] download start
-[12:51:30] [L2] release: upload failed for B74niQ96kXM.zip
-[12:51:30] [L2] frames: release upload failed for B74niQ96kXM; pack kept in packs_pending/
 [12:51:31] [L2] done B74niQ96kXM (frames=480 fps=10, cuts=0, release=no, audio=yes)
 [12:51:32] clean; gap->10s
 [12:51:36] [L1] release: upload failed for B4-CfdYVb4U.zip
@@ -58,3 +50,11 @@
 [12:53:07] clean; gap->10s
 [12:53:09] lane 1: start Auiglp30MbY
 [12:53:09] [L1] download start
+[12:53:12] [L3] building frames for AxAwFZj6SF4
+[12:53:18] [L3] release: upload failed for AxAwFZj6SF4.zip
+[12:53:18] [L3] frames: release upload failed for AxAwFZj6SF4; pack kept in packs_pending/
+[12:53:18] [L3] done AxAwFZj6SF4 (frames=230 fps=10, cuts=0, release=no, audio=yes)
+[12:53:21] clean; gap->10s
+[12:53:23] [L2] building frames for AunyVbgn3Ac
+[12:53:26] lane 3: start ArMBW1dYIVM
+[12:53:26] [L3] download start
