@@ -1,9 +1,3 @@
-[09:56:51] [L2] download start
-[09:56:51] [L4] release: upload failed for pwvq1uIHrRs.zip
-[09:56:51] [L4] frames: release upload failed for pwvq1uIHrRs; pack kept in packs_pending/
-[09:56:52] [L4] done pwvq1uIHrRs (frames=564 fps=10, cuts=0, release=no, audio=yes)
-[09:56:54] clean; gap->10s
-[09:57:01] [L3] building frames for p_Jp9_cqYS4
 [09:57:04] [L1] release: upload failed for pnmZ8yDqFfc.zip
 [09:57:04] [L1] frames: release upload failed for pnmZ8yDqFfc; pack kept in packs_pending/
 [09:57:04] [L1] done pnmZ8yDqFfc (frames=1102 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +52,9 @@
 [09:58:42] clean; gap->10s
 [09:58:43] [L1] building frames for pH5zZk2EjeU
 [09:58:48] lane 3: start cand_p4BeyRaX4j4
+[09:58:48] [L3] download start
+[09:58:54] [L1] release: upload failed for pH5zZk2EjeU.zip
+[09:58:54] [L1] frames: release upload failed for pH5zZk2EjeU; pack kept in packs_pending/
+[09:58:55] [L1] done pH5zZk2EjeU (frames=470 fps=10, cuts=0, release=no, audio=yes)
+[09:58:56] clean; gap->10s
+[09:58:58] [L2] building frames for p8zbPQWKqrM
