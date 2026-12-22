@@ -1,0 +1,40 @@
+{
+  "id": "0ioqHQWn5io",
+  "title": "A wild drone appeared! Shot on @GoPro Hero 13 with Max Lens #drone #fpv #transition #dronevideo",
+  "uploader": "Ivan Merino",
+  "uploader_id": "@IvanMerino5",
+  "channel": "Ivan Merino",
+  "channel_id": "UCtmrw3M_HIuVOobiZg6bjUQ",
+  "duration": 10,
+  "view_count": 4362,
+  "like_count": 112,
+  "comment_count": 4,
+  "upload_date": "20241207",
+  "webpage_url": "https://www.youtube.com/watch?v=0ioqHQWn5io",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 101,
+  "n_cuts": 0,
+  "frames_asset": "0ioqHQWn5io.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 2,
+    "video_bytes": 2870002,
+    "dl_mbps": 0.85
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 39700
+}
