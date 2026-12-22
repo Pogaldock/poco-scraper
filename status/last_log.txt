@@ -1,16 +1,3 @@
-[13:45:29] [L1] release: upload failed for HFAnE953YTo.zip
-[13:45:29] [L1] frames: release upload failed for HFAnE953YTo; pack kept in packs_pending/
-[13:45:29] [L1] done HFAnE953YTo (frames=829 fps=10, cuts=0, release=no, audio=yes)
-[13:45:30] [L2] building frames for HEylgw2AH28
-[13:45:31] clean; gap->10s
-[13:45:45] lane 1: start HByYFe0_A9I
-[13:45:45] [L1] download start
-[13:45:48] [L2] release: upload failed for HEylgw2AH28.zip
-[13:45:48] [L2] frames: release upload failed for HEylgw2AH28; pack kept in packs_pending/
-[13:45:48] [L2] done HEylgw2AH28 (frames=940 fps=10, cuts=0, release=no, audio=yes)
-[13:45:49] [L3] note: 429 on subtitles only; video kept
-[13:45:49] [L3] building frames for HEpmqnGwkcY
-[13:45:52] clean; gap->10s
 [13:45:59] lane 2: start HAmPJ0CGZbU
 [13:45:59] [L2] download start
 [13:46:05] [L3] release: upload failed for HEpmqnGwkcY.zip
@@ -58,3 +45,16 @@
 [13:47:23] [L1] done H2bGPhxo0vA (frames=267 fps=10, cuts=0, release=no, audio=yes)
 [13:47:25] clean; gap->10s
 [13:47:30] lane 1: start Guh7Yyg95FM
+[13:47:31] [L1] download start
+[13:47:31] [L2] building frames for H2Gv6_af7Ww
+[13:47:39] [L3] building frames for Gv5Fx2o4sDo
+[13:47:42] [L2] release: upload failed for H2Gv6_af7Ww.zip
+[13:47:42] [L2] frames: release upload failed for H2Gv6_af7Ww; pack kept in packs_pending/
+[13:47:43] [L2] done H2Gv6_af7Ww (frames=488 fps=10, cuts=0, release=no, audio=yes)
+[13:47:43] lane 4: start GsvI73u2IlI
+[13:47:43] [L4] download start
+[13:47:45] [L3] release: upload failed for Gv5Fx2o4sDo.zip
+[13:47:45] [L3] frames: release upload failed for Gv5Fx2o4sDo; pack kept in packs_pending/
+[13:47:45] [L3] done Gv5Fx2o4sDo (frames=168 fps=10, cuts=0, release=no, audio=yes)
+[13:47:45] clean; gap->10s
+[13:47:45] job Gv5Fx2o4sDo.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
