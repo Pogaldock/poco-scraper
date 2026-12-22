@@ -1,0 +1,40 @@
+{
+  "id": "BmuXNGAzKZk",
+  "title": "Analog fun with Betafpv Meteor 65 Pro  #fpdrone  #drone #betafpv #nordfpv #tinywhoop",
+  "uploader": "NordFPV",
+  "uploader_id": "@NordFPV",
+  "channel": "NordFPV",
+  "channel_id": "UC1ESy39HRAfOrTbr4BSmR8A",
+  "duration": 21,
+  "view_count": 2524,
+  "like_count": 50,
+  "comment_count": 2,
+  "upload_date": "20240214",
+  "webpage_url": "https://www.youtube.com/watch?v=BmuXNGAzKZk",
+  "tags": [],
+  "categories": [
+    "Education"
+  ],
+  "description": "Just playing around with my betafpv Meteor65 Pro whoop and trying to get better at flying!",
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 202,
+  "n_cuts": 0,
+  "frames_asset": "BmuXNGAzKZk.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 3,
+    "video_bytes": 3104967,
+    "dl_mbps": 0.92
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10100
+}

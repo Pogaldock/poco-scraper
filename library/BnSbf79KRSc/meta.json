@@ -1,0 +1,40 @@
+{
+  "id": "BnSbf79KRSc",
+  "title": "11 April 2024",
+  "uploader": "FPV PARTY",
+  "uploader_id": "@fpvparty",
+  "channel": "FPV PARTY",
+  "channel_id": "UC2cnnWJxfFwpURHCscl-g_w",
+  "duration": 94,
+  "view_count": 88,
+  "like_count": 2,
+  "comment_count": null,
+  "upload_date": "20240410",
+  "webpage_url": "https://www.youtube.com/watch?v=BnSbf79KRSc",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Fpv party mabar #fpvfreestyle #fpvbando",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 937,
+  "n_cuts": 0,
+  "frames_asset": "BnSbf79KRSc.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 15,
+    "video_bytes": 39008850,
+    "dl_mbps": 10.76
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 11200
+}
