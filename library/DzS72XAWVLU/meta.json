@@ -1,0 +1,40 @@
+{
+  "id": "DzS72XAWVLU",
+  "title": "This is the BEST FPV spot I’ve ever been to 🫢",
+  "uploader": "Alec Searle",
+  "uploader_id": "@alec_searle",
+  "channel": "Alec Searle",
+  "channel_id": "UCiMs_UjXQ49N9G-Sa7bOBqQ",
+  "duration": 49,
+  "view_count": 5055,
+  "like_count": 246,
+  "comment_count": 17,
+  "upload_date": "20260829",
+  "webpage_url": "https://www.youtube.com/watch?v=DzS72XAWVLU",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "All this for a tinywhoop flight 🤝🏔️ \n\nFull adventure is up on my YouTube\n\n#fpv #fpvdrone #tinywhoop #air75 #mountainfpv",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 484,
+  "n_cuts": 0,
+  "frames_asset": "DzS72XAWVLU.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 48,
+    "render_s": 5,
+    "video_bytes": 6846143,
+    "dl_mbps": 1.14
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 15500
+}
