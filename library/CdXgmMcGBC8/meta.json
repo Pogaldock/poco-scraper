@@ -1,0 +1,40 @@
+{
+  "id": "CdXgmMcGBC8",
+  "title": "Dopamine Heaven or Dopamine Hell",
+  "uploader": "Dan Koe",
+  "uploader_id": "@DanKoeTalks",
+  "channel": "Dan Koe",
+  "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+  "duration": 15,
+  "view_count": 39610,
+  "like_count": 5194,
+  "comment_count": 65,
+  "upload_date": "20230426",
+  "webpage_url": "https://www.youtube.com/watch?v=CdXgmMcGBC8",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 151,
+  "n_cuts": 0,
+  "frames_asset": "CdXgmMcGBC8.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 2,
+    "video_bytes": 1039856,
+    "dl_mbps": 0.31
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1460000
+}
