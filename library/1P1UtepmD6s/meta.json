@@ -1,0 +1,40 @@
+{
+  "id": "1P1UtepmD6s",
+  "title": "just landed in beast city 🛬 Go watch Beast Games: World Champions on Prime Video! @MrBeast",
+  "uploader": "Jenny Hoyos",
+  "uploader_id": "@JennyHoyos",
+  "channel": "Jenny Hoyos",
+  "channel_id": "UC6YjT1TJaANveVGQ4vl1CIg",
+  "duration": 7,
+  "view_count": 100066,
+  "like_count": 2129,
+  "comment_count": 56,
+  "upload_date": "20261216",
+  "webpage_url": "https://www.youtube.com/watch?v=1P1UtepmD6s",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 576,
+  "height": 1024,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 67,
+  "n_cuts": 0,
+  "frames_asset": "1P1UtepmD6s.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 1,
+    "video_bytes": 1357907,
+    "dl_mbps": 0.33
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 12400000
+}
