@@ -1,0 +1,40 @@
+{
+  "id": "rBved_39-xQ",
+  "title": "Та я вмію збирати дрони #єдрон",
+  "uploader": "Є-Дрон",
+  "uploader_id": "@E-Drone",
+  "channel": "Є-Дрон",
+  "channel_id": "UCdSbt-VGxi9NrvyF3RLv4Tg",
+  "duration": 4,
+  "view_count": 135725,
+  "like_count": 512,
+  "comment_count": 25,
+  "upload_date": "20251129",
+  "webpage_url": "https://www.youtube.com/watch?v=rBved_39-xQ",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 40,
+  "n_cuts": 0,
+  "frames_asset": "rBved_39-xQ.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 1,
+    "video_bytes": 652913,
+    "dl_mbps": 0.2
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 131000
+}
