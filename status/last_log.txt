@@ -1,10 +1,3 @@
-[12:37:14] lane 1: start CWRjdLNthHo
-[12:37:14] [L1] download start
-[12:37:26] [L2] release: upload failed for 8kJGkbey_fk.zip
-[12:37:26] [L2] frames: release upload failed for 8kJGkbey_fk; pack kept in packs_pending/
-[12:37:26] [L2] done 8kJGkbey_fk (frames=1434 fps=10, cuts=0, release=no, audio=yes)
-[12:37:27] lane 4: start CV-a8j378sU
-[12:37:27] [L4] download start
 [12:37:30] clean; gap->10s
 [12:37:30] [L3] building frames for CXfchzSsHts
 [12:37:41] lane 2: start CUPbioL_A34
@@ -58,3 +51,10 @@
 [12:39:17] [L3] download start
 [12:39:20] [L4] building frames for CAEJrG6tLIs
 [12:39:20] clean; gap->10s
+[12:39:32] lane 2: start C5jlyKNPUqw
+[12:39:32] [L2] download start
+[12:39:32] [L1] building frames for C88NznSss9M
+[12:39:32] [L4] release: upload failed for CAEJrG6tLIs.zip
+[12:39:32] [L4] frames: release upload failed for CAEJrG6tLIs; pack kept in packs_pending/
+[12:39:33] [L4] done CAEJrG6tLIs (frames=539 fps=10, cuts=0, release=no, audio=yes)
+[12:39:34] clean; gap->10s

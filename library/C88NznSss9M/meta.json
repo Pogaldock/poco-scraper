@@ -1,0 +1,45 @@
+{
+  "id": "C88NznSss9M",
+  "title": "Wing, Gates and Flippy Rolley Stuff",
+  "uploader": "Funk FPV",
+  "uploader_id": "@FunkFPV",
+  "channel": "Funk FPV",
+  "channel_id": "UCq6aGVdOOfUJ42WvMqz3vEQ",
+  "duration": 101,
+  "view_count": 28,
+  "like_count": 2,
+  "comment_count": null,
+  "upload_date": "20180407",
+  "webpage_url": "https://www.youtube.com/watch?v=C88NznSss9M",
+  "tags": [
+    "FPV Wing",
+    "FPV",
+    "Wing",
+    "Gates"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "Look away, it's DVR :-x",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1011,
+  "n_cuts": 0,
+  "frames_asset": "C88NznSss9M.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 9,
+    "video_bytes": 29759526,
+    "dl_mbps": 8.82
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 869000
+}
