@@ -1,0 +1,40 @@
+{
+  "id": "5icwRwM3rrQ",
+  "title": "¿El drone IRROMPIBLE se ROMPIÓ? NOOOO",
+  "uploader": "FPV COMPETICION - DRONES",
+  "uploader_id": "@FPV-Drones",
+  "channel": "FPV COMPETICION - DRONES",
+  "channel_id": "UCMf2ohoBrB1pgErsMa21SKg",
+  "duration": 15,
+  "view_count": 2970,
+  "like_count": 84,
+  "comment_count": 5,
+  "upload_date": "20220507",
+  "webpage_url": "https://www.youtube.com/watch?v=5icwRwM3rrQ",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 148,
+  "n_cuts": 0,
+  "frames_asset": "5icwRwM3rrQ.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 3,
+    "video_bytes": 4673861,
+    "dl_mbps": 1.44
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 39400
+}
