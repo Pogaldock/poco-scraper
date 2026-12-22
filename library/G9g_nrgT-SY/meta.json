@@ -1,0 +1,40 @@
+{
+  "id": "G9g_nrgT-SY",
+  "title": "I Tried Upgrading My FPV Goggles…",
+  "uploader": "Alec Searle",
+  "uploader_id": "@alec_searle",
+  "channel": "Alec Searle",
+  "channel_id": "UCiMs_UjXQ49N9G-Sa7bOBqQ",
+  "duration": 57,
+  "view_count": 51685,
+  "like_count": 1159,
+  "comment_count": 57,
+  "upload_date": "20260416",
+  "webpage_url": "https://www.youtube.com/watch?v=G9g_nrgT-SY",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Head-strap upgrade was a win 🙌\nThe antenna… needed some help 😅\nSo I designed my own fix\n\nPt. 2 we’ll see if this off-brand lollipop is actually better than the stock VR04 antenna 👀\n\n#fpv #fpvgoggles #fpvdrone #fpvbeginner #3dprinting",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 566,
+  "n_cuts": 0,
+  "frames_asset": "G9g_nrgT-SY.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/G9g_nrgT-SY.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 7,
+    "video_bytes": 6104098,
+    "dl_mbps": 1.88
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 15400
+}
