@@ -1,0 +1,38 @@
+[   0.02] I have an oddly specific tip for anybody else out there who has the Strider Flex PDB
+[   7.06] from Redroader.
+[   9.36] The Strider Flex PDB has headers for a minimalistic set's right down on like so.
+[  18.94] And the sensors are input here, the camera input is here, and it's got these pins right
+[  24.78] here.
+[  25.78] I haven't got it pressed all the way down on because I'm going to take it off in a second
+[  28.30] you'll see why.
+[  29.30] But it's got these pins right here.
+[  31.18] This pin is 5 volts, and these pins are the TXRX and DTR pins, which TXRX are used
+[  38.18] to communicate with your nays, whatever flight control you've got.
+[  43.98] And they're also used for flashing the board.
+[  46.66] So if you want to flash the board, you get your FTDI adapter, and you plug it in like
+[  53.26] so.
+[  55.26] And there you go, right?
+[  56.78] But there's one problem.
+[  58.30] And that is that the ground pin for the FTDI adapter is not present on the board.
+[  65.42] So here is my workaround that I came up with.
+[  70.02] Just take and put one pin on the ground hole, the ground location, and then when you set
+[  82.10] this down, and I will push it all the way down now because that's the one I'm actually
+[  88.18] going to use.
+[  89.18] When you put that there, tada, and when you plug the FTDI in, tada, see, now it works fine.
+[ 104.01] You do need to cut this pin a little bit short, so it doesn't go down and contact this voltage
+[ 109.33] regulator here.
+[ 110.33] So cut it just the right length that it sets flush with the other pins, and then you can
+[ 116.01] just plug that in and you're good to go.
+[ 120.95] So folks, I have a small addendum here.
+[ 123.35] On my FTDI adapter, only this last pin is ground, and that's actually the standard way
+[ 129.31] FTDI is wired.
+[ 131.67] So on the minimalistic, both of these last two pins are pulled to ground, and you could
+[ 136.95] give the minimalistic ground through either of them.
+[ 139.67] But if you want to get ground from your FTDI adapter, you need to actually put a pin in
+[ 143.95] this one, not the second from the rightmost one, like I showed earlier in the video.
+[ 149.35] But now that I've got that, you can see that I can just plug that right in and the board
+[ 160.55] power is right up.
+[ 162.11] That's what you want.
+[ 163.11] Alright, there's a tip for everybody else out there who has the Strider Flex PDB, which
+[ 168.51] if you're going to use a PDB and you want to use Minimo SD, it's not a bad choice.
+[ 175.59] Hope that's helpful, and as always happy flying.

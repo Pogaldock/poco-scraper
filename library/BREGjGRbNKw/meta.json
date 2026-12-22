@@ -35,7 +35,7 @@
   "frames_asset": "BREGjGRbNKw.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 26,
     "render_s": 10,
@@ -45,5 +45,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 20200
+  "channel_follower_count": 20200,
+  "transcript_lang": ""
 }

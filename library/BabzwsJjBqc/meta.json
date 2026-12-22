@@ -40,7 +40,7 @@
   "frames_asset": "BabzwsJjBqc.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 23,
     "render_s": 5,
@@ -50,5 +50,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 35700
+  "channel_follower_count": 35700,
+  "transcript_lang": "hi"
 }
