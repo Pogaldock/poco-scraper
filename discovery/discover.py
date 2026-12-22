@@ -14,6 +14,7 @@ Outputs (all JSON / JSONL, human-readable):
 
 Usage:  python3 discover.py config.json [--max-terms N] [--max-minutes M] [--niches a,b] [--out DIR]
 """
+import zlib
 import json, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
 
 CHANNEL_FILTER = "EgIQAg%253D%253D"   # YouTube search filter: type = channel
@@ -155,6 +156,10 @@ def search_term(term, niche, chans, cfg):
     pause(cfg)
     return ok
 
+def in_part(phrase, k, n):
+    """Stable split of phrases into n parts (same answer on every machine/run)."""
+    return n <= 1 or zlib.crc32(phrase.encode("utf-8")) % n == k
+
 def main():
     global OUT
     cfg = load(sys.argv[1], None)
@@ -168,8 +173,14 @@ def main():
     fails_in_row, n = 0, 0
     max_minutes = float(sys.argv[sys.argv.index("--max-minutes") + 1]) if "--max-minutes" in sys.argv else 1e9
     t0 = time.time()
-    only = sys.argv[sys.argv.index("--niches") + 1].split(",") if "--niches" in sys.argv else None
-    only = [x for x in (only or []) if x.strip()] or None   # blank --niches = all
+    raw = sys.argv[sys.argv.index("--niches") + 1] if "--niches" in sys.argv else ""
+    # Optional split "a,b@k/n": this run only searches the phrases whose stable hash
+    # lands in part k of n, so 2+ runners can share one shard with zero overlap
+    # (added 22 Dec 2026 to split the slowest shards s3/s6 across new runners).
+    raw, part = (raw.split("@", 1) + [""])[:2] if "@" in raw else (raw, "")
+    pk, pn = (int(x) for x in part.split("/")) if part else (0, 1)
+    save(os.path.join(OUT, "part.json"), {"k": pk, "n": pn})
+    only = [x for x in raw.split(",") if x.strip()] or None   # blank --niches = all
 
     # Phase 1: build the phrase list (cheap autocomplete calls), saved so a rerun
     # skips straight to searching. Every seed is expanded with each suffix
@@ -197,7 +208,7 @@ def main():
 
     # Phase 2: search every phrase. Niches are interleaved (round-robin) so a
     # partial run is balanced across sub-niches instead of all-FPV-first.
-    queues = {n: [p for p in ps if p not in done] for n, ps in phrases.items()
+    queues = {n: [p for p in ps if p not in done and in_part(p, pk, pn)] for n, ps in phrases.items()
               if not only or n in only}
     while any(queues.values()) and n < max_terms and time.time() - t0 < max_minutes * 60:
         for niche in list(queues):
