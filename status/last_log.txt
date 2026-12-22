@@ -1,6 +1,3 @@
-[13:22:54] [L2] download start
-[13:22:57] [L4] release: upload failed for FMB1gcQouMs.zip
-[13:22:57] [L4] frames: release upload failed for FMB1gcQouMs; pack kept in packs_pending/
 [13:22:57] [L4] done FMB1gcQouMs (frames=584 fps=10, cuts=0, release=no, audio=yes)
 [13:23:01] clean; gap->10s
 [13:23:05] [L1] note: 429 on subtitles only; video kept
@@ -58,3 +55,6 @@
 [13:24:45] [L4] release: upload failed for F9A369pDVxY.zip
 [13:24:45] [L4] frames: release upload failed for F9A369pDVxY; pack kept in packs_pending/
 [13:24:46] [L4] done F9A369pDVxY (frames=204 fps=10, cuts=0, release=no, audio=yes)
+[13:24:49] clean; gap->10s
+[13:24:53] [L1] building frames for F8DuqLzEwmA
+[13:24:54] lane 3: start F6z6EwhKBrA
