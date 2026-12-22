@@ -38,14 +38,14 @@
   "n_frames": 365,
   "n_cuts": 0,
   "frames_asset": "knc9y_n6FbE.zip",
-  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/knc9y_n6FbE.zip",
+  "frames_url": "",
   "video_kept_on_phone": true,
   "transcript_status": "pending",
   "timings": {
-    "download_s": 30,
-    "render_s": 4,
+    "download_s": 26,
+    "render_s": 5,
     "video_bytes": 5639358,
-    "dl_mbps": 1.5
+    "dl_mbps": 1.74
   },
   "most_replayed": null,
   "has_heatmap": false,
