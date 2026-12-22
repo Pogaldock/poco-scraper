@@ -1,0 +1,40 @@
+{
+  "id": "9wrv8xLWY8Q",
+  "title": "Montreal #music #love",
+  "uploader": "WildDrone",
+  "uploader_id": "@DJI-droness",
+  "channel": "WildDrone",
+  "channel_id": "UCVuFY771hjeed1RWqMXHCEw",
+  "duration": 24,
+  "view_count": 58,
+  "like_count": 1,
+  "comment_count": null,
+  "upload_date": "20250718",
+  "webpage_url": "https://www.youtube.com/watch?v=9wrv8xLWY8Q",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 242,
+  "n_cuts": 0,
+  "frames_asset": "9wrv8xLWY8Q.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 22,
+    "render_s": 4,
+    "video_bytes": 3320278,
+    "dl_mbps": 1.21
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 45900
+}
