@@ -1,0 +1,53 @@
+{
+  "id": "lJZ9Sjsp2hw",
+  "title": "MicroVolts hammy final Inventory",
+  "uploader": "hammy",
+  "uploader_id": "@hammy488",
+  "channel": "hammy",
+  "channel_id": "UCHGzmFSnIgrizcVXg_wCEPw",
+  "duration": 93,
+  "view_count": 40582,
+  "like_count": 411,
+  "comment_count": 79,
+  "upload_date": "20130406",
+  "webpage_url": "https://www.youtube.com/watch?v=lJZ9Sjsp2hw",
+  "tags": [
+    "hammy",
+    "microvolts",
+    "montage",
+    "gameplay",
+    "german",
+    "clanwars",
+    "duels",
+    "fun",
+    "blackbox",
+    "trailer",
+    "pro",
+    "speedart"
+  ],
+  "categories": [
+    "Gaming"
+  ],
+  "description": "Yo,\nafter 4 months again a Inventory video, my last I think coz I won't buy rt anymore, so this is the final Inventory :p How I've said I'm not so active at the moment, but I won't stop making videos, coz it's fun for me. Also me and leevi are working together on a new epic video so be a bit patient ;) \nCya\n\n\n___________________________________________\n\nSong : I-Exist - Before It's Over\nhttp://www.iexistband.com/main.html\nhttps://www.facebook.com/iexistband\nhttp://www.youtube.com/user/iExistBand\nhttp://Twitter.com/iexistband",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 732,
+  "n_cuts": 0,
+  "frames_asset": "lJZ9Sjsp2hw.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/lJZ9Sjsp2hw.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 5,
+    "video_bytes": 6397979,
+    "dl_mbps": 1.9
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 12900
+}
