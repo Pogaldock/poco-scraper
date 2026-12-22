@@ -1,15 +1,3 @@
-[09:23:43] lane 2: start cand_bUC8xMw5wq4
-[09:23:43] [L2] download start
-[09:23:44] [L3] done bnLVHxhmv6k (frames=409 fps=10, cuts=0, release=yes, audio=yes)
-[09:23:45] clean; gap->10s
-[09:23:50] [L4] done bb_276CIY6o (frames=230 fps=10, cuts=0, release=yes, audio=yes)
-[09:23:55] clean; gap->10s
-[09:23:57] [L1] building frames for bYx3bloOKnk
-[09:23:57] lane 3: start cand_bSggHgfl9Kk
-[09:23:57] [L3] download start
-[09:24:05] [L1] done bYx3bloOKnk (frames=211 fps=10, cuts=0, release=yes, audio=yes)
-[09:24:07] clean; gap->10s
-[09:24:10] [L2] building frames for bUC8xMw5wq4
 [09:24:13] lane 1: start cand_bIInIBU5Ids
 [09:24:14] [L1] download start
 [09:24:23] [L3] building frames for bSggHgfl9Kk
@@ -58,3 +46,15 @@
 [09:26:26] clean; gap->10s
 [09:26:28] [L5] done b-YlyO2lX-M (frames=573 fps=10, cuts=0, release=yes, audio=yes)
 [09:26:33] lane 3: start cand_aoQtCw1PiK0
+[09:26:33] [L3] download start
+[09:26:33] [L2] done arNVUBpQAhc (frames=155 fps=10, cuts=0, release=yes, audio=yes)
+[09:26:36] clean; gap->10s
+[09:26:36] clean; gap->10s
+[09:26:41] [L1] note: 429 on subtitles only; video kept
+[09:26:41] [L1] building frames for aqcnfUx_go8
+[09:26:49] lane 2: start cand_af-bT93A2iU
+[09:26:49] [L2] download start
+[09:26:59] [L3] building frames for aoQtCw1PiK0
+[09:27:02] [L1] done aqcnfUx_go8 (frames=731 fps=10, cuts=0, release=yes, audio=yes)
+[09:27:02] lane 4: start cand_aeqjkILKEWM
+[09:27:02] [L4] download start
