@@ -1,14 +1,3 @@
-[12:03:32] [L1] download start
-[12:03:42] [L3] release: upload failed for 8KSNn9O8XlM.zip
-[12:03:42] [L3] frames: release upload failed for 8KSNn9O8XlM; pack kept in packs_pending/
-[12:03:43] [L3] done 8KSNn9O8XlM (frames=1240 fps=10, cuts=0, release=no, audio=yes)
-[12:03:43] clean; gap->10s
-[12:03:46] [L2] building frames for 8IHO9W_NYMc
-[12:03:48] lane 3: start 8FsphpbK4Co
-[12:03:49] [L3] download start
-[12:03:57] [L1] building frames for 8GTKUk1Q2c8
-[12:04:01] lane 4: start 8EkTYlVQhLw
-[12:04:01] [L4] download start
 [12:04:06] [L1] release: upload failed for 8GTKUk1Q2c8.zip
 [12:04:06] [L1] frames: release upload failed for 8GTKUk1Q2c8; pack kept in packs_pending/
 [12:04:06] [L1] done 8GTKUk1Q2c8 (frames=223 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +47,14 @@
 [12:05:54] clean; gap->10s
 [12:06:00] [L1] building frames for 845xcyiMdKc
 [12:06:02] lane 3: start 82PQOgyYASk
+[12:06:03] [L3] download start
+[12:06:15] lane 5: start 7z-vl3zOoxg
+[12:06:15] [L5] download start
+[12:06:16] [L1] release: upload failed for 845xcyiMdKc.zip
+[12:06:16] [L1] frames: release upload failed for 845xcyiMdKc; pack kept in packs_pending/
+[12:06:16] [L1] done 845xcyiMdKc (frames=601 fps=10, cuts=0, release=no, audio=yes)
+[12:06:17] [L2] building frames for 82bmFgx2QW8
+[12:06:17] [L4] release: upload failed for 866svPMPvOY.zip
+[12:06:18] clean; gap->10s
+[12:06:18] [L4] frames: release upload failed for 866svPMPvOY; pack kept in packs_pending/
+[12:06:18] [L4] done 866svPMPvOY (frames=1267 fps=10, cuts=0, release=no, audio=yes)
