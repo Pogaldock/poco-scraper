@@ -1,0 +1,40 @@
+{
+  "id": "lQCML2b1u8U",
+  "title": "Q ganas de probar este peque! #fpv #fpvdrone #drone #tcube18 #geprc #dronevideo #fpvlife #minidrone",
+  "uploader": "FPV COMPETICION - DRONES",
+  "uploader_id": "@FPV-Drones",
+  "channel": "FPV COMPETICION - DRONES",
+  "channel_id": "UCMf2ohoBrB1pgErsMa21SKg",
+  "duration": 33,
+  "view_count": 32537,
+  "like_count": 1551,
+  "comment_count": 16,
+  "upload_date": "20241215",
+  "webpage_url": "https://www.youtube.com/watch?v=lQCML2b1u8U",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 314,
+  "n_cuts": 0,
+  "frames_asset": "lQCML2b1u8U.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/lQCML2b1u8U.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 22,
+    "render_s": 5,
+    "video_bytes": 4581965,
+    "dl_mbps": 1.67
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 39400
+}
