@@ -1,11 +1,3 @@
-[13:25:53] lane 1: start F2wGvJLYM9Q
-[13:25:53] [L1] download start
-[13:25:55] [L2] building frames for F5Z_VORxsNA
-[13:26:03] [L2] release: upload failed for F5Z_VORxsNA.zip
-[13:26:03] [L2] frames: release upload failed for F5Z_VORxsNA; pack kept in packs_pending/
-[13:26:04] [L2] done F5Z_VORxsNA (frames=221 fps=10, cuts=0, release=no, audio=yes)
-[13:26:05] clean; gap->10s
-[13:26:05] [L3] building frames for F4KfZiALxYw
 [13:26:11] [L3] release: upload failed for F4KfZiALxYw.zip
 [13:26:11] [L3] frames: release upload failed for F4KfZiALxYw; pack kept in packs_pending/
 [13:26:11] [L3] done F4KfZiALxYw (frames=99 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +50,11 @@
 [13:27:50] clean; gap->10s
 [13:27:57] lane 2: start EnLdEbBxesc
 [13:27:57] [L5] release: upload failed for EsNBhaU4gNg.zip
+[13:27:57] [L2] download start
+[13:27:57] [L5] frames: release upload failed for EsNBhaU4gNg; pack kept in packs_pending/
+[13:27:57] [L5] done EsNBhaU4gNg (frames=332 fps=10, cuts=0, release=no, audio=yes)
+[13:28:00] clean; gap->10s
+[13:28:11] lane 3: start EmKCLIO0WRI
+[13:28:11] [L3] download start
+[13:28:16] [L1] building frames for EsB9m2k75BA
+[13:28:21] lane 4: start ElEKcLYEhVk
