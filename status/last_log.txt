@@ -1,5 +1,3 @@
-[09:51:25] [L1] done r3QtCWhR2a4 (frames=176 fps=10, cuts=0, release=no, audio=yes)
-[09:51:28] clean; gap->10s
 [09:51:34] lane 1: start cand_qw9LWX8ATAY
 [09:51:35] [L1] download start
 [09:51:37] [L4] note: 429 on subtitles only; video kept
@@ -58,3 +56,5 @@
 [09:53:42] [L1] done ql5qlmyL6No (frames=265 fps=10, cuts=0, release=no, audio=yes)
 [09:53:45] lane 3: start cand_qhqNM2Mk4n0
 [09:53:45] [L3] download start
+[09:53:48] [L2] building frames for qjquqToelGY
+[09:53:48] clean; gap->10s
