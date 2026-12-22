@@ -1,12 +1,3 @@
-[11:55:49] lane 1: start 5Am3ZdKLOjU
-[11:55:49] [L1] download start
-[11:55:53] [L2] release: upload failed for 5Cx86OOGOU8.zip
-[11:55:54] [L2] frames: release upload failed for 5Cx86OOGOU8; pack kept in packs_pending/
-[11:55:54] [L2] done 5Cx86OOGOU8 (frames=439 fps=10, cuts=0, release=no, audio=yes)
-[11:55:56] clean; gap->10s
-[11:56:02] [L3] building frames for 5BK5lJ-NBTY
-[11:56:06] lane 2: start 5ALlHOOdPKY
-[11:56:06] [L2] download start
 [11:56:13] [L3] release: upload failed for 5BK5lJ-NBTY.zip
 [11:56:13] [L3] frames: release upload failed for 5BK5lJ-NBTY; pack kept in packs_pending/
 [11:56:13] [L3] done 5BK5lJ-NBTY (frames=353 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +49,12 @@
 [11:58:00] [L1] building frames for 527pta9R4HY
 [11:58:01] lane 2: start 51u6p1ddEus
 [11:58:02] [L2] download start
+[11:58:09] [L1] release: upload failed for 527pta9R4HY.zip
+[11:58:09] [L1] frames: release upload failed for 527pta9R4HY; pack kept in packs_pending/
+[11:58:09] [L1] done 527pta9R4HY (frames=357 fps=10, cuts=0, release=no, audio=yes)
+[11:58:11] clean; gap->10s
+[11:58:12] [L4] building frames for 527hcKAYHeg
+[11:58:17] [L4] release: upload failed for 527hcKAYHeg.zip
+[11:58:17] [L4] frames: release upload failed for 527hcKAYHeg; pack kept in packs_pending/
+[11:58:17] [L4] done 527hcKAYHeg (frames=138 fps=10, cuts=0, release=no, audio=yes)
+[11:58:18] lane 1: start 50yHQqixOAA
