@@ -1,0 +1,40 @@
+{
+  "id": "0CrhIG1lxf4",
+  "title": "Unboxing the new DJI OM7p",
+  "uploader": "Air Photography",
+  "uploader_id": "@AirPhotography",
+  "channel": "Air Photography",
+  "channel_id": "UCoKMBuQ8YejlCbNm77ZL8jg",
+  "duration": 40,
+  "view_count": 2903,
+  "like_count": 78,
+  "comment_count": 1,
+  "upload_date": "20250302",
+  "webpage_url": "https://www.youtube.com/watch?v=0CrhIG1lxf4",
+  "tags": [],
+  "categories": [
+    "Howto & Style"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 397,
+  "n_cuts": 0,
+  "frames_asset": "0CrhIG1lxf4.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 5,
+    "video_bytes": 11200800,
+    "dl_mbps": 3.45
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 514000
+}
