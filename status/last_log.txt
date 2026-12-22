@@ -1,14 +1,5 @@
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-[01:25:23] [L6] done N3Q7i93nVRg (frames=404 fps=10, cuts=0, release=yes, audio=yes)
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]          main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:25:28] push failed (will retry next cycle)
 [01:25:29] [L4] done NBLuB-AcbpA (frames=590 fps=10, cuts=0, release=yes, audio=yes)
 [01:25:29] lane 3: start cand_Mx37qs1jH5c
@@ -58,3 +49,12 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:27:06] [L5] done Mck-WX1hoA0 (frames=162 fps=10, cuts=0, release=yes, audio=yes)
 [01:27:06] lane 2: start cand_MWkcRcbDJcU
 [01:27:06] [L2] download start
+[01:27:08] [L6] building frames for MbB7eHGJzpc
+[01:27:09] clean; gap->3s
+[01:27:10] clean; gap->3s
+[01:27:14] lane 3: start cand_MPq-bCTJmjs
+[01:27:14] [L3] download start
+[01:27:15] [L6] done MbB7eHGJzpc (frames=111 fps=10, cuts=0, release=yes, audio=yes)
+[01:27:17] clean; gap->3s
+[01:27:18] lane 4: start cand_M6I-ootze20
+[01:27:18] [L4] download start
