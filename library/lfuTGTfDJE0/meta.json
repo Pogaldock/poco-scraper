@@ -1,0 +1,40 @@
+{
+  "id": "lfuTGTfDJE0",
+  "title": "Saying hi to people on the boat",
+  "uploader": "Fpv Vegan",
+  "uploader_id": "@fpvvegan",
+  "channel": "Fpv Vegan",
+  "channel_id": "UCGPy3U3wMvXuFPxQUEW7utw",
+  "duration": 61,
+  "view_count": 67916,
+  "like_count": 2032,
+  "comment_count": 89,
+  "upload_date": "20261011",
+  "webpage_url": "https://www.youtube.com/watch?v=lfuTGTfDJE0",
+  "tags": [],
+  "categories": [
+    "Gaming"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 610,
+  "n_cuts": 0,
+  "frames_asset": "lfuTGTfDJE0.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/lfuTGTfDJE0.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 38,
+    "render_s": 5,
+    "video_bytes": 9426324,
+    "dl_mbps": 1.98
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 49200
+}
