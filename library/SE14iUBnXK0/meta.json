@@ -1,0 +1,40 @@
+{
+  "id": "SE14iUBnXK0",
+  "title": "Puffed 1S LiPo — What’s the Safe Way to Get Rid of It?",
+  "uploader": "NordFPV",
+  "uploader_id": "@NordFPV",
+  "channel": "NordFPV",
+  "channel_id": "UC1ESy39HRAfOrTbr4BSmR8A",
+  "duration": 15,
+  "view_count": 32236,
+  "like_count": 223,
+  "comment_count": 77,
+  "upload_date": "20250915",
+  "webpage_url": "https://www.youtube.com/watch?v=SE14iUBnXK0",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "My 1S LiPo battery puffed up, and now it’s time to dispose of it safely. What’s the best way to do it? Drop your tips in the comments so we can all handle LiPos responsibly!\n\n#LiPoBattery #FPVBattery #FPVlife #FPVpilot #TinyWhoop #FPVcommunity #LearnWithMe #FPVfreestyle #DroneLife #DroneHobby #FPVfun #nordfpv",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 150,
+  "n_cuts": 0,
+  "frames_asset": "SE14iUBnXK0.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/SE14iUBnXK0.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 2,
+    "video_bytes": 2141768,
+    "dl_mbps": 0.66
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10100
+}
