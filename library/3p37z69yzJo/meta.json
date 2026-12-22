@@ -1,0 +1,40 @@
+{
+  "id": "3p37z69yzJo",
+  "title": "Hear Me Out Cake, But It’s Underrated @YouTube Features #sponsored",
+  "uploader": "Jenny Hoyos",
+  "uploader_id": "@JennyHoyos",
+  "channel": "Jenny Hoyos",
+  "channel_id": "UC6YjT1TJaANveVGQ4vl1CIg",
+  "duration": 58,
+  "view_count": 74402,
+  "like_count": 2213,
+  "comment_count": 134,
+  "upload_date": "20260605",
+  "webpage_url": "https://www.youtube.com/watch?v=3p37z69yzJo",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 580,
+  "n_cuts": 0,
+  "frames_asset": "3p37z69yzJo.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 7,
+    "video_bytes": 8050501,
+    "dl_mbps": 2.15
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 12400000
+}
