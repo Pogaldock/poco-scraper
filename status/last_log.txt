@@ -1,6 +1,3 @@
-[13:21:21] clean; gap->10s
-[13:21:26] [L3] release: upload failed for FbmM5ZsB3GU.zip
-[13:21:26] [L3] frames: release upload failed for FbmM5ZsB3GU; pack kept in packs_pending/
 [13:21:26] [L3] done FbmM5ZsB3GU (frames=157 fps=10, cuts=0, release=no, audio=yes)
 [13:21:30] [L1] release: upload failed for FcB9FRo59bw.zip
 [13:21:30] [L1] frames: release upload failed for FcB9FRo59bw; pack kept in packs_pending/
@@ -58,3 +55,6 @@
 [13:23:16] [L1] release: upload failed for FKq3HmdLN_Q.zip
 [13:23:16] [L1] frames: release upload failed for FKq3HmdLN_Q; pack kept in packs_pending/
 [13:23:17] [L1] done FKq3HmdLN_Q (frames=378 fps=10, cuts=0, release=no, audio=yes)
+[13:23:20] clean; gap->10s
+[13:23:22] [L2] building frames for FJ0-kvuAWdM
+[13:23:25] lane 1: start FIg8cI5DSVE
