@@ -1,0 +1,46 @@
+{
+  "id": "0i0tC88O5rw",
+  "title": "InCrypt Chase",
+  "uploader": "Funk FPV",
+  "uploader_id": "@FunkFPV",
+  "channel": "Funk FPV",
+  "channel_id": "UCq6aGVdOOfUJ42WvMqz3vEQ",
+  "duration": 165,
+  "view_count": 47,
+  "like_count": 5,
+  "comment_count": 5,
+  "upload_date": "20180521",
+  "webpage_url": "https://www.youtube.com/watch?v=0i0tC88O5rw",
+  "tags": [
+    "fpv",
+    "chase",
+    "drone",
+    "quad",
+    "fpv plane."
+  ],
+  "categories": [
+    "Film & Animation"
+  ],
+  "description": "And he didn't crash this time ;-)",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1641,
+  "n_cuts": 0,
+  "frames_asset": "0i0tC88O5rw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 34,
+    "render_s": 22,
+    "video_bytes": 42060873,
+    "dl_mbps": 9.9
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 869000
+}
