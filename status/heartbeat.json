@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-22T00:39:17Z",
-  "state": "idle",
+  "ts": "2026-12-22T00:39:24Z",
+  "state": "cookies-expired",
   "current_video_id": "",
   "queue_depth": 3351,
-  "last_error": "",
+  "last_error": "YouTube login expired; waiting for a new export in Download",
   "disk_free_mb": 83790,
   "rate_gap_s": 12,
   "mem_avail_mb": 2543,
