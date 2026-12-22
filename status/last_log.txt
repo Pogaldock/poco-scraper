@@ -1,9 +1,3 @@
-[11:04:52] lane 3: start 31xJ9-zCPuU
-[11:04:53] [L3] download start
-[11:05:01] [L2] release: upload failed for 33OLXAkKxpo.zip
-[11:05:02] [L2] frames: release upload failed for 33OLXAkKxpo; pack kept in packs_pending/
-[11:05:02] [L2] done 33OLXAkKxpo (frames=942 fps=10, cuts=0, release=no, audio=yes)
-[11:05:02] clean; gap->10s
 [11:05:07] [L1] note: 429 on subtitles only; video kept
 [11:05:07] [L1] building frames for 33KUyBfqblY
 [11:05:08] lane 2: start 31gtpFC6MCU
@@ -58,3 +52,9 @@
 [11:06:50] lane 3: start 2j_ReAhuNFI
 [11:06:50] [L3] download start
 [11:06:53] clean; gap->10s
+[11:06:59] [L1] release: upload failed for 2nBlXHXlvto.zip
+[11:06:59] [L1] frames: release upload failed for 2nBlXHXlvto; pack kept in packs_pending/
+[11:06:59] [L1] done 2nBlXHXlvto (frames=523 fps=10, cuts=0, release=no, audio=yes)
+[11:07:02] clean; gap->10s
+[11:07:08] lane 1: start 2iho8j0JAWI
+[11:07:08] [L1] download start
