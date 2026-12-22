@@ -1,8 +1,3 @@
-[13:08:46] [L2] download start
-[13:09:00] lane 3: start D-xaBzn505w
-[13:09:00] [L3] download start
-[13:09:00] [L1] building frames for D06Vx6fc2-I
-[13:09:06] [L1] release: upload failed for D06Vx6fc2-I.zip
 [13:09:06] [L1] frames: release upload failed for D06Vx6fc2-I; pack kept in packs_pending/
 [13:09:06] [L1] done D06Vx6fc2-I (frames=146 fps=10, cuts=0, release=no, audio=yes)
 [13:09:11] clean; gap->10s
@@ -58,3 +53,8 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:10:23] [L2] done CxIdw2eMSxI (frames=52 fps=10, cuts=0, release=no, audio=yes)
 [13:10:25] lane 3: start Cw3Ifwfe-6s
 [13:10:25] [L3] download start
+[13:10:28] clean; gap->10s
+[13:10:38] lane 2: start CtZdWmj9pC0
+[13:10:38] [L2] download start
+[13:10:39] [L1] building frames for CwXYHbrzRm8
+[13:10:49] lane 4: start CqrsbuD0Q1M
