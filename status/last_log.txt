@@ -1,9 +1,3 @@
-[11:43:23] lane 1: start 6PF-bEbmRxc
-[11:43:23] [L1] download start
-[11:43:26] [L2] release: upload failed for 6S4Y9Hnt8-k.zip
-[11:43:26] [L2] frames: release upload failed for 6S4Y9Hnt8-k; pack kept in packs_pending/
-[11:43:26] [L2] done 6S4Y9Hnt8-k (frames=361 fps=10, cuts=0, release=no, audio=yes)
-[11:43:31] clean; gap->10s
 [11:43:36] [L3] building frames for 6R9kmUeta6c
 [11:43:38] lane 2: start 6Jj6em6qSjE
 [11:43:38] [L2] download start
@@ -58,3 +52,9 @@
 [11:45:33] [L2] download start
 [11:45:35] clean; gap->10s
 [11:45:40] [L1] building frames for 6D54GROUE6U
+[11:45:46] lane 3: start 67N7Su4XdS8
+[11:45:47] [L3] download start
+[11:45:47] [L1] release: upload failed for 6D54GROUE6U.zip
+[11:45:47] [L1] frames: release upload failed for 6D54GROUE6U; pack kept in packs_pending/
+[11:45:47] [L1] done 6D54GROUE6U (frames=242 fps=10, cuts=0, release=no, audio=yes)
+[11:45:49] clean; gap->10s
