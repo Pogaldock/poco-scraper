@@ -1,0 +1,40 @@
+{
+  "id": "DUmVEz0zx5w",
+  "title": "Paul Weller at Dreamland - Margate",
+  "uploader": "Drone Wilder",
+  "uploader_id": "@dronewilder5234",
+  "channel": "Drone Wilder",
+  "channel_id": "UCfJ6Ro31BEnj5qCd-ayI6LA",
+  "duration": 15,
+  "view_count": 3239,
+  "like_count": 43,
+  "comment_count": 1,
+  "upload_date": "20220715",
+  "webpage_url": "https://www.youtube.com/watch?v=DUmVEz0zx5w",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 150,
+  "n_cuts": 0,
+  "frames_asset": "DUmVEz0zx5w.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 2,
+    "video_bytes": 2400705,
+    "dl_mbps": 0.77
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 38000
+}
