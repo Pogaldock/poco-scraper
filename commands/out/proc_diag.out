@@ -1,0 +1,192 @@
+# 2026-12-21T23:59:07Z  proc_diag
+loop lock: 18409  supervisor lock: 
+cut: /proc/uptime: Permission denied
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 7: /proc/30424/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+/data/data/com.termux/files/home/poco-scraper/commands/proc_diag.sh: line 11: /proc/1/cmdline: No such file or directory
+30691 ppid=18409 age=-100717s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/run.sh  | parent: bash /data/data/com.termux/files/home/poco-scraper/runner/ru
+30349 ppid=1 age=-100668s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=887 | parent: 
+29520 ppid=1 age=-100592s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8GQ | parent: 
+29047 ppid=1 age=-100528s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8Ip | parent: 
+28588 ppid=1 age=-100450s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8LF | parent: 
+28064 ppid=1 age=-100282s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8QI | parent: 
+27575 ppid=1 age=-100214s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8S4 | parent: 
+27088 ppid=1 age=-100150s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8Sm | parent: 
+25913 ppid=1 age=-99999s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8oR | parent: 
+25783 ppid=1 age=-99998s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8oR | parent: 
+24978 ppid=1 age=-99925s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8p3 | parent: 
+24844 ppid=1 age=-99923s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8p3 | parent: 
+23943 ppid=1 age=-99789s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8p4 | parent: 
+23789 ppid=1 age=-99782s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8p4 | parent: 
+22380 ppid=1 age=-99682s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8p5 | parent: 
+22253 ppid=1 age=-99677s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8p5 | parent: 
+21190 ppid=1 age=-99610s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8v8 | parent: 
+21061 ppid=1 age=-99607s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8v8 | parent: 
+20343 ppid=1 age=-99528s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8ye | parent: 
+20196 ppid=1 age=-99526s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=8ye | parent: 
+18385 ppid=18366 age=-86782s state=S | bash runner/run.sh  | parent: bash /data/data/com.termux/files/home/.termux/boot/start-poc
+18409 ppid=18385 age=-86782s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/run.sh  | parent: bash runner/run.sh 
+26832 ppid=1 age=-73472s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=9Ae | parent: 
+26127 ppid=1 age=-73208s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=9IC | parent: 
+24994 ppid=1 age=-72616s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=9gs | parent: 
+24336 ppid=1 age=-72361s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=9hE | parent: 
+23798 ppid=1 age=-72216s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=9jY | parent: 
+23300 ppid=1 age=-72116s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=9ks | parent: 
+22747 ppid=1 age=-72032s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=9rp | parent: 
+22278 ppid=1 age=-71937s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=9s- | parent: 
+20979 ppid=1 age=-71482s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=9td | parent: 
+20306 ppid=1 age=-71281s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=A4i | parent: 
+19593 ppid=1 age=-71097s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=AEn | parent: 
+19056 ppid=1 age=-71020s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=AL0 | parent: 
+18568 ppid=1 age=-70944s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=AMW | parent: 
+18046 ppid=1 age=-70855s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=ATC | parent: 
+17560 ppid=1 age=-70778s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=AUY | parent: 
+17069 ppid=1 age=-70704s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=AZr | parent: 
+16505 ppid=1 age=-70625s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=Abt | parent: 
+15953 ppid=1 age=-70468s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=Adj | parent: 
+15331 ppid=1 age=-70390s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=AoW | parent: 
+14822 ppid=1 age=-70297s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=Awx | parent: 
+14288 ppid=1 age=-70195s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=B-0 | parent: 
+13809 ppid=1 age=-70106s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=B0K | parent: 
+13246 ppid=1 age=-69947s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=B3E | parent: 
+12743 ppid=1 age=-69874s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=B3c | parent: 
+12220 ppid=1 age=-69800s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=BAx | parent: 
+11725 ppid=1 age=-69725s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=3g_ | parent: 
+11215 ppid=1 age=-69647s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=3qk | parent: 
+10659 ppid=1 age=-69573s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=3s3 | parent: 
+10153 ppid=1 age=-69504s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=41j | parent: 
+9489 ppid=1 age=-69426s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=421 | parent: 
+8935 ppid=1 age=-69319s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=43S | parent: 
+8316 ppid=1 age=-69248s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=488 | parent: 
+7794 ppid=1 age=-69174s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4Vl | parent: 
+7192 ppid=1 age=-69091s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4_X | parent: 
+6677 ppid=1 age=-69007s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4g4 | parent: 
+6172 ppid=1 age=-68943s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4g_ | parent: 
+5583 ppid=1 age=-68863s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4hl | parent: 
+4791 ppid=1 age=-68783s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4iL | parent: 
+3973 ppid=1 age=-68673s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4jk | parent: 
+3210 ppid=1 age=-68600s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4kq | parent: 
+2709 ppid=1 age=-68531s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4nW | parent: 
+945 ppid=1 age=-68460s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=4vj | parent: 
+32698 ppid=1 age=-68376s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5-I | parent: 
+32242 ppid=1 age=-68306s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5-I | parent: 
+31750 ppid=1 age=-68222s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=519 | parent: 
+31243 ppid=1 age=-68128s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=538 | parent: 
+30632 ppid=1 age=-67961s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=543 | parent: 
+30113 ppid=1 age=-67889s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=56V | parent: 
+29620 ppid=1 age=-67819s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=57r | parent: 
+29113 ppid=1 age=-67751s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5CJ | parent: 
+28574 ppid=1 age=-67676s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5IZ | parent: 
+28094 ppid=1 age=-67596s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5Mg | parent: 
+27577 ppid=1 age=-67474s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5O0 | parent: 
+27075 ppid=1 age=-67385s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5Qn | parent: 
+26581 ppid=1 age=-67310s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5Rj | parent: 
+26064 ppid=1 age=-67226s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5_G | parent: 
+25423 ppid=1 age=-67119s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5aq | parent: 
+24883 ppid=1 age=-67042s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5gU | parent: 
+24423 ppid=1 age=-66975s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=5hO | parent: 
+15511 ppid=1 age=-66126s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=1lL | parent: 
+14965 ppid=1 age=-65978s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=1nk | parent: 
+14399 ppid=1 age=-65805s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=1ty | parent: 
+13863 ppid=1 age=-65675s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=1u1 | parent: 
+12524 ppid=1 age=-65482s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=1vs | parent: 
+10145 ppid=1 age=-65374s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=2AJ | parent: 
+9445 ppid=1 age=-65311s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=2EE | parent: 
+8950 ppid=1 age=-65253s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=2Eg | parent: 
+8358 ppid=1 age=-65181s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=2FU | parent: 
+7719 ppid=1 age=-65086s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=2Ku | parent: 
+7154 ppid=1 age=-65018s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=2L1 | parent: 
+6606 ppid=1 age=-64950s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=2LH | parent: 
+6068 ppid=1 age=-64887s state=S | bash /data/data/com.termux/files/home/poco-scraper/runner/process_video.sh https://www.youtube.com/watch?v=2T4 | parent: 
+16949 ppid=1 age=-51331s state=S | node /data/data/com.termux/files/home/bgutil/server/build/main.js  | parent: 
+# exit=0
