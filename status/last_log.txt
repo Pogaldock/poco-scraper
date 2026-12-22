@@ -1,9 +1,3 @@
-[11:16:51] [L3] release: upload failed for 1oVjJSCLsh8.zip
-[11:16:51] [L3] frames: release upload failed for 1oVjJSCLsh8; pack kept in packs_pending/
-[11:16:51] [L3] done 1oVjJSCLsh8 (frames=407 fps=10, cuts=0, release=no, audio=yes)
-[11:16:54] clean; gap->10s
-[11:16:59] lane 3: start 1fQ-wYW57yU
-[11:16:59] [L3] download start
 [11:17:00] [L1] note: 429 on subtitles only; video kept
 [11:17:00] [L1] building frames for 1nfPfc00y1E
 [11:17:09] [L2] building frames for 1ke8DKt92ug
@@ -58,3 +52,9 @@
 [11:18:42] [L4] done 1_-UMd2V8iA (frames=231 fps=10, cuts=0, release=no, audio=yes)
 [11:18:42] lane 2: start 1X-lDPiLLMo
 [11:18:42] [L2] download start
+[11:18:45] clean; gap->10s
+[11:18:53] [L1] building frames for 1ZJtR6csGLI
+[11:18:55] lane 3: start 1VI5tPt0A_Q
+[11:18:56] [L3] download start
+[11:19:05] [L2] building frames for 1X-lDPiLLMo
+[11:19:10] lane 4: start 1V11-VN85uw

@@ -1,0 +1,40 @@
+{
+  "id": "1X-lDPiLLMo",
+  "title": "Give Yourself A Reason To Get Up",
+  "uploader": "Dan Koe",
+  "uploader_id": "@DanKoeTalks",
+  "channel": "Dan Koe",
+  "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+  "duration": 16,
+  "view_count": 35127,
+  "like_count": 4697,
+  "comment_count": 29,
+  "upload_date": "20230214",
+  "webpage_url": "https://www.youtube.com/watch?v=1X-lDPiLLMo",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 139,
+  "n_cuts": 0,
+  "frames_asset": "1X-lDPiLLMo.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 22,
+    "render_s": 3,
+    "video_bytes": 448084,
+    "dl_mbps": 0.16
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1460000
+}
