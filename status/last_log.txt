@@ -1,14 +1,3 @@
-[10:25:42] [L3] download start
-[10:25:43] [L1] building frames for tdphZJcb9LU
-[10:25:45] [L5] release: upload failed for tfxtkdru6PQ.zip
-[10:25:45] [L5] frames: release upload failed for tfxtkdru6PQ; pack kept in packs_pending/
-[10:25:45] [L5] done tfxtkdru6PQ (frames=734 fps=10, cuts=0, release=no, audio=yes)
-[10:25:51] [L1] release: upload failed for tdphZJcb9LU.zip
-[10:25:51] [L1] frames: release upload failed for tdphZJcb9LU; pack kept in packs_pending/
-[10:25:51] [L1] done tdphZJcb9LU (frames=230 fps=10, cuts=0, release=no, audio=yes)
-[10:25:53] clean; gap->10s
-[10:25:53] [L2] building frames for tSaNbL4TCzk
-[10:25:54] clean; gap->10s
 [10:26:01] lane 1: start cand_tOrrKAVfX5s
 [10:26:01] [L1] download start
 [10:26:01] [L2] release: upload failed for tSaNbL4TCzk.zip
@@ -58,3 +47,14 @@
 [10:27:34] [L5] frames: release upload failed for sgPhyQPqhdc; pack kept in packs_pending/
 [10:27:34] [L5] done sgPhyQPqhdc (frames=358 fps=10, cuts=0, release=no, audio=yes)
 [10:27:35] clean; gap->10s
+[10:27:41] [L1] building frames for sbWvsHMvzaQ
+[10:27:45] lane 3: start cand_sKq3syy_u_c
+[10:27:45] [L3] download start
+[10:27:46] [L1] release: upload failed for sbWvsHMvzaQ.zip
+[10:27:46] [L1] frames: release upload failed for sbWvsHMvzaQ; pack kept in packs_pending/
+[10:27:46] [L1] done sbWvsHMvzaQ (frames=98 fps=10, cuts=0, release=no, audio=yes)
+[10:27:47] clean; gap->10s
+[10:27:56] [L2] building frames for sOX3zhy1Ock
+[10:27:59] lane 1: start cand_sJTcMA3e7LI
+[10:27:59] [L1] download start
+[10:28:10] lane 4: start cand_sGN-CV4U7Es
