@@ -1,0 +1,40 @@
+{
+  "id": "DMXn6eyIbVo",
+  "title": "Vibing to the music 🎵",
+  "uploader": "Alec Searle",
+  "uploader_id": "@alec_searle",
+  "channel": "Alec Searle",
+  "channel_id": "UCiMs_UjXQ49N9G-Sa7bOBqQ",
+  "duration": 22,
+  "view_count": 6549,
+  "like_count": 238,
+  "comment_count": 27,
+  "upload_date": "20261006",
+  "webpage_url": "https://www.youtube.com/watch?v=DMXn6eyIbVo",
+  "tags": [],
+  "categories": [
+    "Gaming"
+  ],
+  "description": "This song as actually been stuck in my head for weeks 🎵 \n\n#fpv #fovdrone #tinywhoop #air75 #vibes",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 216,
+  "n_cuts": 0,
+  "frames_asset": "DMXn6eyIbVo.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 3,
+    "video_bytes": 4746826,
+    "dl_mbps": 1.41
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 15500
+}
