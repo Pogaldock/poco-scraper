@@ -47,7 +47,7 @@
   "frames_asset": "UcG6W-a3XbM.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/UcG6W-a3XbM.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 31,
     "render_s": 22,
@@ -558,5 +558,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 281000
+  "channel_follower_count": 281000,
+  "transcript_lang": "hi"
 }
