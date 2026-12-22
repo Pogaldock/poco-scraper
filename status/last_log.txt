@@ -1,12 +1,3 @@
-[13:39:33] clean; gap->10s
-[13:39:34] [L1] building frames for HfJxZTVPmnA
-[13:39:38] lane 3: start HcBAruowmek
-[13:39:38] [L3] download start
-[13:39:39] [L1] release: upload failed for HfJxZTVPmnA.zip
-[13:39:39] [L1] frames: release upload failed for HfJxZTVPmnA; pack kept in packs_pending/
-[13:39:39] [L1] done HfJxZTVPmnA (frames=73 fps=10, cuts=0, release=no, audio=yes)
-[13:39:41] clean; gap->10s
-[13:39:49] [L2] building frames for HeGheO6-K1o
 [13:39:53] lane 1: start H_3QuAM86x8
 [13:39:53] [L1] download start
 [13:39:56] [L2] release: upload failed for HeGheO6-K1o.zip
@@ -58,3 +49,12 @@
 [13:41:30] [L2] building frames for HS_Ea_zMwZk
 [13:41:35] lane 4: start HRpKr6IUXjQ
 [13:41:35] [L4] download start
+[13:41:45] [L2] release: upload failed for HS_Ea_zMwZk.zip
+[13:41:46] [L2] frames: release upload failed for HS_Ea_zMwZk; pack kept in packs_pending/
+[13:41:46] [L2] done HS_Ea_zMwZk (frames=425 fps=10, cuts=0, release=no, audio=yes)
+[13:41:47] [L1] release: upload failed for HSjFNgNOZ7s.zip
+[13:41:47] [L1] frames: release upload failed for HSjFNgNOZ7s; pack kept in packs_pending/
+[13:41:48] [L1] done HSjFNgNOZ7s (frames=598 fps=10, cuts=0, release=no, audio=yes)
+[13:41:48] clean; gap->10s
+[13:41:53] lane 2: start HRoEEauVQh8
+[13:41:53] [L2] download start
