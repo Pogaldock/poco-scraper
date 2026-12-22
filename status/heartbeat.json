@@ -1,8 +1,8 @@
 {
-  "ts": "2026-12-22T09:22:17Z",
+  "ts": "2026-12-22T09:22:25Z",
   "state": "downloading",
   "current_video_id": "",
-  "queue_depth": 3009,
+  "queue_depth": 3008,
   "last_error": "",
   "disk_free_mb": 73056,
   "rate_gap_s": 10,
