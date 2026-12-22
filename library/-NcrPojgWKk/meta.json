@@ -1,0 +1,40 @@
+{
+  "id": "-NcrPojgWKk",
+  "title": "DJI Mini 3",
+  "uploader": "Droneland Brasil",
+  "uploader_id": "@dronelandbrasil",
+  "channel": "Droneland Brasil",
+  "channel_id": "UC0YVGERaloOmJBKbfJReXhA",
+  "duration": 49,
+  "view_count": 795,
+  "like_count": 21,
+  "comment_count": 1,
+  "upload_date": "20250723",
+  "webpage_url": "https://www.youtube.com/watch?v=-NcrPojgWKk",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 492,
+  "n_cuts": 0,
+  "frames_asset": "-NcrPojgWKk.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 7,
+    "video_bytes": 15231368,
+    "dl_mbps": 3.93
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 72300
+}

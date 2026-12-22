@@ -1,8 +1,3 @@
-[10:49:28] [L1] building frames for -bWamsA6PCc
-[10:49:33] [L1] release: upload failed for -bWamsA6PCc.zip
-[10:49:33] [L1] frames: release upload failed for -bWamsA6PCc; pack kept in packs_pending/
-[10:49:34] [L1] done -bWamsA6PCc (frames=116 fps=10, cuts=0, release=no, audio=yes)
-[10:49:35] clean; gap->10s
 [10:49:40] lane 1: start -W9Zjj7yjj0
 [10:49:40] [L1] download start
 [10:49:43] [L3] building frames for -_t5Xps9g6E
@@ -58,3 +53,8 @@
 [10:51:33] [L4] release: upload failed for -NuO5tOHHsw.zip
 [10:51:33] [L4] frames: release upload failed for -NuO5tOHHsw; pack kept in packs_pending/
 [10:51:34] [L4] done -NuO5tOHHsw (frames=427 fps=10, cuts=0, release=no, audio=yes)
+[10:51:37] clean; gap->10s
+[10:51:37] clean; gap->10s
+[10:51:43] [L1] building frames for -NcrPojgWKk
+[10:51:43] lane 3: start -MJUNf1J-Mw
+[10:51:43] [L3] download start
