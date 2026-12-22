@@ -16,19 +16,30 @@ deadline = time.time() + minutes * 60
 lock = threading.Lock(); fails_in_row = [0]; stop = [False]
 outf = open(out, "w")
 
-NUM = r"([0-9][0-9.,]*\s?[KMB]?)"
-SUBS = [re.compile(r'"(?:content|simpleText)":"' + NUM + r' subscribers?"'),
-        re.compile(r'"text":"' + NUM + r'"\},\{"text":" subscribers?"')]
-VIDS = [re.compile(r'"(?:content|simpleText)":"' + NUM + r' videos?"'),
-        re.compile(r'"text":"' + NUM + r'"\},\{"text":" videos?"')]
+MULT = {"thousand": 1e3, "million": 1e6, "billion": 1e9}
+LABEL = re.compile(r'"accessibilityLabel":\s*"([^"]*\b(?:subscribers?|videos?)\b[^"]*)"')
+SUB_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion)?\s+subscribers?")
+VID_RE = re.compile(r"([0-9][0-9.,]*)\s*(thousand|million|billion)?\s+videos?")
+INIT = re.compile(r"var ytInitialData = (\{.*?\});</script>", re.S)
+
+def to_num(m):
+    if not m: return None
+    return int(round(float(m.group(1).replace(",", "")) * MULT.get(m.group(2) or "", 1)))
+
+def header_counts(html):
+    """Subscriber + video counts from THIS channel's own page header only
+    (its accessibility label reads e.g. "21.8 thousand subscribers, 47 videos")."""
+    m = INIT.search(html)
+    if not m: return None, None, "no_initial_data"
+    try: hdr = json.dumps(json.loads(m.group(1)).get("header", {}))
+    except Exception: return None, None, "bad_json"
+    for lab in LABEL.findall(hdr):
+        s, v = to_num(SUB_RE.search(lab)), to_num(VID_RE.search(lab))
+        if s is not None or v is not None: return s, v, None
+    return None, None, "no_label"
+
 HDR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
        "Accept-Language": "en-US,en;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"}
-
-def first(pats, html):
-    for p in pats:
-        m = p.search(html)
-        if m: return m.group(1)
-    return None
 
 def work():
     while not stop[0] and time.time() < deadline:
@@ -43,8 +54,9 @@ def work():
                 rec["note"] = "redirect:" + final.split("?")[0]
             elif "This channel doesn't exist" in html or '"alerts"' in html and "isn't available" in html:
                 rec["note"] = "gone"
-            rec["subs_text"] = first(SUBS, html); rec["videos_text"] = first(VIDS, html)
-            ok = rec.get("note") is None or rec.get("note") == "gone"
+            rec["subs"], rec["videos"], why = header_counts(html)
+            if why and not rec.get("note"): rec["note"] = why
+            ok = not str(rec.get("note", "")).startswith("redirect")
         except urllib.error.HTTPError as e:
             rec["status"] = e.code; ok = e.code == 404
         except Exception as e:
@@ -62,7 +74,7 @@ ts = [threading.Thread(target=work) for _ in range(threads)]
 outf.close()
 recs = [json.loads(l) for l in open(out)]
 n = len(recs); el = time.time() - start
-got_s = sum(1 for r in recs if r.get("subs_text")); got_v = sum(1 for r in recs if r.get("videos_text"))
+got_s = sum(1 for r in recs if r.get("subs") is not None); got_v = sum(1 for r in recs if r.get("videos") is not None)
 codes = {}
 for r in recs: codes[str(r.get("status")) + ("/" + r["note"] if r.get("note") else "")] = codes.get(str(r.get("status")) + ("/" + r["note"] if r.get("note") else ""), 0) + 1
 summary = {"part": part, "threads": threads, "fetched": n, "minutes": round(el / 60, 2), "per_hour": round(n / el * 3600),
