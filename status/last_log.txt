@@ -1,17 +1,3 @@
-[09:58:18] [L2] release: upload failed for pL8kYqk6Kw4.zip
-[09:58:18] [L2] frames: release upload failed for pL8kYqk6Kw4; pack kept in packs_pending/
-[09:58:18] [L2] done pL8kYqk6Kw4 (frames=599 fps=10, cuts=0, release=no, audio=yes)
-[09:58:20] clean; gap->10s
-[09:58:23] [L3] building frames for pKAnDUKVWQA
-[09:58:30] [L4] building frames for pJVVLaXnFMk
-[09:58:32] lane 2: start cand_p8zbPQWKqrM
-[09:58:32] [L2] download start
-[09:58:32] [L3] release: upload failed for pKAnDUKVWQA.zip
-[09:58:32] [L3] frames: release upload failed for pKAnDUKVWQA; pack kept in packs_pending/
-[09:58:32] [L3] done pKAnDUKVWQA (frames=422 fps=10, cuts=0, release=no, audio=yes)
-[09:58:34] clean; gap->10s
-[09:58:38] [L4] release: upload failed for pJVVLaXnFMk.zip
-[09:58:38] [L4] frames: release upload failed for pJVVLaXnFMk; pack kept in packs_pending/
 [09:58:38] [L4] done pJVVLaXnFMk (frames=182 fps=10, cuts=0, release=no, audio=yes)
 [09:58:42] clean; gap->10s
 [09:58:43] [L1] building frames for pH5zZk2EjeU
@@ -58,3 +44,17 @@
 [10:00:10] [L2] download start
 [10:00:10] [L3] done oy6b-mdxydI (frames=444 fps=10, cuts=0, release=no, audio=yes)
 [10:00:12] clean; gap->10s
+[10:00:18] [L1] building frames for ox5yhyvdrWw
+[10:00:23] lane 3: start cand_ow2EQyp_tpU
+[10:00:23] [L3] download start
+[10:00:26] [L1] release: upload failed for ox5yhyvdrWw.zip
+[10:00:26] [L1] frames: release upload failed for ox5yhyvdrWw; pack kept in packs_pending/
+[10:00:26] [L1] done ox5yhyvdrWw (frames=188 fps=10, cuts=0, release=no, audio=yes)
+[10:00:30] clean; gap->10s
+[10:00:39] lane 1: start cand_ot2FxK_z79U
+[10:00:39] [L1] download start
+[10:00:43] [L2] note: 429 on subtitles only; video kept
+[10:00:43] [L2] building frames for owUIyHIoO-U
+[10:00:52] [L3] building frames for ow2EQyp_tpU
+[10:00:54] lane 4: start cand_oro9B0hXGto
+[10:00:54] [L4] download start
