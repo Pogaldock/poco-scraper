@@ -1,11 +1,3 @@
-[10:09:25] lane 2: start cand_mk46aXSo17U
-[10:09:25] [L2] download start
-[10:09:28] clean; gap->10s
-[10:09:28] [L4] release: upload failed for moGuMVcUpQU.zip
-[10:09:29] [L4] frames: release upload failed for moGuMVcUpQU; pack kept in packs_pending/
-[10:09:29] [L4] done moGuMVcUpQU (frames=139 fps=10, cuts=0, release=no, audio=yes)
-[10:09:37] clean; gap->10s
-[10:09:37] [L1] building frames for mmB2zMcLQYs
 [10:09:40] lane 3: start cand_mabkvA-fs1s
 [10:09:40] [L3] download start
 [10:09:44] [L1] release: upload failed for mmB2zMcLQYs.zip
@@ -58,3 +50,11 @@
 [10:11:29] [L2] building frames for xUiODapSRY0
 [10:11:33] lane 3: start cand_xSoDJEzdjpA
 [10:11:33] [L3] download start
+[10:11:45] [L2] release: upload failed for xUiODapSRY0.zip
+[10:11:45] [L2] frames: release upload failed for xUiODapSRY0; pack kept in packs_pending/
+[10:11:45] [L2] done xUiODapSRY0 (frames=606 fps=10, cuts=0, release=no, audio=yes)
+[10:11:45] lane 4: start cand_xRLm9FcLyrs
+[10:11:46] [L4] download start
+[10:11:47] [L1] note: 429 on subtitles only; video kept
+[10:11:47] [L1] building frames for xTD7bXCAslo
+[10:11:48] clean; gap->10s
