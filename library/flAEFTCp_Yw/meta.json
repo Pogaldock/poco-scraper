@@ -1,0 +1,44 @@
+{
+  "id": "flAEFTCp_Yw",
+  "title": "Flying Wing UAV Automatic Takeoff #uav #fpv #fpvdrone",
+  "uploader": "AeroStuff FPV",
+  "uploader_id": "@AeroStuffFPV",
+  "channel": "AeroStuff FPV",
+  "channel_id": "UCdmCtXDOHc5tQBqnbhepeZg",
+  "duration": 24,
+  "view_count": 42077,
+  "like_count": 561,
+  "comment_count": 39,
+  "upload_date": "20260314",
+  "webpage_url": "https://www.youtube.com/watch?v=flAEFTCp_Yw",
+  "tags": [
+    "fpv",
+    "ai",
+    "uav"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Flying Wing UAV Automatic Takeoff #uav #fpv #fpvdrone",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 242,
+  "n_cuts": 0,
+  "frames_asset": "flAEFTCp_Yw.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/flAEFTCp_Yw.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 4,
+    "video_bytes": 8622466,
+    "dl_mbps": 2.65
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 57900
+}
