@@ -1,8 +1,3 @@
-[13:11:08] [L2] note: 429 on subtitles only; video kept
-[13:11:08] [L3] release: upload failed for Cw3Ifwfe-6s.zip
-[13:11:08] [L2] building frames for CtZdWmj9pC0
-[13:11:09] [L3] frames: release upload failed for Cw3Ifwfe-6s; pack kept in packs_pending/
-[13:11:09] [L3] done Cw3Ifwfe-6s (frames=261 fps=10, cuts=0, release=no, audio=yes)
 [13:11:17] clean; gap->10s
 [13:11:21] [L1] release: upload failed for CwXYHbrzRm8.zip
 [13:11:21] [L1] frames: release upload failed for CwXYHbrzRm8; pack kept in packs_pending/
@@ -58,3 +53,8 @@
 [13:12:51] [L4] building frames for CjZ6nqbSnvM
 [13:12:57] lane 2: start CfNGlfSLY5Y
 [13:12:57] [L2] download start
+[13:12:58] [L4] release: upload failed for CjZ6nqbSnvM.zip
+[13:12:58] [L4] frames: release upload failed for CjZ6nqbSnvM; pack kept in packs_pending/
+[13:12:58] [L4] done CjZ6nqbSnvM (frames=129 fps=10, cuts=0, release=no, audio=yes)
+[13:13:00] clean; gap->10s
+[13:13:03] [L1] building frames for CfhbmoSp5bI
