@@ -1,13 +1,3 @@
-[10:39:34] [L2] building frames for -E7HDgQZ3bM
-[10:39:36] clean; gap->10s
-[10:39:39] [L2] release: upload failed for -E7HDgQZ3bM.zip
-[10:39:39] [L2] frames: release upload failed for -E7HDgQZ3bM; pack kept in packs_pending/
-[10:39:39] [L2] done -E7HDgQZ3bM (frames=107 fps=10, cuts=0, release=no, audio=yes)
-[10:39:42] lane 1: start -C5uvDbh3NM
-[10:39:42] [L1] download start
-[10:39:45] clean; gap->10s
-[10:39:53] [L4] building frames for -DoKjVUoQrk
-[10:39:56] lane 2: start -930YZ1zRaM
 [10:39:56] [L2] download start
 [10:40:09] lane 3: start -76ep-GukTs
 [10:40:09] [L3] download start
@@ -58,3 +48,13 @@
 [10:41:23] lane 3: start --zGvOFe1Wo
 [10:41:23] [L3] download start
 [10:41:26] clean; gap->10s
+[10:41:34] [L1] building frames for -16212N3ZlI
+[10:41:38] lane 2: start 0DvZHQ9_oWI
+[10:41:38] [L2] download start
+[10:41:40] [L1] release: upload failed for -16212N3ZlI.zip
+[10:41:40] [L1] frames: release upload failed for -16212N3ZlI; pack kept in packs_pending/
+[10:41:41] [L1] done -16212N3ZlI (frames=147 fps=10, cuts=0, release=no, audio=yes)
+[10:41:45] clean; gap->10s
+[10:41:50] [L3] building frames for --zGvOFe1Wo
+[10:41:51] lane 1: start 0DgZlW8wEmw
+[10:41:51] [L1] download start
