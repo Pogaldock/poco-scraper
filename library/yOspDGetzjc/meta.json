@@ -42,7 +42,7 @@
   "frames_asset": "yOspDGetzjc.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 29,
     "render_s": 12,
@@ -73,5 +73,6 @@
       "end_time": 162
     }
   ],
-  "channel_follower_count": 40400
+  "channel_follower_count": 40400,
+  "transcript_lang": ""
 }

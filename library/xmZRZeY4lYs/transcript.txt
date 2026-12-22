@@ -1,0 +1,21 @@
+[   0.00] Here are three ways you can build a flight controller for your DIY drone.
+[   4.08] Method 1. Go Modular. This is the most budget-friendly option.
+[   7.76] Purchase sensors like the gyro and output devices like motor drivers in the form of breakout boards.
+[  13.12] And your microcontroller in development board form as the pins are easier to solder.
+[  17.36] Hook them up with jumper wires. You can mount them on a purf board or even stack them.
+[  21.84] Get created. Using modules is great for quick prototypes.
+[  25.44] Method 2. Put it on a PCB. A little more costly, but the result speaks for itself.
+[  30.64] Design and printed circuit board, or use one of the PCB gurbers I provide for free,
+[  35.12] designed to hold all components on one board. Upload it to a manufacturer like JLCPCB.
+[  40.88] Select basic board parameters and even throw in a stencil to make soldering the
+[  45.04] tiniest components easier. Then place the order. Once you receive the PCBs,
+[  49.76] all you have to do is attach each component by hand for the soldering iron and tin,
+[  54.24] or a hot plate with solder paste. And the traces take care of the wiring.
+[  58.08] If that's still a hassle, there's method to read. Can someone do it all for me?
+[  62.56] Yes, if budget constraints don't hold you back, you just have to enable the PCB assembly
+[  67.68] option during the PCB ordering process. Choose things like assembly sides and number of boards,
+[  73.44] then upload your bill of materials and pick and place files. If the bill of materials page shows
+[  78.40] a parts shortage on JLC's end, ask your AI for an alternative and enter it in the relevant
+[  83.44] search bar for that part and select it. Then virtually arrange components to sit correctly
+[  88.40] on the board and you should receive a board that's ready to run out of the box.
+[  92.32] To order your custom flight controller, check the link in the pinned comment.

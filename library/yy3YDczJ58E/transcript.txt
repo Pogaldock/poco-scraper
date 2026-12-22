@@ -1,0 +1,10 @@
+[   1.36] Beta FPV just updated the Pawel 20 Pro 2 with a 4S power system and loads of other
+[   8.44] improvements.
+[   9.44] It has the new Cube 4S 30 amp all-in-one board.
+[  13.64] The frame has been redesigned so we can fit bigger 4S batteries and there's now a buzzer
+[  19.32] held in place with an injected molded mount.
+[  21.88] We now have 1104 5500 KV motors which are very efficient on 4S batteries.
+[  29.24] We also have new props for that 4S power system and they're held onto the motors with
+[  33.66] screws and it's now GPS ready.
+[  36.84] The drone now comes with this night fire LED light strip and it looks so much better
+[  41.96] than a standard LED strip.

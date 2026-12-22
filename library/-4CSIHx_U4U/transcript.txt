@@ -1,0 +1,9 @@
+[   0.00] Perhaps the simplest way to waterproof electronics is to use a waterproofing spray.
+[   5.68] For example, this one, so by flywheel, these are sprays that contain small hydrophobic particles,
+[  12.32] meaning that once you have sprayed the part, it will repel water and droplets will just slide off.
+[  18.00] This can work great to make something resistant to rain, and it's therefore often used in things
+[  22.88] like FPV drones. Another benefit is that the coating is just a really thin layer,
+[  28.48] so you can modify or change the electronics without taking the coating off.
+[  32.88] However, this method will not make electronics completely waterproof,
+[  37.36] and should therefore not be used for parts that are going to be submerged in water.
+[  42.48] If you do that, your parts will break.

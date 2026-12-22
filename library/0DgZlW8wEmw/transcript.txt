@@ -1,0 +1,11 @@
+[   0.00] So I just figured out that you can fly a drone on your phone.
+[   4.80] Let me explain.
+[   5.60] When you learn to fly an FPV drone, you learn to fly in a simulator on your computer.
+[   9.60] Now, these simulators are usually quite beefy programs because they need to simulate real world physics
+[  14.00] so that the tricks that you learn will feel exactly the same in real life.
+[  17.00] So I wasn't really sure if a phone could keep up with that processing power.
+[  20.40] I downloaded one of the most popular phone simulators called Feel FPV.
+[  24.40] Oh, not sponsored by the way.
+[  26.20] Taking off, it was actually very familiar and I was able to do my usual tricks.
+[  29.80] But how does it compare to the computer simulator?
+[  32.60] I reckon like a solid 7 out of 10.
