@@ -1,5 +1,3 @@
-[00:37:30] job cand_KJ_Q1gFQlwU.json: no-video rc=10 (try 1/5); moved to back of queue
-[00:37:38] runner code updated; reloading
 [00:37:39] runner starting (v1, single-instance)
 [00:37:41] selftest: deps_ok=1 youtube=skipped cookies=yes
 [00:37:47] download start
@@ -58,3 +56,5 @@
 [00:47:31] extraction miss (format/SABR/nsig): keeping job queued to retry
 [00:47:31] no-video (rc=11), only 121 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:47:31] job cand_Jcfnf5plZDY.json: no-video rc=11 (try 1/5); moved to back of queue
+[00:47:38] runner code updated; reloading
+[00:47:39] runner starting (v1, single-instance)
