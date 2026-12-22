@@ -1,0 +1,36 @@
+# 2026-12-22T01:28:56Z  check_h264_jsc
+== newest masters (codec, size)
+02:28 h264,1280,720 LbYEzEWvjr8.mp4
+02:28 h264,1280,720 LfoYep7a8jQ.mp4
+02:28 h264,720,1280 LhT0_vv5OsU.mp4
+02:28 h264,720,1280 LkOQQ1y-DNk.mp4
+02:28 h264,720,1280 Lmp1wl1O2-Y.mp4
+== since reload (01:26Z): done=15  failed=12
+== verbose run 1
+22.223 s wall, 17.586+1.473 s CPU
+[debug] Optional libraries: Cryptodome-3.24.2, brotli-1.2.1, certifi-2026.11.20, mutagen-1.48.1, requests-2.34.2, sqlite3-3.55.0, urllib3-2.8.1, webso
+[debug] [youtube] [pot] PO Token Cache Providers: memory
+[debug] [youtube] [pot] PO Token Cache Spec Providers: webpo
+[debug] [youtube] [jsc] JS Challenge Providers: bun (unavailable), deno (unavailable), node, quickjs (unavailable)
+[youtube] jNQXAC9IVRw: Downloading player e03ac44d-tcl
+[youtube] jNQXAC9IVRw: Downloading tv downgraded player API JSON
+[debug] [youtube] web: Forcing "tcl" variant for player e03ac44d
+[youtube] [jsc:node] Solving JS challenges using node
+[debug] [youtube] [jsc:node] Using challenge solver lib script v0.9.0 (source: python package, variant: minified)
+[debug] [youtube] [jsc:node] Using challenge solver core script v0.9.0 (source: python package, variant: minified)
+[debug] [youtube] [jsc:node] Running node: /data/data/com.termux/files/usr/bin/node --permission -
+== verbose run 2
+17.283 s wall, 15.339+1.452 s CPU
+[debug] Optional libraries: Cryptodome-3.24.2, brotli-1.2.1, certifi-2026.11.20, mutagen-1.48.1, requests-2.34.2, sqlite3-3.55.0, urllib3-2.8.1, webso
+[debug] [youtube] [pot] PO Token Cache Providers: memory
+[debug] [youtube] [pot] PO Token Cache Spec Providers: webpo
+[debug] [youtube] [jsc] JS Challenge Providers: bun (unavailable), deno (unavailable), node, quickjs (unavailable)
+[youtube] jNQXAC9IVRw: Downloading player e03ac44d-tcl
+[youtube] jNQXAC9IVRw: Downloading tv downgraded player API JSON
+[debug] [youtube] web: Forcing "tcl" variant for player e03ac44d
+[youtube] [jsc:node] Solving JS challenges using node
+[debug] [youtube] [jsc:node] Using challenge solver lib script v0.9.0 (source: python package, variant: minified)
+[debug] [youtube] [jsc:node] Using challenge solver core script v0.9.0 (source: python package, variant: minified)
+[debug] [youtube] [jsc:node] Running node: /data/data/com.termux/files/usr/bin/node --permission -
+== yt-dlp cache dir: /data/data/com.termux/files/home/.cache/yt-dlp/youtube-sigfuncs 
+# exit=0

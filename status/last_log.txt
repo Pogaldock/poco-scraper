@@ -1,19 +1,3 @@
-[01:27:25] lane 6: start cand_LswKbb3n-EU
-[01:27:26] [L6] download start
-[01:27:30] [L2] building frames for MWkcRcbDJcU
-[01:27:31] [L1] done MY10-bWg4cs (frames=155 fps=10, cuts=0, release=yes, audio=yes)
-[01:27:35] clean; gap->3s
-[01:27:39] lane 1: start cand_Lmp1wl1O2-Y
-[01:27:39] [L1] download start
-[01:27:41] [L2] done MWkcRcbDJcU (frames=281 fps=10, cuts=0, release=yes, audio=yes)
-[01:27:42] [L3] note: 429 on subtitles only; video kept
-[01:27:42] [L3] building frames for MPq-bCTJmjs
-[01:27:42] clean; gap->3s
-[01:27:45] [L4] building frames for M6I-ootze20
-[01:27:47] lane 2: start cand_LkOQQ1y-DNk
-[01:27:48] [L2] download start
-[01:27:50] [L3] done MPq-bCTJmjs (frames=131 fps=10, cuts=0, release=yes, audio=yes)
-[01:27:50] [L5] note: 429 on subtitles only; video kept
 [01:27:51] clean; gap->3s
 [01:27:51] [L5] building frames for M4YSp_U3qWY
 [01:27:56] lane 3: start cand_LhT0_vv5OsU
@@ -58,3 +42,19 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:28:41] clean; gap->3s
 [01:28:43] lane 2: start cand_LVRDD-LevPQ
 [01:28:43] [L2] download start
+[01:28:45] [L3] done LhT0_vv5OsU (frames=592 fps=10, cuts=0, release=yes, audio=yes)
+[01:28:47] lane 6: start cand_LVCm9SQiLXU
+[01:28:47] [L6] download start
+[01:28:47] [L5] building frames for LbYEzEWvjr8
+[01:28:50] clean; gap->3s
+[01:28:56] running command: check_h264_jsc
+[01:29:21] [L1] note: 429 on subtitles only; video kept
+[01:29:21] [L1] building frames for LZAOpzyLiFY
+[01:29:29] [L2] note: 429 on subtitles only; video kept
+[01:29:30] [L2] building frames for LVRDD-LevPQ
+[01:29:31] [L5] done LbYEzEWvjr8 (frames=967 fps=10, cuts=0, release=yes, audio=yes)
+[01:29:32] [L4] done LfoYep7a8jQ (frames=1121 fps=10, cuts=0, release=yes, audio=yes)
+[01:29:38] [L6] note: 429 on subtitles only; video kept
+[01:29:38] [L6] building frames for LVCm9SQiLXU
+[01:29:43] lane 3: start cand_LSmPS9X0DD0
+[01:29:43] [L3] download start
