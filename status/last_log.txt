@@ -1,8 +1,3 @@
-[08:44:27] [L3] done ROwIOjXbqso (frames=168 fps=10, cuts=0, release=yes, audio=yes)
-[08:44:27] clean; gap->10s
-[08:44:27] clean; gap->10s
-[08:44:27] [L5] building frames for RNtPPvohoBg
-[08:44:35] lane 1: start cand_RCaF2GHLe8g
 [08:44:35] [L1] download start
 [08:44:41] [L5] done RNtPPvohoBg (frames=513 fps=10, cuts=0, release=yes, audio=yes)
 [08:44:44] clean; gap->10s
@@ -58,3 +53,8 @@
 [08:47:10] [L3] building frames for Q_DvGfFaRiw
 [08:47:13] lane 1: start cand_QNMH7ZRAKo8
 [08:47:13] [L1] download start
+[08:47:21] [L4] building frames for QVLrdyA7o7g
+[08:47:23] [L3] done Q_DvGfFaRiw (frames=178 fps=10, cuts=0, release=yes, audio=yes)
+[08:47:23] clean; gap->10s
+[08:47:29] [L4] done QVLrdyA7o7g (frames=114 fps=10, cuts=0, release=yes, audio=yes)
+[08:47:29] lane 3: start cand__wUXUUbMPoA
