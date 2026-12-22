@@ -7,8 +7,8 @@
   "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
   "duration": 48,
   "view_count": 26460,
-  "like_count": 1189,
-  "comment_count": 21,
+  "like_count": 1190,
+  "comment_count": 22,
   "upload_date": "20261019",
   "webpage_url": "https://www.youtube.com/watch?v=B74niQ96kXM",
   "tags": [],
@@ -28,10 +28,10 @@
   "video_kept_on_phone": true,
   "transcript_status": "pending",
   "timings": {
-    "download_s": 32,
-    "render_s": 7,
+    "download_s": 34,
+    "render_s": 3,
     "video_bytes": 6028164,
-    "dl_mbps": 1.51
+    "dl_mbps": 1.42
   },
   "most_replayed": null,
   "has_heatmap": false,
