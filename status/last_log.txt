@@ -1,10 +1,3 @@
-[10:28:33] [L3] release: upload failed for sKq3syy_u_c.zip
-[10:28:33] [L3] frames: release upload failed for sKq3syy_u_c; pack kept in packs_pending/
-[10:28:33] [L3] done sKq3syy_u_c (frames=1379 fps=10, cuts=0, release=no, audio=yes)
-[10:28:37] [L1] release: upload failed for sJTcMA3e7LI.zip
-[10:28:37] clean; gap->10s
-[10:28:37] [L4] building frames for sGN-CV4U7Es
-[10:28:37] [L1] frames: release upload failed for sJTcMA3e7LI; pack kept in packs_pending/
 [10:28:37] [L1] done sJTcMA3e7LI (frames=319 fps=10, cuts=0, release=no, audio=yes)
 [10:28:45] clean; gap->10s
 [10:28:47] lane 1: start cand_s8yvm0sEgDE
@@ -58,3 +51,10 @@
 [10:30:24] clean; gap->10s
 [10:30:29] [L2] building frames for rrIegnIfD04
 [10:30:30] lane 3: start cand_rZwPaMunpaY
+[10:30:30] [L3] download start
+[10:30:34] [L2] release: upload failed for rrIegnIfD04.zip
+[10:30:34] [L2] frames: release upload failed for rrIegnIfD04; pack kept in packs_pending/
+[10:30:34] [L2] done rrIegnIfD04 (frames=151 fps=10, cuts=0, release=no, audio=yes)
+[10:30:37] [L1] building frames for roO3p_Ai-x0
+[10:30:38] clean; gap->10s
+[10:30:44] lane 2: start cand_rQnJloGtfyo
