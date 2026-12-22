@@ -39,3 +39,7 @@
 [00:10:23] building frames for 7SF_gV96UWk
 [00:10:40] done 7SF_gV96UWk (frames=599 fps=10, cuts=0, release=yes, audio=yes)
 [00:10:40] clean; gap->12s
+[00:10:48] download start
+[00:11:03] building frames for 7MmjtmW3jEw
+[00:11:12] done 7MmjtmW3jEw (frames=249 fps=10, cuts=0, release=yes, audio=yes)
+[00:11:12] clean; gap->12s

@@ -1,0 +1,40 @@
+{
+  "id": "7MmjtmW3jEw",
+  "title": "DJI Mini 3 Pro Cinematic Sequence",
+  "uploader": "Flying Filmmaker",
+  "uploader_id": "@flyingfilmmaker",
+  "channel": "Flying Filmmaker",
+  "channel_id": "UC0h_KX-PqXYfFDy6Fe_UiCA",
+  "duration": 25,
+  "view_count": 31304,
+  "like_count": 1065,
+  "comment_count": 18,
+  "upload_date": "20221201",
+  "webpage_url": "https://www.youtube.com/watch?v=7MmjtmW3jEw",
+  "tags": [],
+  "categories": [
+    "Film & Animation"
+  ],
+  "description": "#shorts If you'd like to see more Mini 3 Pro content, check out the Mini 3 Pro Unboxing and First Impressions review on my channel.",
+  "fps": 30,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 249,
+  "n_cuts": 0,
+  "frames_asset": "7MmjtmW3jEw.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/7MmjtmW3jEw.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 14,
+    "render_s": 2,
+    "video_bytes": 1951672,
+    "dl_mbps": 1.12
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 99400
+}
