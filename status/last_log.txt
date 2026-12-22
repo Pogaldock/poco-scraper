@@ -1,7 +1,3 @@
-[12:29:55] [L2] release: upload failed for 9YzQAvtCS_M.zip
-[12:29:55] [L2] frames: release upload failed for 9YzQAvtCS_M; pack kept in packs_pending/
-[12:29:55] [L2] done 9YzQAvtCS_M (frames=995 fps=10, cuts=0, release=no, audio=yes)
-[12:29:57] clean; gap->10s
 [12:30:04] [L1] building frames for 9Shu0QoaJLM
 [12:30:04] [L4] building frames for 9SFkerYoSuc
 [12:30:04] lane 2: start 9POjvCV2clM
@@ -58,3 +54,7 @@
 [12:31:55] [L1] release: upload failed for 9NFGlUMGxgY.zip
 [12:31:55] [L1] frames: release upload failed for 9NFGlUMGxgY; pack kept in packs_pending/
 [12:31:55] [L1] done 9NFGlUMGxgY (frames=1527 fps=10, cuts=0, release=no, audio=yes)
+[12:31:58] clean; gap->10s
+[12:31:58] clean; gap->10s
+[12:32:05] lane 1: start 9CyutY0zGA8
+[12:32:06] [L1] download start
