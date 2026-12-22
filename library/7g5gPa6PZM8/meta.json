@@ -1,0 +1,40 @@
+{
+  "id": "7g5gPa6PZM8",
+  "title": "How to make a shooter. ( Very Powerful)",
+  "uploader": "Anish Experiment",
+  "uploader_id": "@AnishExperiment",
+  "channel": "Anish Experiment",
+  "channel_id": "UCgLdvn6Z9-y0-EmEz5vy-LA",
+  "duration": 107,
+  "view_count": 47,
+  "like_count": 6,
+  "comment_count": null,
+  "upload_date": "20200921",
+  "webpage_url": "https://www.youtube.com/watch?v=7g5gPa6PZM8",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1050,
+  "n_cuts": 0,
+  "frames_asset": "7g5gPa6PZM8.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 32,
+    "render_s": 9,
+    "video_bytes": 25250305,
+    "dl_mbps": 6.31
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 492000
+}
