@@ -1,0 +1,47 @@
+{
+  "id": "HXX7um6mR6Y",
+  "title": "🦋 Make an ESP32 RC Bionic Butterfly That Actually Flies!",
+  "uploader": "Max Imagination",
+  "uploader_id": "@MaxImagination",
+  "channel": "Max Imagination",
+  "channel_id": "UCZFZjTtu-8X3H0Ymcy4-uEA",
+  "duration": 40,
+  "view_count": 18405,
+  "like_count": 524,
+  "comment_count": 15,
+  "upload_date": "20261017",
+  "webpage_url": "https://www.youtube.com/watch?v=HXX7um6mR6Y",
+  "tags": [
+    "bionic butterfly",
+    "rc butterfly",
+    "biomimetic",
+    "mechanical butterfly",
+    "esp flutter",
+    "max imagination"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "🦋 This is ESP-FLUTTER, an ESP32-C3-powered DIY RC Bionic Butterfly that actually flies, and you can build it too!\n\nInspired by real butterflies and the bionic ones made by other makers around the world, this ESP32-powered, servo-driven ornithopter is designed to be DIY-accessible.\n\nIt can be flown using your phone through a web app or with a standard RC transmitter, and features lightweight plastic-film wings lined with LEDs that glow at night, creating a stunning display for special events and personal entertainment.\n\nMost of the files are made freely available, including the code, so you can build one yourself following this step-by-step tutorial.\n\n#rcbutterfly #bionicbutterfly #butterflydrone #esp32",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 334,
+  "n_cuts": 0,
+  "frames_asset": "HXX7um6mR6Y.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 4,
+    "video_bytes": 5537590,
+    "dl_mbps": 1.48
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 290000
+}
