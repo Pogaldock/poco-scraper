@@ -1,13 +1,3 @@
-[09:49:48] [L1] done gPofzFcNF7Q (frames=153 fps=10, cuts=0, release=no, audio=yes)
-[09:49:48] lane 4: start cand_g9hb4x9x6CE
-[09:49:48] [L4] download start
-[09:49:51] clean; gap->10s
-[09:49:51] clean; gap->10s
-[09:50:00] [L3] building frames for gOLyGfz91Js
-[09:50:03] lane 1: start cand_g8rwGb292Pw
-[09:50:03] [L1] download start
-[09:50:10] [L3] release: upload failed for gOLyGfz91Js.zip
-[09:50:11] [L3] frames: release upload failed for gOLyGfz91Js; pack kept in packs_pending/
 [09:50:10] [L4] building frames for g9hb4x9x6CE
 [09:50:11] [L3] done gOLyGfz91Js (frames=282 fps=10, cuts=0, release=no, audio=yes)
 [09:50:12] clean; gap->10s
@@ -58,3 +48,13 @@
 [09:51:51] [L2] done qyl37buaTag (frames=224 fps=10, cuts=0, release=no, audio=yes)
 [09:51:56] clean; gap->10s
 [09:52:03] lane 2: start cand_qsoItjqaz8w
+[09:52:03] [L2] download start
+[09:52:10] [L1] building frames for qw9LWX8ATAY
+[09:52:16] lane 5: start cand_qnV7EFvynqs
+[09:52:17] [L5] download start
+[09:52:18] [L3] note: 429 on subtitles only; video kept
+[09:52:18] [L3] building frames for qtoGhHhbSpU
+[09:52:37] [L2] building frames for qsoItjqaz8w
+[09:52:45] [L3] release: upload failed for qtoGhHhbSpU.zip
+[09:52:45] [L3] frames: release upload failed for qtoGhHhbSpU; pack kept in packs_pending/
+[09:52:45] [L3] done qtoGhHhbSpU (frames=593 fps=10, cuts=0, release=no, audio=yes)
