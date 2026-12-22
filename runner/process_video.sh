@@ -61,6 +61,12 @@ if [ -z "$VID_FILE" ]; then
     log "download timed out (>${DL_TIMEOUT:-1200}s); keeping job queued to retry"
     exit 11
   fi
+  # Login cookies rejected by YouTube: not this video, not the IP. Exit 12 so the
+  # loop stops downloading until a fresh export lands (no requests burned).
+  if grep -qi 'cookies are no longer valid' "$DL_LOG"; then
+    log "login cookies rejected by YouTube (rotated/revoked); need a fresh export"
+    exit 12
+  fi
   # No video on disk => a real failure. Only here does 429 mean "back off".
   if grep -qiE '429|too many requests|rate.?limit|sign in to confirm' "$DL_LOG"; then
     log "rate-limited (429): no video produced, backing off (see status/last_error.txt)"

@@ -258,6 +258,10 @@ while true; do
     log "low disk (${FREE_MB}MB free); pausing downloads"
     sleep "${POLL_SECONDS:-30}"; continue
   fi
+  if [ -n "$JOB" ] && ! cookies_ok; then
+    heartbeat "cookies-expired" "" "YouTube login expired; waiting for a new export in Download"
+    sleep "${POLL_SECONDS:-30}"; continue
+  fi
   if [ -n "$JOB" ] && [ "$NOW" -ge "$COOLDOWN_UNTIL" ] && [ $((NOW - LAST_DL)) -ge "$CUR_GAP" ]; then
     URL="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("url",""))' "$JOB" 2>/dev/null)"
     CHAN="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1])).get("channel",""))' "$JOB" 2>/dev/null)"
@@ -291,6 +295,11 @@ while true; do
         mv "$JOB" "$ROOT/queue/done/" 2>/dev/null
         unset 'JOB_TRIES['"$(basename "$JOB")"']' 2>/dev/null; save_job_tries
         log "clean; gap->${CUR_GAP}s"
+      elif [ "$rc" -eq 12 ]; then
+        # Dead login: the job is fine, so it keeps its place and no try is counted.
+        mark_cookies_dead
+        log "downloads paused until a new cookie export is in Download"
+        ntfy "poco: YouTube login cookies expired. Export new ones to Download/www.youtube.com_cookies.txt; downloads resume by themselves."
       elif [ "$rc" -eq 10 ] || [ "$rc" -eq 11 ]; then
         # No video. DEFAULT ASSUMPTION: this video is the problem, NOT an IP block.
         # Move the job along (the per-job cap handles a persistently bad one). Pause

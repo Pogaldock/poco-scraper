@@ -92,7 +92,34 @@ ntfy() {
 }
 
 # Optional cookies (beats YouTube's bot-check reliably). Gitignored, local only.
-cookies_arg() { [ -f "$RUNNER/cookies.txt" ] && printf -- '--cookies %s' "$RUNNER/cookies.txt"; }
+# MASTER = the file Rowan exports into the phone's Download folder. It is NEVER
+# handed to yt-dlp: yt-dlp rewrites its cookie file after every run, and many runs
+# sharing one file stripped the login cookies and got the session revoked
+# (22 Dec 2026). Every run gets its own throwaway copy instead.
+COOKIE_MASTER="${COOKIE_MASTER:-$HOME/storage/shared/Download/www.youtube.com_cookies.txt}"
+COOKIE_DEAD="$RUNNER/state/cookies_dead"     # holds the master's mtime when YouTube rejected it
+cookies_master() {
+  if [ -f "$COOKIE_MASTER" ]; then echo "$COOKIE_MASTER"
+  elif [ -f "$RUNNER/cookies.txt" ]; then echo "$RUNNER/cookies.txt"; fi
+}
+cookies_arg() {
+  local m c; m="$(cookies_master)"; [ -n "$m" ] || return 0
+  mkdir -p "$WORK/ck"; find "$WORK/ck" -type f -mmin +180 -delete 2>/dev/null
+  c="$WORK/ck/c.$$.$RANDOM.txt"
+  cp -f "$m" "$c" 2>/dev/null && chmod 600 "$c" && printf -- '--cookies %s' "$c"
+}
+# 0 = fine to download. 1 = the current master was rejected by YouTube and no
+# newer file has arrived yet (dropping a new export in Download clears it).
+cookies_ok() {
+  local m d; m="$(cookies_master)"; [ -n "$m" ] || return 0
+  d="$(cat "$COOKIE_DEAD" 2>/dev/null)"; [ -n "$d" ] || return 0
+  if [ "$(stat -c %Y "$m" 2>/dev/null)" != "$d" ]; then rm -f "$COOKIE_DEAD"; log "new cookie file found; downloads resume"; return 0; fi
+  return 1
+}
+mark_cookies_dead() {
+  local m; m="$(cookies_master)"; [ -n "$m" ] || return 0
+  mkdir -p "$RUNNER/state"; stat -c %Y "$m" > "$COOKIE_DEAD"
+}
 
 # Upload a file as an asset on the 'frames' GitHub Release (creating the release
 # once). Echoes the public browser_download_url on success, nothing on failure.
@@ -180,7 +207,7 @@ selftest() {
     fi
     perr="$(tail -3 $WORK/poco_probe_err 2>/dev/null | tr '\n' ' ' | sed 's/[A-Za-z0-9_-]\{24,\}/[REDACTED]/g')"
   fi
-  local cookies="no"; [ -f "$RUNNER/cookies.txt" ] && cookies="yes"
+  local cookies="no"; [ -n "$(cookies_master)" ] && cookies="yes"
   cat > "$ROOT/status/selftest.json" <<EOF
 {
   "ts": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
