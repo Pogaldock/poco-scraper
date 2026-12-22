@@ -1,8 +1,3 @@
-[00:59:42] building frames for IXgOyeU6OAI
-[00:59:48] done IXgOyeU6OAI (frames=94 fps=10, cuts=0, release=yes, audio=yes)
-[00:59:48] clean; gap->12s
-[00:59:57] download start
-[01:00:23] note: 429 on subtitles only; video kept
 [01:00:24] building frames for IV9McJbl6Ds
 [01:00:36] done IV9McJbl6Ds (frames=225 fps=10, cuts=0, release=yes, audio=yes)
 [01:00:36] clean; gap->12s
@@ -58,3 +53,8 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:03:36] [L2] building frames for Hqv2VH6N5l0
 [01:03:43] lane 1: start cand_HcOFfHcm87U
 [01:03:43] [L1] download start
+[01:03:55] [L3] building frames for HgQ2DJ3wk0k
+[01:03:56] lane 4: start cand_HcALMo1drSI
+[01:03:56] [L4] download start
+[01:03:57] [L2] done Hqv2VH6N5l0 (frames=555 fps=10, cuts=0, release=yes, audio=yes)
+[01:03:58] clean; gap->12s
