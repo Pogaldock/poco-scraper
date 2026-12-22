@@ -1,9 +1,3 @@
-[11:24:50] lane 1: start 4YNE7cjWCJM
-[11:24:50] [L1] download start
-[11:24:58] [L2] release: upload failed for 4d9UYKHSVLc.zip
-[11:24:58] [L2] frames: release upload failed for 4d9UYKHSVLc; pack kept in packs_pending/
-[11:24:59] [L2] done 4d9UYKHSVLc (frames=1424 fps=10, cuts=0, release=no, audio=yes)
-[11:25:02] clean; gap->10s
 [11:25:04] [L4] note: 429 on subtitles only; video kept
 [11:25:04] [L4] building frames for 4d5gYRBsMtM
 [11:25:07] lane 2: start 4XQMslkAdz0
@@ -58,3 +52,9 @@
 [11:26:54] [L5] release: upload failed for 4S4tuLLy55M.zip
 [11:26:55] [L5] frames: release upload failed for 4S4tuLLy55M; pack kept in packs_pending/
 [11:26:55] [L5] done 4S4tuLLy55M (frames=883 fps=10, cuts=0, release=no, audio=yes)
+[11:27:00] [L2] release: upload failed for 4RRu-GeKRs8.zip
+[11:27:00] [L2] frames: release upload failed for 4RRu-GeKRs8; pack kept in packs_pending/
+[11:27:00] [L2] done 4RRu-GeKRs8 (frames=527 fps=10, cuts=0, release=no, audio=yes)
+[11:27:00] clean; gap->10s
+[11:27:06] lane 4: start 4MzQnb4AiE0
+[11:27:06] [L4] download start
