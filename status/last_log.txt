@@ -1,17 +1,3 @@
-[13:27:23] [L5] download start
-[13:27:26] clean; gap->10s
-[13:27:30] [L3] release: upload failed for Ex-p3qs-CCo.zip
-[13:27:30] [L3] frames: release upload failed for Ex-p3qs-CCo; pack kept in packs_pending/
-[13:27:30] [L3] done Ex-p3qs-CCo (frames=1219 fps=10, cuts=0, release=no, audio=yes)
-[13:27:31] [L4] release: upload failed for EtaPGYcsrIs.zip
-[13:27:32] [L4] frames: release upload failed for EtaPGYcsrIs; pack kept in packs_pending/
-[13:27:32] [L4] done EtaPGYcsrIs (frames=319 fps=10, cuts=0, release=no, audio=yes)
-[13:27:36] clean; gap->10s
-[13:27:36] clean; gap->10s
-[13:27:40] [L2] building frames for EtWPS27w7vY
-[13:27:42] lane 1: start EsB9m2k75BA
-[13:27:42] [L1] download start
-[13:27:48] [L2] release: upload failed for EtWPS27w7vY.zip
 [13:27:48] [L2] frames: release upload failed for EtWPS27w7vY; pack kept in packs_pending/
 [13:27:48] [L2] done EtWPS27w7vY (frames=346 fps=10, cuts=0, release=no, audio=yes)
 [13:27:49] [L5] building frames for EsNBhaU4gNg
@@ -58,3 +44,17 @@
 [13:29:22] [L5] building frames for EjQIWYhkxi0
 [13:29:28] [L1] building frames for EiBsxJJYE_g
 [13:29:29] lane 3: start EbQF5kShi_s
+[13:29:29] [L3] download start
+[13:29:39] [L2] building frames for EgNHc43z374
+[13:29:40] [L1] release: upload failed for EiBsxJJYE_g.zip
+[13:29:40] [L1] frames: release upload failed for EiBsxJJYE_g; pack kept in packs_pending/
+[13:29:41] [L1] done EiBsxJJYE_g (frames=300 fps=10, cuts=0, release=no, audio=yes)
+[13:29:44] lane 4: start EbHIf7XgmCU
+[13:29:44] [L4] download start
+[13:29:46] [L2] release: upload failed for EgNHc43z374.zip
+[13:29:46] [L2] frames: release upload failed for EgNHc43z374; pack kept in packs_pending/
+[13:29:46] clean; gap->10s
+[13:29:46] [L2] done EgNHc43z374 (frames=111 fps=10, cuts=0, release=no, audio=yes)
+[13:29:48] [L5] release: upload failed for EjQIWYhkxi0.zip
+[13:29:48] [L5] frames: release upload failed for EjQIWYhkxi0; pack kept in packs_pending/
+[13:29:49] [L5] done EjQIWYhkxi0 (frames=1482 fps=10, cuts=0, release=no, audio=yes)
