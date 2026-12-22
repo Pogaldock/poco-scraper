@@ -1,0 +1,40 @@
+{
+  "id": "7pVv8gh5DUs",
+  "title": "Sell the Renewal at Month 2, Not Month 12",
+  "uploader": "Alex Hormozi",
+  "uploader_id": "@AlexHormozi",
+  "channel": "Alex Hormozi",
+  "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+  "duration": 78,
+  "view_count": 5417,
+  "like_count": 153,
+  "comment_count": 6,
+  "upload_date": "20260814",
+  "webpage_url": "https://www.youtube.com/watch?v=7pVv8gh5DUs",
+  "tags": [],
+  "categories": [
+    "Education"
+  ],
+  "description": "There’s a lot of money left on the table by people selling subscriptions instead of bulk.\n\nI’ll buy a year up front in bulk (especially at a discount) instead of a subscription.\n\nBut if I’m only offered a subscription, I might not buy at all. \n\nAnd that’s the opportunity.",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 778,
+  "n_cuts": 0,
+  "frames_asset": "7pVv8gh5DUs.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 7,
+    "video_bytes": 9961845,
+    "dl_mbps": 2.95
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 4730000
+}
