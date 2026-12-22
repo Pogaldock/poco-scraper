@@ -42,7 +42,7 @@
   "frames_asset": "ED51kKJ22OA.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 26,
     "render_s": 4,
@@ -52,5 +52,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 82200
+  "channel_follower_count": 82200,
+  "transcript_lang": "hi"
 }

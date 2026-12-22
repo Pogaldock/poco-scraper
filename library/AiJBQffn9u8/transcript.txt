@@ -1,0 +1,10 @@
+[   0.00] Here's how you get a cool first-person view like this from your DIY micro drone for just 25 bucks.
+[   6.88] You can use it basic camera plus VTX units like this WT05 5.8 GHz 3g all in one cam.
+[  14.72] I've used for all my micro drones. To the ESP fly, it attaches using this cover mount and gets
+[  20.88] powered directly from the 3.7 volt battery. I show how to properly install it in the ESP
+[  26.96] fly tutorial video. You watch the feed as you fly from a 5.8 GHz FPV headset like my fat
+[  34.48] shark scout. Pairing it is easy. Hold down on your headset, scan, or auto search button
+[  40.32] to find the channel the camera is on. And its feed should appear on the display right away.
+[  45.76] Now, let's fly this micro drone in first-person view.
+[  85.01] If you want to build your own ESP32 drone as such with a camera and configured in beta flight,
+[  90.61] then check out my YouTube channel Max Imagination for the tutorial videos.

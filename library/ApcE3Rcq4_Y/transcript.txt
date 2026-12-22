@@ -1,0 +1,12 @@
+[   0.00] I designed an RC Bionic Butterfly that actually flies, and this is how I modeled the parts that
+[   5.84] hold it all together. In Autodesk Fusion, using measurements I took earlier of all the components,
+[  11.36] I modeled them first and then began forming the frame, taking some inspiration for the lightweight
+[  16.40] look from Ctorque's design. It holds the servos facing out on an angle, mounts for the microcontroller
+[  22.72] and buck converter to sit on both sides, a clip for the antenna, and a holder for an ELRS receiver.
+[  28.96] Then I made a servo bumper guard to protect them against impact. Finished off with small slots
+[  34.16] for LEDs and zip ties, added an extendable battery holder, and then modeled the wing roots which
+[  39.92] hold the carbon fiber rods lining up with what's on the wing blueprint sheet. For the PCB version,
+[  45.36] I took measurements of the board in another software and modeled a minimalist frame which integrates
+[  50.56] the slim flight controller as a part of it. The STLs are listed on Culls 3D and to get access to the
+[  56.48] rest of the files and bill of materials, watch my full step-by-step video tutorial on the YouTube
+[  61.68] channel Max Imagination.

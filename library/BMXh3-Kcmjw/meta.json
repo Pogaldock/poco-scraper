@@ -44,7 +44,7 @@
   "frames_asset": "BMXh3-Kcmjw.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 39,
     "render_s": 31,
@@ -54,5 +54,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 21100
+  "channel_follower_count": 21100,
+  "transcript_lang": "en"
 }
