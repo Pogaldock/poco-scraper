@@ -1,0 +1,40 @@
+{
+  "id": "A4aXuLzz1-Q",
+  "title": "In the new economy distribution = freedom",
+  "uploader": "Dan Koe",
+  "uploader_id": "@DanKoeTalks",
+  "channel": "Dan Koe",
+  "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+  "duration": 25,
+  "view_count": 26893,
+  "like_count": 3674,
+  "comment_count": 42,
+  "upload_date": "20221226",
+  "webpage_url": "https://www.youtube.com/watch?v=A4aXuLzz1-Q",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 233,
+  "n_cuts": 0,
+  "frames_asset": "A4aXuLzz1-Q.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 3,
+    "video_bytes": 785157,
+    "dl_mbps": 0.24
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1460000
+}

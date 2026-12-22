@@ -1,0 +1,40 @@
+{
+  "id": "ACfJAXmBCQk",
+  "title": "DJI Mini2 Cinematic 4K   Snoqualmie Washington",
+  "uploader": "Cyberhawk365",
+  "uploader_id": "@cyberhawk365",
+  "channel": "Cyberhawk365",
+  "channel_id": "UCuuV2CRLADOOZzWJrwhoCTw",
+  "duration": 143,
+  "view_count": 221,
+  "like_count": 10,
+  "comment_count": 6,
+  "upload_date": "20210416",
+  "webpage_url": "https://www.youtube.com/watch?v=ACfJAXmBCQk",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "The edge of Snoqualmie forest near North Bend is a beautiful area in Washington State.  It is a short drive from Seattle and a great place to hike.  Enjoy the video in 4K, taken with the DJI Mini 2 drone.",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1430,
+  "n_cuts": 0,
+  "frames_asset": "ACfJAXmBCQk.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 12,
+    "video_bytes": 36611995,
+    "dl_mbps": 10.1
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 98300
+}
