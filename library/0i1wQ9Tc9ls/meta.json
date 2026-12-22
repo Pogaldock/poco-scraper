@@ -1,0 +1,40 @@
+{
+  "id": "0i1wQ9Tc9ls",
+  "title": "FPV Evening Flight",
+  "uploader": "OpenDrone",
+  "uploader_id": "@opendrone",
+  "channel": "OpenDrone",
+  "channel_id": "UCJuc0U-Yqd0rbOBfmNn9Hlw",
+  "duration": 164,
+  "view_count": 149,
+  "like_count": 5,
+  "comment_count": null,
+  "upload_date": "20200214",
+  "webpage_url": "https://www.youtube.com/watch?v=0i1wQ9Tc9ls",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Setup:\niFlight Nazgul5\nFrSky Taranis QX7\nTattu 1300mAh 6s \nFatshark Recon 3",
+  "fps": 60,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1606,
+  "n_cuts": 0,
+  "frames_asset": "0i1wQ9Tc9ls.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 22,
+    "video_bytes": 35773068,
+    "dl_mbps": 9.87
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 31100
+}
