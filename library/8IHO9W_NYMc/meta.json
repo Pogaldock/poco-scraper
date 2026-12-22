@@ -36,10 +36,10 @@
   "video_kept_on_phone": true,
   "transcript_status": "pending",
   "timings": {
-    "download_s": 32,
-    "render_s": 14,
+    "download_s": 36,
+    "render_s": 18,
     "video_bytes": 19587314,
-    "dl_mbps": 4.9
+    "dl_mbps": 4.35
   },
   "most_replayed": null,
   "has_heatmap": false,
