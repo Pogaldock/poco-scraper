@@ -1,0 +1,14 @@
+[   0.00] Okay, so check this out, these are four separate audio tracks that were all recorded from
+[   3.88] a single clip on my Sony FX3.
+[   6.12] So, let me show you a hack that I'm using in my setups, get separate audio for my voice
+[  10.28] and another track for product ASMR.
+[  12.68] This is HolyLun's new LARC M3 microphones.
+[  15.80] One receiver connects up to four transmitters and they all come into the camera as isolated
+[  20.36] tracks.
+[  21.36] Now for this setup I used two of the mics, one placed by the camera and one on my t-shirt.
+[  26.28] That gives me an isolated voice track and a separate track for close-up product audio.
+[  30.36] Both recorded straight to camera giving me complete control of the two tracks.
+[  34.92] You can also give each mic its own voice profile, dial in three levels of AI noise cancellation
+[  40.40] and it all records in 32-bit flow so there's no chance of your audio clipping.
+[  45.72] So comment the word M3 and I'll send you over a link but I'm curious, would you actually
+[  49.92] use these separate audio tracks in your setup?

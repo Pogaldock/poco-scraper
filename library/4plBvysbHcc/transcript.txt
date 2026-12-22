@@ -1,0 +1,14 @@
+[   0.00] Episode 6. Quick release side panel and LED adjustment.
+[   5.28] This demonstration will use the Cineflow 5. Locate the strip groove at the rear of the aircraft.
+[  12.00] Use the back of tweezers to gently pry outward, allowing the entire side panel to slide out.
+[  18.40] The removal process is the same for both left and right side panels.
+[  26.56] First, connect the aircraft to battery. Use a tweezers or a pointed object to press the LED
+[  32.56] control switch on top of the stack. Short press to switch color, while a long press turns the LED off.
+[  44.48] Adjust the color to your preference. Note that the CineLR7 uses the same LED color adjustment method
+[  52.00] as the Cineflow 5. Identify the orientation of the side panel. Insert the front end of the panel
+[  62.82] into the front bracket of the stack. Then push the rear end forward to snap into the aluminum
+[  69.22] stand off at the rear of the aircraft. Press the front part of the side panel near the rear
+[  75.46] of the aircraft until you hear a click, indicating successful installation. The installation process
+[  82.74] is the same for both left and right panels. If the side panel is damaged, it can be replaced
+[  89.38] using the same method. That's all for this video. In the next episode, we'll introduce propeller's
+[  95.94] installation.

@@ -26,7 +26,7 @@
   "frames_asset": "1V11-VN85uw.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 31,
     "render_s": 3,
@@ -36,5 +36,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 18000
+  "channel_follower_count": 18000,
+  "transcript_lang": "en"
 }
