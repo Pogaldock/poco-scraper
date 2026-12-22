@@ -1,0 +1,50 @@
+{
+  "id": "1rZft0l08sc",
+  "title": "DRONE RACER -  Manobras Radicais no Kartódromo",
+  "uploader": "Menino do Drone FPV",
+  "uploader_id": "@meninododronefpv",
+  "channel": "Menino do Drone FPV",
+  "channel_id": "UCc5_NbQCqr_BeP8TrCCY6QQ",
+  "duration": 60,
+  "view_count": 194,
+  "like_count": 3,
+  "comment_count": 3,
+  "upload_date": "20210608",
+  "webpage_url": "https://www.youtube.com/watch?v=1rZft0l08sc",
+  "tags": [
+    "#drone",
+    "#fpv",
+    "corrida",
+    "kart",
+    "ourinhos",
+    "kartodromo",
+    "#racer",
+    "dji fpv",
+    "ourinhos sp"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "Imagens de um treino antes da corrida feitas com um Drone Racer FPV no Kartódromo de Ourinhos SP.\n\n#drone #racer #fpv",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 601,
+  "n_cuts": 0,
+  "frames_asset": "1rZft0l08sc.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 6,
+    "video_bytes": 15929151,
+    "dl_mbps": 4.9
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 2130000
+}
