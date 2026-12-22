@@ -1,0 +1,40 @@
+{
+  "id": "Inx62SfGX7Y",
+  "title": "Steepest hill I’ve probably ever ridden down ⚡️ #mtb #downhill",
+  "uploader": "Sam Reynolds",
+  "uploader_id": "@SamReynolds26",
+  "channel": "Sam Reynolds",
+  "channel_id": "UCMWiyxWqrBPboOgrcy2qauA",
+  "duration": 15,
+  "view_count": 86810,
+  "like_count": 1078,
+  "comment_count": 17,
+  "upload_date": "20260611",
+  "webpage_url": "https://www.youtube.com/watch?v=Inx62SfGX7Y",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 25,
+  "width": 608,
+  "height": 1080,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 150,
+  "n_cuts": 0,
+  "frames_asset": "Inx62SfGX7Y.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Inx62SfGX7Y.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 2,
+    "video_bytes": 1851351,
+    "dl_mbps": 0.62
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 302000
+}
