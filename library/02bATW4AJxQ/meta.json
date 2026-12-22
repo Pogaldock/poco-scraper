@@ -1,0 +1,40 @@
+{
+  "id": "02bATW4AJxQ",
+  "title": "If you can spend 8 hours building someone else’s dream…",
+  "uploader": "Dan Koe",
+  "uploader_id": "@DanKoeTalks",
+  "channel": "Dan Koe",
+  "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+  "duration": 18,
+  "view_count": 27524,
+  "like_count": 3792,
+  "comment_count": 37,
+  "upload_date": "20230111",
+  "webpage_url": "https://www.youtube.com/watch?v=02bATW4AJxQ",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 180,
+  "n_cuts": 0,
+  "frames_asset": "02bATW4AJxQ.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 2,
+    "video_bytes": 635968,
+    "dl_mbps": 0.2
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1460000
+}
