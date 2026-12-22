@@ -1,6 +1,3 @@
-[13:13:00] clean; gap->10s
-[13:13:03] [L1] building frames for CfhbmoSp5bI
-[13:13:11] [L1] release: upload failed for CfhbmoSp5bI.zip
 [13:13:11] [L1] frames: release upload failed for CfhbmoSp5bI; pack kept in packs_pending/
 [13:13:11] lane 3: start CfGC1EuLMfc
 [13:13:11] [L3] download start
@@ -58,3 +55,6 @@
 [13:15:08] [L4] frames: release upload failed for Cch0RxMLw2Y; pack kept in packs_pending/
 [13:15:08] [L4] done Cch0RxMLw2Y (frames=1040 fps=10, cuts=0, release=no, audio=yes)
 [13:15:10] lane 3: start CZD8qawREqs
+[13:15:10] [L3] download start
+[13:15:11] [L2] building frames for CaOkjR3zVcI
+[13:15:13] clean; gap->10s
