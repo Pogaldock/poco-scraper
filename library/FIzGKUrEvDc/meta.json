@@ -1,0 +1,49 @@
+{
+  "id": "FIzGKUrEvDc",
+  "title": "The Awesome Red Line from Windhill Bike park!",
+  "uploader": "Sam Reynolds",
+  "uploader_id": "@SamReynolds26",
+  "channel": "Sam Reynolds",
+  "channel_id": "UCMWiyxWqrBPboOgrcy2qauA",
+  "duration": 87,
+  "view_count": 3979,
+  "like_count": 52,
+  "comment_count": 4,
+  "upload_date": "20180402",
+  "webpage_url": "https://www.youtube.com/watch?v=FIzGKUrEvDc",
+  "tags": [
+    "Windhill",
+    "bikepark",
+    "sam reynolds",
+    "daryl brown",
+    "uk",
+    "bike",
+    "mountainbike",
+    "downhill"
+  ],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Following Daryl Brown down the red at Windhill.\n\nI will start uploading all my GoPro headcams onto this channel from now on, so subscribe to see more awesome trails and lines from around the world!",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 871,
+  "n_cuts": 0,
+  "frames_asset": "FIzGKUrEvDc.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 10,
+    "video_bytes": 24126906,
+    "dl_mbps": 6.89
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 302000
+}
