@@ -1,0 +1,14 @@
+[   0.00] How to know if you have a short on your newly soldered stack.
+[   2.36] Okay, we're going to pull a multimeter,
+[   3.80] and you're going to turn it off to this location.
+[   5.48] Also, make sure these two plugs are at this location as well.
+[   8.04] So basically, what this function does is when your two pins
+[  11.08] are touching together, basically the iron part is touching together,
+[  13.52] it's going to make a sound.
+[  14.32] So basically that indicates a short.
+[  16.60] To test the entire flight controller,
+[  18.00] what we have to do is just basically place these two pins
+[  21.48] on the solder pass that we just made.
+[  23.20] And if there's a beep, then which means no shorts.
+[  25.04] If it meets, then somewhere has a short.
+[  27.04] So simple.
