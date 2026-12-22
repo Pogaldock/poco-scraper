@@ -1,18 +1,3 @@
-[10:09:58] lane 1: start cand_mQpEcH30sSs
-[10:09:58] [L1] download start
-[10:10:03] [L2] release: upload failed for mk46aXSo17U.zip
-[10:10:03] [L2] frames: release upload failed for mk46aXSo17U; pack kept in packs_pending/
-[10:10:03] [L2] done mk46aXSo17U (frames=598 fps=10, cuts=0, release=no, audio=yes)
-[10:10:05] clean; gap->10s
-[10:10:07] [L3] building frames for mabkvA-fs1s
-[10:10:16] lane 2: start cand_mMQrIaR-FK4
-[10:10:16] [L2] download start
-[10:10:20] [L3] release: upload failed for mabkvA-fs1s.zip
-[10:10:20] [L3] frames: release upload failed for mabkvA-fs1s; pack kept in packs_pending/
-[10:10:21] [L3] done mabkvA-fs1s (frames=649 fps=10, cuts=0, release=no, audio=yes)
-[10:10:22] clean; gap->10s
-[10:10:23] [L1] building frames for mQpEcH30sSs
-[10:10:27] [L1] release: upload failed for mQpEcH30sSs.zip
 [10:10:28] [L1] frames: release upload failed for mQpEcH30sSs; pack kept in packs_pending/
 [10:10:28] [L1] done mQpEcH30sSs (frames=95 fps=10, cuts=0, release=no, audio=yes)
 [10:10:30] clean; gap->10s
@@ -58,3 +43,18 @@
 [10:11:59] [L2] download start
 [10:12:01] clean; gap->10s
 [10:12:02] [L3] building frames for xSoDJEzdjpA
+[10:12:10] [L4] note: 429 on subtitles only; video kept
+[10:12:10] [L4] building frames for xRLm9FcLyrs
+[10:12:13] lane 1: start cand_xNHIt_GY6gs
+[10:12:13] [L1] download start
+[10:12:19] [L3] release: upload failed for xSoDJEzdjpA.zip
+[10:12:19] [L3] frames: release upload failed for xSoDJEzdjpA; pack kept in packs_pending/
+[10:12:19] [L3] done xSoDJEzdjpA (frames=854 fps=10, cuts=0, release=no, audio=yes)
+[10:12:20] [L4] release: upload failed for xRLm9FcLyrs.zip
+[10:12:20] [L4] frames: release upload failed for xRLm9FcLyrs; pack kept in packs_pending/
+[10:12:20] [L4] done xRLm9FcLyrs (frames=228 fps=10, cuts=0, release=no, audio=yes)
+[10:12:21] clean; gap->10s
+[10:12:21] clean; gap->10s
+[10:12:26] [L2] building frames for xNneNnocce4
+[10:12:28] lane 3: start cand_xKa1H-XafBw
+[10:12:28] [L3] download start
