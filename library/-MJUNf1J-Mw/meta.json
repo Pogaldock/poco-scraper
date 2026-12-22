@@ -1,0 +1,40 @@
+{
+  "id": "-MJUNf1J-Mw",
+  "title": "Маленька мрія здійснилася 🚙 #єдрон",
+  "uploader": "Є-Дрон",
+  "uploader_id": "@E-Drone",
+  "channel": "Є-Дрон",
+  "channel_id": "UCdSbt-VGxi9NrvyF3RLv4Tg",
+  "duration": 34,
+  "view_count": 10766,
+  "like_count": 487,
+  "comment_count": 64,
+  "upload_date": "20260606",
+  "webpage_url": "https://www.youtube.com/watch?v=-MJUNf1J-Mw",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 342,
+  "n_cuts": 0,
+  "frames_asset": "-MJUNf1J-Mw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 12,
+    "video_bytes": 15329305,
+    "dl_mbps": 4.91
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 131000
+}
