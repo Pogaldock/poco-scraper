@@ -1,0 +1,56 @@
+{
+  "id": "xmZRZeY4lYs",
+  "title": "Order your custom Flight Controller - link in comments ✈ #diyelectronics #jlcpcb #flightcontroller",
+  "uploader": "Max Imagination",
+  "uploader_id": "@MaxImagination",
+  "channel": "Max Imagination",
+  "channel_id": "UCZFZjTtu-8X3H0Ymcy4-uEA",
+  "duration": 98,
+  "view_count": 69920,
+  "like_count": 3438,
+  "comment_count": 50,
+  "upload_date": "20251221",
+  "webpage_url": "https://www.youtube.com/watch?v=xmZRZeY4lYs",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Order your ESP32 Drone custom Flight Controller here: https://jlcpcb.com/?from=MaxImagination",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 921,
+  "n_cuts": 0,
+  "frames_asset": "xmZRZeY4lYs.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 9,
+    "video_bytes": 12345608,
+    "dl_mbps": 3.19
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Modular controller",
+      "end_time": 25
+    },
+    {
+      "start_time": 25,
+      "title": "Custom PCB design",
+      "end_time": 59
+    },
+    {
+      "start_time": 59,
+      "title": "PCB assembly service",
+      "end_time": 98
+    }
+  ],
+  "channel_follower_count": 290000
+}
