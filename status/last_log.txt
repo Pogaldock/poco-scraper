@@ -1,7 +1,3 @@
-[00:16:45] download start
-[00:16:50] rate-limited (429): no video produced, backing off (see status/last_error.txt)
-[00:16:50] no-video (rc=10), only 42 attempts/last-hr: this video's issue, not an IP block; moving on
-[00:16:51] job cand_6WwznPVFloY.json: no-video rc=10 (try 1/5); moved to back of queue
 [00:17:01] download start
 [00:17:06] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [00:17:06] no-video (rc=10), only 43 attempts/last-hr: this video's issue, not an IP block; moving on
@@ -58,3 +54,7 @@
 [00:20:20] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [00:20:21] no-video (rc=10), only 56 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:20:21] job cand_EVl4kZ-TT4s.json: no-video rc=10 (try 1/5); moved to back of queue
+[00:20:30] download start
+[00:20:35] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[00:20:35] no-video (rc=10), only 57 attempts/last-hr: this video's issue, not an IP block; moving on
+[00:20:36] job cand_EQSCzoLS2S0.json: no-video rc=10 (try 1/5); moved to back of queue
