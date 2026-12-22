@@ -1,0 +1,40 @@
+{
+  "id": "39Gp2O0iGpY",
+  "title": "Як далеко полетить WALKSNAIL? #єдрон",
+  "uploader": "Є-Дрон",
+  "uploader_id": "@E-Drone",
+  "channel": "Є-Дрон",
+  "channel_id": "UCdSbt-VGxi9NrvyF3RLv4Tg",
+  "duration": 17,
+  "view_count": 19502,
+  "like_count": 342,
+  "comment_count": 17,
+  "upload_date": "20251004",
+  "webpage_url": "https://www.youtube.com/watch?v=39Gp2O0iGpY",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 170,
+  "n_cuts": 0,
+  "frames_asset": "39Gp2O0iGpY.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 2,
+    "video_bytes": 1729225,
+    "dl_mbps": 0.53
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 131000
+}
