@@ -1,0 +1,42 @@
+{
+  "id": "HROnwRA4NkI",
+  "title": "KAMLOOPS BIKE RANCH!",
+  "uploader": "Sam Reynolds",
+  "uploader_id": "@SamReynolds26",
+  "channel": "Sam Reynolds",
+  "channel_id": "UCMWiyxWqrBPboOgrcy2qauA",
+  "duration": 139,
+  "view_count": 7689,
+  "like_count": 139,
+  "comment_count": 8,
+  "upload_date": "20160524",
+  "webpage_url": "https://www.youtube.com/watch?v=HROnwRA4NkI",
+  "tags": [
+    "sam reynolds kyle jameson fest series mountain bike jumps kamloops bikepark aggys reunion"
+  ],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Sam Reynolds follows Kyle Jameson down the Kamloops Bike ranch slopestyle line at Aggys Reunion 2016",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1390,
+  "n_cuts": 0,
+  "frames_asset": "HROnwRA4NkI.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 41,
+    "render_s": 20,
+    "video_bytes": 41920849,
+    "dl_mbps": 8.18
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 302000
+}
