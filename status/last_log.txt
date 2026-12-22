@@ -1,8 +1,3 @@
-[12:04:06] [L1] release: upload failed for 8GTKUk1Q2c8.zip
-[12:04:06] [L1] frames: release upload failed for 8GTKUk1Q2c8; pack kept in packs_pending/
-[12:04:06] [L1] done 8GTKUk1Q2c8 (frames=223 fps=10, cuts=0, release=no, audio=yes)
-[12:04:08] [L2] release: upload failed for 8IHO9W_NYMc.zip
-[12:04:08] [L2] frames: release upload failed for 8IHO9W_NYMc; pack kept in packs_pending/
 [12:04:08] [L2] done 8IHO9W_NYMc (frames=1738 fps=10, cuts=0, release=no, audio=yes)
 [12:04:08] clean; gap->10s
 [12:04:09] job 8IHO9W_NYMc.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
@@ -58,3 +53,8 @@
 [12:06:18] clean; gap->10s
 [12:06:18] [L4] frames: release upload failed for 866svPMPvOY; pack kept in packs_pending/
 [12:06:18] [L4] done 866svPMPvOY (frames=1267 fps=10, cuts=0, release=no, audio=yes)
+[12:06:29] clean; gap->10s
+[12:06:35] [L2] release: upload failed for 82bmFgx2QW8.zip
+[12:06:35] [L2] frames: release upload failed for 82bmFgx2QW8; pack kept in packs_pending/
+[12:06:35] [L2] done 82bmFgx2QW8 (frames=523 fps=10, cuts=0, release=no, audio=yes)
+[12:06:35] lane 1: start 7uhCROTOW7Y
