@@ -201,7 +201,7 @@ selftest() {
   # feeds the per-IP rate limit. Only probe when SELFTEST_PROBE=1 is set.
   local probe="skipped" perr=""
   if [ "${SELFTEST_PROBE:-0}" = "1" ] && command -v yt-dlp >/dev/null 2>&1; then
-    if yt-dlp --no-warnings --skip-download $(cookies_arg) \
+    if yt-dlp --no-warnings --js-runtimes node --skip-download $(cookies_arg) \
          --print "%(id)s" "https://www.youtube.com/watch?v=jNQXAC9IVRw" \
          >$WORK/poco_probe 2>$WORK/poco_probe_err; then
       probe="ok"
