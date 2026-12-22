@@ -1,0 +1,47 @@
+{
+  "id": "6R9kmUeta6c",
+  "title": "Concrete Killer Crashes",
+  "uploader": "Funk FPV",
+  "uploader_id": "@FunkFPV",
+  "channel": "Funk FPV",
+  "channel_id": "UCq6aGVdOOfUJ42WvMqz3vEQ",
+  "duration": 164,
+  "view_count": 47,
+  "like_count": 3,
+  "comment_count": 3,
+  "upload_date": "20190223",
+  "webpage_url": "https://www.youtube.com/watch?v=6R9kmUeta6c",
+  "tags": [
+    "FPV",
+    "Crash",
+    "Fail",
+    "Drone",
+    "Quad",
+    "RC"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "All the crashes!",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1490,
+  "n_cuts": 0,
+  "frames_asset": "6R9kmUeta6c.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 15,
+    "video_bytes": 39776707,
+    "dl_mbps": 10.61
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 869000
+}
