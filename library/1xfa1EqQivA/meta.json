@@ -1,0 +1,40 @@
+{
+  "id": "1xfa1EqQivA",
+  "title": "GoPros Are Overrated. This Is What O3 Can Do.",
+  "uploader": "Brodie Reed",
+  "uploader_id": "@BrodieReed",
+  "channel": "Brodie Reed",
+  "channel_id": "UCaOiOeTQMYfJGj_n88Mgywg",
+  "duration": 36,
+  "view_count": 169,
+  "like_count": 10,
+  "comment_count": 3,
+  "upload_date": "20230415",
+  "webpage_url": "https://www.youtube.com/watch?v=1xfa1EqQivA",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 355,
+  "n_cuts": 0,
+  "frames_asset": "1xfa1EqQivA.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 5,
+    "video_bytes": 9894294,
+    "dl_mbps": 3.3
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 46500
+}
