@@ -1,0 +1,40 @@
+{
+  "id": "9kasN6-d5dY",
+  "title": "I Tested Disney Wait Times",
+  "uploader": "Jenny Hoyos",
+  "uploader_id": "@JennyHoyos",
+  "channel": "Jenny Hoyos",
+  "channel_id": "UC6YjT1TJaANveVGQ4vl1CIg",
+  "duration": 31,
+  "view_count": 121262,
+  "like_count": 2313,
+  "comment_count": 29,
+  "upload_date": "20261213",
+  "webpage_url": "https://www.youtube.com/watch?v=9kasN6-d5dY",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 314,
+  "n_cuts": 0,
+  "frames_asset": "9kasN6-d5dY.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 4,
+    "video_bytes": 6562480,
+    "dl_mbps": 1.81
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 12400000
+}
