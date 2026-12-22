@@ -1,0 +1,11 @@
+[   0.00] How to Make Doom Run on an Arduino Doom is an early FPS game involving Doom Guys shooting down the oncoming horde of demons
+[   7.12] Enough of you in the comments have asked me to make the game, so here you have it
+[  10.64] Taking an Uno R3 board, a few components, jumper wires and a tiny breadboard will get us started
+[  16.16] The full list of parts for this project with diagrams and code can be found linked in my bio or in the comments
+[  21.44] Let's take the Arduino Uno compatible board and snap in the small breadboard followed by the jumper wires
+[  26.80] Then some push buttons for movement control and firing, a passive buzzer, the 128 by 64 OLED display
+[  33.36] And lastly a one cell battery
+[  35.28] Plugging it all into a PC will program the board with the Doom game code after having to find the necessary eye opens
+[  41.36] The Arduino coded version of Doom seems to be simplified in a number of ways, but it is fun playing it in the form factor all the same
+[  48.24] New to Arduino, try making one of my mini circuits using Electors Arduino Uno beginners kit filled with handy parts in a project book
+[  55.68] Tap the purchase link in the comments below and begin your maker journey, and did you?

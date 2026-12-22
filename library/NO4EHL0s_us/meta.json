@@ -42,7 +42,7 @@
   "frames_asset": "NO4EHL0s_us.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/NO4EHL0s_us.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 27,
     "render_s": 44,
@@ -52,5 +52,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 20200
+  "channel_follower_count": 20200,
+  "transcript_lang": "en"
 }

@@ -69,7 +69,7 @@
   "frames_asset": "KYgfMvbSWHQ.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/KYgfMvbSWHQ.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 40,
     "render_s": 11,
@@ -580,5 +580,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 56200
+  "channel_follower_count": 56200,
+  "transcript_lang": "en"
 }

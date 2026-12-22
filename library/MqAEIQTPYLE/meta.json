@@ -30,7 +30,7 @@
   "frames_asset": "MqAEIQTPYLE.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/MqAEIQTPYLE.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 28,
     "render_s": 6,
@@ -541,5 +541,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 492000
+  "channel_follower_count": 492000,
+  "transcript_lang": "hi"
 }

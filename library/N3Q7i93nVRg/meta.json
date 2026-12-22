@@ -35,7 +35,7 @@
   "frames_asset": "N3Q7i93nVRg.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/N3Q7i93nVRg.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 40,
     "render_s": 15,
@@ -546,5 +546,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 14400
+  "channel_follower_count": 14400,
+  "transcript_lang": ""
 }

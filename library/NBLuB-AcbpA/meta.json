@@ -42,7 +42,7 @@
   "frames_asset": "NBLuB-AcbpA.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/NBLuB-AcbpA.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 28,
     "render_s": 28,
@@ -553,5 +553,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 50000
+  "channel_follower_count": 50000,
+  "transcript_lang": ""
 }

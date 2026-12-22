@@ -52,7 +52,7 @@
   "frames_asset": "Mt0jm5MCM7Q.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Mt0jm5MCM7Q.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 23,
     "render_s": 1,
@@ -62,5 +62,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 10200
+  "channel_follower_count": 10200,
+  "transcript_lang": ""
 }

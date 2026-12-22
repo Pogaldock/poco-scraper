@@ -38,7 +38,7 @@
   "frames_asset": "Fr4IbfmHZ-w.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Fr4IbfmHZ-w.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 38,
     "render_s": 59,
@@ -549,5 +549,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 25300
+  "channel_follower_count": 25300,
+  "transcript_lang": ""
 }

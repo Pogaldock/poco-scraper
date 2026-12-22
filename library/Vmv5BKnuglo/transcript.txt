@@ -1,0 +1,4 @@
+[   0.00] Now before we do anything else, super important, I always reinforce the connector on the DJI-04
+[   5.44] camera.
+[   6.44] Unfortunately DJI went with a pretty fragile plug design here, if you crash, and you will
+[  10.68] crash, any impact can push directly on the board through that connector.

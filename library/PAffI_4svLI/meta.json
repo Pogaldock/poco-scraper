@@ -36,7 +36,7 @@
   "frames_asset": "PAffI_4svLI.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/PAffI_4svLI.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 47,
     "render_s": 13,
@@ -547,5 +547,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 232000
+  "channel_follower_count": 232000,
+  "transcript_lang": "hi"
 }

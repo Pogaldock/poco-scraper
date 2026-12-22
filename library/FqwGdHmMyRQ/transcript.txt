@@ -1,0 +1,15 @@
+[   0.00] So here's how you build an FPV drum.
+[   2.56] First of all, you only assemble your frame.
+[   4.32] I'm using a Kyla 7 by Rush FPV.
+[   6.86] Next up, you want to get your ESC ready, followed by installing the motors onto the frame.
+[  10.68] I'm using the EMAX Eco 28O7s.
+[  13.72] Next up, you want to solder your motors onto the ESC, then install your flight controller,
+[  18.04] making sure the pin wires match up between the flight controller and ESC.
+[  22.68] Next up, you want to install the DJI camera, followed by the Cadux Vista, which is the transvelling
+[  26.96] unit that will transmit the FPV feed, straight to your DJI goggles.
+[  30.76] Next up, we're going to install the receiver, the connect to the controller, followed by
+[  33.84] the GPS.
+[  34.84] I recommend you install a GPS in all your drones, the intend to be flying any distance away
+[  38.92] from you.
+[  39.92] Finally, we're going to install a buzzer, and once that's done, we're going to simply
+[  42.52] screw everything together, on there we have it, the Kyla 7 inch FPV drone.

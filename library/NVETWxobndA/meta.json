@@ -44,7 +44,7 @@
   "frames_asset": "NVETWxobndA.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/NVETWxobndA.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 35,
     "render_s": 68,
@@ -54,5 +54,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 102000
+  "channel_follower_count": 102000,
+  "transcript_lang": "en"
 }

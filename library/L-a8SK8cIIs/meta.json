@@ -26,7 +26,7 @@
   "frames_asset": "L-a8SK8cIIs.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/L-a8SK8cIIs.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 26,
     "render_s": 19,
@@ -537,5 +537,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 14600
+  "channel_follower_count": 14600,
+  "transcript_lang": "hi"
 }

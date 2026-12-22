@@ -26,7 +26,7 @@
   "frames_asset": "Fb-4onCF0gg.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/Fb-4onCF0gg.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 39,
     "render_s": 11,
@@ -537,5 +537,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 176000
+  "channel_follower_count": 176000,
+  "transcript_lang": ""
 }

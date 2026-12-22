@@ -1,0 +1,11 @@
+[   0.00] But if you record with your iPhone and you edit a DaVinci, but your footage looks way off.
+[   7.56] Now the reason for this is because you're recording in HDR, which is fine, looks perfectly
+[  11.52] fine on your phone and on your Mac on your finder.
+[  15.00] But as soon as you put it into DaVinci, the colours are completely changed.
+[  18.52] I found this solution yesterday, I thought I would share it, and this is how you fix it.
+[  22.40] All you have to do is go to FilmicPro.com, download this lock pack, it's completely free,
+[  29.16] and then import that into DaVinci.
+[  31.96] And then just go to your lots, go to FilmicTembit, and then click on FilmicDeheHLGV3, and
+[  41.42] that should fix your iPhone footage and look back to normal again.
+[  44.52] You can thank me for giving this video a like and follow for more drone photography and
+[  48.26] everything in between.
