@@ -1,0 +1,71 @@
+{
+  "id": "jpSixT3wPdI",
+  "title": "Introducing the Tiny Whoop Nano",
+  "uploader": "Tiny Whoop",
+  "uploader_id": "@TinyWhoop",
+  "channel": "Tiny Whoop",
+  "channel_id": "UCim5VuuSlWP_mTHcq7nvW0A",
+  "duration": 173,
+  "view_count": 42114,
+  "like_count": 675,
+  "comment_count": 114,
+  "upload_date": "20190406",
+  "webpage_url": "https://www.youtube.com/watch?v=jpSixT3wPdI",
+  "tags": [
+    "Team BIG WHOOP",
+    "Tiny Whoop",
+    "Jesse Perkins",
+    "Jesse P",
+    "snowball tree",
+    "snow",
+    "ball",
+    "tree",
+    "inductrix"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "The Tiny Whoop Nano is here!!\nhttps://www.tinywhoop.com/collections/quads",
+  "fps": 60,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1690,
+  "n_cuts": 0,
+  "frames_asset": "jpSixT3wPdI.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 38,
+    "render_s": 29,
+    "video_bytes": 71701209,
+    "dl_mbps": 15.09
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Intro",
+      "end_time": 15
+    },
+    {
+      "start_time": 15,
+      "title": "What Nano is",
+      "end_time": 30
+    },
+    {
+      "start_time": 30,
+      "title": "Specs",
+      "end_time": 75
+    },
+    {
+      "start_time": 75,
+      "title": "Outro",
+      "end_time": 173
+    }
+  ],
+  "channel_follower_count": 20200
+}

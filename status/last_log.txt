@@ -1,16 +1,3 @@
-[09:37:22] lane 3: start cand_kNfznGQU39c
-[09:37:22] [L3] download start
-[09:37:27] [L1] done k_xgdUNUlBU (frames=215 fps=10, cuts=0, release=yes, audio=yes)
-[09:37:29] clean; gap->10s
-[09:37:35] [L2] building frames for kSsHWd2WIsY
-[09:37:41] lane 1: start cand_kLf6FPZ55jU
-[09:37:41] [L1] download start
-[09:37:47] [L2] done kSsHWd2WIsY (frames=742 fps=10, cuts=0, release=yes, audio=yes)
-[09:37:51] clean; gap->10s
-[09:37:52] [L3] note: 429 on subtitles only; video kept
-[09:37:52] [L3] building frames for kNfznGQU39c
-[09:37:57] lane 2: start cand_kGLwSNplpHc
-[09:37:57] [L2] download start
 [09:38:04] [L1] building frames for kLf6FPZ55jU
 [09:38:10] lane 4: start cand_kFOT6c9SHDQ
 [09:38:10] [L4] download start
@@ -58,3 +45,16 @@
 [09:40:02] clean; gap->10s
 [09:40:08] lane 3: start cand_j_3nI6E1vBQ
 [09:40:08] [L3] download start
+[09:40:12] [L1] building frames for jpSixT3wPdI
+[09:40:16] [L2] building frames for jiOZbk00AJc
+[09:40:22] lane 4: start cand_jVJpnDCCzic
+[09:40:22] [L4] download start
+[09:40:23] [L2] release: upload failed for jiOZbk00AJc.zip
+[09:40:23] [L2] frames: release upload failed for jiOZbk00AJc; pack kept in packs_pending/
+[09:40:23] [L2] done jiOZbk00AJc (frames=118 fps=10, cuts=0, release=no, audio=yes)
+[09:40:25] clean; gap->10s
+[09:40:36] lane 2: start cand_jU9o9tWdcNc
+[09:40:36] [L2] download start
+[09:40:39] [L3] building frames for j_3nI6E1vBQ
+[09:40:47] lane 5: start cand_jJ7ryBoegI8
+[09:40:47] [L5] download start

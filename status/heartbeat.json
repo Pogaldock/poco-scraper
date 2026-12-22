@@ -1,16 +1,16 @@
 {
-  "ts": "2026-12-22T09:40:09Z",
+  "ts": "2026-12-22T09:40:48Z",
   "state": "downloading",
   "current_video_id": "",
-  "queue_depth": 2940,
+  "queue_depth": 2937,
   "last_error": "",
-  "disk_free_mb": 72185,
+  "disk_free_mb": 71848,
   "rate_gap_s": 10,
-  "mem_avail_mb": 2917,
+  "mem_avail_mb": 2719,
   "load1": "0",
-  "child_procs": 11,
-  "lanes_active": 3,
+  "child_procs": 13,
+  "lanes_active": 5,
   "lanes_max": 5,
-  "attempts_last_hr": 227,
+  "attempts_last_hr": 228,
   "runner_version": "1"
 }
