@@ -1,7 +1,3 @@
-[00:37:53] job cand_KG9v_PtqdhE.json: no-video rc=10 (try 1/5); moved to back of queue
-[00:38:02] download start
-[00:38:08] rate-limited (429): no video produced, backing off (see status/last_error.txt)
-[00:38:08] no-video (rc=10), only 122 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:38:08] job cand_K4TPx3niBZU.json: no-video rc=10 (try 1/5); moved to back of queue
 [00:38:17] download start
 [00:38:23] rate-limited (429): no video produced, backing off (see status/last_error.txt)
@@ -58,3 +54,7 @@
 [00:48:12] building frames for Jcc51OvHckE
 [00:48:19] done Jcc51OvHckE (frames=113 fps=10, cuts=0, release=yes, audio=yes)
 [00:48:19] clean; gap->12s
+[00:48:28] download start
+[00:48:55] building frames for JXBGO1EQ0-s
+[00:49:03] done JXBGO1EQ0-s (frames=199 fps=10, cuts=0, release=yes, audio=yes)
+[00:49:03] clean; gap->12s
