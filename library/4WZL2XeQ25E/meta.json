@@ -1,0 +1,40 @@
+{
+  "id": "4WZL2XeQ25E",
+  "title": "By the Time You Achieve Your Goal, It Already Feels Small",
+  "uploader": "Alex Hormozi",
+  "uploader_id": "@AlexHormozi",
+  "channel": "Alex Hormozi",
+  "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+  "duration": 69,
+  "view_count": 7017,
+  "like_count": 422,
+  "comment_count": 11,
+  "upload_date": "20260806",
+  "webpage_url": "https://www.youtube.com/watch?v=4WZL2XeQ25E",
+  "tags": [],
+  "categories": [
+    "Education"
+  ],
+  "description": "Figure out what you want. \nIgnore the opinions of others. \nDo so much work it would be unreasonable that you fail.\nRealize it never mattered to begin with.\nHelp others once you get there.",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 693,
+  "n_cuts": 0,
+  "frames_asset": "4WZL2XeQ25E.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 10,
+    "video_bytes": 13584591,
+    "dl_mbps": 3.51
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 4730000
+}
