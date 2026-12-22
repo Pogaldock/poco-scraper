@@ -1,5 +1,3 @@
-[13:52:07] clean; gap->10s
-[13:52:17] [L3] building frames for GOPc_R8bm-k
 [13:52:19] lane 2: start GM2os6hoUhg
 [13:52:19] [L2] download start
 [13:52:30] lane 4: start GJslHQr2RkY
@@ -58,3 +56,5 @@
 [13:54:32] [L2] release: upload failed for JiKumz21Sl8.zip
 [13:54:32] [L2] frames: release upload failed for JiKumz21Sl8; pack kept in packs_pending/
 [13:54:32] [L2] done JiKumz21Sl8 (frames=450 fps=10, cuts=0, release=no, audio=yes)
+[13:54:38] clean; gap->10s
+[13:54:45] lane 2: start JXrjtJ7k7Ms
