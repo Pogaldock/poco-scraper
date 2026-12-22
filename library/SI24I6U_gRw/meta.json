@@ -1,0 +1,48 @@
+{
+  "id": "SI24I6U_gRw",
+  "title": "AIR 65II VS AIR 75II 👀",
+  "uploader": "Alec Searle",
+  "uploader_id": "@alec_searle",
+  "channel": "Alec Searle",
+  "channel_id": "UCiMs_UjXQ49N9G-Sa7bOBqQ",
+  "duration": 28,
+  "view_count": 51861,
+  "like_count": 817,
+  "comment_count": 42,
+  "upload_date": "20260523",
+  "webpage_url": "https://www.youtube.com/watch?v=SI24I6U_gRw",
+  "tags": [
+    "Air65",
+    "Air75",
+    "BetaFPV",
+    "tinywhoop",
+    "Air65ii",
+    "Air75ii",
+    "air65 vs Air75"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "After flying the Air65 for ~2 months and recently adding the Air75 to the fleet, I put them head-to-head.\n\nIf you’re trying to figure out which one to buy, hopefully this helps 🙌\n\nFull comparison on YouTube 🚁\n\n#fpv #fpvbeginner #air65ii #air75ii #betafpv",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 260,
+  "n_cuts": 0,
+  "frames_asset": "SI24I6U_gRw.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/SI24I6U_gRw.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 3,
+    "video_bytes": 3907008,
+    "dl_mbps": 1.2
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 15500
+}
