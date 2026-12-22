@@ -13,7 +13,7 @@ LOCK_BASE="$HOME/.poco-locks"
 say(){ printf '\n\033[1;36m== %s\033[0m\n' "$*"; }
 
 if [ "${1:-}" = "status" ]; then   # poco status: look, don't touch
-  echo "runner processes: $(pgrep -f 'runner/run.sh' | wc -l) (2 = healthy)"
+  echo "runner processes: $(pgrep -f 'runner/run.sh' | wc -l) (2 or more = running; each busy lane adds 1)"
   cat status/heartbeat.json 2>/dev/null | grep -E '"(ts|state|queue_depth|child_procs)"'
   tail -n 6 "$(ls -1t logs/run-*.log 2>/dev/null | head -1)" 2>/dev/null
   exit 0

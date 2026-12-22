@@ -54,7 +54,7 @@ if [ -z "$VID_FILE" ]; then
   # throwaway side-probe (which keep breaking, e.g. /tmp does not exist on Termux).
   { echo "# $URL @ $(date -u +%FT%TZ)  [$(yt-dlp --version 2>/dev/null)]";
     sed -e 's/[A-Za-z0-9_-]\{24,\}/[REDACTED]/g' "$DL_LOG" | tail -45; } \
-    > "$ROOT/status/last_error.txt" 2>/dev/null
+    > "${POCO_PUB:-$ROOT/status}/last_error.txt" 2>/dev/null
   # A wall-clock timeout kill (exit 124) is transient -> keep the job and retry.
   if [ "${DLRC:-0}" -eq 124 ]; then
     log "download timed out (>${DL_TIMEOUT:-1200}s); keeping job queued to retry"
@@ -104,7 +104,9 @@ json.dump(keep, open("meta_out/meta.json","w"), ensure_ascii=False, indent=2)
 PY
 )"
 [ -z "$VID_ID" ] && VID_ID="vid_$(date -u +%s)"
-LIBDIR="$ROOT/library/$VID_ID"; mkdir -p "$LIBDIR"
+# Lane mode (POCO_PUB set): results are built in the lane's own scratch dir and the
+# coordinator moves them into library/ when the lane ends (git never sees a half-write).
+LIBDIR="${POCO_PUB:+$POCO_PUB/library}"; LIBDIR="${LIBDIR:-$ROOT/library}/$VID_ID"; mkdir -p "$LIBDIR"
 [ -f meta_out/meta.json ] && cp meta_out/meta.json "$LIBDIR/meta.json"
 # Keep the inline captions if yt-dlp grabbed them (bonus; whisper is the real
 # transcript). A subtitle miss was already downgraded to a warning by --ignore-errors.

@@ -13,7 +13,9 @@ set -o pipefail
 export GIT_TERMINAL_PROMPT=0 GIT_EDITOR=true GIT_PAGER=cat GIT_ASKPASS=true
 export DEBIAN_FRONTEND=noninteractive
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+# Lanes run a SNAPSHOT copy of the code (so a git pull can never change a script
+# while bash is executing it); they pass the real repo root in POCO_ROOT.
+ROOT="${POCO_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
 RUNNER="$ROOT/runner"
 WORK="$ROOT/work"            # scratch, gitignored
 mkdir -p "$WORK" "$ROOT/logs" "$ROOT/status" "$ROOT/library" \
@@ -31,7 +33,7 @@ LOGFILE="$ROOT/logs/run-$(date -u +%Y%m%d).log"
 
 log() {
   # Never log tokens or Drive paths. Callers pass sanitized messages only.
-  local msg="[$(date -u +%H:%M:%S)] $*"
+  local msg="[$(date -u +%H:%M:%S)]${POCO_LANE:+ [L$POCO_LANE]} $*"
   echo "$msg" | tee -a "$LOGFILE" >&2
 }
 
@@ -55,6 +57,8 @@ ping_healthcheck() {
 }
 
 heartbeat() {
+  # Lanes never write into the git-tracked tree; only the coordinator publishes.
+  [ -n "${POCO_LANE:-}" ] && return 0
   local state="$1" vid="${2:-}" err="${3:-}"
   local qd; qd=$(find "$ROOT/queue" -maxdepth 1 -name '*.json' 2>/dev/null | wc -l | tr -d ' ')
   local disk; disk=$(df -Pk "$ROOT" 2>/dev/null | awk 'NR==2{print int($4/1024)}')
@@ -79,6 +83,9 @@ heartbeat() {
   "mem_avail_mb": ${mem_avail:-0},
   "load1": "${load1:-0}",
   "child_procs": ${child_procs:-0},
+  "lanes_active": ${LANES_ACTIVE:-0},
+  "lanes_max": ${MAX_LANES:-1},
+  "attempts_last_hr": ${ATTEMPTS_HR:-0},
   "runner_version": "1"
 }
 EOF
@@ -233,7 +240,9 @@ stage_and_commit() {
   # status covers heartbeat.json + last_log.txt; library = artifacts;
   # queue/commands cover new items, consumption, done/ and out/.
   # NOTE: logs/ is intentionally NOT added (live log is gitignored).
-  git add -- status library queue commands adhoc 2>/dev/null
+  # Only paths that exist: one missing folder makes git refuse the WHOLE add
+  # (found in the lanes simulation, 22 Dec 2026).
+  git add -A -- $(ls -d status library queue commands adhoc 2>/dev/null) 2>/dev/null
   if ! git diff --cached --quiet; then
     git -c user.name="$GIT_USER_NAME" -c user.email="$GIT_USER_EMAIL" \
         commit -q -m "runner: update $(date -u +%H:%M:%SZ)" 2>>"$LOGFILE"
