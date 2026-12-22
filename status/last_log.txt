@@ -1,60 +1,7 @@
-Aborting
-fatal: Cannot fast-forward your working tree.
-After making sure that you saved anything precious from
-$ git diff be07528a92f6def8691615e3469c84f09f03f738
-output, run
-$ git reset --hard
-to recover.
-[23:49:13] pull failed/timed out; aborting any rebase, will retry next cycle
-[23:49:14] runner code updated; reloading
-[23:49:15] runner starting (v1, single-instance)
-[23:49:15] updating yt-dlp (pip -U --pre yt-dlp[default])
-[23:49:15] runner code updated; reloading
-[23:49:16] duplicate runner loop (pid 27681) found loop 18409 already working; stopping this one
-Requirement already satisfied: charset_normalizer<4,>=2 in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from requests<3,>=2.32.2->yt-dlp[default]) (3.5.3)
-Requirement already satisfied: idna<4,>=2.5 in /data/data/com.termux/files/usr/lib/python3.14/site-packages (from requests<3,>=2.32.2->yt-dlp[default]) (3.22)
-[23:49:18] selftest: deps_ok=1 youtube=skipped cookies=yes
-[23:49:24] download start
-[23:49:40] building frames for 8SmSJUDf0iY
-[23:49:48] done 8SmSJUDf0iY (frames=142 fps=10, cuts=10, release=yes, audio=yes)
-[23:49:48] clean; gap->12s
-[23:50:25] download start
-[23:50:43] building frames for 8S4lGifP9c0
-[23:50:51] done 8S4lGifP9c0 (frames=158 fps=10, cuts=1, release=yes, audio=yes)
-[23:50:52] clean; gap->12s
-[23:51:29] download start
-[23:51:52] building frames for 8QIQHvJDcD4
-[23:53:29] done 8QIQHvJDcD4 (frames=1321 fps=10, cuts=2944, release=yes, audio=yes)
-[23:53:29] clean; gap->12s
-[23:54:21] download start
-[23:54:39] building frames for 8LFwHrHZHR0
-[vost#1:0/mjpeg @ 0xb40000754d681a00] [enc:mjpeg @ 0xb40000754d66e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb40000754d681a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb40000754d681a00] Terminating thread with error: Invalid argument
-[out#1/image2 @ 0xb40000754d61b780] Nothing was written into output file, because at least one of its streams received no packets.
-[23:54:46] single-decode ffmpeg pass failed/timed out for 8LFwHrHZHR0
-[23:55:00] done 8LFwHrHZHR0 (frames=563 fps=10, cuts=0, release=yes, audio=yes)
-[23:55:00] clean; gap->12s
-[23:55:37] download start
-[23:55:58] building frames for 8Ipt4h2KDg8
-[vost#1:0/mjpeg @ 0xb4000076b9081a00] [enc:mjpeg @ 0xb4000076b906e1e0] Could not open encoder before EOF
-[vost#1:0/mjpeg @ 0xb4000076b9081a00] Task finished with error: Invalid argument
-[vost#1:0/mjpeg @ 0xb4000076b9081a00] Terminating thread with error: Invalid argument
-[out#1/image2 @ 0xb4000076b901b780] Nothing was written into output file, because at least one of its streams received no packets.
-[23:56:00] single-decode ffmpeg pass failed/timed out for 8Ipt4h2KDg8
-[23:56:07] done 8Ipt4h2KDg8 (frames=192 fps=10, cuts=0, release=yes, audio=yes)
-[23:56:07] clean; gap->12s
-[23:56:44] download start
-[23:57:01] building frames for 8GQsh056S74
-[23:57:15] done 8GQsh056S74 (frames=278 fps=10, cuts=28, release=yes, audio=yes)
-[23:57:15] clean; gap->12s
-[23:57:52] runner code updated; reloading
-[23:57:54] runner starting (v1, single-instance)
-[23:57:55] selftest: deps_ok=1 youtube=skipped cookies=yes
-[23:58:01] download start
-[23:58:18] building frames for 887gCu0QNO8
-[23:58:30] done 887gCu0QNO8 (frames=411 fps=10, cuts=0, release=yes, audio=yes)
-[23:58:30] clean; gap->12s
-[23:59:07] running command: proc_diag
-[00:00:51] clean; gap->12s
-[00:01:52] clean; gap->12s
+[00:00:03] download start
+[00:00:22] building frames for 87JJ7WkRpLc
+[00:00:51] done 87JJ7WkRpLc (frames=451 fps=10, cuts=0, release=yes, audio=yes)
+[00:01:29] download start
+[00:01:44] building frames for 8-O3ywzwGZM
+[00:01:51] done 8-O3ywzwGZM (frames=92 fps=10, cuts=0, release=yes, audio=yes)
+[00:02:30] runner starting (v1, single-instance)
