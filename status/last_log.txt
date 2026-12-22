@@ -1,8 +1,3 @@
- ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at 6f41c5c2703e7023e4a3346ac54d50e19552b6f3 but expected 1b3412169c47d3927c4d43813f3f4c7d97c87852)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]          main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 hint: Updates were rejected because the remote contains work that you do not
 hint: have locally. This is usually caused by another repository pushing to
 hint: the same ref. If you want to integrate the remote changes, use
@@ -58,3 +53,8 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:52:19] lane 2: start GM2os6hoUhg
 [13:52:19] [L2] download start
 [13:52:30] lane 4: start GJslHQr2RkY
+[13:52:31] [L4] download start
+[13:52:32] [L3] release: upload failed for GOPc_R8bm-k.zip
+[13:52:32] [L3] frames: release upload failed for GOPc_R8bm-k; pack kept in packs_pending/
+[13:52:32] [L3] done GOPc_R8bm-k (frames=1161 fps=10, cuts=0, release=no, audio=yes)
+[13:52:33] clean; gap->10s
