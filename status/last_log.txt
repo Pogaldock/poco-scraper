@@ -1,14 +1,3 @@
-[10:35:19] [L2] release: upload failed for z5ei1L6YE9g.zip
-[10:35:19] [L2] frames: release upload failed for z5ei1L6YE9g; pack kept in packs_pending/
-[10:35:19] [L2] done z5ei1L6YE9g (frames=222 fps=10, cuts=0, release=no, audio=yes)
-[10:35:22] clean; gap->10s
-[10:35:24] lane 1: start cand_ysyDtlWAqW8
-[10:35:24] [L1] download start
-[10:35:27] [L3] note: 429 on subtitles only; video kept
-[10:35:27] [L3] building frames for z0Ff21W5AQg
-[10:35:37] lane 2: start cand_ykoNC04JrZE
-[10:35:37] [L2] download start
-[10:35:39] [L3] release: upload failed for z0Ff21W5AQg.zip
 [10:35:39] [L3] frames: release upload failed for z0Ff21W5AQg; pack kept in packs_pending/
 [10:35:39] [L3] done z0Ff21W5AQg (frames=598 fps=10, cuts=0, release=no, audio=yes)
 [10:35:40] clean; gap->10s
@@ -58,3 +47,14 @@
 [10:37:08] [L3] building frames for yOspDGetzjc
 [10:37:20] lane 4: start cand_y5XWhYLzysQ
 [10:37:20] [L4] download start
+[10:37:21] [L1] building frames for yH5trNMN9vM
+[10:37:25] [L3] release: upload failed for yOspDGetzjc.zip
+[10:37:26] [L3] frames: release upload failed for yOspDGetzjc; pack kept in packs_pending/
+[10:37:26] [L3] done yOspDGetzjc (frames=1193 fps=10, cuts=0, release=no, audio=yes)
+[10:37:28] [L1] release: upload failed for yH5trNMN9vM.zip
+[10:37:28] [L1] frames: release upload failed for yH5trNMN9vM; pack kept in packs_pending/
+[10:37:28] [L1] done yH5trNMN9vM (frames=218 fps=10, cuts=0, release=no, audio=yes)
+[10:37:32] clean; gap->10s
+[10:37:32] clean; gap->10s
+[10:37:34] lane 1: start cand_y1jHaEYLJFo
+[10:37:34] [L1] download start
