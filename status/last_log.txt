@@ -1,9 +1,3 @@
-[13:50:22] [L2] download start
-[13:50:25] clean; gap->10s
-[13:50:31] [L5] release: upload failed for GZTO7odrebw.zip
-[13:50:31] [L5] frames: release upload failed for GZTO7odrebw; pack kept in packs_pending/
-[13:50:31] [L5] done GZTO7odrebw (frames=362 fps=10, cuts=0, release=no, audio=yes)
-To https://github.com/Pogaldock/poco-scraper.git
  ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at 6f41c5c2703e7023e4a3346ac54d50e19552b6f3 but expected 1b3412169c47d3927c4d43813f3f4c7d97c87852)
 error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
 To https://github.com/Pogaldock/poco-scraper.git
@@ -58,3 +52,9 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:52:03] [L4] frames: release upload failed for GR-HXq9DksY; pack kept in packs_pending/
 [13:52:03] [L4] done GR-HXq9DksY (frames=80 fps=10, cuts=0, release=no, audio=yes)
 [13:52:04] lane 1: start GMr-hZhrptg
+[13:52:04] [L1] download start
+[13:52:07] clean; gap->10s
+[13:52:17] [L3] building frames for GOPc_R8bm-k
+[13:52:19] lane 2: start GM2os6hoUhg
+[13:52:19] [L2] download start
+[13:52:30] lane 4: start GJslHQr2RkY
