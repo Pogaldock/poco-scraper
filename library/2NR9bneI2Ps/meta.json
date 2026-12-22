@@ -1,0 +1,47 @@
+{
+  "id": "2NR9bneI2Ps",
+  "title": "RAG - Muse cover \"Hypermusic\"",
+  "uploader": "Mr Steele",
+  "uploader_id": "@MrSteeleFPV",
+  "channel": "Mr Steele",
+  "channel_id": "UCQEqPV0AwJ6mQYLmSO0rcNA",
+  "duration": 166,
+  "view_count": 2140,
+  "like_count": 49,
+  "comment_count": 5,
+  "upload_date": "20110501",
+  "webpage_url": "https://www.youtube.com/watch?v=2NR9bneI2Ps",
+  "tags": [
+    "Muse",
+    "Music",
+    "Rock",
+    "Fuzz",
+    "Alternative",
+    "Cover"
+  ],
+  "categories": [
+    "Music"
+  ],
+  "description": "My band playing Hypermusic by Muse.\n4/30/2011 at the Vinyl in Atlanta",
+  "fps": 30,
+  "width": 568,
+  "height": 320,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1662,
+  "n_cuts": 0,
+  "frames_asset": "2NR9bneI2Ps.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 19,
+    "render_s": 13,
+    "video_bytes": 7888587,
+    "dl_mbps": 3.32
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 562000
+}
