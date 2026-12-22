@@ -1,0 +1,40 @@
+{
+  "id": "FIg8cI5DSVE",
+  "title": "4x4 Typhoon RC Car",
+  "uploader": "Goofy Fpv",
+  "uploader_id": "@GoofyFpv",
+  "channel": "Goofy Fpv",
+  "channel_id": "UCZb0UzvGHsBaSLDOcqbMnFQ",
+  "duration": 49,
+  "view_count": 978,
+  "like_count": 16,
+  "comment_count": 1,
+  "upload_date": "20240812",
+  "webpage_url": "https://www.youtube.com/watch?v=FIg8cI5DSVE",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 20,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 489,
+  "n_cuts": 0,
+  "frames_asset": "FIg8cI5DSVE.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 6,
+    "video_bytes": 14654784,
+    "dl_mbps": 3.91
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 57100
+}
