@@ -11,3 +11,7 @@
 [00:03:46] building frames for 7o_e76MZlQ0
 [00:03:57] done 7o_e76MZlQ0 (frames=363 fps=10, cuts=0, release=yes, audio=yes)
 [00:03:57] clean; gap->12s
+[00:04:18] download start
+[00:04:40] building frames for 7jjcCKjCe1s
+[00:05:37] done 7jjcCKjCe1s (frames=1018 fps=10, cuts=0, release=yes, audio=yes)
+[00:05:37] clean; gap->12s
