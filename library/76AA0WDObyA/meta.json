@@ -1,0 +1,40 @@
+{
+  "id": "76AA0WDObyA",
+  "title": "Rotor Riot Atlanta Tease",
+  "uploader": "Mr Steele",
+  "uploader_id": "@MrSteeleFPV",
+  "channel": "Mr Steele",
+  "channel_id": "UCQEqPV0AwJ6mQYLmSO0rcNA",
+  "duration": 23,
+  "view_count": 11634,
+  "like_count": 206,
+  "comment_count": 37,
+  "upload_date": "20151229",
+  "webpage_url": "https://www.youtube.com/watch?v=76AA0WDObyA",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Filming this show is beyond fun",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 208,
+  "n_cuts": 0,
+  "frames_asset": "76AA0WDObyA.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 2,
+    "video_bytes": 6093222,
+    "dl_mbps": 1.95
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 562000
+}
