@@ -1,19 +1,3 @@
-[09:40:23] [L2] release: upload failed for jiOZbk00AJc.zip
-[09:40:23] [L2] frames: release upload failed for jiOZbk00AJc; pack kept in packs_pending/
-[09:40:23] [L2] done jiOZbk00AJc (frames=118 fps=10, cuts=0, release=no, audio=yes)
-[09:40:25] clean; gap->10s
-[09:40:36] lane 2: start cand_jU9o9tWdcNc
-[09:40:36] [L2] download start
-[09:40:39] [L3] building frames for j_3nI6E1vBQ
-[09:40:47] lane 5: start cand_jJ7ryBoegI8
-[09:40:47] [L5] download start
-[09:40:49] [L1] release: upload failed for jpSixT3wPdI.zip
-[09:40:49] [L3] release: upload failed for j_3nI6E1vBQ.zip
-[09:40:49] [L1] frames: release upload failed for jpSixT3wPdI; pack kept in packs_pending/
-[09:40:49] [L3] frames: release upload failed for j_3nI6E1vBQ; pack kept in packs_pending/
-[09:40:50] [L1] done jpSixT3wPdI (frames=1690 fps=10, cuts=0, release=no, audio=yes)
-[09:40:50] [L3] done j_3nI6E1vBQ (frames=468 fps=10, cuts=0, release=no, audio=yes)
-[09:40:50] clean; gap->10s
 [09:40:50] [L4] building frames for jVJpnDCCzic
 [09:40:50] clean; gap->10s
 [09:41:02] [L4] release: upload failed for jVJpnDCCzic.zip
@@ -58,3 +42,19 @@
 [09:42:18] clean; gap->10s
 [09:42:21] [L2] building frames for irzkkmlMNqA
 [09:42:25] lane 3: start cand_iqnfOpJZW9E
+[09:42:25] [L3] download start
+[09:42:30] [L2] release: upload failed for irzkkmlMNqA.zip
+[09:42:31] [L2] frames: release upload failed for irzkkmlMNqA; pack kept in packs_pending/
+[09:42:31] [L2] done irzkkmlMNqA (frames=463 fps=10, cuts=0, release=no, audio=yes)
+[09:42:32] clean; gap->10s
+[09:42:38] [L1] note: 429 on subtitles only; video kept
+[09:42:38] [L1] building frames for iqqjhHifOZw
+[09:42:43] lane 2: start cand_ipm_OZlOtKk
+[09:42:43] [L2] download start
+[09:42:52] [L1] release: upload failed for iqqjhHifOZw.zip
+[09:42:52] [L1] frames: release upload failed for iqqjhHifOZw; pack kept in packs_pending/
+[09:42:52] [L1] done iqqjhHifOZw (frames=600 fps=10, cuts=0, release=no, audio=yes)
+[09:42:54] [L3] note: 429 on subtitles only; video kept
+[09:42:54] [L3] building frames for iqnfOpJZW9E
+[09:42:54] lane 4: start cand_ipeXRtl-I1A
+[09:42:55] [L4] download start

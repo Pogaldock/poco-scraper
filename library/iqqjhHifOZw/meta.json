@@ -1,0 +1,66 @@
+{
+  "id": "iqqjhHifOZw",
+  "title": "Opinión sobre #helices #toroidales #donutprop tras 4 meses de uso #drone #fpv #fpvdrone #dronevideo",
+  "uploader": "FPV COMPETICION - DRONES",
+  "uploader_id": "@FPV-Drones",
+  "channel": "FPV COMPETICION - DRONES",
+  "channel_id": "UCMf2ohoBrB1pgErsMa21SKg",
+  "duration": 60,
+  "view_count": 45490,
+  "like_count": 1124,
+  "comment_count": 6,
+  "upload_date": "20231208",
+  "webpage_url": "https://www.youtube.com/watch?v=iqqjhHifOZw",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 25,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 600,
+  "n_cuts": 0,
+  "frames_asset": "iqqjhHifOZw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 7,
+    "video_bytes": 18454042,
+    "dl_mbps": 5.47
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Inicio",
+      "end_time": 20
+    },
+    {
+      "start_time": 20,
+      "title": "Batería",
+      "end_time": 30
+    },
+    {
+      "start_time": 30,
+      "title": "Sonido",
+      "end_time": 40
+    },
+    {
+      "start_time": 40,
+      "title": "Comparación",
+      "end_time": 50
+    },
+    {
+      "start_time": 50,
+      "title": "Despedida",
+      "end_time": 60
+    }
+  ],
+  "channel_follower_count": 39400
+}
