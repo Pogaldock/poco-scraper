@@ -1,4 +1,3 @@
-[09:59:53] [L1] download start
 [09:59:58] [L2] release: upload failed for oz0h9Q1o8W8.zip
 [09:59:58] [L2] frames: release upload failed for oz0h9Q1o8W8; pack kept in packs_pending/
 [09:59:58] [L2] done oz0h9Q1o8W8 (frames=257 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +57,4 @@
 [10:02:00] [L5] done orghXpxYx3I (frames=487 fps=10, cuts=0, release=no, audio=yes)
 [10:02:00] lane 3: start cand_ojIz5Mai2Rw
 [10:02:00] [L3] download start
+[10:02:03] clean; gap->10s
