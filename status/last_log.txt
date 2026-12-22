@@ -1,11 +1,3 @@
-[09:17:48] job cand_dKXHwHMqvVA.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
-[09:18:00] lane 1: start cand_dEXFtmumzdk
-[09:18:00] [L2] building frames for dI0lHSk6QTM
-[09:18:00] [L1] download start
-[09:18:07] [L4] done dJtY2bro-Dg (frames=1187 fps=10, cuts=0, release=yes, audio=yes)
-[09:18:09] clean; gap->10s
-[09:18:11] [L3] building frames for dGuOWbvaLYM
-[09:18:14] [L2] done dI0lHSk6QTM (frames=583 fps=10, cuts=0, release=yes, audio=yes)
 [09:18:15] lane 4: start cand_dD6-bpRbfAI
 [09:18:15] [L4] download start
 [09:18:17] [L3] done dGuOWbvaLYM (frames=82 fps=10, cuts=0, release=yes, audio=yes)
@@ -58,3 +50,11 @@
 [09:20:25] [L2] download start
 [09:20:28] clean; gap->10s
 [09:20:29] [L1] done cPQXgM-j7FM (frames=205 fps=10, cuts=0, release=yes, audio=yes)
+[09:20:34] [L3] building frames for cNqTYVtFLr0
+[09:20:36] clean; gap->10s
+[09:20:44] lane 1: start cand_cEzz0giY8a4
+[09:20:44] [L1] download start
+[09:20:50] [L2] note: 429 on subtitles only; video kept
+[09:20:50] [L2] building frames for cFc1wHTg_X4
+[09:20:56] lane 4: start cand_cEQdaX37GfY
+[09:20:57] [L4] download start
