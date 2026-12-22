@@ -1,8 +1,3 @@
-[09:07:35] [L1] building frames for WZhyLfiU8T0
-[09:07:35] [L5] done WdSEG3bZyhU (frames=356 fps=10, cuts=0, release=yes, audio=yes)
-[09:07:38] lane 3: start cand_WXBLipnj-FI
-[09:07:38] [L3] download start
-[09:07:41] clean; gap->10s
 [09:07:48] [L1] done WZhyLfiU8T0 (frames=396 fps=10, cuts=0, release=yes, audio=yes)
 [09:07:50] lane 4: start cand_WNUX_iPsPsI
 [09:07:51] [L4] download start
@@ -58,3 +53,8 @@
 [09:10:03] [L3] download start
 [09:10:03] [L1] building frames for fsKLI0nIenA
 [09:10:06] clean; gap->10s
+[09:10:15] [L1] done fsKLI0nIenA (frames=313 fps=10, cuts=0, release=yes, audio=yes)
+[09:10:16] lane 4: start cand_fpR6ItwalkU
+[09:10:17] [L4] download start
+[09:10:19] clean; gap->10s
+[09:10:21] [L2] building frames for frSY_XFHhws
