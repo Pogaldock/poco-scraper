@@ -1,0 +1,24 @@
+[   0.00] Alright, so how do you buy your radio master pocket to your serial base ELR strong?
+[   3.20] Before we begin, make sure both firmware, the radio master pocket and the drone has the
+[   6.66] ELR's firmware on 3.x or 2.x they have to be the same, otherwise it will not bind.
+[  10.48] Basically, what we're going to do right now is we are going to go into the system.
+[  13.20] You're going to press the system button on your radio master pocket and you can see there's
+[  15.84] X-RESOLOGY.
+[  16.84] If it's X-RESOLOGY's version, this should be ultimately going to be loaded.
+[  18.96] You're going to press it and enter this page.
+[  20.44] Make sure the settings are about the same as mine.
+[  22.48] And then you are going to scroll to the buy button right here and we're just going to leave
+[  24.96] the radio as the side.
+[  25.96] For now, next let's work on the drone.
+[  27.36] This drone already preloaded a biting phrase but I'm just going to tell you the way of
+[  29.80] cheating is by you're going to to plug in, unplug the battery three times very quick.
+[  33.68] So this receiver is going to be forced into the biting mode.
+[  36.00] So let's do it.
+[  37.48] Two, three and then plug it in.
+[  40.16] Next, you're going to hit the buy button on the radio.
+[  42.60] So let's see, model mismatch.
+[  44.44] So this one particular, I have a model match loaded so I'm going to have to turn on my
+[  47.96] model matching and then once I hit the arm button, which the default button should be the
+[  53.12] one on the top, it should arm the quad.
+[  55.08] Let's give it a try.
+[  56.08] All right, so very simple.

@@ -1,0 +1,6 @@
+[   0.00] How beginners should choose parts for racing FPV drones.
+[   2.96] You first select the Neon 2207 2050 KB motor.
+[   7.32] Next up is the FC NESC.
+[   9.64] Incomes the BTX and camera.
+[  11.76] Select analog video transmission.
+[  13.92] Finally, select the receiver based on your remote control.

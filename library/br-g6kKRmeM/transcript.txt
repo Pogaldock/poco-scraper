@@ -1,0 +1,8 @@
+[   1.58] This is exactly why my tricopter never flew.
+[   5.70] I wanted to build the smallest FPV drone ever.
+[   8.70] To make it even lighter, I dropped one motor and tried it with three.
+[  13.02] But three motors can't control thrust, roll, pitch, and yaw all at once.
+[  17.42] A real tricopter tilts its rear motor with a servo.
+[  20.34] And on a drone, this small, the servo weighs more than the motor I wanted to save.
+[  25.10] So I put the fourth motor back, and this time it actually hovers.
+[  29.06] Full story is linked right here.

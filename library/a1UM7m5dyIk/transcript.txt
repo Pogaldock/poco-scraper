@@ -1,0 +1,13 @@
+[   0.00] Ile kosztowałby zbudowanie dronawabika, dronny, które niedawno wleciły do Polski, zbudowany są z kilku prostych elementów?
+[   5.80] Szilnik, jaki najczęściej spotykany z takich dronach, to DL-60.
+[   9.30] Kosztakiego silnika to kolice z 3 tysięcy złotych, wliczając w to najtańsze zbiorynk paliwa.
+[  13.80] GPS'y, które są używane w tym przypadku, to najprawdopodobniej UBLOX NeOM-8N-0.
+[  18.90] Cynawaha się między 100 a 500 złotych.
+[  20.96] Płytki sterują sobie w dronach, często są to różne modele, ale mi udało się znaleźć całkiem przyzwoity kontroler lotu.
+[  26.20] Który nadałoby się do budowy takiego dronach.
+[  28.20] Jest to radio link PixHawk koszt 800 złotych.
+[  31.70] Natomiast cała ubudowa, która składa się ze styropianu sklejek, rórek PCV lub innych lekkich materiałów, to koszt około 1000 złotych.
+[  38.70] Podsumowując, budowanie jednego takiego drona kosztowałby mniej więcej 500 złotych.
+[  43.00] Cynam może różnić się zależnie od tego, czy dron sterowany jest smanualnie, czy przez GPS, czy posiada kamery lub tego, czy wyposażony jest w większą ilość czujników.
+[  51.40] Ale pozdjęcia, które możemy znaleźć w internecie drony, który znalazły się w Polsce, to były jeden z najczęściejszych wersji.
+[  56.60] Bez kamer ani innych drogich bajerów.

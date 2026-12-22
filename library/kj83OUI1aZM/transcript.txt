@@ -1,0 +1,8 @@
+[   0.00] To start flying FPV, you only need these 4 controls.
+[   3.00] Throttle to control altitude.
+[   5.00] Roll to tilt left or right.
+[   7.00] Your rotate is shown.
+[   9.00] Bitch, it is different for a back.
+[  11.00] Combine these 4 controls and you can create magic.
+[  14.00] Seems pretty easy, right?
+[  16.00] There's a catch.

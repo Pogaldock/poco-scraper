@@ -31,7 +31,7 @@
   "frames_asset": "klp5XHiT7xo.zip",
   "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/klp5XHiT7xo.zip",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 27,
     "render_s": 3,
@@ -542,5 +542,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 38100
+  "channel_follower_count": 38100,
+  "transcript_lang": "en"
 }

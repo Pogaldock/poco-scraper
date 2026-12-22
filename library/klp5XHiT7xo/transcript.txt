@@ -1,0 +1,5 @@
+[   0.00] Here's a 10 second hack for your tiny hoop that will literally change your FPV game.
+[   4.56] Turn on Crash Recovery in beta flight like this.
+[   7.00] Click on CLI and to the command Sat Crash Recovery equals to on, then save.
+[  12.16] Now when you drone bumps into an object, it will straighten itself out.
+[  15.76] Watch the full video for more tips.
