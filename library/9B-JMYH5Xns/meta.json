@@ -1,0 +1,40 @@
+{
+  "id": "9B-JMYH5Xns",
+  "title": "Voron 0.1  Serial Request",
+  "uploader": "NordFPV",
+  "uploader_id": "@NordFPV",
+  "channel": "NordFPV",
+  "channel_id": "UC1ESy39HRAfOrTbr4BSmR8A",
+  "duration": 37,
+  "view_count": 273,
+  "like_count": 13,
+  "comment_count": 2,
+  "upload_date": "20220313",
+  "webpage_url": "https://www.youtube.com/watch?v=9B-JMYH5Xns",
+  "tags": [],
+  "categories": [
+    "Education"
+  ],
+  "description": "Serial request for Voron 0.1",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 358,
+  "n_cuts": 0,
+  "frames_asset": "9B-JMYH5Xns.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 3,
+    "video_bytes": 5434200,
+    "dl_mbps": 1.5
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10100
+}
