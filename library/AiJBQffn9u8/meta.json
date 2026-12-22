@@ -1,0 +1,40 @@
+{
+  "id": "AiJBQffn9u8",
+  "title": "Your micro drone needs this camera! #microdrone #esp32drone #fpvcamera",
+  "uploader": "Max Imagination",
+  "uploader_id": "@MaxImagination",
+  "channel": "Max Imagination",
+  "channel_id": "UCZFZjTtu-8X3H0Ymcy4-uEA",
+  "duration": 96,
+  "view_count": 16867,
+  "like_count": 751,
+  "comment_count": 20,
+  "upload_date": "20251205",
+  "webpage_url": "https://www.youtube.com/watch?v=AiJBQffn9u8",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 956,
+  "n_cuts": 0,
+  "frames_asset": "AiJBQffn9u8.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 12,
+    "video_bytes": 20951299,
+    "dl_mbps": 5.99
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 290000
+}
