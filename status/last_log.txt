@@ -1,11 +1,3 @@
-[13:06:18] [L4] frames: release upload failed for DPJ4HUnTz_8; pack kept in packs_pending/
-[13:06:18] [L4] done DPJ4HUnTz_8 (frames=567 fps=10, cuts=0, release=no, audio=yes)
-[13:06:18] [L2] building frames for DMXn6eyIbVo
-[13:06:19] lane 3: start DG6fXU6SlSg
-[13:06:19] [L3] download start
-[13:06:22] clean; gap->10s
-[13:06:26] [L2] release: upload failed for DMXn6eyIbVo.zip
-[13:06:26] [L2] frames: release upload failed for DMXn6eyIbVo; pack kept in packs_pending/
 [13:06:26] [L2] done DMXn6eyIbVo (frames=216 fps=10, cuts=0, release=no, audio=yes)
 [13:06:31] clean; gap->10s
 [13:06:37] lane 2: start DFUzEQiiAuw
@@ -58,3 +50,11 @@
 [13:08:14] [L5] frames: release upload failed for D6zl4rrRDGE; pack kept in packs_pending/
 [13:08:14] [L5] done D6zl4rrRDGE (frames=512 fps=10, cuts=0, release=no, audio=yes)
 [13:08:14] lane 1: start D57tjmNozd8
+[13:08:15] [L1] download start
+[13:08:18] clean; gap->10s
+[13:08:23] [L1] download failed (no video, non-429); see today's log
+[youtube] Sleeping 2.0 seconds ...
+[youtube] D57tjmNozd8: Downloading player e03ac44d-tcl
+[youtube] Sleeping 2.0 seconds ...
+[youtube] D57tjmNozd8: Downloading tv downgraded player API JSON
+ERROR: [youtube] D57tjmNozd8: Video unavailable. This video has been removed by the uploader
