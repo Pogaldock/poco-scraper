@@ -1,0 +1,40 @@
+{
+  "id": "DBlhHZ8H3j8",
+  "title": "Dunkin x Home Depot whoop 👀",
+  "uploader": "Fpv Vegan",
+  "uploader_id": "@fpvvegan",
+  "channel": "Fpv Vegan",
+  "channel_id": "UCGPy3U3wMvXuFPxQUEW7utw",
+  "duration": 163,
+  "view_count": 583,
+  "like_count": 51,
+  "comment_count": 7,
+  "upload_date": "20230702",
+  "webpage_url": "https://www.youtube.com/watch?v=DBlhHZ8H3j8",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1627,
+  "n_cuts": 0,
+  "frames_asset": "DBlhHZ8H3j8.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 35,
+    "render_s": 25,
+    "video_bytes": 46117636,
+    "dl_mbps": 10.54
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 49200
+}
