@@ -1,0 +1,40 @@
+{
+  "id": "HAmPJ0CGZbU",
+  "title": "3 dangerous fears that can ruin everything!",
+  "uploader": "Jun Yuh",
+  "uploader_id": "@jun_yuh",
+  "channel": "Jun Yuh",
+  "channel_id": "UClDcKhHgT3x88I0q7BOT0ow",
+  "duration": 81,
+  "view_count": 11566,
+  "like_count": 617,
+  "comment_count": 5,
+  "upload_date": "20260127",
+  "webpage_url": "https://www.youtube.com/watch?v=HAmPJ0CGZbU",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "3 dangerous fears that can ruin everything",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 807,
+  "n_cuts": 0,
+  "frames_asset": "HAmPJ0CGZbU.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 13,
+    "video_bytes": 11653807,
+    "dl_mbps": 3.11
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 765000
+}
