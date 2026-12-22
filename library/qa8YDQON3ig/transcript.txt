@@ -1,0 +1,21 @@
+[   0.00] Here's how to assemble your own custom flight controller for an ESP32 quadcopter,
+[   4.72] like the one I made for my mini rocket drone that flies over 100 kilometers per hour.
+[   9.92] First, you'll need to order your PCB. I used JLCPCB because when space is tight and wiring
+[  15.76] needs to be reliable, a clean PCB goes a long way. Just upload your Gerber file, choose your
+[  21.36] board specs, add a stencil, and you'll have a high quality board in just a few days. They also
+[  26.32] give you some solid sign-up coupons if you're just getting started. For assembly, always start
+[  31.12] with surface mount components. Place your PCB between a few others to keep it from shifting,
+[  35.92] then align the stencil and apply solder paste. Spread it at a low angle, scrape off the excess,
+[  41.76] and lift the stencil revealing cleanly coated pads. Now for pick-in-place. First come the small
+[  47.28] components. The MOSFET, diode, resistors, LEDs, and finally the microcontroller. Then onto a hot
+[  54.08] plate, add around 200 degrees Celsius until all the solder flows and secures everything in place.
+[  59.92] Flip the board and repeat the process for the backside with things like the regulator,
+[  64.24] capacitors, and voltage dividers. This time reflow them with a hot air gun. You can use a soldering
+[  69.76] iron for everything, but this goes much faster. With SMB gun, move to through whole parts.
+[  75.44] Headers first. A tiny drop of superglue helps hold them while soldering. Trim the pins flat so
+[  80.64] they don't interfere with the frame. Next, install the power converter and a 470 microfarad capacitor
+[  86.48] so your ESCs don't go. Finish it off with a power connector and IMU for motion tracking.
+[  92.56] Once you confirm it works, wire everything up, flash the firmware, fit it into the frame,
+[  97.28] and just like that, you've got a fully open source flight controller powering your own rocket
+[ 101.68] drone. Want to build your own? Check the link below for the full tutorial,
+[ 106.24] file, and exactly how to get your PCBs.

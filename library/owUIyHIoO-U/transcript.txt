@@ -1,0 +1,43 @@
+[   0.00] Let's build the craziest tiny whoop ever.
+[   4.16] These are all the parts we need.
+[   5.64] You can pause this video and take a screenshot.
+[   9.56] Here are all the parts.
+[  12.20] This is the most efficient 75mm frame.
+[  15.60] This canopy works with the O4 wide.
+[  19.81] These are the 21,000 kV motors, 1102 motors.
+[  25.41] This is the Matrix 3-1 HD flight controller that works with the O4 wide and here are
+[  30.33] the props.
+[  32.37] This is the TGA O4 wide unit.
+[  34.25] I really love the wide angle lens on it.
+[  36.97] You see a lot.
+[  38.77] Let's start the build and first up is installing the motors.
+[  46.53] Coolest thing about tiny whoops is that you have only 4 moving parts and those 4 moving
+[  51.29] parts are your motors.
+[  53.41] They always provide extra screws.
+[  56.33] I always install one screw per motor before putting all the screws back in.
+[  66.98] This is how it should look like once the motors are installed.
+[  70.46] This is the AIO that does everything, it has the receiver, it has the flight controller,
+[  75.62] it has the ESC, everything in one place.
+[  79.42] And we need all the screws that comes in the box for installation.
+[  83.30] To isolate the AIO from all the vibration, you need to install these rubber grommets.
+[  88.78] It's a bit fiddly process but not that hard.
+[  93.42] This vibration makes your drone fly better.
+[  97.38] You see that tiny arrow, that's the default orientation of which way the drone flies forward.
+[ 105.02] Screw the whole thing in with the screws provided.
+[ 108.02] And let's plug in the motors, this is how it should look like.
+[ 112.42] Let's install the DGA O4 wide into the canopy.
+[ 116.58] In the box you get rubber grommets, screws and a shorter antenna.
+[ 120.70] Of the default antenna that comes with DGA O4 wide, let's install it into the canopy
+[ 126.26] with the screws provided.
+[ 128.62] This canopy is designed to make sure that no vibration goes into the gyro of the DGA O4
+[ 134.02] air unit for better stable video.
+[ 137.42] I love that in this design the DGA O4 is fully integrated into the canopy.
+[ 142.50] We install the antenna and let's get to connect it to our frame.
+[ 147.22] Here are the new rubber grommets, let's install it.
+[ 150.46] It's not that hard.
+[ 153.38] And let's connect the AIO to the DGA O4 air unit.
+[ 159.86] And if you want me to build a tiny book for you, just DM me, I really love building and
+[ 164.34] I make sure I build you the perfect tiny book.
+[ 168.50] This thing is pretty crazy.
+[ 170.18] Let's install the props, that's it, drone is ready.
+[ 174.94] And as always, thank you for watching, follow me for more cool stuff like this.

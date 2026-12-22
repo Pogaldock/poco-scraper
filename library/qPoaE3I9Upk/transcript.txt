@@ -1,0 +1,12 @@
+[   0.00] Pym różni się amerykański dron Lukas od Irańskiego schachet 166.
+[   4.36] Lukas, to nowy amerykański kamikazę dron, użyty po raz pierwszy bojowo po czas uderzenia USA na Iran.
+[  10.34] Jest on tani kosztuje około 35 tysięcy dolarów,
+[  13.46] malatek samodzielnie uderzać w cel bez powrotu, co pozwala używać ich masowo.
+[  17.88] Schachet 166 ma bardzo duży zasięg, bo nawet 10 km.
+[  21.88] Natomiast Lukas ma mniejszy zasięg, projektowany raczej do operacji regionalnych.
+[  25.94] Schachet posiada głównie nawigacje statelitarną, czyli zaprogramowaną trasy.
+[  29.86] Natomiast Lukas ma większy nacisk na autonomie i łączność w czasie rzeczywisty.
+[  33.90] Dzięki temu jest możliwe jak korrektat celu, ale jak rozróżnić jednego drona od drugiego, to proste.
+[  39.46] Schachet 166 ma charakterystyczne skrzydow kształcie delty i głośny silnik tłokowy.
+[  44.80] Natomiast Lukas konstrukcyjnie jest bardzo podobny, bo to jest ta sama kategoria dron,
+[  48.80] ale z nowczymi systemami mążności i sterowania, czyli na pierwszy żudoka bardzo łatwo je rozróżnić.

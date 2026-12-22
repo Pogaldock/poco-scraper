@@ -1,0 +1,3 @@
+[   0.56] Even if you're not a pro, you'll get solid results with these.
+[   5.56] Alright, the 30-in-capacitor are soldered up. The joints look solid, but man, this board was way trickier to solder than others I've used.
+[  13.56] Especially the ground pad, just eats heat, look way longer than expected to get a good connection.
