@@ -1,8 +1,3 @@
-[08:56:55] [L2] building frames for YhO9_ZvYk4U
-[08:57:00] lane 4: start cand_YaxbZluznE8
-[08:57:01] [L4] download start
-[08:57:01] [L1] note: 429 on subtitles only; video kept
-[08:57:02] [L1] building frames for Yg6HeEt28Ys
 [08:57:13] [L3] note: 429 on subtitles only; video kept
 [08:57:13] [L3] building frames for YfXFbpSTK0o
 [08:57:14] lane 5: start cand_YZF6VaVmkbQ
@@ -58,3 +53,8 @@
 [08:59:34] [L4] download start
 [08:59:34] [L2] note: 429 on subtitles only; video kept
 [08:59:35] [L2] building frames for YHxVBzuWx3c
+[08:59:49] [L3] building frames for YF_WYBO2uhM
+[08:59:49] lane 5: start cand_Y98Cixl2cMU
+[08:59:49] [L5] download start
+[08:59:50] [L2] done YHxVBzuWx3c (frames=300 fps=10, cuts=0, release=yes, audio=yes)
+[08:59:52] clean; gap->10s
