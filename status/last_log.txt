@@ -1,19 +1,3 @@
-[00:50:50] clean; gap->12s
-[00:50:59] download start
-[00:51:23] building frames for JTxDIil5hx0
-[00:51:42] done JTxDIil5hx0 (frames=498 fps=10, cuts=0, release=yes, audio=yes)
-[00:51:42] clean; gap->12s
-[00:51:51] download start
-[00:52:21] note: 429 on subtitles only; video kept
-[00:52:22] building frames for JRv6e2CGwMA
-[00:53:01] done JRv6e2CGwMA (frames=1103 fps=10, cuts=0, release=yes, audio=yes)
-[00:53:01] clean; gap->12s
-[00:53:10] download start
-[00:53:36] building frames for J0Q-dwuxK-s
-[00:53:54] done J0Q-dwuxK-s (frames=535 fps=10, cuts=0, release=yes, audio=yes)
-[00:53:54] clean; gap->12s
-[00:54:06] download start
-[00:54:32] building frames for J0JVWBWAcMA
 [00:54:41] done J0JVWBWAcMA (frames=166 fps=10, cuts=0, release=yes, audio=yes)
 [00:54:41] clean; gap->12s
 [00:55:05] download start
@@ -58,3 +42,19 @@
 [01:01:54] [L1] download start
 [01:02:08] lane 2: start cand_IGZO3xAJjS0
 [01:02:08] [L2] download start
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [remote rejected]   main -> main (cannot lock ref 'refs/heads/main': is at 675647199ff3e879731fa255c4a719f283ea4514 but expected 3b91fc91883efb8b14915b96d6546f4b4b4aff05)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+[01:02:20] [L1] note: 429 on subtitles only; video kept
+[01:02:21] [L1] building frames for IPgFvqXYHfo
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [rejected]          main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[01:02:21] push failed (will retry next cycle)
+[01:02:25] lane 3: start cand_IG1qXmMEcTU
+[01:02:25] [L3] download start
