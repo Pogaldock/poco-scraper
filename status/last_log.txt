@@ -1,6 +1,3 @@
-[11:59:41] [L4] building frames for 8ivL3fL-nss
-[11:59:43] clean; gap->10s
-[11:59:48] [L4] release: upload failed for 8ivL3fL-nss.zip
 [11:59:48] [L4] frames: release upload failed for 8ivL3fL-nss; pack kept in packs_pending/
 [11:59:49] [L4] done 8ivL3fL-nss (frames=160 fps=10, cuts=0, release=no, audio=yes)
 [11:59:53] clean; gap->10s
@@ -58,3 +55,6 @@
 [12:01:42] [L1] release: upload failed for 8boF-1pS0wg.zip
 [12:01:42] [L1] frames: release upload failed for 8boF-1pS0wg; pack kept in packs_pending/
 [12:01:42] [L1] done 8boF-1pS0wg (frames=1472 fps=10, cuts=0, release=no, audio=yes)
+[12:01:47] [L4] building frames for 8Q1-7QvOfGY
+[12:01:49] clean; gap->10s
+[12:01:56] lane 1: start 8Nulbb35sIs

@@ -1,0 +1,66 @@
+{
+  "id": "8Q1-7QvOfGY",
+  "title": "(Video link ⬆️) Make a TINY 4-CH Motor Driver For Your DIY Mini Drone  #diyelectronics #arduinodrone",
+  "uploader": "Max Imagination",
+  "uploader_id": "@MaxImagination",
+  "channel": "Max Imagination",
+  "channel_id": "UCZFZjTtu-8X3H0Ymcy4-uEA",
+  "duration": 82,
+  "view_count": 12727,
+  "like_count": 563,
+  "comment_count": 28,
+  "upload_date": "20250111",
+  "webpage_url": "https://www.youtube.com/watch?v=8Q1-7QvOfGY",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 806,
+  "n_cuts": 0,
+  "frames_asset": "8Q1-7QvOfGY.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 8,
+    "video_bytes": 16340396,
+    "dl_mbps": 4.51
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Project overview",
+      "end_time": 13
+    },
+    {
+      "start_time": 13,
+      "title": "Component assembly",
+      "end_time": 32
+    },
+    {
+      "start_time": 32,
+      "title": "Wiring and soldering",
+      "end_time": 56
+    },
+    {
+      "start_time": 56,
+      "title": "Finalizing the board",
+      "end_time": 61
+    },
+    {
+      "start_time": 61,
+      "title": "Motor testing",
+      "end_time": 82
+    }
+  ],
+  "channel_follower_count": 290000
+}
