@@ -1,14 +1,3 @@
-[12:11:12] [L3] release: upload failed for 7dtmH0qSmd4.zip
-[12:11:12] [L3] frames: release upload failed for 7dtmH0qSmd4; pack kept in packs_pending/
-[12:11:12] [L3] done 7dtmH0qSmd4 (frames=1163 fps=10, cuts=0, release=no, audio=yes)
-[12:11:18] [L4] release: upload failed for 7dS8i6dw6ag.zip
-[12:11:18] [L4] frames: release upload failed for 7dS8i6dw6ag; pack kept in packs_pending/
-[12:11:18] [L4] done 7dS8i6dw6ag (frames=217 fps=10, cuts=0, release=no, audio=yes)
-[12:11:18] clean; gap->10s
-[12:11:19] clean; gap->10s
-[12:11:22] [L1] building frames for 7bB3BfptOos
-[12:11:25] lane 3: start 7Zvk4vKEWRE
-[12:11:25] [L3] download start
 [12:11:29] [L1] release: upload failed for 7bB3BfptOos.zip
 [12:11:29] [L1] frames: release upload failed for 7bB3BfptOos; pack kept in packs_pending/
 [12:11:29] [L1] done 7bB3BfptOos (frames=205 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +47,14 @@
 [12:13:19] clean; gap->10s
 [12:13:22] [L1] building frames for 7VMeAsC4ggs
 [12:13:28] lane 3: start 7R4Ko08547k
+[12:13:28] [L3] download start
+[12:13:33] [L2] building frames for 7UAaUganI_s
+[12:13:34] [L1] release: upload failed for 7VMeAsC4ggs.zip
+[12:13:34] [L1] frames: release upload failed for 7VMeAsC4ggs; pack kept in packs_pending/
+[12:13:34] [L1] done 7VMeAsC4ggs (frames=792 fps=10, cuts=0, release=no, audio=yes)
+[12:13:35] clean; gap->10s
+[12:13:41] [L2] release: upload failed for 7UAaUganI_s.zip
+[12:13:41] [L2] frames: release upload failed for 7UAaUganI_s; pack kept in packs_pending/
+[12:13:41] [L2] done 7UAaUganI_s (frames=361 fps=10, cuts=0, release=no, audio=yes)
+[12:13:42] clean; gap->10s
+[12:13:44] lane 1: start 7QIG--ETcPI
