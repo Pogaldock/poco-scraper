@@ -1,4 +1,3 @@
-[01:29:43] lane 3: start cand_LSmPS9X0DD0
 [01:29:43] [L3] download start
 [01:29:47] clean; gap->3s
 [01:29:47] clean; gap->3s
@@ -58,3 +57,4 @@
 [01:31:42] [L6] download start
 [01:31:42] [L2] note: 429 on subtitles only; video kept
 [01:31:43] [L2] building frames for L-a8SK8cIIs
+[01:31:51] [L1] building frames for KlwUL3YUkmk
