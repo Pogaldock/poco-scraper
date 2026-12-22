@@ -1,14 +1,3 @@
-[13:42:10] lane 1: start HRbyqEfZbkI
-[13:42:11] [L1] download start
-[13:42:25] [L3] release: upload failed for HS3ydTEz_0c.zip
-[13:42:25] [L3] frames: release upload failed for HS3ydTEz_0c; pack kept in packs_pending/
-[13:42:26] [L3] done HS3ydTEz_0c (frames=1523 fps=10, cuts=0, release=no, audio=yes)
-[13:42:27] [L4] release: upload failed for HRpKr6IUXjQ.zip
-[13:42:28] [L4] frames: release upload failed for HRpKr6IUXjQ; pack kept in packs_pending/
-[13:42:28] [L4] done HRpKr6IUXjQ (frames=1207 fps=10, cuts=0, release=no, audio=yes)
-[13:42:29] lane 5: start HROnwRA4NkI
-[13:42:29] [L5] download start
-[13:42:31] clean; gap->10s
 [13:42:32] clean; gap->10s
 [13:42:38] [L2] note: 429 on subtitles only; video kept
 [13:42:38] [L2] building frames for HRoEEauVQh8
@@ -58,3 +47,14 @@
 [13:44:18] [L2] download start
 [13:44:27] [L1] building frames for HLxOIItUM10
 [13:44:30] lane 4: start HGDkTmfuiAg
+[13:44:30] [L4] download start
+[13:44:31] [L3] release: upload failed for HM9O-dkl6Ek.zip
+[13:44:31] [L3] frames: release upload failed for HM9O-dkl6Ek; pack kept in packs_pending/
+[13:44:32] [L3] done HM9O-dkl6Ek (frames=1404 fps=10, cuts=0, release=no, audio=yes)
+[13:44:33] clean; gap->10s
+[13:44:33] [L1] release: upload failed for HLxOIItUM10.zip
+[13:44:33] [L1] frames: release upload failed for HLxOIItUM10; pack kept in packs_pending/
+[13:44:33] [L1] done HLxOIItUM10 (frames=62 fps=10, cuts=0, release=no, audio=yes)
+[13:44:42] clean; gap->10s
+[13:44:44] lane 1: start HFAnE953YTo
+[13:44:44] [L1] download start
