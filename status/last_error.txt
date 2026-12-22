@@ -1,6 +1,6 @@
-# https://www.youtube.com/watch?v=Deutre-6Zs4 @ 2026-12-22T00:23:30Z  [2026.12.18.232715]
-[youtube] Extracting URL: https://www.youtube.com/watch?v=Deutre-6Zs4
-[youtube] Deutre-6Zs4: Downloading webpage
+# https://www.youtube.com/watch?v=DYQfPYS64XU @ 2026-12-22T00:23:45Z  [2026.12.18.232715]
+[youtube] Extracting URL: https://www.youtube.com/watch?v=DYQfPYS64XU
+[youtube] DYQfPYS64XU: Downloading webpage
 [youtube] Sleeping 2.0 seconds ...
-[youtube] Deutre-6Zs4: Downloading visionos player API JSON
-ERROR: [youtube] Deutre-6Zs4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#[REDACTED]  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#[REDACTED]  for tips on effectively exporting YouTube cookies
+[youtube] DYQfPYS64XU: Downloading visionos player API JSON
+ERROR: [youtube] DYQfPYS64XU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#[REDACTED]  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#[REDACTED]  for tips on effectively exporting YouTube cookies
