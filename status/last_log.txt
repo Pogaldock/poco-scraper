@@ -1,8 +1,3 @@
-[12:04:08] [L2] done 8IHO9W_NYMc (frames=1738 fps=10, cuts=0, release=no, audio=yes)
-[12:04:08] clean; gap->10s
-[12:04:09] job 8IHO9W_NYMc.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
-[12:04:18] [L3] building frames for 8FsphpbK4Co
-[12:04:19] lane 1: start 8IHO9W_NYMc
 [12:04:19] [L1] download start
 [12:04:29] [L4] building frames for 8EkTYlVQhLw
 [12:04:32] lane 2: start 8EROWyhSgTk
@@ -58,3 +53,8 @@
 [12:06:35] [L2] frames: release upload failed for 82bmFgx2QW8; pack kept in packs_pending/
 [12:06:35] [L2] done 82bmFgx2QW8 (frames=523 fps=10, cuts=0, release=no, audio=yes)
 [12:06:35] lane 1: start 7uhCROTOW7Y
+[12:06:35] [L1] download start
+[12:06:38] clean; gap->10s
+[12:06:39] [L3] note: 429 on subtitles only; video kept
+[12:06:40] [L3] building frames for 82PQOgyYASk
+[12:06:43] [L5] building frames for 7z-vl3zOoxg
