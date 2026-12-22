@@ -1,11 +1,3 @@
-[11:32:39] [L4] frames: release upload failed for 3rdes8MP6Tc; pack kept in packs_pending/
-[11:32:40] [L4] done 3rdes8MP6Tc (frames=555 fps=10, cuts=0, release=no, audio=yes)
-[11:32:42] clean; gap->10s
-[11:32:42] clean; gap->10s
-[11:32:43] [L2] building frames for 3pd6vcQcYDU
-[11:32:49] lane 3: start 3oRuZ_sZueA
-[11:32:49] [L3] download start
-[11:33:01] [L1] building frames for 3p37z69yzJo
 [11:33:02] lane 4: start 3no1gzsWfts
 [11:33:02] [L4] download start
 [11:33:02] [L2] release: upload failed for 3pd6vcQcYDU.zip
@@ -58,3 +50,11 @@
 [11:34:52] [L3] frames: release upload failed for 3ivuy6ivTtQ; pack kept in packs_pending/
 [11:34:52] [L3] done 3ivuy6ivTtQ (frames=1736 fps=10, cuts=0, release=no, audio=yes)
 [11:34:55] lane 2: start 3bnjopz5Ui8
+[11:34:55] [L2] download start
+[11:34:58] clean; gap->10s
+[11:34:58] [L1] release: upload failed for 3g1RkN1-9F8.zip
+[11:34:58] [L1] frames: release upload failed for 3g1RkN1-9F8; pack kept in packs_pending/
+[11:34:58] [L1] done 3g1RkN1-9F8 (frames=310 fps=10, cuts=0, release=no, audio=yes)
+[11:35:06] clean; gap->10s
+[11:35:08] lane 1: start 3_awpffLpxg
+[11:35:08] [L1] download start
