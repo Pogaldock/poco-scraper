@@ -1,0 +1,28 @@
+# 2026-12-22T01:22:08Z  bench_decode2
+== AV1 software (run 1)
+4.801 s wall, 17.386+1.641 s CPU
+
+== H.264 software (run 1)
+2.638 s wall, 10.510+0.916 s CPU
+
+== H.264 hardware NDK (run 1)
+6.248 s wall, 4.332+1.687 s CPU
+[h264_mediacodec @ 0xb4000073dc021e00] No Java virtual machine has been registered 
+== AV1 hardware NDK (run 1)
+12.500 s wall, 4.476+1.801 s CPU
+[av1_mediacodec @ 0xb400007bfd421e00] No Java virtual machine has been registered 
+== AV1 software (run 2)
+3.127 s wall, 15.161+1.846 s CPU
+
+== H.264 software (run 2)
+1.923 s wall, 9.771+0.818 s CPU
+
+== H.264 hardware NDK (run 2)
+6.287 s wall, 5.700+1.739 s CPU
+[h264_mediacodec @ 0xb400007362821e00] No Java virtual machine has been registered FORTIFY: pthread_mutex_lock called on a destroyed mutex (0xb40000736286e958) 
+== AV1 hardware NDK (run 2)
+9.516 s wall, 4.269+1.265 s CPU
+[av1_mediacodec @ 0xb400007d71821e00] No Java virtual machine has been registered 
+== frame check H.264 hw NDK vs sw (should match):
+hw 259  sw 259
+# exit=0

@@ -1,22 +1,3 @@
-[01:19:17] [L2] done OIk7hLepaY0 (frames=148 fps=10, cuts=0, release=yes, audio=yes)
-[01:19:20] clean; gap->3s
-[01:19:20] clean; gap->3s
-[01:19:25] lane 2: start cand_NwdwtmUT-l8
-[01:19:25] [L2] download start
-[01:19:27] [L4] done OF8Q8_FTsNY (frames=240 fps=10, cuts=0, release=yes, audio=yes)
-[01:19:28] clean; gap->3s
-[01:19:29] lane 3: start cand_NvwsvSWF9sM
-[01:19:29] [L3] download start
-[01:19:32] [L6] building frames for O9hgeXkGaSw
-[01:19:33] lane 4: start cand_Nq81dNzPyn4
-[01:19:33] [L4] download start
-[01:19:34] [L5] done OBNgCajNKQU (frames=385 fps=10, cuts=0, release=yes, audio=yes)
-[01:19:36] clean; gap->3s
-[01:19:40] [L6] done O9hgeXkGaSw (frames=80 fps=10, cuts=0, release=yes, audio=yes)
-[01:19:40] lane 5: start cand_Np2AuyLlKNw
-[01:19:41] [L5] download start
-[01:19:44] clean; gap->3s
-[01:19:45] [L1] building frames for O0zb_vl_joU
 [01:19:48] lane 6: start cand_Nj-lNl5qwAI
 [01:19:49] [L6] download start
 [01:19:52] [L2] note: 429 on subtitles only; video kept
@@ -58,3 +39,22 @@
 [01:21:49] clean; gap->3s
 [01:21:51] lane 1: start cand_NR4vPE6oXtE
 [01:21:51] [L1] download start
+[01:21:54] [L3] building frames for NWUN_q9F8wQ
+[01:22:02] [L2] done NZNkjja4jo4 (frames=319 fps=10, cuts=0, release=yes, audio=yes)
+[01:22:04] [L4] note: 429 on subtitles only; video kept
+[01:22:04] clean; gap->3s
+[01:22:04] [L4] building frames for NVETWxobndA
+[01:22:07] [L3] done NWUN_q9F8wQ (frames=240 fps=10, cuts=0, release=yes, audio=yes)
+[01:22:07] [L5] note: 429 on subtitles only; video kept
+[01:22:08] [L5] building frames for NSBB5vP9X24
+[01:22:08] running command: bench_decode2
+[01:22:14] [L6] note: 429 on subtitles only; video kept
+[01:22:14] [L6] building frames for NRvVYyEXebI
+[01:22:21] [L1] note: 429 on subtitles only; video kept
+[01:22:21] [L1] building frames for NR4vPE6oXtE
+[01:22:50] [L1] done NR4vPE6oXtE (frames=170 fps=10, cuts=0, release=yes, audio=yes)
+[01:22:55] [L5] done NSBB5vP9X24 (frames=717 fps=10, cuts=0, release=yes, audio=yes)
+[01:23:04] [L6] done NRvVYyEXebI (frames=592 fps=10, cuts=0, release=yes, audio=yes)
+[01:23:30] [L4] done NVETWxobndA (frames=1484 fps=10, cuts=0, release=yes, audio=yes)
+[01:23:49] lane 2: start cand_NO4EHL0s_us
+[01:23:49] [L2] download start
