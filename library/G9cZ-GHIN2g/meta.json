@@ -34,7 +34,7 @@
   "frames_asset": "G9cZ-GHIN2g.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 35,
     "render_s": 13,
@@ -44,5 +44,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 562000
+  "channel_follower_count": 562000,
+  "transcript_lang": "en"
 }

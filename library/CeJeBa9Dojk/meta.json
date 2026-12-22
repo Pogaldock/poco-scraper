@@ -30,7 +30,7 @@
   "frames_asset": "CeJeBa9Dojk.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 24,
     "render_s": 11,
@@ -40,5 +40,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 70100
+  "channel_follower_count": 70100,
+  "transcript_lang": "zh"
 }
