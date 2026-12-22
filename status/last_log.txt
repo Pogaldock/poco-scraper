@@ -1,9 +1,3 @@
-[10:26:52] [L1] frames: release upload failed for tOrrKAVfX5s; pack kept in packs_pending/
-[10:26:53] [L1] done tOrrKAVfX5s (frames=303 fps=10, cuts=0, release=no, audio=yes)
-[10:26:55] [L3] building frames for suammkVSquk
-[10:26:55] lane 5: start cand_sgPhyQPqhdc
-[10:26:56] [L5] download start
-[10:26:58] [L2] release: upload failed for t4XwW1OZhyU.zip
 [10:26:58] [L2] frames: release upload failed for t4XwW1OZhyU; pack kept in packs_pending/
 [10:26:59] [L2] done t4XwW1OZhyU (frames=694 fps=10, cuts=0, release=no, audio=yes)
 [10:26:59] clean; gap->10s
@@ -58,3 +52,9 @@
 [10:28:45] clean; gap->10s
 [10:28:47] lane 1: start cand_s8yvm0sEgDE
 [10:28:47] [L1] download start
+[10:28:48] [L4] release: upload failed for sGN-CV4U7Es.zip
+[10:28:48] [L4] frames: release upload failed for sGN-CV4U7Es; pack kept in packs_pending/
+[10:28:48] [L4] done sGN-CV4U7Es (frames=319 fps=10, cuts=0, release=no, audio=yes)
+[10:28:50] clean; gap->10s
+[10:28:55] [L2] note: 429 on subtitles only; video kept
+[10:28:55] [L2] building frames for s9cj6SY7SfM
