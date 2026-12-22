@@ -1,9 +1,3 @@
-[00:58:21] clean; gap->12s
-[00:58:30] download start
-[00:58:55] building frames for IYQLM3pprvM
-[00:59:06] done IYQLM3pprvM (frames=187 fps=10, cuts=0, release=yes, audio=yes)
-[00:59:06] clean; gap->12s
-[00:59:15] download start
 [00:59:42] building frames for IXgOyeU6OAI
 [00:59:48] done IXgOyeU6OAI (frames=94 fps=10, cuts=0, release=yes, audio=yes)
 [00:59:48] clean; gap->12s
@@ -58,3 +52,9 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [01:03:25] [L4] done I8PfgbmtmKs (frames=636 fps=10, cuts=0, release=yes, audio=yes)
 [01:03:27] clean; gap->12s
 [01:03:29] lane 3: start cand_HgQ2DJ3wk0k
+[01:03:29] [L3] download start
+[01:03:30] [L1] done I03s7aHbDVA (frames=292 fps=10, cuts=0, release=yes, audio=yes)
+[01:03:32] clean; gap->12s
+[01:03:36] [L2] building frames for Hqv2VH6N5l0
+[01:03:43] lane 1: start cand_HcOFfHcm87U
+[01:03:43] [L1] download start
