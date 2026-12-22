@@ -1,0 +1,40 @@
+{
+  "id": "EsB9m2k75BA",
+  "title": "Fpv third Person View Backwards",
+  "uploader": "Browny Braun",
+  "uploader_id": "@BrownyFPV",
+  "channel": "Browny Braun",
+  "channel_id": "UCh3NJxdDK8HC8m0cQOF72lw",
+  "duration": 178,
+  "view_count": 552,
+  "like_count": 9,
+  "comment_count": null,
+  "upload_date": "20240504",
+  "webpage_url": "https://www.youtube.com/watch?v=EsB9m2k75BA",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 960,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1783,
+  "n_cuts": 0,
+  "frames_asset": "EsB9m2k75BA.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 34,
+    "render_s": 19,
+    "video_bytes": 38157581,
+    "dl_mbps": 8.98
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 24900
+}
