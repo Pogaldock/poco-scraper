@@ -1,8 +1,3 @@
-[00:47:39] runner starting (v1, single-instance)
-[00:47:40] selftest: deps_ok=1 youtube=skipped cookies=yes
-[00:47:47] download start
-[00:48:12] building frames for Jcc51OvHckE
-[00:48:19] done Jcc51OvHckE (frames=113 fps=10, cuts=0, release=yes, audio=yes)
 [00:48:19] clean; gap->12s
 [00:48:28] download start
 [00:48:55] building frames for JXBGO1EQ0-s
@@ -58,3 +53,8 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [00:54:32] building frames for J0JVWBWAcMA
 [00:54:41] done J0JVWBWAcMA (frames=166 fps=10, cuts=0, release=yes, audio=yes)
 [00:54:41] clean; gap->12s
+[00:55:05] download start
+[00:55:35] note: 429 on subtitles only; video kept
+[00:55:36] building frames for IwwbZLDGy-Y
+[00:56:09] done IwwbZLDGy-Y (frames=1252 fps=10, cuts=0, release=yes, audio=yes)
+[00:56:09] clean; gap->12s
