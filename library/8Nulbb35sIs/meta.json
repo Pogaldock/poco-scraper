@@ -1,0 +1,48 @@
+{
+  "id": "8Nulbb35sIs",
+  "title": "The Midnight Pack - Iceland",
+  "uploader": "Fincky",
+  "uploader_id": "@Fincky",
+  "channel": "Fincky",
+  "channel_id": "UCIWJrDgoPf-0prjZbU6Y_Gw",
+  "duration": 50,
+  "view_count": 390,
+  "like_count": 4,
+  "comment_count": null,
+  "upload_date": "20170623",
+  "webpage_url": "https://www.youtube.com/watch?v=8Nulbb35sIs",
+  "tags": [
+    "fpv",
+    "drone",
+    "freestyle",
+    "fincky",
+    "iceland",
+    "drl",
+    "fincky fpv"
+  ],
+  "categories": [
+    "Sports"
+  ],
+  "description": "Yesterday the sun didn't set in Iceland, here's my midnight pack ;)\n(sorry about the dusty lens, dust gets everywhere here)\n\nGear:\n- Armattan Chameleon\n- DYS F4\n- T-Motor F40 Pro\n- Racerstar 30A ESC\n- Cyclone 5046 props\n- Runcam Swift 2\n- Runcam 3 for the HD",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 496,
+  "n_cuts": 0,
+  "frames_asset": "8Nulbb35sIs.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 6,
+    "video_bytes": 13732983,
+    "dl_mbps": 3.92
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 27200
+}
