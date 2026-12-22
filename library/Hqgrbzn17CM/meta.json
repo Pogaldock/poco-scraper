@@ -1,0 +1,40 @@
+{
+  "id": "Hqgrbzn17CM",
+  "title": "Prueba de Transmision en vivo Mavic 2 CIUDAD PARANÁ ARGENTINA",
+  "uploader": "HATU",
+  "uploader_id": "@HamintonSmith",
+  "channel": "HATU",
+  "channel_id": "UCXgDlmrBI6LvXsBhjsNw6dA",
+  "duration": 96,
+  "view_count": 3481,
+  "like_count": 137,
+  "comment_count": 34,
+  "upload_date": "20181226",
+  "webpage_url": "https://www.youtube.com/watch?v=Hqgrbzn17CM",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "Después de Actualizar veremos si ya funciona la transmisión en vivo.",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 955,
+  "n_cuts": 0,
+  "frames_asset": "Hqgrbzn17CM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 8,
+    "video_bytes": 19231479,
+    "dl_mbps": 4.66
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 269000
+}
