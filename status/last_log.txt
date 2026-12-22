@@ -1,5 +1,3 @@
-[08:37:52] [L2] building frames for THXCFiaUYs8
-[08:37:59] lane 1: start cand_SuPNDTpGirc
 [08:37:59] [L1] download start
 [08:38:03] [L3] building frames for T4nqLcpNMZA
 [08:38:12] lane 4: start cand_SixuAs3XVqQ
@@ -58,3 +56,5 @@
 [08:40:31] [L1] done SE14iUBnXK0 (frames=150 fps=10, cuts=0, release=yes, audio=yes)
 [08:40:35] lane 3: start cand_S8PI8mYD1gU
 [08:40:35] [L3] download start
+[08:40:37] [L2] building frames for SCebidd3Xu4
+[08:40:38] clean; gap->10s
