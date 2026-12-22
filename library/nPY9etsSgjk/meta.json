@@ -1,0 +1,45 @@
+{
+  "id": "nPY9etsSgjk",
+  "title": "My way to Balance Motor for Quadcopter and Tricopter",
+  "uploader": "Oscar FPV",
+  "uploader_id": "@OscarFPV",
+  "channel": "Oscar FPV",
+  "channel_id": "UCQ3OvT0ZSWxoVDjZkVNmnlw",
+  "duration": 82,
+  "view_count": 34277,
+  "like_count": 103,
+  "comment_count": 17,
+  "upload_date": "20140108",
+  "webpage_url": "https://www.youtube.com/watch?v=nPY9etsSgjk",
+  "tags": [
+    "Quadcopter",
+    "tricopter",
+    "balance motor",
+    "t-motor"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "sorry I made a few grammar/spelling mistakes in the video, it was really late at night...\nIt might not be the most accurate, scientific way to balance a motor, but it works for me :-D\nThe motor is T-Motor 2216",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 796,
+  "n_cuts": 0,
+  "frames_asset": "nPY9etsSgjk.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 5,
+    "video_bytes": 4884945,
+    "dl_mbps": 1.56
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 20200
+}
