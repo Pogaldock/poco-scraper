@@ -1,7 +1,3 @@
-[13:53:15] [L1] frames: release upload failed for GMr-hZhrptg; pack kept in packs_pending/
-[13:53:15] [L1] done GMr-hZhrptg (frames=1646 fps=10, cuts=0, release=no, audio=yes)
-[13:53:18] [L2] release: upload failed for GM2os6hoUhg.zip
-[13:53:18] [L2] frames: release upload failed for GM2os6hoUhg; pack kept in packs_pending/
 [13:53:18] [L2] done GM2os6hoUhg (frames=1162 fps=10, cuts=0, release=no, audio=yes)
 [13:53:18] clean; gap->10s
 [13:53:24] [L3] building frames for GGxXGz7tuQQ
@@ -58,3 +54,7 @@
 [13:55:09] [L4] release: upload failed for JZtKMYlH1rU.zip
 [13:55:09] [L4] frames: release upload failed for JZtKMYlH1rU; pack kept in packs_pending/
 [13:55:09] [L4] done JZtKMYlH1rU (frames=340 fps=10, cuts=0, release=no, audio=yes)
+[13:55:12] clean; gap->10s
+[13:55:15] [L2] building frames for JXrjtJ7k7Ms
+[13:55:19] lane 1: start JWVhTjYwsmU
+[13:55:19] [L1] download start
