@@ -1,5 +1,3 @@
-[13:24:14] [L2] release: upload failed for FBhlj2YAV-4.zip
-[13:24:14] [L2] frames: release upload failed for FBhlj2YAV-4; pack kept in packs_pending/
 [13:24:14] [L2] done FBhlj2YAV-4 (frames=135 fps=10, cuts=0, release=no, audio=yes)
 [13:24:21] clean; gap->10s
 [13:24:26] lane 1: start F8DuqLzEwmA
@@ -58,3 +56,5 @@
 [13:26:11] [L3] frames: release upload failed for F4KfZiALxYw; pack kept in packs_pending/
 [13:26:11] [L3] done F4KfZiALxYw (frames=99 fps=10, cuts=0, release=no, audio=yes)
 [13:26:11] lane 2: start EzhA72u95Pg
+[13:26:12] [L2] download start
+[13:26:14] clean; gap->10s
