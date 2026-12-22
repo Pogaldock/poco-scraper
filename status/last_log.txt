@@ -1,11 +1,3 @@
-[12:21:05] lane 3: start ANVeowGn2fU
-[12:21:05] [L3] download start
-[12:21:12] [L2] release: upload failed for ARnjjfpGeVg.zip
-[12:21:12] [L2] frames: release upload failed for ARnjjfpGeVg; pack kept in packs_pending/
-[12:21:13] [L2] done ARnjjfpGeVg (frames=1235 fps=10, cuts=0, release=no, audio=yes)
-[12:21:15] clean; gap->10s
-[12:21:18] [L1] note: 429 on subtitles only; video kept
-[12:21:18] [L1] building frames for AOxG5vCoGQo
 [12:21:21] lane 2: start AMiDb20tryA
 [12:21:21] [L2] download start
 [12:21:33] lane 4: start ALi2gSkHRn0
@@ -58,3 +50,11 @@
 [12:22:57] clean; gap->10s
 [12:23:04] lane 2: start A4aXuLzz1-Q
 [12:23:04] [L2] download start
+[12:23:05] [L4] release: upload failed for AFx4Q7Q3MLg.zip
+[12:23:05] [L4] frames: release upload failed for AFx4Q7Q3MLg; pack kept in packs_pending/
+[12:23:05] [L4] done AFx4Q7Q3MLg (frames=317 fps=10, cuts=0, release=no, audio=yes)
+[12:23:07] clean; gap->10s
+[12:23:16] [L1] building frames for ACfJAXmBCQk
+[12:23:18] lane 3: start A3kdsrk3b14
+[12:23:19] [L3] download start
+[12:23:29] lane 4: start A3VJs0_7i_o
