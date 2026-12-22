@@ -1,11 +1,3 @@
-[12:42:44] [L3] frames: release upload failed for BrUweWhxLq0; pack kept in packs_pending/
-[12:42:44] [L3] done BrUweWhxLq0 (frames=421 fps=10, cuts=0, release=no, audio=yes)
-[12:42:44] [L4] note: 429 on subtitles only; video kept
-[12:42:45] [L4] building frames for Bppu_dxMY8U
-[12:42:47] clean; gap->10s
-[12:42:54] lane 2: start BmuXNGAzKZk
-[12:42:54] [L2] download start
-[12:42:56] [L4] release: upload failed for Bppu_dxMY8U.zip
 [12:42:57] [L4] frames: release upload failed for Bppu_dxMY8U; pack kept in packs_pending/
 [12:42:57] [L4] done Bppu_dxMY8U (frames=588 fps=10, cuts=0, release=no, audio=yes)
 [12:42:57] job Bppu_dxMY8U.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
@@ -58,3 +50,11 @@
 [12:44:36] [L2] done BhTES08svF8 (frames=586 fps=10, cuts=0, release=no, audio=yes)
 [12:44:37] clean; gap->10s
 [12:44:39] [L3] building frames for BgaXaXYLKDg
+[12:44:47] [L3] release: upload failed for BgaXaXYLKDg.zip
+[12:44:47] [L3] frames: release upload failed for BgaXaXYLKDg; pack kept in packs_pending/
+[12:44:47] [L3] done BgaXaXYLKDg (frames=333 fps=10, cuts=0, release=no, audio=yes)
+[12:44:47] lane 2: start BabzwsJjBqc
+[12:44:47] [L2] download start
+[12:44:49] clean; gap->10s
+[12:44:53] [L1] note: 429 on subtitles only; video kept
+[12:44:53] [L1] building frames for Bf3P72NAY-Q
