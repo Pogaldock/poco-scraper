@@ -1,8 +1,3 @@
-[10:29:02] lane 3: start cand_s3WMtpdOeTs
-[10:29:02] [L3] download start
-[10:29:05] [L2] release: upload failed for s9cj6SY7SfM.zip
-[10:29:05] [L2] frames: release upload failed for s9cj6SY7SfM; pack kept in packs_pending/
-[10:29:06] [L2] done s9cj6SY7SfM (frames=500 fps=10, cuts=0, release=no, audio=yes)
 [10:29:09] clean; gap->10s
 [10:29:11] [L1] building frames for s8yvm0sEgDE
 [10:29:15] lane 2: start cand_s34t9hRJYrs
@@ -58,3 +53,8 @@
 [10:31:00] [L1] download start
 [10:31:12] lane 4: start cand_rETi6VlW2jk
 [10:31:12] [L3] release: upload failed for rZwPaMunpaY.zip
+[10:31:12] [L4] download start
+[10:31:12] [L3] frames: release upload failed for rZwPaMunpaY; pack kept in packs_pending/
+[10:31:12] [L3] done rZwPaMunpaY (frames=540 fps=10, cuts=0, release=no, audio=yes)
+[10:31:13] [L2] building frames for rQnJloGtfyo
+[10:31:15] clean; gap->10s
