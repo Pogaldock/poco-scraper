@@ -1,0 +1,40 @@
+{
+  "id": "I-jB2hMFPh0",
+  "title": "zipping around with my 6S fpv racing drone build",
+  "uploader": "Rossman Drone",
+  "uploader_id": "@rossmandrone",
+  "channel": "Rossman Drone",
+  "channel_id": "UCM6PQk0BOkYsabZu6NySlWw",
+  "duration": 147,
+  "view_count": 96,
+  "like_count": 4,
+  "comment_count": 2,
+  "upload_date": "20210809",
+  "webpage_url": "https://www.youtube.com/watch?v=I-jB2hMFPh0",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Total build weight (including battery and strap): 490g\nI'm still learn how to tame this incredibly snappy drone. I'm loving how responsive and quick it is. It also screams. The caddx vista air unit doesn't record on-board audio, but I'd be happy to upload a video with patched in audio if anyone asks for it.\n\n- Transtec Laser HD frame\n- T-motor F40 pro IV motors\n- Ethix S5 tri-blade props\n- Caddx Vista digital HD DJI HD air unit\n- stacked T-Motor F7 flight controller & 55a esc\n- Lunar Lander 1100mAh 6S Lipo battery \n- TBS Immortal T V2 crossfire antenna\n- DJI fpv V2 goggles\n- TBS Tango 2 pro radio",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1442,
+  "n_cuts": 0,
+  "frames_asset": "I-jB2hMFPh0.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 14,
+    "video_bytes": 40888712,
+    "dl_mbps": 11.68
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 16300
+}
