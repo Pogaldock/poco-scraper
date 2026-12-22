@@ -1,7 +1,3 @@
-[11:52:32] [L3] download start
-[11:52:35] [L1] building frames for 5bJ15ZtL7mk
-[11:52:43] [L2] building frames for 5TyFpCr_2No
-[11:52:46] lane 4: start 5PW_GWuA8oQ
 [11:52:47] [L4] download start
 [11:52:50] [L2] release: upload failed for 5TyFpCr_2No.zip
 [11:52:50] [L2] frames: release upload failed for 5TyFpCr_2No; pack kept in packs_pending/
@@ -58,3 +54,7 @@
 [11:54:49] [L1] release: upload failed for 5DYBR15E5mM.zip
 [11:54:49] [L1] frames: release upload failed for 5DYBR15E5mM; pack kept in packs_pending/
 [11:54:49] [L1] done 5DYBR15E5mM (frames=249 fps=10, cuts=0, release=no, audio=yes)
+[11:54:53] clean; gap->10s
+[11:55:01] [L2] building frames for 5DROOfffe30
+[11:55:04] lane 1: start 5DGfkATZi3Y
+[11:55:04] [L1] download start

@@ -1,0 +1,40 @@
+{
+  "id": "5DROOfffe30",
+  "title": "Tinywhoop session: from the sky to the sea.#fpv #tinywhoop #sea #droneshots #coralreef",
+  "uploader": "vish-nerd",
+  "uploader_id": "@vish-nerd",
+  "channel": "vish-nerd",
+  "channel_id": "UCKLH8PkCTTs1KJMWQj01VCQ",
+  "duration": 39,
+  "view_count": 825,
+  "like_count": 10,
+  "comment_count": null,
+  "upload_date": "20260111",
+  "webpage_url": "https://www.youtube.com/watch?v=5DROOfffe30",
+  "tags": [],
+  "categories": [
+    "Gaming"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 373,
+  "n_cuts": 0,
+  "frames_asset": "5DROOfffe30.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 4,
+    "video_bytes": 9573711,
+    "dl_mbps": 2.95
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 119000
+}
