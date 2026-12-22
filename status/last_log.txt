@@ -1,5 +1,3 @@
-[09:48:17] [L4] done gsE6QtgsOQQ (frames=114 fps=10, cuts=0, release=no, audio=yes)
-[09:48:17] clean; gap->10s
 [09:48:18] clean; gap->10s
 [09:48:19] lane 1: start cand_gpWaCCy0g1Q
 [09:48:19] [L1] download start
@@ -58,3 +56,5 @@
 [09:50:17] [L4] frames: release upload failed for g9hb4x9x6CE; pack kept in packs_pending/
 [09:50:18] [L4] done g9hb4x9x6CE (frames=221 fps=10, cuts=0, release=no, audio=yes)
 [09:50:18] lane 2: start cand_g15iZ_dtf54
+[09:50:18] [L2] download start
+[09:50:21] clean; gap->10s
