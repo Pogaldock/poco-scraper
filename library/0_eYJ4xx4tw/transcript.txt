@@ -1,0 +1,14 @@
+[   0.00] I just got my first Raspberry Pi 5.
+[   5.92] This tiny board is an all-in-one computer. Pretty cool.
+[  10.32] To cool it, my kit came with a heat sink.
+[  13.52] And to power it, it comes with an AC adapter. So let's get it all hooked up.
+[  17.60] First up, I'm applying the included thermal pads.
+[  24.06] Now let's put the clips into the heat sink. Let's plug the fan in.
+[  33.82] I'm going to push the heat sink into place.
+[  36.86] This Raspberry Pi 5 should stay nice and cool.
+[  40.46] Time to give it some power.
+[  44.26] Here we go. The fan is spinning up nicely.
+[  47.94] What should I do with this thing? Should I put it on a drone and do some vision
+[  51.06] processing? Let me know in the comments below.
+[  53.70] And if you want to check out the starter kit, I'll leave a link to it in the video
+[  56.98] description.
