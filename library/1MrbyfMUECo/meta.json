@@ -54,7 +54,7 @@
   "frames_asset": "1MrbyfMUECo.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 26,
     "render_s": 5,
@@ -64,5 +64,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 17300
+  "channel_follower_count": 17300,
+  "transcript_lang": ""
 }
