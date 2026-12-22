@@ -1,16 +1,3 @@
-[11:51:36] [L4] building frames for 5_XcBuURvHs
-[11:51:47] lane 5: start 5U2J8Im9nUI
-[11:51:47] [L5] download start
-[11:51:48] [L1] release: upload failed for 5bJ15ZtL7mk.zip
-[11:51:48] [L1] frames: release upload failed for 5bJ15ZtL7mk; pack kept in packs_pending/
-[11:51:49] [L1] done 5bJ15ZtL7mk (frames=1518 fps=10, cuts=0, release=no, audio=yes)
-[11:51:49] job 5bJ15ZtL7mk.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
-[11:51:50] [L2] building frames for 5VGADbzpjPQ
-[11:51:52] [L4] release: upload failed for 5_XcBuURvHs.zip
-[11:51:52] [L4] frames: release upload failed for 5_XcBuURvHs; pack kept in packs_pending/
-[11:51:52] [L4] done 5_XcBuURvHs (frames=1038 fps=10, cuts=0, release=no, audio=yes)
-[11:51:58] clean; gap->10s
-[11:51:59] [L2] release: upload failed for 5VGADbzpjPQ.zip
 [11:51:59] [L2] frames: release upload failed for 5VGADbzpjPQ; pack kept in packs_pending/
 [11:51:59] [L2] done 5VGADbzpjPQ (frames=288 fps=10, cuts=0, release=no, audio=yes)
 [11:52:01] [L3] note: 429 on subtitles only; video kept
@@ -58,3 +45,16 @@
 [11:53:34] [L3] download start
 [11:53:35] [L2] note: 429 on subtitles only; video kept
 [11:53:35] [L2] building frames for 5NOGXHg-2rI
+[11:53:47] [L1] building frames for 5MnJlFnKSvE
+[11:53:48] [L2] release: upload failed for 5NOGXHg-2rI.zip
+[11:53:48] [L2] frames: release upload failed for 5NOGXHg-2rI; pack kept in packs_pending/
+[11:53:48] [L2] done 5NOGXHg-2rI (frames=213 fps=10, cuts=0, release=no, audio=yes)
+[11:53:51] lane 5: start 5GKl9SR2nkY
+[11:53:51] [L5] download start
+[11:53:53] clean; gap->10s
+[11:53:54] [L1] release: upload failed for 5MnJlFnKSvE.zip
+[11:53:54] [L1] frames: release upload failed for 5MnJlFnKSvE; pack kept in packs_pending/
+[11:53:54] [L1] done 5MnJlFnKSvE (frames=103 fps=10, cuts=0, release=no, audio=yes)
+[11:53:56] [L4] release: upload failed for 5PW_GWuA8oQ.zip
+[11:53:56] [L4] frames: release upload failed for 5PW_GWuA8oQ; pack kept in packs_pending/
+[11:53:56] [L4] done 5PW_GWuA8oQ (frames=1499 fps=10, cuts=0, release=no, audio=yes)
