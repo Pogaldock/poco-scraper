@@ -1,0 +1,40 @@
+{
+  "id": "Cw3Ifwfe-6s",
+  "title": "the perks of whoop frames... #tinywhoop with creator @itsnickrandom",
+  "uploader": "Tiny Whoop",
+  "uploader_id": "@TinyWhoop",
+  "channel": "Tiny Whoop",
+  "channel_id": "UCim5VuuSlWP_mTHcq7nvW0A",
+  "duration": 26,
+  "view_count": 2496,
+  "like_count": 91,
+  "comment_count": 5,
+  "upload_date": "20260110",
+  "webpage_url": "https://www.youtube.com/watch?v=Cw3Ifwfe-6s",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 261,
+  "n_cuts": 0,
+  "frames_asset": "Cw3Ifwfe-6s.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 8,
+    "video_bytes": 11816358,
+    "dl_mbps": 3.15
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 202
+}
