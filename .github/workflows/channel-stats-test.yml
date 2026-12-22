@@ -1,0 +1,30 @@
+name: channel-stats-test
+# Rate test (22 Dec 2026): 10 runners read subscriber + video counts from channel pages
+# for 15 minutes each, no API quota. Runners 1-5 use 2 threads, 6-10 use 6, to find the limit.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        default: "15"
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: stats
+      - name: Fetch channel pages
+        run: |
+          T=$([ ${{ matrix.part }} -lt 5 ] && echo 2 || echo 6)
+          curl -sfL -o ids.txt "https://raw.githubusercontent.com/${{ github.repository }}/stats-test-ids/ids.txt"
+          python3 stats/channel_header_test.py ids.txt ${{ matrix.part }} 10 $T ${{ inputs.minutes }} out-${{ matrix.part }}.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ matrix.part }}
+          path: out-*
