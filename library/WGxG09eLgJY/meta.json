@@ -1,0 +1,40 @@
+{
+  "id": "WGxG09eLgJY",
+  "title": "Cómo montas las hélices, ¿hacia dentro o fuera? #fpv #drone #fpvdrone #props #fpvfreestyle #carreras",
+  "uploader": "FPV COMPETICION - DRONES",
+  "uploader_id": "@FPV-Drones",
+  "channel": "FPV COMPETICION - DRONES",
+  "channel_id": "UCMf2ohoBrB1pgErsMa21SKg",
+  "duration": 60,
+  "view_count": 48871,
+  "like_count": 1629,
+  "comment_count": 47,
+  "upload_date": "20230626",
+  "webpage_url": "https://www.youtube.com/watch?v=WGxG09eLgJY",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 570,
+  "n_cuts": 0,
+  "frames_asset": "WGxG09eLgJY.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/WGxG09eLgJY.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 6,
+    "video_bytes": 13646075,
+    "dl_mbps": 4.2
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 39400
+}
