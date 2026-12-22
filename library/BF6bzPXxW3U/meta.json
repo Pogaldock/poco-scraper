@@ -1,0 +1,40 @@
+{
+  "id": "BF6bzPXxW3U",
+  "title": "Scales of Justice 👀",
+  "uploader": "Xavier Arthur",
+  "uploader_id": "@droneXfactor",
+  "channel": "Xavier Arthur",
+  "channel_id": "UCRVKAqx91HRNk5RzF93uWwA",
+  "duration": 15,
+  "view_count": 4134,
+  "like_count": 66,
+  "comment_count": 7,
+  "upload_date": "20210629",
+  "webpage_url": "https://www.youtube.com/watch?v=BF6bzPXxW3U",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 150,
+  "n_cuts": 0,
+  "frames_asset": "BF6bzPXxW3U.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 2,
+    "video_bytes": 4106832,
+    "dl_mbps": 1.17
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 92900
+}

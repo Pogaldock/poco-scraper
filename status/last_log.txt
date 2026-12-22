@@ -1,5 +1,3 @@
-[12:46:47] [L4] frames: release upload failed for BQf-LseRZ_4; pack kept in packs_pending/
-[12:46:47] [L4] done BQf-LseRZ_4 (frames=162 fps=10, cuts=0, release=no, audio=yes)
 [12:46:55] clean; gap->10s
 [12:46:57] lane 1: start BN8ClaeH35w
 [12:46:57] [L1] download start
@@ -58,3 +56,5 @@
 [12:48:52] [L1] done BJm-gQK2-mg (frames=51 fps=10, cuts=0, release=no, audio=yes)
 [12:48:52] lane 2: start BEUzx023VDA
 [12:48:52] [L2] download start
+[12:48:55] clean; gap->10s
+[12:48:56] clean; gap->10s
