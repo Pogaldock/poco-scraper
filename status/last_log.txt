@@ -1,5 +1,3 @@
-[11:28:21] [L1] release: upload failed for 4EhgFkuEJeM.zip
-[11:28:21] [L1] frames: release upload failed for 4EhgFkuEJeM; pack kept in packs_pending/
 [11:28:21] [L1] done 4EhgFkuEJeM (frames=256 fps=10, cuts=0, release=no, audio=yes)
 [11:28:23] clean; gap->10s
 [11:28:25] [L3] building frames for 4DRGNG1f44s
@@ -58,3 +56,5 @@
 [11:30:25] [L5] frames: release upload failed for 43zr64_CaCg; pack kept in packs_pending/
 [11:30:26] [L5] done 43zr64_CaCg (frames=199 fps=10, cuts=0, release=no, audio=yes)
 [11:30:26] lane 1: start 41d9QL_6l-M
+[11:30:26] [L1] download start
+[11:30:29] clean; gap->10s
