@@ -1,0 +1,50 @@
+{
+  "id": "I8PfgbmtmKs",
+  "title": "kneeling pushup for beginners",
+  "uploader": "Richard Geres | Cinematic FPV",
+  "uploader_id": "@RichardGeresPT",
+  "channel": "Richard Geres | Cinematic FPV",
+  "channel_id": "UCCpCdg8dxQ8YrXWBpNvdGrA",
+  "duration": 73,
+  "view_count": 45668,
+  "like_count": 311,
+  "comment_count": 6,
+  "upload_date": "20130316",
+  "webpage_url": "https://www.youtube.com/watch?v=I8PfgbmtmKs",
+  "tags": [
+    "kneeling",
+    "pushup",
+    "beginner",
+    "upper body",
+    "strength",
+    "exercise",
+    "richard",
+    "geres",
+    "malta"
+  ],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 25,
+  "width": 640,
+  "height": 480,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 636,
+  "n_cuts": 0,
+  "frames_asset": "I8PfgbmtmKs.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/I8PfgbmtmKs.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 4,
+    "video_bytes": 4676661,
+    "dl_mbps": 1.21
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 69400
+}
