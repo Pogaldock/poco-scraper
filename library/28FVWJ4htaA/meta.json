@@ -1,0 +1,45 @@
+{
+  "id": "28FVWJ4htaA",
+  "title": "Worlds fastest down?",
+  "uploader": "Jev FPV",
+  "uploader_id": "@JevinW",
+  "channel": "Jev FPV",
+  "channel_id": "UCAJXw-FZ7Bs_EjwftbH2OlA",
+  "duration": 12,
+  "view_count": 203,
+  "like_count": 2,
+  "comment_count": 1,
+  "upload_date": "20160713",
+  "webpage_url": "https://www.youtube.com/watch?v=28FVWJ4htaA",
+  "tags": [
+    "#PS4share",
+    "PlayStation 4",
+    "Sony Interactive Entertainment",
+    "Call of Duty®: Black Ops III"
+  ],
+  "categories": [
+    "Gaming"
+  ],
+  "description": "Call of Duty®: Black Ops III\nhttps://store.playstation.com/#!/en-us/tid=CUSA02290_00",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 120,
+  "n_cuts": 0,
+  "frames_asset": "28FVWJ4htaA.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 2,
+    "video_bytes": 3449062,
+    "dl_mbps": 1.1
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 26300
+}
