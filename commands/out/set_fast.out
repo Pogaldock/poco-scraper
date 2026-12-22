@@ -1,0 +1,6 @@
+# 2026-12-22T01:10:09Z  set_fast
+MAX_LANES=8
+MIN_GAP_SECONDS=3
+MAX_PER_HOUR=1800
+cores: 6  mem free MB: 2501
+# exit=0
