@@ -1,15 +1,3 @@
-[12:48:12] [L2] building frames for BK65A7mrNnQ
-[12:48:14] lane 3: start BHBUn0VC7GQ
-[12:48:15] [L3] download start
-[12:48:34] lane 5: start BF6bzPXxW3U
-[12:48:34] [L5] download start
-[12:48:35] [L2] release: upload failed for BK65A7mrNnQ.zip
-[12:48:35] [L2] frames: release upload failed for BK65A7mrNnQ; pack kept in packs_pending/
-[12:48:35] [L2] done BK65A7mrNnQ (frames=570 fps=10, cuts=0, release=no, audio=yes)
-[12:48:37] clean; gap->10s
-[12:48:44] [L4] release: upload failed for BMXh3-Kcmjw.zip
-[12:48:44] [L3] building frames for BHBUn0VC7GQ
-[12:48:44] [L4] frames: release upload failed for BMXh3-Kcmjw; pack kept in packs_pending/
 [12:48:44] [L4] done BMXh3-Kcmjw (frames=1788 fps=10, cuts=0, release=no, audio=yes)
 [12:48:45] [L1] note: 429 on subtitles only; video kept
 [12:48:46] clean; gap->10s
@@ -58,3 +46,15 @@
 [12:50:12] [L5] download start
 [12:50:15] clean; gap->10s
 [12:50:18] [L2] building frames for B74niQ96kXM
+[12:50:28] [L3] release: upload failed for BDLdGrNoa9o.zip
+[12:50:28] [L3] frames: release upload failed for BDLdGrNoa9o; pack kept in packs_pending/
+[12:50:29] [L3] done BDLdGrNoa9o (frames=1158 fps=10, cuts=0, release=no, audio=yes)
+[12:50:29] lane 4: start B4GQ1RIPEKw
+[12:50:30] [L4] download start
+[12:50:30] [L1] building frames for B5wfcgSzlUg
+[12:50:31] [L2] release: upload failed for B74niQ96kXM.zip
+[12:50:31] [L2] frames: release upload failed for B74niQ96kXM; pack kept in packs_pending/
+[12:50:32] [L2] done B74niQ96kXM (frames=480 fps=10, cuts=0, release=no, audio=yes)
+[12:50:32] job B74niQ96kXM.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
+[12:50:33] clean; gap->10s
+[12:50:39] [L5] building frames for B59wrRsOx_U
