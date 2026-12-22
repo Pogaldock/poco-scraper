@@ -1,13 +1,14 @@
-# https://www.youtube.com/watch?v=JrUZ3kLjvQY @ 2026-12-22T00:46:03Z  [2026.12.18.232715]
-[youtube] Extracting URL: https://www.youtube.com/watch?v=JrUZ3kLjvQY
-[youtube] JrUZ3kLjvQY: Downloading webpage
+# https://www.youtube.com/watch?v=JoIuxv3V6co @ 2026-12-22T00:46:22Z  [2026.12.18.232715]
+[youtube] Extracting URL: https://www.youtube.com/watch?v=JoIuxv3V6co
+[youtube] JoIuxv3V6co: Downloading webpage
 [youtube] Sleeping 2.0 seconds ...
-[youtube] JrUZ3kLjvQY: Downloading tv downgraded client config
+[youtube] JoIuxv3V6co: Downloading tv downgraded client config
 [youtube] Sleeping 2.0 seconds ...
-[youtube] JrUZ3kLjvQY: Downloading player e03ac44d-tcl
+[youtube] JoIuxv3V6co: Downloading player e03ac44d-tcl
 [youtube] Sleeping 2.0 seconds ...
-[youtube] JrUZ3kLjvQY: Downloading tv downgraded player API JSON
-WARNING: [youtube] JrUZ3kLjvQY: n challenge solving failed: Some (or all) formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] JoIuxv3V6co: Downloading tv downgraded player API JSON
+WARNING: [youtube] JoIuxv3V6co: Signature solving failed: Some (or all) formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+WARNING: [youtube] JoIuxv3V6co: n challenge solving failed: Some (or all) formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
 [youtube] [pot:bgutil:http] Generating a gvs PO Token for web client via bgutil HTTP server
 WARNING: Only images are available for download. use --list-formats to see them
-ERROR: [youtube] JrUZ3kLjvQY: Requested format is not available. Use --list-formats for a list of available formats
+ERROR: [youtube] JoIuxv3V6co: Requested format is not available. Use --list-formats for a list of available formats
