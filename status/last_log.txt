@@ -1,7 +1,3 @@
-[08:32:03] [L5] download start
-[08:32:04] [L3] done V2dBer13Wos (frames=670 fps=10, cuts=0, release=yes, audio=yes)
-[08:32:05] [L1] done UzJvsaav2Jg (frames=241 fps=10, cuts=0, release=yes, audio=yes)
-[08:32:06] clean; gap->10s
 [08:32:06] clean; gap->10s
 [08:32:12] [L2] building frames for UyGwHegs0pY
 [08:32:15] clean; gap->10s
@@ -58,3 +54,7 @@
 [08:35:05] lane 2: start cand_TtBgPQhpf1s
 [08:35:06] [L2] download start
 [08:35:08] clean; gap->10s
+[08:35:15] [L4] done UJYSj7PjLms (frames=271 fps=10, cuts=0, release=yes, audio=yes)
+[08:35:17] clean; gap->10s
+[08:35:17] [L1] building frames for Tzb0oPKqdg4
+[08:35:23] lane 3: start cand_TgDU5XRbsPU
