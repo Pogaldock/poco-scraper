@@ -1,0 +1,40 @@
+{
+  "id": "2NZyQgaHwRk",
+  "title": "iDRC | Finals of the 6th iFlight Drone Racing Competition",
+  "uploader": "iFlight FPV",
+  "uploader_id": "@iflightfpv",
+  "channel": "iFlight FPV",
+  "channel_id": "UCsr1MpUk4UGjcbyVl-8kWZA",
+  "duration": 174,
+  "view_count": 167,
+  "like_count": 10,
+  "comment_count": null,
+  "upload_date": "20241128",
+  "webpage_url": "https://www.youtube.com/watch?v=2NZyQgaHwRk",
+  "tags": [],
+  "categories": [
+    "Travel & Events"
+  ],
+  "description": "Watch the intense Finals of the 6th iFlight Drone Racing Competition (iDRC) as the best FPV pilots nationwide battle it out for glory. Who will claim the championship title?\n\nFollow us\nInstagram:\nhttps://www.instagram.com/iflightgo/\n\nFacebook: \nhttps://www.facebook.com/iflightrc",
+  "fps": 60,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1621,
+  "n_cuts": 0,
+  "frames_asset": "2NZyQgaHwRk.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 29,
+    "video_bytes": 60596986,
+    "dl_mbps": 17.31
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 56700
+}
