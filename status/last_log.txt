@@ -1,5 +1,3 @@
-[11:02:20] [L1] done 0UqTxrLgC10 (frames=394 fps=10, cuts=0, release=no, audio=yes)
-[11:02:20] lane 2: start 0SlJH1p04Pw
 [11:02:20] [L2] download start
 [11:02:21] [L3] building frames for 0UmXbO4uFTM
 [11:02:23] clean; gap->10s
@@ -58,3 +56,5 @@
 [11:04:22] [L1] done 0IFkO18h7wI (frames=1373 fps=10, cuts=0, release=no, audio=yes)
 [11:04:23] [L3] note: 429 on subtitles only; video kept
 [11:04:24] [L3] building frames for 33f6QMawJ1w
+[11:04:30] clean; gap->10s
+[11:04:38] lane 1: start 33KUyBfqblY
