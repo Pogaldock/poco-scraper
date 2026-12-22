@@ -1,0 +1,40 @@
+{
+  "id": "zp0FmDZdk74",
+  "title": "BetaFPV Champion Air65 - The BNF tinywhoop I've been wanting to build",
+  "uploader": "NordFPV",
+  "uploader_id": "@NordFPV",
+  "channel": "NordFPV",
+  "channel_id": "UC1ESy39HRAfOrTbr4BSmR8A",
+  "duration": 60,
+  "view_count": 44452,
+  "like_count": 1135,
+  "comment_count": 16,
+  "upload_date": "20241117",
+  "webpage_url": "https://www.youtube.com/watch?v=zp0FmDZdk74",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "BetaFPV released a limited edition of this drone, it's amazing, and it's the closest to what I've been wanting to build since some time ago.",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 592,
+  "n_cuts": 0,
+  "frames_asset": "zp0FmDZdk74.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 8,
+    "video_bytes": 10258695,
+    "dl_mbps": 3.16
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10100
+}

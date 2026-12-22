@@ -1,12 +1,3 @@
-[10:30:22] [L3] release: upload failed for rxAClXD_-m0.zip
-[10:30:22] [L3] frames: release upload failed for rxAClXD_-m0; pack kept in packs_pending/
-[10:30:22] [L3] done rxAClXD_-m0 (frames=581 fps=10, cuts=0, release=no, audio=yes)
-[10:30:24] clean; gap->10s
-[10:30:29] [L2] building frames for rrIegnIfD04
-[10:30:30] lane 3: start cand_rZwPaMunpaY
-[10:30:30] [L3] download start
-[10:30:34] [L2] release: upload failed for rrIegnIfD04.zip
-[10:30:34] [L2] frames: release upload failed for rrIegnIfD04; pack kept in packs_pending/
 [10:30:34] [L2] done rrIegnIfD04 (frames=151 fps=10, cuts=0, release=no, audio=yes)
 [10:30:37] [L1] building frames for roO3p_Ai-x0
 [10:30:38] clean; gap->10s
@@ -58,3 +49,12 @@
 [10:32:28] [L2] building frames for zp0FmDZdk74
 [10:32:28] lane 4: start cand_zga6l7ryg1A
 [10:32:29] [L4] download start
+[10:32:38] [L1] release: upload failed for zsOiLwK0NCQ.zip
+[10:32:38] [L1] frames: release upload failed for zsOiLwK0NCQ; pack kept in packs_pending/
+[10:32:38] [L1] done zsOiLwK0NCQ (frames=1292 fps=10, cuts=0, release=no, audio=yes)
+[10:32:41] [L2] release: upload failed for zp0FmDZdk74.zip
+[10:32:41] [L2] frames: release upload failed for zp0FmDZdk74; pack kept in packs_pending/
+[10:32:41] [L2] done zp0FmDZdk74 (frames=592 fps=10, cuts=0, release=no, audio=yes)
+[10:32:42] clean; gap->10s
+[10:32:42] clean; gap->10s
+[10:32:44] lane 1: start cand_zfKUSICnYVo
