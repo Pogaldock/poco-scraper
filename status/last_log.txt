@@ -1,6 +1,3 @@
-[11:01:00] [L2] building frames for 0haqbc2Qt3M
-[11:01:03] lane 5: start 0c4u9YH0Jzc
-[11:01:04] [L5] download start
 [11:01:07] clean; gap->10s
 [11:01:16] [L2] release: upload failed for 0haqbc2Qt3M.zip
 [11:01:16] [L2] frames: release upload failed for 0haqbc2Qt3M; pack kept in packs_pending/
@@ -58,3 +55,6 @@
 [11:02:54] [L2] release: upload failed for 0SlJH1p04Pw.zip
 [11:02:54] [L2] frames: release upload failed for 0SlJH1p04Pw; pack kept in packs_pending/
 [11:02:54] [L2] done 0SlJH1p04Pw (frames=297 fps=10, cuts=0, release=no, audio=yes)
+[11:02:57] clean; gap->10s
+[11:02:58] clean; gap->10s
+[11:03:04] lane 2: start 0PtL81p_5NA
