@@ -1,9 +1,3 @@
-[08:32:06] clean; gap->10s
-[08:32:12] [L2] building frames for UyGwHegs0pY
-[08:32:15] clean; gap->10s
-[08:32:22] lane 1: start cand_Uth_6Kya2aA
-[08:32:22] [L1] download start
-[08:32:29] [L2] done UyGwHegs0pY (frames=585 fps=10, cuts=0, release=yes, audio=yes)
 [08:32:30] clean; gap->10s
 [08:32:36] lane 2: start cand_Upcwpl-7frg
 [08:32:36] [L2] download start
@@ -58,3 +52,9 @@
 [08:35:17] clean; gap->10s
 [08:35:17] [L1] building frames for Tzb0oPKqdg4
 [08:35:23] lane 3: start cand_TgDU5XRbsPU
+[08:35:23] [L3] download start
+[08:35:30] [L1] done Tzb0oPKqdg4 (frames=379 fps=10, cuts=0, release=yes, audio=yes)
+[08:35:35] clean; gap->10s
+[08:35:35] [L2] building frames for TtBgPQhpf1s
+[08:35:42] lane 1: start cand_TbSOYPY1vEM
+[08:35:42] [L1] download start
