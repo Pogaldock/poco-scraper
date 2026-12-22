@@ -1,0 +1,51 @@
+{
+  "id": "9zOz3xGict0",
+  "title": "Raw DVR FatShark Dominator V2",
+  "uploader": "Mr Steele",
+  "uploader_id": "@MrSteeleFPV",
+  "channel": "Mr Steele",
+  "channel_id": "UCQEqPV0AwJ6mQYLmSO0rcNA",
+  "duration": 142,
+  "view_count": 12569,
+  "like_count": 181,
+  "comment_count": 16,
+  "upload_date": "20141222",
+  "webpage_url": "https://www.youtube.com/watch?v=9zOz3xGict0",
+  "tags": [
+    "iMovie",
+    "Blackout mini H",
+    "Blackout",
+    "Mini quad",
+    "FPV",
+    "5.8GHz",
+    "FatShark",
+    "Dominator V2",
+    "DVR",
+    "ImmersionRC"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "Blackout Mini H 4s 5040 chasing go karts",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1378,
+  "n_cuts": 0,
+  "frames_asset": "9zOz3xGict0.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 13,
+    "video_bytes": 42587158,
+    "dl_mbps": 12.17
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 562000
+}
