@@ -1,0 +1,40 @@
+{
+  "id": "jiOZbk00AJc",
+  "title": "FPV Posture Problems 🥴",
+  "uploader": "Alec Searle",
+  "uploader_id": "@alec_searle",
+  "channel": "Alec Searle",
+  "channel_id": "UCiMs_UjXQ49N9G-Sa7bOBqQ",
+  "duration": 12,
+  "view_count": 39000,
+  "like_count": 468,
+  "comment_count": 34,
+  "upload_date": "20260806",
+  "webpage_url": "https://www.youtube.com/watch?v=jiOZbk00AJc",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "And I’m always wondering why my video signal cuts out 🧐\n\n#fpv #fpvdrone #tinywhoop #drone #meme",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 118,
+  "n_cuts": 0,
+  "frames_asset": "jiOZbk00AJc.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 2,
+    "video_bytes": 1679549,
+    "dl_mbps": 0.54
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 15500
+}
