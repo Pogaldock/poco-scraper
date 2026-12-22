@@ -1,0 +1,40 @@
+{
+  "id": "AZhWy-rJY1Q",
+  "title": "Miami on VHS",
+  "uploader": "Franz Meyer",
+  "uploader_id": "@eqfranz",
+  "channel": "Franz Meyer",
+  "channel_id": "UCKhGaatRe_r0RMXKZO_IkTw",
+  "duration": 42,
+  "view_count": 1001,
+  "like_count": 92,
+  "comment_count": 18,
+  "upload_date": "20241025",
+  "webpage_url": "https://www.youtube.com/watch?v=AZhWy-rJY1Q",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "This Video was made using a Camcorder from the 90s. I used it to document my experiences in Miami.\n\nMake Sure to subscribe and activate Notifications!\n\nInstagram: @eqfranz",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 419,
+  "n_cuts": 0,
+  "frames_asset": "AZhWy-rJY1Q.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 6,
+    "video_bytes": 10997926,
+    "dl_mbps": 3.52
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 21900
+}
