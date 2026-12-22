@@ -1,9 +1,3 @@
-[13:09:33] [L2] done D-zLIucHst0 (frames=1328 fps=10, cuts=0, release=no, audio=yes)
-[13:09:34] [L3] building frames for D-xaBzn505w
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]          main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-hint: Updates were rejected because the remote contains work that you do not
 hint: have locally. This is usually caused by another repository pushing to
 hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
@@ -58,3 +52,9 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:11:23] [L2] frames: release upload failed for CtZdWmj9pC0; pack kept in packs_pending/
 [13:11:23] [L2] done CtZdWmj9pC0 (frames=487 fps=10, cuts=0, release=no, audio=yes)
 [13:11:24] lane 3: start Co9FC0G3SNM
+[13:11:24] [L3] download start
+[13:11:27] clean; gap->10s
+[13:11:27] clean; gap->10s
+[13:11:29] [L4] release: upload failed for CqrsbuD0Q1M.zip
+[13:11:30] [L4] frames: release upload failed for CqrsbuD0Q1M; pack kept in packs_pending/
+[13:11:30] [L4] done CqrsbuD0Q1M (frames=156 fps=10, cuts=0, release=no, audio=yes)

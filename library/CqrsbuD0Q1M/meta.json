@@ -1,0 +1,40 @@
+{
+  "id": "CqrsbuD0Q1M",
+  "title": "Big crash… | FPV FREESTYLE",
+  "uploader": "ItsJackFPV",
+  "uploader_id": "@itsjackfpv",
+  "channel": "ItsJackFPV",
+  "channel_id": "UCpjUH1fu11g5qh6y6lR8Z_A",
+  "duration": 16,
+  "view_count": 82116,
+  "like_count": 730,
+  "comment_count": 11,
+  "upload_date": "20251011",
+  "webpage_url": "https://www.youtube.com/watch?v=CqrsbuD0Q1M",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 156,
+  "n_cuts": 0,
+  "frames_asset": "CqrsbuD0Q1M.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 3,
+    "video_bytes": 3104821,
+    "dl_mbps": 0.75
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 309000
+}
