@@ -1,15 +1,3 @@
-[11:21:18] clean; gap->10s
-[11:21:22] [L1] release: upload failed for 4slGpKSzd2Q.zip
-[11:21:22] [L1] frames: release upload failed for 4slGpKSzd2Q; pack kept in packs_pending/
-[11:21:22] [L1] done 4slGpKSzd2Q (frames=1489 fps=10, cuts=0, release=no, audio=yes)
-[11:21:25] lane 2: start 4oqYJA9gjzk
-[11:21:25] [L2] download start
-[11:21:27] clean; gap->10s
-[11:21:31] [L3] note: 429 on subtitles only; video kept
-[11:21:31] [L3] building frames for 4plBvysbHcc
-[11:21:38] lane 1: start 4onybhJpZfo
-[11:21:39] [L1] download start
-[11:21:41] [L4] building frames for 4p0Xn_EdkQg
 [11:21:44] [L3] release: upload failed for 4plBvysbHcc.zip
 [11:21:44] [L3] frames: release upload failed for 4plBvysbHcc; pack kept in packs_pending/
 [11:21:44] [L3] done 4plBvysbHcc (frames=948 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +46,15 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [11:22:41] clean; gap->10s
 [11:22:43] [L4] building frames for 4kVSsS9TGbc
 [11:22:48] lane 2: start 4jsaiwT2xf4
+[11:22:48] [L2] download start
+[11:22:50] [L4] release: upload failed for 4kVSsS9TGbc.zip
+[11:22:51] [L4] frames: release upload failed for 4kVSsS9TGbc; pack kept in packs_pending/
+[11:22:51] [L4] done 4kVSsS9TGbc (frames=235 fps=10, cuts=0, release=no, audio=yes)
+[11:22:51] [L5] building frames for 4kLnMSSGXhw
+[11:22:51] clean; gap->10s
+[11:22:51] clean; gap->10s
+[11:22:59] [L5] release: upload failed for 4kLnMSSGXhw.zip
+[11:22:59] [L5] frames: release upload failed for 4kLnMSSGXhw; pack kept in packs_pending/
+[11:22:59] [L5] done 4kLnMSSGXhw (frames=410 fps=10, cuts=0, release=no, audio=yes)
+[11:23:01] clean; gap->10s
+[11:23:02] lane 1: start 4grC27P3uvY
