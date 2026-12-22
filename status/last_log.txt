@@ -1,8 +1,3 @@
-[01:10:09] runner code updated; no new starts until the 3 running lane(s) finish, then reload
-[01:10:09] running command: set_fast
-[01:10:11] [L2] building frames for GJJRALdEQOM
-[01:10:13] clean; gap->12s
-[01:10:17] [L2] done GJJRALdEQOM (frames=95 fps=10, cuts=0, release=yes, audio=yes)
 [01:10:19] clean; gap->12s
 [01:10:25] [L3] building frames for GFyGpRSPlSg
 [01:10:39] [L3] done GFyGpRSPlSg (frames=399 fps=10, cuts=0, release=yes, audio=yes)
@@ -58,3 +53,8 @@
 [01:13:03] [L7] building frames for FZZvu5p9d8M
 [01:13:14] [L1] done G6QRwJjkEr0 (frames=1201 fps=10, cuts=0, release=yes, audio=yes)
 [01:13:15] [L8] note: 429 on subtitles only; video kept
+[01:13:16] [L8] building frames for FXMv6Wj8Mn0
+[01:13:18] [L6] done Fb-4onCF0gg (frames=278 fps=10, cuts=0, release=yes, audio=yes)
+[01:13:21] clean; gap->3s
+[01:13:23] clean; gap->3s
+[01:13:34] lane 1: start cand_Pwm3gGwY9wA
