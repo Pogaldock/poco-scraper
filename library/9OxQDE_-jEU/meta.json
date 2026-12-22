@@ -1,0 +1,40 @@
+{
+  "id": "9OxQDE_-jEU",
+  "title": "Should you repost your high-performing Reels?",
+  "uploader": "Vanessa Lau",
+  "uploader_id": "@VanessaLau",
+  "channel": "Vanessa Lau",
+  "channel_id": "UCdOPzgbosSnbfwd9-iXP2NA",
+  "duration": 36,
+  "view_count": 6744,
+  "like_count": 248,
+  "comment_count": 7,
+  "upload_date": "20221023",
+  "webpage_url": "https://www.youtube.com/watch?v=9OxQDE_-jEU",
+  "tags": [],
+  "categories": [
+    "Education"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 344,
+  "n_cuts": 0,
+  "frames_asset": "9OxQDE_-jEU.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 4,
+    "video_bytes": 5304155,
+    "dl_mbps": 1.29
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1010000
+}
