@@ -1,8 +1,3 @@
-[13:21:15] [L3] note: 429 on subtitles only; video kept
-[13:21:15] [L2] done Fd3ZRXr6URA (frames=1410 fps=10, cuts=0, release=no, audio=yes)
-[13:21:15] [L3] building frames for FbmM5ZsB3GU
-[13:21:18] lane 4: start FXoKd0I-c24
-[13:21:18] [L4] download start
 [13:21:21] clean; gap->10s
 [13:21:26] [L3] release: upload failed for FbmM5ZsB3GU.zip
 [13:21:26] [L3] frames: release upload failed for FbmM5ZsB3GU; pack kept in packs_pending/
@@ -58,3 +53,8 @@
 [13:23:08] lane 4: start FIzGKUrEvDc
 [13:23:08] [L3] frames: release upload failed for FOgQFS9c_sU; pack kept in packs_pending/
 [13:23:08] [L4] download start
+[13:23:08] [L3] done FOgQFS9c_sU (frames=1214 fps=10, cuts=0, release=no, audio=yes)
+[13:23:11] clean; gap->10s
+[13:23:16] [L1] release: upload failed for FKq3HmdLN_Q.zip
+[13:23:16] [L1] frames: release upload failed for FKq3HmdLN_Q; pack kept in packs_pending/
+[13:23:17] [L1] done FKq3HmdLN_Q (frames=378 fps=10, cuts=0, release=no, audio=yes)
