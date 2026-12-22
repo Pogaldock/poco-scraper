@@ -1,0 +1,40 @@
+{
+  "id": "5Cx86OOGOU8",
+  "title": "Нестандартный проект на 3D печать #creality",
+  "uploader": "Anik FPV",
+  "uploader_id": "@AnikFPV",
+  "channel": "Anik FPV",
+  "channel_id": "UC29J5CXmsnqX7JPAzlU9yCQ",
+  "duration": 44,
+  "view_count": 4165,
+  "like_count": 42,
+  "comment_count": 12,
+  "upload_date": "20260504",
+  "webpage_url": "https://www.youtube.com/watch?v=5Cx86OOGOU8",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Серьезные инженерные задачи могут скрываться в простых бытовых вещах. Механизм разрабатывался с нуля в CAD и полностью напечатан на 3D-принтере. Благодаря точности Creality K2 и резьбовым закладным конструкция получилась надежной и готовой к реальным нагрузкам.\n\nSerious engineering tasks can be hidden in simple everyday items. The mechanism was designed from scratch in CAD and fully 3D-printed. Thanks to the precision of the Creality K2 and threaded inserts, the structure is robust and ready for real loads.\n\n#3dprinting #crealityk2 #3dmodeling #engineering #diy",
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 439,
+  "n_cuts": 0,
+  "frames_asset": "5Cx86OOGOU8.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 23,
+    "render_s": 4,
+    "video_bytes": 5765414,
+    "dl_mbps": 2.01
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 90300
+}
