@@ -1,0 +1,40 @@
+{
+  "id": "AlsEkgDpVGA",
+  "title": "Thank you for 100,000 subscribers, maker fam! Got the Silver Award 🏆 #maker #100k",
+  "uploader": "Max Imagination",
+  "uploader_id": "@MaxImagination",
+  "channel": "Max Imagination",
+  "channel_id": "UCZFZjTtu-8X3H0Ymcy4-uEA",
+  "duration": 42,
+  "view_count": 3788,
+  "like_count": 357,
+  "comment_count": 40,
+  "upload_date": "20240413",
+  "webpage_url": "https://www.youtube.com/watch?v=AlsEkgDpVGA",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 25,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 421,
+  "n_cuts": 0,
+  "frames_asset": "AlsEkgDpVGA.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 5,
+    "video_bytes": 6615090,
+    "dl_mbps": 2.12
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 290000
+}
