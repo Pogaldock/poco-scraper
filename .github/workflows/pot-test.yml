@@ -1,0 +1,30 @@
+name: pot-test
+# PO token / client test on one GitHub runner, no cookies (22 Dec 2026).
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: stats
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: PO token provider (bgutil server) + yt-dlp with its plugin
+        run: |
+          docker run -d --name bgutil -p 4416:4416 brainicism/bgutil-ytdlp-pot-provider
+          pip install -q -U --pre "yt-dlp[default]" bgutil-ytdlp-pot-provider
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:4416/ping && break; sleep 2; done; echo
+          yt-dlp --version
+      - name: Try 6 variants x 10 videos
+        run: python3 stats/pot_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pot-test
+          path: |
+            pot_summary.json
+            pt/first_verbose.log
