@@ -1,0 +1,40 @@
+{
+  "id": "GZTO7odrebw",
+  "title": "Circling Around Kids with FPV",
+  "uploader": "RikFPV",
+  "uploader_id": "@RikFPV",
+  "channel": "RikFPV",
+  "channel_id": "UCSYuml3rNhUgkCH4BkBFszQ",
+  "duration": 36,
+  "view_count": 121,
+  "like_count": 10,
+  "comment_count": null,
+  "upload_date": "20240322",
+  "webpage_url": "https://www.youtube.com/watch?v=GZTO7odrebw",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 362,
+  "n_cuts": 0,
+  "frames_asset": "GZTO7odrebw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 7,
+    "video_bytes": 16036620,
+    "dl_mbps": 5.13
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 35700
+}
