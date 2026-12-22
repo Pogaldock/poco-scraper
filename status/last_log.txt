@@ -1,8 +1,3 @@
-[13:51:31] lane 4: start GR-HXq9DksY
-[13:51:32] [L4] download start
-[13:51:35] [L1] note: 429 on subtitles only; video kept
-[13:51:36] [L1] building frames for GX0UmKJSJrA
-[13:51:38] [L3] release: upload failed for GYUu25vEAAQ.zip
 [13:51:38] [L3] frames: release upload failed for GYUu25vEAAQ; pack kept in packs_pending/
 [13:51:39] [L3] done GYUu25vEAAQ (frames=1706 fps=10, cuts=0, release=no, audio=yes)
 [13:51:42] clean; gap->10s
@@ -58,3 +53,8 @@
 [13:53:30] [L3] release: upload failed for GGxXGz7tuQQ.zip
 [13:53:31] [L3] frames: release upload failed for GGxXGz7tuQQ; pack kept in packs_pending/
 [13:53:31] [L3] done GGxXGz7tuQQ (frames=162 fps=10, cuts=0, release=no, audio=yes)
+[13:53:39] clean; gap->10s
+[13:53:42] [L5] note: 429 on subtitles only; video kept
+[13:53:43] [L5] building frames for GDqNMihrXrY
+[13:53:45] lane 2: start JiKumz21Sl8
+[13:53:45] [L2] download start
