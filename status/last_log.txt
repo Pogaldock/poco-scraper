@@ -1,9 +1,3 @@
-[12:19:59] [L3] release: upload failed for ATglIqUO4xo.zip
-[12:19:59] [L3] frames: release upload failed for ATglIqUO4xo; pack kept in packs_pending/
-[12:19:59] [L3] done ATglIqUO4xo (frames=280 fps=10, cuts=0, release=no, audio=yes)
-[12:20:00] clean; gap->10s
-[12:20:08] [L2] building frames for ATehwiVv3TQ
-[12:20:11] lane 3: start ARz11TSNqcM
 [12:20:11] [L3] download start
 [12:20:19] [L2] release: upload failed for ATehwiVv3TQ.zip
 [12:20:19] [L2] frames: release upload failed for ATehwiVv3TQ; pack kept in packs_pending/
@@ -58,3 +52,9 @@
 [12:22:02] [L4] frames: release upload failed for ALi2gSkHRn0; pack kept in packs_pending/
 [12:22:03] [L4] done ALi2gSkHRn0 (frames=195 fps=10, cuts=0, release=no, audio=yes)
 [12:22:06] lane 2: start AJTveLb2-Ps
+[12:22:06] [L2] download start
+[12:22:09] clean; gap->10s
+[12:22:19] [L1] building frames for AJx2c3TL5tw
+[12:22:20] lane 3: start AHSlmxtAAjs
+[12:22:21] [L3] download start
+[12:22:31] lane 4: start AFx4Q7Q3MLg
