@@ -1,0 +1,40 @@
+{
+  "id": "EiBsxJJYE_g",
+  "title": "💎 Minecraft 2026 with FPV Dives #minecraft #games #drone",
+  "uploader": "Dronarchy",
+  "uploader_id": "@dronarchy",
+  "channel": "Dronarchy",
+  "channel_id": "UC-fdGgFuQZzHCyGejY6fncw",
+  "duration": 30,
+  "view_count": 3943,
+  "like_count": 100,
+  "comment_count": 16,
+  "upload_date": "20260128",
+  "webpage_url": "https://www.youtube.com/watch?v=EiBsxJJYE_g",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 300,
+  "n_cuts": 0,
+  "frames_asset": "EiBsxJJYE_g.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 5,
+    "video_bytes": 4189503,
+    "dl_mbps": 1.2
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 24300
+}
