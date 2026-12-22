@@ -1,9 +1,3 @@
-[10:30:34] [L2] done rrIegnIfD04 (frames=151 fps=10, cuts=0, release=no, audio=yes)
-[10:30:37] [L1] building frames for roO3p_Ai-x0
-[10:30:38] clean; gap->10s
-[10:30:44] lane 2: start cand_rQnJloGtfyo
-[10:30:45] [L2] download start
-[10:30:46] [L1] release: upload failed for roO3p_Ai-x0.zip
 [10:30:47] [L1] frames: release upload failed for roO3p_Ai-x0; pack kept in packs_pending/
 [10:30:47] [L1] done roO3p_Ai-x0 (frames=277 fps=10, cuts=0, release=no, audio=yes)
 [10:30:47] clean; gap->10s
@@ -58,3 +52,9 @@
 [10:32:42] clean; gap->10s
 [10:32:42] clean; gap->10s
 [10:32:44] lane 1: start cand_zfKUSICnYVo
+[10:32:44] [L1] download start
+[10:32:55] [L3] building frames for zjWcl2K4a_k
+[10:32:57] lane 2: start cand_zdDV7Qy4PDY
+[10:32:57] [L2] download start
+[10:32:58] [L4] note: 429 on subtitles only; video kept
+[10:32:59] [L4] building frames for zga6l7ryg1A
