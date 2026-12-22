@@ -1,12 +1,3 @@
-[13:51:38] [L3] frames: release upload failed for GYUu25vEAAQ; pack kept in packs_pending/
-[13:51:39] [L3] done GYUu25vEAAQ (frames=1706 fps=10, cuts=0, release=no, audio=yes)
-[13:51:42] clean; gap->10s
-[13:51:44] [L2] building frames for GS-mQLPaXjU
-[13:51:44] [L1] release: upload failed for GX0UmKJSJrA.zip
-[13:51:44] [L1] frames: release upload failed for GX0UmKJSJrA; pack kept in packs_pending/
-[13:51:45] [L1] done GX0UmKJSJrA (frames=321 fps=10, cuts=0, release=no, audio=yes)
-[13:51:49] lane 3: start GOPc_R8bm-k
-[13:51:49] [L3] download start
 [13:51:52] clean; gap->10s
 [13:51:53] [L2] release: upload failed for GS-mQLPaXjU.zip
 [13:51:53] [L2] frames: release upload failed for GS-mQLPaXjU; pack kept in packs_pending/
@@ -58,3 +49,12 @@
 [13:53:43] [L5] building frames for GDqNMihrXrY
 [13:53:45] lane 2: start JiKumz21Sl8
 [13:53:45] [L2] download start
+[13:53:55] [L1] building frames for GBSswmKFCdo
+[13:54:00] lane 3: start Ji2CEMY-8L0
+[13:54:01] [L3] download start
+[13:54:04] [L1] release: upload failed for GBSswmKFCdo.zip
+[13:54:04] [L1] frames: release upload failed for GBSswmKFCdo; pack kept in packs_pending/
+[13:54:05] [L1] done GBSswmKFCdo (frames=262 fps=10, cuts=0, release=no, audio=yes)
+[13:54:08] [L5] release: upload failed for GDqNMihrXrY.zip
+[13:54:08] [L5] frames: release upload failed for GDqNMihrXrY; pack kept in packs_pending/
+[13:54:08] [L5] done GDqNMihrXrY (frames=1011 fps=10, cuts=0, release=no, audio=yes)
