@@ -134,7 +134,11 @@ MASTER="$KEEPDIR/${VID_ID}.${VID_FILE##*.}"
 timeout -k 15 "${CP_TIMEOUT:-180}" cp -f "$VID_FILE" "$MASTER" 2>>"$LOGFILE" \
   || log "master copy to shared storage slow/failed for $VID_ID (kept in videos/ fallback path)"
 # Make the phone's Gallery index it right away (needs termux-api; harmless if absent).
-command -v termux-media-scan >/dev/null 2>&1 && termux-media-scan "$MASTER" >/dev/null 2>&1 &
+# LEAK FIX (22 Dec 2026): `a && b &` made bash fork a full copy of this script to run
+# the scan, and termux-media-scan never returned, so every job left one sleeping
+# process_video.sh behind (91 found). Braces + a simple backgrounded command means
+# the child execs `timeout` directly (no bash copy), and timeout ends it in 20 s.
+command -v termux-media-scan >/dev/null 2>&1 && { timeout -k 5 20 termux-media-scan "$MASTER" </dev/null >/dev/null 2>&1 & }
 
 # Duration-aware fps so long videos do not make huge zips.
 DUR=$(timeout 60 ffprobe -v error -show_entries format=duration -of csv=p=0 "$VID_FILE" 2>/dev/null | cut -d. -f1)

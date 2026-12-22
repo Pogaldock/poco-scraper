@@ -302,5 +302,16 @@ while true; do
     if [ "$DL_PAUSED" -eq 1 ]; then heartbeat "downloads-paused"; else heartbeat "idle"; fi
   fi
 
-  sleep "${POLL_SECONDS:-30}"
+  # IDLE FIX (22 Dec 2026): after a video, the loop used to sleep the full poll
+  # interval (30 s) before even looking at the queue, which was ~half the time per
+  # short video. With work queued (and no pause/cooldown), wait only until the
+  # anti-rate-limit spacing between download STARTS has passed (CUR_GAP, floor 12 s).
+  if [ -n "$JOB" ] && [ "$DL_PAUSED" -eq 0 ] && [ "$(date +%s)" -ge "$COOLDOWN_UNTIL" ]; then
+    WAIT=$(( CUR_GAP - ( $(date +%s) - LAST_DL ) ))
+    [ "$WAIT" -lt 1 ] && WAIT=1
+    [ "$WAIT" -gt "${POLL_SECONDS:-30}" ] && WAIT="${POLL_SECONDS:-30}"
+    sleep "$WAIT"
+  else
+    sleep "${POLL_SECONDS:-30}"
+  fi
 done
