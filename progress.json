@@ -1,0 +1,121 @@
+{
+ "saved_at": "2026-12-22T12:09:44Z",
+ "channels": 72598,
+ "channels_with_subs": 33313,
+ "phrases_done": 21514,
+ "phrases_total": 21514,
+ "part": "1/10",
+ "phrases_per_niche": {
+  "fpv": 1063,
+  "electronics": 2904,
+  "robotics": 1365,
+  "engineering": 2269,
+  "maker_builds": 1537,
+  "ai": 2743,
+  "tech_explainer": 3403,
+  "cogsci_psych": 2583,
+  "math": 1838,
+  "neuroscience": 1950,
+  "philosophy": 1646,
+  "science_curiosity": 3494,
+  "vfx_debunk_internet": 780,
+  "art_aesthetics_essay": 1447
+ },
+ "history": [
+  {
+   "t": "2026-12-22T09:11:24Z",
+   "done": 20720,
+   "channels": 0
+  },
+  {
+   "t": "2026-12-22T09:23:22Z",
+   "done": 20767,
+   "channels": 5300
+  },
+  {
+   "t": "2026-12-22T09:33:24Z",
+   "done": 20814,
+   "channels": 9834
+  },
+  {
+   "t": "2026-12-22T09:43:27Z",
+   "done": 20862,
+   "channels": 14348
+  },
+  {
+   "t": "2026-12-22T09:53:29Z",
+   "done": 20909,
+   "channels": 18358
+  },
+  {
+   "t": "2026-12-22T10:03:32Z",
+   "done": 20957,
+   "channels": 22387
+  },
+  {
+   "t": "2026-12-22T10:13:35Z",
+   "done": 21003,
+   "channels": 26437
+  },
+  {
+   "t": "2026-12-22T10:23:39Z",
+   "done": 21051,
+   "channels": 30497
+  },
+  {
+   "t": "2026-12-22T10:33:42Z",
+   "done": 21095,
+   "channels": 34506
+  },
+  {
+   "t": "2026-12-22T10:43:46Z",
+   "done": 21142,
+   "channels": 38916
+  },
+  {
+   "t": "2026-12-22T10:53:50Z",
+   "done": 21187,
+   "channels": 43185
+  },
+  {
+   "t": "2026-12-22T11:03:54Z",
+   "done": 21232,
+   "channels": 47202
+  },
+  {
+   "t": "2026-12-22T11:13:58Z",
+   "done": 21277,
+   "channels": 51425
+  },
+  {
+   "t": "2026-12-22T11:24:03Z",
+   "done": 21321,
+   "channels": 55622
+  },
+  {
+   "t": "2026-12-22T11:34:08Z",
+   "done": 21365,
+   "channels": 59185
+  },
+  {
+   "t": "2026-12-22T11:44:12Z",
+   "done": 21408,
+   "channels": 62947
+  },
+  {
+   "t": "2026-12-22T11:54:17Z",
+   "done": 21450,
+   "channels": 66616
+  },
+  {
+   "t": "2026-12-22T12:04:23Z",
+   "done": 21492,
+   "channels": 70521
+  },
+  {
+   "t": "2026-12-22T12:09:38Z",
+   "done": 21514,
+   "channels": 72598
+  }
+ ]
+}
