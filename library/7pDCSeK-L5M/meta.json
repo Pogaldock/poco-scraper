@@ -1,0 +1,40 @@
+{
+  "id": "7pDCSeK-L5M",
+  "title": "How to get a 3rd person shot with an Osmo360 @DJI",
+  "uploader": "NickFPV",
+  "uploader_id": "@Nick_FPV",
+  "channel": "NickFPV",
+  "channel_id": "UCSLpjTdwmAM701Dz9semGuA",
+  "duration": 33,
+  "view_count": 48008,
+  "like_count": 1577,
+  "comment_count": 35,
+  "upload_date": "20260716",
+  "webpage_url": "https://www.youtube.com/watch?v=7pDCSeK-L5M",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 25,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 332,
+  "n_cuts": 0,
+  "frames_asset": "7pDCSeK-L5M.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 3,
+    "video_bytes": 6166242,
+    "dl_mbps": 1.49
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 354000
+}
