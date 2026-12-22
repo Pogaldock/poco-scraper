@@ -1,10 +1,3 @@
-[13:54:19] [L1] download start
-[13:54:29] [L3] building frames for Ji2CEMY-8L0
-[13:54:30] lane 4: start JZtKMYlH1rU
-[13:54:30] [L4] download start
-[13:54:32] [L2] release: upload failed for JiKumz21Sl8.zip
-[13:54:32] [L2] frames: release upload failed for JiKumz21Sl8; pack kept in packs_pending/
-[13:54:32] [L2] done JiKumz21Sl8 (frames=450 fps=10, cuts=0, release=no, audio=yes)
 [13:54:38] clean; gap->10s
 [13:54:45] lane 2: start JXrjtJ7k7Ms
 [13:54:46] [L2] download start
@@ -58,3 +51,10 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:56:00] [L1] done JWVhTjYwsmU (frames=395 fps=10, cuts=0, release=no, audio=yes)
 [13:56:00] job JWVhTjYwsmU.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
 [13:56:04] [L2] building frames for JUkLKNyIGcw
+[13:56:13] lane 1: start JQNoagmDAdM
+[13:56:13] [L1] download start
+[13:56:16] [L2] release: upload failed for JUkLKNyIGcw.zip
+[13:56:16] [L2] frames: release upload failed for JUkLKNyIGcw; pack kept in packs_pending/
+[13:56:16] [L2] done JUkLKNyIGcw (frames=707 fps=10, cuts=0, release=no, audio=yes)
+[13:56:20] clean; gap->10s
+[13:56:24] [L3] note: 429 on subtitles only; video kept
