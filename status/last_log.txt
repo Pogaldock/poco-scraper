@@ -1,16 +1,3 @@
-[12:58:42] [L3] release: upload failed for E3Bmi1b6tdE.zip
-[12:58:42] [L3] frames: release upload failed for E3Bmi1b6tdE; pack kept in packs_pending/
-[12:58:42] [L3] done E3Bmi1b6tdE (frames=1487 fps=10, cuts=0, release=no, audio=yes)
-[12:58:50] clean; gap->10s
-[12:58:55] [L2] release: upload failed for E-nx1go4C8k.zip
-[12:58:55] [L2] frames: release upload failed for E-nx1go4C8k; pack kept in packs_pending/
-[12:58:55] [L2] done E-nx1go4C8k (frames=553 fps=10, cuts=0, release=no, audio=yes)
-[12:58:59] lane 3: start DyxycRgA1xM
-[12:58:59] [L3] download start
-[12:59:00] [L1] release: upload failed for E2HPlaiL-p8.zip
-[12:59:00] [L1] frames: release upload failed for E2HPlaiL-p8; pack kept in packs_pending/
-[12:59:01] [L1] done E2HPlaiL-p8 (frames=901 fps=10, cuts=0, release=no, audio=yes)
-[12:59:02] clean; gap->10s
 [12:59:02] [L5] building frames for DzS72XAWVLU
 [12:59:02] clean; gap->10s
 [12:59:06] [L4] release: upload failed for E2d4SWFq0Ps.zip
@@ -58,3 +45,16 @@
 [13:00:47] [L4] download start
 [13:00:49] [L3] building frames for DuKbm-ZYuVA
 [13:00:49] [L1] building frames for DuPmeEn_XYg
+[13:00:56] [L3] release: upload failed for DuKbm-ZYuVA.zip
+[13:00:56] [L3] frames: release upload failed for DuKbm-ZYuVA; pack kept in packs_pending/
+[13:00:56] [L3] done DuKbm-ZYuVA (frames=110 fps=10, cuts=0, release=no, audio=yes)
+[13:01:02] [L2] building frames for Dte-Ex0TVLU
+[13:01:05] lane 5: start Dp3IDKyk-ik
+[13:01:05] [L5] download start
+[13:01:08] clean; gap->10s
+[13:01:10] [L2] release: upload failed for Dte-Ex0TVLU.zip
+[13:01:10] [L2] frames: release upload failed for Dte-Ex0TVLU; pack kept in packs_pending/
+[13:01:11] [L2] done Dte-Ex0TVLU (frames=117 fps=10, cuts=0, release=no, audio=yes)
+[13:01:11] [L1] release: upload failed for DuPmeEn_XYg.zip
+[13:01:11] [L1] frames: release upload failed for DuPmeEn_XYg; pack kept in packs_pending/
+[13:01:11] [L1] done DuPmeEn_XYg (frames=1461 fps=10, cuts=0, release=no, audio=yes)
