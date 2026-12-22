@@ -1,0 +1,565 @@
+{
+  "id": "ijXk2A4cci8",
+  "title": "Arduino Project - LCD Dino Game | Chrome Dinosaur (View description for parts & diagram) #shorts",
+  "uploader": "Max Imagination",
+  "uploader_id": "@MaxImagination",
+  "channel": "Max Imagination",
+  "channel_id": "UCZFZjTtu-8X3H0Ymcy4-uEA",
+  "duration": 60,
+  "view_count": 234825,
+  "like_count": 9106,
+  "comment_count": 276,
+  "upload_date": "20230216",
+  "webpage_url": "https://www.youtube.com/watch?v=ijXk2A4cci8",
+  "tags": [
+    "arduino game",
+    "dino game",
+    "dinosaur game",
+    "dino run",
+    "chrome dinosaur game",
+    "chrome dino",
+    "arduino projects for engineering students",
+    "arduino projects for beginners",
+    "arduino project",
+    "arduino lcd dino game",
+    "lcd dino game",
+    "16x2 dino game",
+    "chrom dino game",
+    "arduino dino game lcd",
+    "google dino game arduino",
+    "dino game chrome",
+    "dino game google",
+    "dino game code",
+    "16x2 lcd display arduino",
+    "16x2 lcd arduino",
+    "lcd display 16x2 working principle",
+    "arduino game console",
+    "arduino dinosaur game"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Subscribe to Elektor's Magazine Newsletter (e-zine) to stay up to date on the latest in electronics and technology. It's completely free to subscribe and you'll receive regular updates on new projects, tutorials, product reviews, and much more. Sign up today and receive a Free Raspberry Pi e-book!\nhttps://www.elektormagazine.com/elektor-newsletter-max\n\nParts and modules for Arduino LCD Dino Game Project:\n• (x1) Arduino Nano Microcontroller - \nhttps://amzn.to/3S3xvRI\n• (x1) 16x2 Liquid Crystal Display 5V - \nhttps://amzn.to/3xo54nV\n• (x1) Passive Buzzer 5V - \nhttps://amzn.to/3Ir3KXD\n• (x1) Tactile Push button - \nhttps://amzn.to/3I38ema\n• (x1) Potentiometer (Variable Resistor) 10KΩ -\nhttps://amzn.to/3lD5l3T\n• (x2) Resistors (220Ω & 10KΩ) -\nhttps://amzn.to/3I6ynR1\n• (x37) Jumper wires -\nhttps://amzn.to/3S5TV4H\n• (x2) Mini Breadboards -\nhttps://amzn.to/40VH3SO\n• (x2) 50mAh 3.7V LiPo cells (pair in series 7.4V) -\nhttps://amzn.to/3YzE6Wy\nWatch this video to learn how to make the battery’s charger -\nhttps://openinapp.co/zn37v\n\nCode and Diagram: https://drive.google.com/drive/folders/10S0jpn1VzU7vTMm1bj8905NlxcSwiLFr?usp=sharing\n\nKeywords: Arduino game, dino game, dinosaur game, dino run, chrome dinosaur game, chrome dino, arduino projects for engineering students, arduino projects for beginners, arduino project, arduino lcd dino game, lcd dino game, 16x2 dino game, chrome dino game, arduino dino game lcd, google dino game arduino, dino game chrome, dino game google, dino game code, 16x2 lcd display arduino, 16x2 lcd arduino, lcd display 16x2 working principle, arduino game console, arduino dinosaur game, arduino games, projects with arduino nano, arduino nano projects, chrome dino game code, electronics game, electronics diy.",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 589,
+  "n_cuts": 0,
+  "frames_asset": "ijXk2A4cci8.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 6,
+    "video_bytes": 15117354,
+    "dl_mbps": 3.9
+  },
+  "most_replayed": [
+    {
+      "start_time": 0.0,
+      "end_time": 0.61,
+      "value": 0.07142277488932672
+    },
+    {
+      "start_time": 0.61,
+      "end_time": 1.22,
+      "value": 0.044968810042648265
+    },
+    {
+      "start_time": 1.22,
+      "end_time": 1.83,
+      "value": 0.02886330667135763
+    },
+    {
+      "start_time": 1.83,
+      "end_time": 2.44,
+      "value": 0.021598504745453564
+    },
+    {
+      "start_time": 2.44,
+      "end_time": 3.05,
+      "value": 0.01239411125817829
+    },
+    {
+      "start_time": 3.05,
+      "end_time": 3.66,
+      "value": 0.006002532782568925
+    },
+    {
+      "start_time": 3.66,
+      "end_time": 4.27,
+      "value": 0.0020198988168312684
+    },
+    {
+      "start_time": 4.27,
+      "end_time": 4.88,
+      "value": 0.0
+    },
+    {
+      "start_time": 4.88,
+      "end_time": 5.49,
+      "value": 0.008984256251760912
+    },
+    {
+      "start_time": 5.49,
+      "end_time": 6.1,
+      "value": 0.01562731016832391
+    },
+    {
+      "start_time": 6.1,
+      "end_time": 6.71,
+      "value": 0.019474335623836644
+    },
+    {
+      "start_time": 6.71,
+      "end_time": 7.32,
+      "value": 0.023738963774176794
+    },
+    {
+      "start_time": 7.32,
+      "end_time": 7.93,
+      "value": 0.030016686725270268
+    },
+    {
+      "start_time": 7.93,
+      "end_time": 8.54,
+      "value": 0.03451555678679
+    },
+    {
+      "start_time": 8.54,
+      "end_time": 9.15,
+      "value": 0.03695355494195802
+    },
+    {
+      "start_time": 9.15,
+      "end_time": 9.76,
+      "value": 0.040524794256735
+    },
+    {
+      "start_time": 9.76,
+      "end_time": 10.37,
+      "value": 0.04922539256813713
+    },
+    {
+      "start_time": 10.37,
+      "end_time": 10.98,
+      "value": 0.0509597710314496
+    },
+    {
+      "start_time": 10.98,
+      "end_time": 11.59,
+      "value": 0.05200006535828583
+    },
+    {
+      "start_time": 11.59,
+      "end_time": 12.2,
+      "value": 0.053203109763132334
+    },
+    {
+      "start_time": 12.2,
+      "end_time": 12.81,
+      "value": 0.05515434761479753
+    },
+    {
+      "start_time": 12.81,
+      "end_time": 13.42,
+      "value": 0.055943439654610266
+    },
+    {
+      "start_time": 13.42,
+      "end_time": 14.03,
+      "value": 0.05592660343964368
+    },
+    {
+      "start_time": 14.03,
+      "end_time": 14.64,
+      "value": 0.05613601317535633
+    },
+    {
+      "start_time": 14.64,
+      "end_time": 15.25,
+      "value": 0.06057156118943538
+    },
+    {
+      "start_time": 15.25,
+      "end_time": 15.86,
+      "value": 0.059503752812181794
+    },
+    {
+      "start_time": 15.86,
+      "end_time": 16.47,
+      "value": 0.05826030645785059
+    },
+    {
+      "start_time": 16.47,
+      "end_time": 17.08,
+      "value": 0.056917456905125244
+    },
+    {
+      "start_time": 17.08,
+      "end_time": 17.69,
+      "value": 0.056315996783140664
+    },
+    {
+      "start_time": 17.69,
+      "end_time": 18.3,
+      "value": 0.05574063527757182
+    },
+    {
+      "start_time": 18.3,
+      "end_time": 18.91,
+      "value": 0.05534535670848918
+    },
+    {
+      "start_time": 18.91,
+      "end_time": 19.52,
+      "value": 0.05473587579382878
+    },
+    {
+      "start_time": 19.52,
+      "end_time": 20.13,
+      "value": 0.05962468550670576
+    },
+    {
+      "start_time": 20.13,
+      "end_time": 20.74,
+      "value": 0.060032454660048265
+    },
+    {
+      "start_time": 20.74,
+      "end_time": 21.35,
+      "value": 0.059929525292737824
+    },
+    {
+      "start_time": 21.35,
+      "end_time": 21.96,
+      "value": 0.05974509672554491
+    },
+    {
+      "start_time": 21.96,
+      "end_time": 22.57,
+      "value": 0.06014258535824411
+    },
+    {
+      "start_time": 22.57,
+      "end_time": 23.18,
+      "value": 0.06087190635170794
+    },
+    {
+      "start_time": 23.18,
+      "end_time": 23.79,
+      "value": 0.06229826651052857
+    },
+    {
+      "start_time": 23.79,
+      "end_time": 24.4,
+      "value": 0.06389060493017018
+    },
+    {
+      "start_time": 24.4,
+      "end_time": 25.01,
+      "value": 0.06995154298943734
+    },
+    {
+      "start_time": 25.01,
+      "end_time": 25.62,
+      "value": 0.07395734537488564
+    },
+    {
+      "start_time": 25.62,
+      "end_time": 26.23,
+      "value": 0.07573960027249836
+    },
+    {
+      "start_time": 26.23,
+      "end_time": 26.84,
+      "value": 0.07826441171309878
+    },
+    {
+      "start_time": 26.84,
+      "end_time": 27.45,
+      "value": 0.08085314117335109
+    },
+    {
+      "start_time": 27.45,
+      "end_time": 28.06,
+      "value": 0.08320765355459928
+    },
+    {
+      "start_time": 28.06,
+      "end_time": 28.67,
+      "value": 0.08681780488833293
+    },
+    {
+      "start_time": 28.67,
+      "end_time": 29.28,
+      "value": 0.08915647434163322
+    },
+    {
+      "start_time": 29.28,
+      "end_time": 29.89,
+      "value": 0.09532709611993782
+    },
+    {
+      "start_time": 29.89,
+      "end_time": 30.5,
+      "value": 0.0975912690468373
+    },
+    {
+      "start_time": 30.5,
+      "end_time": 31.11,
+      "value": 0.0980408804158416
+    },
+    {
+      "start_time": 31.11,
+      "end_time": 31.72,
+      "value": 0.0975339812180351
+    },
+    {
+      "start_time": 31.72,
+      "end_time": 32.33,
+      "value": 0.09712261139924988
+    },
+    {
+      "start_time": 32.33,
+      "end_time": 32.94,
+      "value": 0.09565833250849123
+    },
+    {
+      "start_time": 32.94,
+      "end_time": 33.55,
+      "value": 0.09322405917964326
+    },
+    {
+      "start_time": 33.55,
+      "end_time": 34.16,
+      "value": 0.090857950172452
+    },
+    {
+      "start_time": 34.16,
+      "end_time": 34.77,
+      "value": 0.09228485663913291
+    },
+    {
+      "start_time": 34.77,
+      "end_time": 35.38,
+      "value": 0.09279433838318799
+    },
+    {
+      "start_time": 35.38,
+      "end_time": 35.99,
+      "value": 0.09125019921612769
+    },
+    {
+      "start_time": 35.99,
+      "end_time": 36.6,
+      "value": 0.0893992088568225
+    },
+    {
+      "start_time": 36.6,
+      "end_time": 37.21,
+      "value": 0.08766038543410144
+    },
+    {
+      "start_time": 37.21,
+      "end_time": 37.82,
+      "value": 0.08648048461679012
+    },
+    {
+      "start_time": 37.82,
+      "end_time": 38.43,
+      "value": 0.0851486605499721
+    },
+    {
+      "start_time": 38.43,
+      "end_time": 39.04,
+      "value": 0.08545166275501961
+    },
+    {
+      "start_time": 39.04,
+      "end_time": 39.65,
+      "value": 0.09076103019160457
+    },
+    {
+      "start_time": 39.65,
+      "end_time": 40.26,
+      "value": 0.09446609009997285
+    },
+    {
+      "start_time": 40.26,
+      "end_time": 40.87,
+      "value": 0.09763673676011726
+    },
+    {
+      "start_time": 40.87,
+      "end_time": 41.48,
+      "value": 0.09985745337994961
+    },
+    {
+      "start_time": 41.48,
+      "end_time": 42.09,
+      "value": 0.10373229087198532
+    },
+    {
+      "start_time": 42.09,
+      "end_time": 42.7,
+      "value": 0.10649735361022832
+    },
+    {
+      "start_time": 42.7,
+      "end_time": 43.31,
+      "value": 0.10687333757897315
+    },
+    {
+      "start_time": 43.31,
+      "end_time": 43.92,
+      "value": 0.10719784444797503
+    },
+    {
+      "start_time": 43.92,
+      "end_time": 44.53,
+      "value": 0.11155040333164358
+    },
+    {
+      "start_time": 44.53,
+      "end_time": 45.14,
+      "value": 0.11370370059508322
+    },
+    {
+      "start_time": 45.14,
+      "end_time": 45.75,
+      "value": 0.11538367176194764
+    },
+    {
+      "start_time": 45.75,
+      "end_time": 46.36,
+      "value": 0.11625346837202791
+    },
+    {
+      "start_time": 46.36,
+      "end_time": 46.97,
+      "value": 0.1185868734041292
+    },
+    {
+      "start_time": 46.97,
+      "end_time": 47.58,
+      "value": 0.12060883329152423
+    },
+    {
+      "start_time": 47.58,
+      "end_time": 48.19,
+      "value": 0.12285718812265128
+    },
+    {
+      "start_time": 48.19,
+      "end_time": 48.8,
+      "value": 0.12645117371015596
+    },
+    {
+      "start_time": 48.8,
+      "end_time": 49.41,
+      "value": 0.1325092809014199
+    },
+    {
+      "start_time": 49.41,
+      "end_time": 50.02,
+      "value": 0.13555186803268132
+    },
+    {
+      "start_time": 50.02,
+      "end_time": 50.63,
+      "value": 0.13934158082721637
+    },
+    {
+      "start_time": 50.63,
+      "end_time": 51.24,
+      "value": 0.14227095807052406
+    },
+    {
+      "start_time": 51.24,
+      "end_time": 51.85,
+      "value": 0.14609960771619127
+    },
+    {
+      "start_time": 51.85,
+      "end_time": 52.46,
+      "value": 0.15277049850145272
+    },
+    {
+      "start_time": 52.46,
+      "end_time": 53.07,
+      "value": 0.16127867228516157
+    },
+    {
+      "start_time": 53.07,
+      "end_time": 53.68,
+      "value": 0.17320601314108794
+    },
+    {
+      "start_time": 53.68,
+      "end_time": 54.29,
+      "value": 0.1842753526702808
+    },
+    {
+      "start_time": 54.29,
+      "end_time": 54.9,
+      "value": 0.20359602679232808
+    },
+    {
+      "start_time": 54.9,
+      "end_time": 55.51,
+      "value": 0.27109127031327823
+    },
+    {
+      "start_time": 55.51,
+      "end_time": 56.12,
+      "value": 0.35976384005158735
+    },
+    {
+      "start_time": 56.12,
+      "end_time": 56.73,
+      "value": 0.45282778136381985
+    },
+    {
+      "start_time": 56.73,
+      "end_time": 57.34,
+      "value": 0.5202112304308179
+    },
+    {
+      "start_time": 57.34,
+      "end_time": 57.95,
+      "value": 0.5920553328412921
+    },
+    {
+      "start_time": 57.95,
+      "end_time": 58.56,
+      "value": 0.6592178252109854
+    },
+    {
+      "start_time": 58.56,
+      "end_time": 59.17,
+      "value": 0.7290319966057396
+    },
+    {
+      "start_time": 59.17,
+      "end_time": 59.78,
+      "value": 0.785940687752925
+    },
+    {
+      "start_time": 59.78,
+      "end_time": 60.39,
+      "value": 0.800975080067625
+    },
+    {
+      "start_time": 60.39,
+      "end_time": 61.0,
+      "value": 1.0
+    }
+  ],
+  "has_heatmap": true,
+  "chapters": null,
+  "channel_follower_count": 290000
+}
