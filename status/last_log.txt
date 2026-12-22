@@ -1,11 +1,3 @@
-[13:10:02] [L4] done CyBpAe_0Gqo (frames=148 fps=10, cuts=0, release=no, audio=yes)
-[13:10:06] lane 1: start CwXYHbrzRm8
-[13:10:06] [L1] download start
-[13:10:09] [L3] release: upload failed for D-xaBzn505w.zip
-[13:10:09] [L3] frames: release upload failed for D-xaBzn505w; pack kept in packs_pending/
-[13:10:09] [L3] done D-xaBzn505w (frames=1508 fps=10, cuts=0, release=no, audio=yes)
-[13:10:09] clean; gap->10s
-[13:10:17] [L2] building frames for CxIdw2eMSxI
 [13:10:18] clean; gap->10s
 [13:10:22] [L2] release: upload failed for CxIdw2eMSxI.zip
 [13:10:22] [L2] frames: release upload failed for CxIdw2eMSxI; pack kept in packs_pending/
@@ -58,3 +50,11 @@
 [13:12:09] clean; gap->10s
 [13:12:15] [L1] building frames for CnM4rHi3m0I
 [13:12:16] lane 3: start Cjstte52rhU
+[13:12:16] [L3] download start
+[13:12:27] lane 4: start CjZ6nqbSnvM
+[13:12:27] [L4] download start
+[13:12:27] [L1] release: upload failed for CnM4rHi3m0I.zip
+[13:12:27] [L1] frames: release upload failed for CnM4rHi3m0I; pack kept in packs_pending/
+[13:12:27] [L1] done CnM4rHi3m0I (frames=582 fps=10, cuts=0, release=no, audio=yes)
+[13:12:29] clean; gap->10s
+[13:12:29] [L2] building frames for Ck2-X-Xsi0M
