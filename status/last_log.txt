@@ -1,7 +1,3 @@
-[11:21:44] [L3] release: upload failed for 4plBvysbHcc.zip
-[11:21:44] [L3] frames: release upload failed for 4plBvysbHcc; pack kept in packs_pending/
-[11:21:44] [L3] done 4plBvysbHcc (frames=948 fps=10, cuts=0, release=no, audio=yes)
-[11:21:47] clean; gap->10s
 [11:21:48] [L4] release: upload failed for 4p0Xn_EdkQg.zip
 [11:21:48] [L4] frames: release upload failed for 4p0Xn_EdkQg; pack kept in packs_pending/
 [11:21:48] [L4] done 4p0Xn_EdkQg (frames=216 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [11:22:59] [L5] done 4kLnMSSGXhw (frames=410 fps=10, cuts=0, release=no, audio=yes)
 [11:23:01] clean; gap->10s
 [11:23:02] lane 1: start 4grC27P3uvY
+[11:23:02] [L1] download start
+[11:23:13] lane 3: start 4gHRNIj-BYA
+[11:23:13] [L3] download start
+[11:23:15] [L2] building frames for 4jsaiwT2xf4
