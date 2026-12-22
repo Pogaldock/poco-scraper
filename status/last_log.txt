@@ -1,7 +1,3 @@
-[00:46:23] extraction miss (format/SABR/nsig): keeping job queued to retry
-[00:46:23] no-video (rc=11), only 120 attempts/last-hr: this video's issue, not an IP block; moving on
-[00:46:23] job cand_JoIuxv3V6co.json: no-video rc=11 (try 1/5); moved to back of queue
-[00:46:31] download start
 [00:46:42] extraction miss (format/SABR/nsig): keeping job queued to retry
 [00:46:43] no-video (rc=11), only 121 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:46:43] job cand_JmNz5wt0BGg.json: no-video rc=11 (try 1/5); moved to back of queue
@@ -58,3 +54,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [00:50:32] building frames for JWXB5ofbOzI
 [00:50:50] done JWXB5ofbOzI (frames=514 fps=10, cuts=0, release=yes, audio=yes)
 [00:50:50] clean; gap->12s
+[00:50:59] download start
+[00:51:23] building frames for JTxDIil5hx0
+[00:51:42] done JTxDIil5hx0 (frames=498 fps=10, cuts=0, release=yes, audio=yes)
+[00:51:42] clean; gap->12s
