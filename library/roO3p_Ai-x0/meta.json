@@ -38,7 +38,7 @@
   "frames_asset": "roO3p_Ai-x0.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 22,
     "render_s": 5,
@@ -549,5 +549,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 24300
+  "channel_follower_count": 24300,
+  "transcript_lang": "en"
 }

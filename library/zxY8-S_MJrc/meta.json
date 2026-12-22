@@ -26,7 +26,7 @@
   "frames_asset": "zxY8-S_MJrc.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 26,
     "render_s": 5,
@@ -537,5 +537,6 @@
   ],
   "has_heatmap": true,
   "chapters": null,
-  "channel_follower_count": 71900
+  "channel_follower_count": 71900,
+  "transcript_lang": "en"
 }

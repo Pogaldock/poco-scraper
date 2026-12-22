@@ -1,0 +1,13 @@
+[   0.08] How to install the EOLR's receiver to your flight controller?
+[   2.78] Basically, there are four paths you're going to solder on, which the first one is going
+[   5.48] to be ground.
+[   6.48] The second one is your five volts or 4.5 volts, either way, so this is going to be your
+[   9.84] TX.
+[  10.84] And TX on the flight controller has to be reversed, so TX has to go to RX.
+[  14.40] This is your RX on your receiver, and this on the flight controller will have to go to the
+[  17.84] TX.
+[  18.84] With this particular JHE MCU F722 report, this is going to be your ground, 4.5 volts, this is going
+[  24.56] to be RX and TX.
+[  25.56] You're going to pre-10 to solder paths, connect the wires, the ground, 4.5 volts, 4.5
+[  35.99] volts, or TX to RX, and your RX to TX.
+[  42.34] We're going to test it out with this first saving, and your EOLR's receiver has been installed.
