@@ -1,0 +1,40 @@
+{
+  "id": "7QIG--ETcPI",
+  "title": "Wakey wakey. #farming #airplane #aviation",
+  "uploader": "North Wind Aerial",
+  "uploader_id": "@NorthWindAerial",
+  "channel": "North Wind Aerial",
+  "channel_id": "UCec13hXVI666V1Wd1e3DTMA",
+  "duration": 7,
+  "view_count": 256,
+  "like_count": 5,
+  "comment_count": null,
+  "upload_date": "20240810",
+  "webpage_url": "https://www.youtube.com/watch?v=7QIG--ETcPI",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 66,
+  "n_cuts": 0,
+  "frames_asset": "7QIG--ETcPI.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 1,
+    "video_bytes": 974751,
+    "dl_mbps": 0.32
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 18800
+}
