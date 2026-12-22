@@ -1,10 +1,3 @@
-[10:28:15] [L2] release: upload failed for sOX3zhy1Ock.zip
-[10:28:16] [L2] frames: release upload failed for sOX3zhy1Ock; pack kept in packs_pending/
-[10:28:16] [L2] done sOX3zhy1Ock (frames=1649 fps=10, cuts=0, release=no, audio=yes)
-[10:28:22] clean; gap->10s
-[10:28:27] [L1] building frames for sJTcMA3e7LI
-[10:28:29] lane 2: start cand_s9cj6SY7SfM
-[10:28:30] [L2] download start
 [10:28:33] [L3] release: upload failed for sKq3syy_u_c.zip
 [10:28:33] [L3] frames: release upload failed for sKq3syy_u_c; pack kept in packs_pending/
 [10:28:33] [L3] done sKq3syy_u_c (frames=1379 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +51,10 @@
 [10:30:07] clean; gap->10s
 [10:30:09] [L3] building frames for rxAClXD_-m0
 [10:30:14] lane 1: start cand_roO3p_Ai-x0
+[10:30:14] [L1] download start
+[10:30:22] [L3] release: upload failed for rxAClXD_-m0.zip
+[10:30:22] [L3] frames: release upload failed for rxAClXD_-m0; pack kept in packs_pending/
+[10:30:22] [L3] done rxAClXD_-m0 (frames=581 fps=10, cuts=0, release=no, audio=yes)
+[10:30:24] clean; gap->10s
+[10:30:29] [L2] building frames for rrIegnIfD04
+[10:30:30] lane 3: start cand_rZwPaMunpaY
