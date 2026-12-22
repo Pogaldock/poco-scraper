@@ -1,8 +1,3 @@
-[13:54:00] lane 3: start Ji2CEMY-8L0
-[13:54:01] [L3] download start
-[13:54:04] [L1] release: upload failed for GBSswmKFCdo.zip
-[13:54:04] [L1] frames: release upload failed for GBSswmKFCdo; pack kept in packs_pending/
-[13:54:05] [L1] done GBSswmKFCdo (frames=262 fps=10, cuts=0, release=no, audio=yes)
 [13:54:08] [L5] release: upload failed for GDqNMihrXrY.zip
 [13:54:08] [L5] frames: release upload failed for GDqNMihrXrY; pack kept in packs_pending/
 [13:54:08] [L5] done GDqNMihrXrY (frames=1011 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +53,8 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:55:37] push failed (will retry next cycle)
 [13:55:38] lane 2: start JUkLKNyIGcw
 [13:55:38] [L2] download start
+[13:55:40] [L3] release: upload failed for JXSrCA_rEuM.zip
+[13:55:41] [L3] frames: release upload failed for JXSrCA_rEuM; pack kept in packs_pending/
+[13:55:41] [L3] done JXSrCA_rEuM (frames=683 fps=10, cuts=0, release=no, audio=yes)
+[13:55:41] clean; gap->10s
+[13:55:49] [L1] building frames for JWVhTjYwsmU
