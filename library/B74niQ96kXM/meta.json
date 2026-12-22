@@ -1,0 +1,40 @@
+{
+  "id": "B74niQ96kXM",
+  "title": "How To Make Your First Viral YouTube Video Script",
+  "uploader": "Dan Koe",
+  "uploader_id": "@DanKoeTalks",
+  "channel": "Dan Koe",
+  "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+  "duration": 48,
+  "view_count": 26460,
+  "like_count": 1189,
+  "comment_count": 21,
+  "upload_date": "20261019",
+  "webpage_url": "https://www.youtube.com/watch?v=B74niQ96kXM",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 480,
+  "n_cuts": 0,
+  "frames_asset": "B74niQ96kXM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 32,
+    "render_s": 7,
+    "video_bytes": 6028164,
+    "dl_mbps": 1.51
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1460000
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BDLdGrNoa9o",
+  "title": "No room for error",
+  "uploader": "MCK FPV",
+  "uploader_id": "@MCKFPV",
+  "channel": "MCK FPV",
+  "channel_id": "UCFJdwOewIZBv3dDJmhtVn1g",
+  "duration": 119,
+  "view_count": 9610,
+  "like_count": 295,
+  "comment_count": 39,
+  "upload_date": "20251109",
+  "webpage_url": "https://www.youtube.com/watch?v=BDLdGrNoa9o",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Racing Setup\n-Zex Borey 80A Mini (AM32)\n-Tattu V6 1700mah\n-HQ Prototype Props\n-Radiomaster TX16 MCK\n-FPV Supply Co Kronos Legacy\n-HDZero Halo ICM H7\n-MCK 2207 2121KV\n-HDZero V3 VTX\n-HDZero 90hz Camera\n-Newbeedrone ICM FC\n-True RC Core Antenna\n-HDZero Goggle v2",
+  "fps": 50,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1158,
+  "n_cuts": 0,
+  "frames_asset": "BDLdGrNoa9o.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 37,
+    "render_s": 24,
+    "video_bytes": 47905780,
+    "dl_mbps": 10.36
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 84000
+}
