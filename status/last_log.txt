@@ -1,10 +1,3 @@
-[10:23:37] [L3] done uEz8iG8JaLo (frames=271 fps=10, cuts=0, release=no, audio=yes)
-[10:23:38] lane 4: start cand_uECmB-lwtPA
-[10:23:38] [L4] download start
-[10:23:40] clean; gap->10s
-[10:23:41] clean; gap->10s
-[10:23:43] [L1] note: 429 on subtitles only; video kept
-[10:23:43] [L1] building frames for uEEEFtt0G5c
 [10:23:54] [L1] release: upload failed for uEEEFtt0G5c.zip
 [10:23:54] [L1] frames: release upload failed for uEEEFtt0G5c; pack kept in packs_pending/
 [10:23:54] [L1] done uEEEFtt0G5c (frames=597 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +51,10 @@
 [10:25:45] [L5] release: upload failed for tfxtkdru6PQ.zip
 [10:25:45] [L5] frames: release upload failed for tfxtkdru6PQ; pack kept in packs_pending/
 [10:25:45] [L5] done tfxtkdru6PQ (frames=734 fps=10, cuts=0, release=no, audio=yes)
+[10:25:51] [L1] release: upload failed for tdphZJcb9LU.zip
+[10:25:51] [L1] frames: release upload failed for tdphZJcb9LU; pack kept in packs_pending/
+[10:25:51] [L1] done tdphZJcb9LU (frames=230 fps=10, cuts=0, release=no, audio=yes)
+[10:25:53] clean; gap->10s
+[10:25:53] [L2] building frames for tSaNbL4TCzk
+[10:25:54] clean; gap->10s
+[10:26:01] lane 1: start cand_tOrrKAVfX5s
