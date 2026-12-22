@@ -1,12 +1,3 @@
-[12:23:47] lane 1: start A2OfhPSVBgE
-[12:23:47] [L1] download start
-[12:23:47] [L3] building frames for A3kdsrk3b14
-[12:23:55] [L3] release: upload failed for A3kdsrk3b14.zip
-[12:23:55] [L3] frames: release upload failed for A3kdsrk3b14; pack kept in packs_pending/
-[12:23:55] [L3] done A3kdsrk3b14 (frames=282 fps=10, cuts=0, release=no, audio=yes)
-[12:23:56] clean; gap->10s
-[12:23:59] [L4] building frames for A3VJs0_7i_o
-[12:24:06] lane 2: start 9zOz3xGict0
 [12:24:07] [L2] download start
 [12:24:13] [L1] building frames for A2OfhPSVBgE
 [12:24:16] [L4] release: upload failed for A3VJs0_7i_o.zip
@@ -58,3 +49,12 @@
 [12:25:58] [L2] done 9wLPxrvUQPs (frames=540 fps=10, cuts=0, release=no, audio=yes)
 [12:26:00] clean; gap->10s
 [12:26:02] [L1] building frames for 9wH4wd3JuWc
+[12:26:08] [L1] release: upload failed for 9wH4wd3JuWc.zip
+[12:26:08] [L1] frames: release upload failed for 9wH4wd3JuWc; pack kept in packs_pending/
+[12:26:08] [L1] done 9wH4wd3JuWc (frames=150 fps=10, cuts=0, release=no, audio=yes)
+[12:26:09] [L5] building frames for 9oOpQHebp7o
+[12:26:09] clean; gap->10s
+[12:26:15] [L5] release: upload failed for 9oOpQHebp7o.zip
+[12:26:15] [L5] frames: release upload failed for 9oOpQHebp7o; pack kept in packs_pending/
+[12:26:15] [L5] done 9oOpQHebp7o (frames=145 fps=10, cuts=0, release=no, audio=yes)
+[12:26:16] lane 1: start 9lxn-pW9G4M
