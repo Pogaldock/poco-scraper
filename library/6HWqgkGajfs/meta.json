@@ -1,0 +1,40 @@
+{
+  "id": "6HWqgkGajfs",
+  "title": "Vuelo Enjambre en vivo 30 drones #2",
+  "uploader": "HATU",
+  "uploader_id": "@HamintonSmith",
+  "channel": "HATU",
+  "channel_id": "UCXgDlmrBI6LvXsBhjsNw6dA",
+  "duration": 154,
+  "view_count": 3815,
+  "like_count": 98,
+  "comment_count": 7,
+  "upload_date": "20230209",
+  "webpage_url": "https://www.youtube.com/watch?v=6HWqgkGajfs",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "with CameraFi Live",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1528,
+  "n_cuts": 0,
+  "frames_asset": "6HWqgkGajfs.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 11,
+    "video_bytes": 22002559,
+    "dl_mbps": 5.33
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 269000
+}
