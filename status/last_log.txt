@@ -1,21 +1,3 @@
-[11:06:53] clean; gap->10s
-[11:06:59] [L1] release: upload failed for 2nBlXHXlvto.zip
-[11:06:59] [L1] frames: release upload failed for 2nBlXHXlvto; pack kept in packs_pending/
-[11:06:59] [L1] done 2nBlXHXlvto (frames=523 fps=10, cuts=0, release=no, audio=yes)
-[11:07:02] clean; gap->10s
-[11:07:08] lane 1: start 2iho8j0JAWI
-[11:07:08] [L1] download start
-[11:07:09] [L2] note: 429 on subtitles only; video kept
-[11:07:10] [L2] building frames for 2m2k6HkvI8I
-[11:07:15] [L3] building frames for 2j_ReAhuNFI
-[11:07:19] lane 4: start 2h0YQo8aMJ0
-[11:07:19] [L4] download start
-[11:07:20] [L2] release: upload failed for 2m2k6HkvI8I.zip
-[11:07:20] [L2] frames: release upload failed for 2m2k6HkvI8I; pack kept in packs_pending/
-[11:07:21] [L2] done 2m2k6HkvI8I (frames=563 fps=10, cuts=0, release=no, audio=yes)
-[11:07:21] [L3] release: upload failed for 2j_ReAhuNFI.zip
-[11:07:21] [L3] frames: release upload failed for 2j_ReAhuNFI; pack kept in packs_pending/
-[11:07:21] [L3] done 2j_ReAhuNFI (frames=217 fps=10, cuts=0, release=no, audio=yes)
 [11:07:21] clean; gap->10s
 [11:07:22] clean; gap->10s
 [11:07:31] lane 2: start 2grzb4jq09c
@@ -58,3 +40,21 @@
 [11:08:53] job 2YVpTk0y8g4.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
 [11:08:59] lane 4: start 2YVpTk0y8g4
 [11:08:59] [L4] download start
+[11:09:02] [L2] note: 429 on subtitles only; video kept
+[11:09:02] [L2] building frames for 2Whc2nHF-Sw
+[11:09:07] [L3] building frames for 2WhU67DJZlw
+[11:09:10] [L1] release: upload failed for 2ay7st-_-Do.zip
+[11:09:10] [L1] frames: release upload failed for 2ay7st-_-Do; pack kept in packs_pending/
+[11:09:11] [L1] done 2ay7st-_-Do (frames=1507 fps=10, cuts=0, release=no, audio=yes)
+[11:09:12] lane 5: start 2UizCP5fgD0
+[11:09:12] [L5] download start
+[11:09:13] [L3] release: upload failed for 2WhU67DJZlw.zip
+[11:09:13] [L3] frames: release upload failed for 2WhU67DJZlw; pack kept in packs_pending/
+[11:09:13] [L3] done 2WhU67DJZlw (frames=96 fps=10, cuts=0, release=no, audio=yes)
+[11:09:14] clean; gap->10s
+[11:09:15] clean; gap->10s
+[11:09:15] [L2] release: upload failed for 2Whc2nHF-Sw.zip
+[11:09:15] [L2] frames: release upload failed for 2Whc2nHF-Sw; pack kept in packs_pending/
+[11:09:15] [L2] done 2Whc2nHF-Sw (frames=536 fps=10, cuts=0, release=no, audio=yes)
+[11:09:23] clean; gap->10s
+[11:09:25] lane 1: start 2Tyiy9FZe1w
