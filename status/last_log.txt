@@ -1,8 +1,3 @@
-[13:08:06] [L1] release: upload failed for D83F7R2rzOI.zip
-[13:08:06] [L1] frames: release upload failed for D83F7R2rzOI; pack kept in packs_pending/
-[13:08:06] [L1] done D83F7R2rzOI (frames=461 fps=10, cuts=0, release=no, audio=yes)
-[13:08:08] clean; gap->10s
-[13:08:14] [L5] release: upload failed for D6zl4rrRDGE.zip
 [13:08:14] [L5] frames: release upload failed for D6zl4rrRDGE; pack kept in packs_pending/
 [13:08:14] [L5] done D6zl4rrRDGE (frames=512 fps=10, cuts=0, release=no, audio=yes)
 [13:08:14] lane 1: start D57tjmNozd8
@@ -58,3 +53,8 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:09:38] push failed (will retry next cycle)
+[13:09:42] clean; gap->10s
+[13:09:43] [L1] note: 429 on subtitles only; video kept
+[13:09:44] [L1] building frames for D-VeDjckg38
+[13:09:50] lane 2: start CxIdw2eMSxI
+[13:09:50] [L2] download start
