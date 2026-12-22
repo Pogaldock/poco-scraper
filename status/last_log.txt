@@ -1,7 +1,3 @@
-[00:00:22] building frames for 87JJ7WkRpLc
-[00:00:51] done 87JJ7WkRpLc (frames=451 fps=10, cuts=0, release=yes, audio=yes)
-[00:01:29] download start
-[00:01:44] building frames for 8-O3ywzwGZM
 [00:01:51] done 8-O3ywzwGZM (frames=92 fps=10, cuts=0, release=yes, audio=yes)
 [00:02:30] runner starting (v1, single-instance)
 [00:02:31] selftest: deps_ok=1 youtube=skipped cookies=yes
@@ -58,3 +54,7 @@
 [00:14:51] rate-limited (429): no video produced, backing off (see status/last_error.txt)
 [00:14:51] no-video (rc=10), only 34 attempts/last-hr: this video's issue, not an IP block; moving on
 [00:14:51] job cand_6w5apnkCZqo.json: no-video rc=10 (try 1/5); moved to back of queue
+[00:15:00] download start
+[00:15:05] rate-limited (429): no video produced, backing off (see status/last_error.txt)
+[00:15:06] no-video (rc=10), only 35 attempts/last-hr: this video's issue, not an IP block; moving on
+[00:15:06] job cand_6siQDIxwTSU.json: no-video rc=10 (try 1/5); moved to back of queue
