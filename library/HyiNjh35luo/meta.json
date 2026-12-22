@@ -1,0 +1,40 @@
+{
+  "id": "HyiNjh35luo",
+  "title": "My First FPV Flight at an Abandoned Site in Croatia",
+  "uploader": "Dan ",
+  "uploader_id": "@Ubatubadan",
+  "channel": "Dan ",
+  "channel_id": "UCrMb7umAVYMgNHwLEZc3MNA",
+  "duration": 164,
+  "view_count": 1921,
+  "like_count": 46,
+  "comment_count": 6,
+  "upload_date": "20240922",
+  "webpage_url": "https://www.youtube.com/watch?v=HyiNjh35luo",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "This was my first pack, and with a constant threat of being thrown out...the pressure was on!!",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1587,
+  "n_cuts": 0,
+  "frames_asset": "HyiNjh35luo.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 19,
+    "video_bytes": 42268009,
+    "dl_mbps": 11.27
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 31900
+}
