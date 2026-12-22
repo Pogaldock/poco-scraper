@@ -1,0 +1,40 @@
+{
+  "id": "WtTgaA94CCw",
+  "title": "ELRS stuck on loading? Enable your radio module guide. #fpv #tx12 #zorro #boxer #pocket",
+  "uploader": "X-WING FPV & RC ",
+  "uploader_id": "@XwingFPVRC",
+  "channel": "X-WING FPV & RC ",
+  "channel_id": "UC_svocfd8Es9RPDsq71tXdw",
+  "duration": 39,
+  "view_count": 61451,
+  "like_count": 964,
+  "comment_count": 148,
+  "upload_date": "20230904",
+  "webpage_url": "https://www.youtube.com/watch?v=WtTgaA94CCw",
+  "tags": [],
+  "categories": [
+    "Howto & Style"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 381,
+  "n_cuts": 0,
+  "frames_asset": "WtTgaA94CCw.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/WtTgaA94CCw.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 7,
+    "video_bytes": 4767678,
+    "dl_mbps": 1.36
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 11300
+}
