@@ -1,18 +1,3 @@
-[13:09:12] lane 1: start D-VeDjckg38
-[13:09:12] [L1] download start
-[13:09:14] [L2] building frames for D-zLIucHst0
-[13:09:27] lane 4: start CyBpAe_0Gqo
-[13:09:27] [L4] download start
-[13:09:32] [L2] release: upload failed for D-zLIucHst0.zip
-[13:09:33] [L2] frames: release upload failed for D-zLIucHst0; pack kept in packs_pending/
-To https://github.com/Pogaldock/poco-scraper.git
- ! [rejected]          main -> main (fetch first)
-error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:09:33] [L2] done D-zLIucHst0 (frames=1328 fps=10, cuts=0, release=no, audio=yes)
 [13:09:34] [L3] building frames for D-xaBzn505w
 To https://github.com/Pogaldock/poco-scraper.git
@@ -58,3 +43,18 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 [13:10:49] [L4] download start
 [13:10:55] [L3] building frames for Cw3Ifwfe-6s
 [13:11:05] lane 5: start CoFtM-uI1hg
+[13:11:06] [L5] download start
+[13:11:08] [L2] note: 429 on subtitles only; video kept
+[13:11:08] [L3] release: upload failed for Cw3Ifwfe-6s.zip
+[13:11:08] [L2] building frames for CtZdWmj9pC0
+[13:11:09] [L3] frames: release upload failed for Cw3Ifwfe-6s; pack kept in packs_pending/
+[13:11:09] [L3] done Cw3Ifwfe-6s (frames=261 fps=10, cuts=0, release=no, audio=yes)
+[13:11:17] clean; gap->10s
+[13:11:21] [L1] release: upload failed for CwXYHbrzRm8.zip
+[13:11:21] [L1] frames: release upload failed for CwXYHbrzRm8; pack kept in packs_pending/
+[13:11:21] [L1] done CwXYHbrzRm8 (frames=1534 fps=10, cuts=0, release=no, audio=yes)
+[13:11:22] [L4] building frames for CqrsbuD0Q1M
+[13:11:23] [L2] release: upload failed for CtZdWmj9pC0.zip
+[13:11:23] [L2] frames: release upload failed for CtZdWmj9pC0; pack kept in packs_pending/
+[13:11:23] [L2] done CtZdWmj9pC0 (frames=487 fps=10, cuts=0, release=no, audio=yes)
+[13:11:24] lane 3: start Co9FC0G3SNM
