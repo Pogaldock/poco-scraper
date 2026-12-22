@@ -1,10 +1,3 @@
-[10:00:43] [L2] building frames for owUIyHIoO-U
-[10:00:52] [L3] building frames for ow2EQyp_tpU
-[10:00:54] lane 4: start cand_oro9B0hXGto
-[10:00:54] [L4] download start
-[10:01:12] [L1] building frames for ot2FxK_z79U
-[10:01:16] lane 5: start cand_orghXpxYx3I
-[10:01:16] [L5] download start
 [10:01:20] [L1] release: upload failed for ot2FxK_z79U.zip
 [10:01:20] [L1] frames: release upload failed for ot2FxK_z79U; pack kept in packs_pending/
 [10:01:20] [L1] done ot2FxK_z79U (frames=114 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +51,10 @@
 [10:02:46] [L1] note: 429 on subtitles only; video kept
 [10:02:46] [L1] building frames for og6HnNilJBg
 [10:02:47] clean; gap->10s
+[10:02:56] [L2] building frames for obSPzCYQjfs
+[10:02:59] [L1] release: upload failed for og6HnNilJBg.zip
+[10:02:59] [L1] frames: release upload failed for og6HnNilJBg; pack kept in packs_pending/
+[10:02:59] [L1] done og6HnNilJBg (frames=598 fps=10, cuts=0, release=no, audio=yes)
+[10:03:00] lane 3: start cand_oG5l7aa8ovE
+[10:03:00] [L3] download start
+[10:03:02] clean; gap->10s
