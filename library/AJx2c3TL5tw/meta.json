@@ -1,0 +1,50 @@
+{
+  "id": "AJx2c3TL5tw",
+  "title": "FPV Spring Joy | 4K GoPro Hero 10",
+  "uploader": "FPV University",
+  "uploader_id": "@FPVUniversity",
+  "channel": "FPV University",
+  "channel_id": "UCmX3OXToMBKTppgRskDzpsw",
+  "duration": 132,
+  "view_count": 754,
+  "like_count": 46,
+  "comment_count": 9,
+  "upload_date": "20220317",
+  "webpage_url": "https://www.youtube.com/watch?v=AJx2c3TL5tw",
+  "tags": [
+    "quadmeup",
+    "paweł spychalski",
+    "gopro hero 10",
+    "fpv drone",
+    "gopro 10",
+    "gopro hero 10 black",
+    "cinematic fpv",
+    "gopro hero 10 fpv",
+    "gopro fpv"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Support my work https://www.patreon.com/pawelspychalski\nI'm so happy I can do flippidy-floppy around a tree without frozen fingers! FPV tastes the best when it's warm outside! \nI think I have to make INAV cinematic tune a thing now!",
+  "fps": 25,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1314,
+  "n_cuts": 0,
+  "frames_asset": "AJx2c3TL5tw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 29,
+    "render_s": 11,
+    "video_bytes": 40411450,
+    "dl_mbps": 11.15
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 57100
+}
