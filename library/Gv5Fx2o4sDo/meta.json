@@ -29,7 +29,7 @@
   "transcript_status": "pending",
   "timings": {
     "download_s": 24,
-    "render_s": 2,
+    "render_s": 3,
     "video_bytes": 4732705,
     "dl_mbps": 1.58
   },
