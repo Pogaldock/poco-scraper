@@ -1,4 +1,3 @@
-[10:39:28] [L1] done xfFegMvhAb0 (frames=379 fps=10, cuts=0, release=no, audio=yes)
 [10:39:34] [L2] building frames for -E7HDgQZ3bM
 [10:39:36] clean; gap->10s
 [10:39:39] [L2] release: upload failed for -E7HDgQZ3bM.zip
@@ -58,3 +57,4 @@
 [10:41:22] [L2] done -367OtQPEMc (frames=149 fps=10, cuts=0, release=no, audio=yes)
 [10:41:23] lane 3: start --zGvOFe1Wo
 [10:41:23] [L3] download start
+[10:41:26] clean; gap->10s
