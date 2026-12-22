@@ -1,12 +1,3 @@
-[13:12:00] [L2] download start
-[13:12:06] [L3] release: upload failed for Co9FC0G3SNM.zip
-[13:12:06] [L3] frames: release upload failed for Co9FC0G3SNM; pack kept in packs_pending/
-[13:12:06] [L3] done Co9FC0G3SNM (frames=573 fps=10, cuts=0, release=no, audio=yes)
-[13:12:09] clean; gap->10s
-[13:12:15] [L1] building frames for CnM4rHi3m0I
-[13:12:16] lane 3: start Cjstte52rhU
-[13:12:16] [L3] download start
-[13:12:27] lane 4: start CjZ6nqbSnvM
 [13:12:27] [L4] download start
 [13:12:27] [L1] release: upload failed for CnM4rHi3m0I.zip
 [13:12:27] [L1] frames: release upload failed for CnM4rHi3m0I; pack kept in packs_pending/
@@ -58,3 +49,12 @@
 [13:13:52] [L1] building frames for CexzZDQN0yg
 [13:13:57] lane 3: start CdXgmMcGBC8
 [13:13:57] [L3] download start
+[13:13:58] [L1] release: upload failed for CexzZDQN0yg.zip
+[13:13:58] [L1] frames: release upload failed for CexzZDQN0yg; pack kept in packs_pending/
+[13:13:58] [L1] done CexzZDQN0yg (frames=68 fps=10, cuts=0, release=no, audio=yes)
+[13:13:59] clean; gap->10s
+[13:14:08] [L2] building frames for CeJeBa9Dojk
+[13:14:12] lane 1: start CcxWrS0JTqY
+[13:14:12] [L1] download start
+[13:14:23] lane 4: start Cch0RxMLw2Y
+[13:14:23] [L4] download start

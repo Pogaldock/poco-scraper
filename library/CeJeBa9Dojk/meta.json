@@ -1,0 +1,44 @@
+{
+  "id": "CeJeBa9Dojk",
+  "title": "ArduPilot VTOL PID Tuning Tutorial | Fix Unstable Hover & Oscillation AP垂起PID调参教程｜解决悬停抖动与不稳定",
+  "uploader": "Han_Fpv",
+  "uploader_id": "@Han_Fpv-UAV",
+  "channel": "Han_Fpv",
+  "channel_id": "UCJwH9dvNMiMA7nT4s5NarWQ",
+  "duration": 113,
+  "view_count": 1520,
+  "like_count": 44,
+  "comment_count": 7,
+  "upload_date": "20260410",
+  "webpage_url": "https://www.youtube.com/watch?v=CeJeBa9Dojk",
+  "tags": [
+    "VTOL",
+    "ArduPilot",
+    "PID tuning"
+  ],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "In this video, I show how to tune PID for a VTOL aircraft using ArduPilot.\n\nMany VTOL builds suffer from unstable hover, oscillation, or poor transition.\nThe main reason is incorrect PID tuning.\n\nI will explain the key PID parameters and show real flight results before and after tuning.\n\nPerfect for DIY VTOL builders using ArduPilot.\n\nSubscribe for more VTOL setup and tuning tutorials.\n本视频讲解如何使用AP固件（ArduPilot）进行垂起固定翼PID调参。\n\n很多垂起飞机在悬停时会出现抖动、不稳定、切换异常等问题，\n这些大多数都是PID参数没有调好导致的。\n\n本视频将结合实飞效果，对比调参前后，并讲解关键参数逻辑。\n\n适合所有DIY垂起固定翼玩家参考学习。#VTOL #ArduPilot #PIDtuning",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1131,
+  "n_cuts": 0,
+  "frames_asset": "CeJeBa9Dojk.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 11,
+    "video_bytes": 29169108,
+    "dl_mbps": 9.72
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 70100
+}
