@@ -1,0 +1,40 @@
+{
+  "id": "DuKbm-ZYuVA",
+  "title": "New-Cool DJI Mavic 3 Pro!",
+  "uploader": "Cyberhawk365",
+  "uploader_id": "@cyberhawk365",
+  "channel": "Cyberhawk365",
+  "channel_id": "UCuuV2CRLADOOZzWJrwhoCTw",
+  "duration": 11,
+  "view_count": 1640,
+  "like_count": 37,
+  "comment_count": null,
+  "upload_date": "20230414",
+  "webpage_url": "https://www.youtube.com/watch?v=DuKbm-ZYuVA",
+  "tags": [],
+  "categories": [
+    "Howto & Style"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 110,
+  "n_cuts": 0,
+  "frames_asset": "DuKbm-ZYuVA.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 3,
+    "video_bytes": 2647627,
+    "dl_mbps": 0.78
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 98300
+}
