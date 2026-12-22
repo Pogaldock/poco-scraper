@@ -1,0 +1,40 @@
+{
+  "id": "CZKuXgCgtfw",
+  "title": "Whooping Jamaica Ave 👀- 75m freestyle",
+  "uploader": "Fpv Vegan",
+  "uploader_id": "@fpvvegan",
+  "channel": "Fpv Vegan",
+  "channel_id": "UCGPy3U3wMvXuFPxQUEW7utw",
+  "duration": 104,
+  "view_count": 359,
+  "like_count": 41,
+  "comment_count": 7,
+  "upload_date": "20230515",
+  "webpage_url": "https://www.youtube.com/watch?v=CZKuXgCgtfw",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1025,
+  "n_cuts": 0,
+  "frames_asset": "CZKuXgCgtfw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 30,
+    "render_s": 11,
+    "video_bytes": 28939783,
+    "dl_mbps": 7.72
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 49200
+}
