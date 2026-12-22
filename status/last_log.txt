@@ -1,14 +1,3 @@
-[12:52:13] [L3] release: upload failed for B3AwuxBd--A.zip
-[12:52:13] [L4] release: upload failed for B2MMi-uNSvI.zip
-[12:52:13] [L4] frames: release upload failed for B2MMi-uNSvI; pack kept in packs_pending/
-[12:52:13] [L3] frames: release upload failed for B3AwuxBd--A; pack kept in packs_pending/
-[12:52:14] [L4] done B2MMi-uNSvI (frames=588 fps=10, cuts=0, release=no, audio=yes)
-[12:52:14] [L3] done B3AwuxBd--A (frames=614 fps=10, cuts=0, release=no, audio=yes)
-[12:52:15] lane 5: start B-ULWNx8b98
-[12:52:15] [L5] download start
-[12:52:17] clean; gap->10s
-[12:52:18] clean; gap->10s
-[12:52:26] [L1] release: upload failed for B1sKeo-nqEU.zip
 [12:52:26] [L1] frames: release upload failed for B1sKeo-nqEU; pack kept in packs_pending/
 [12:52:26] [L1] done B1sKeo-nqEU (frames=914 fps=10, cuts=0, release=no, audio=yes)
 [12:52:27] clean; gap->10s
@@ -58,3 +47,14 @@
 [12:53:57] [L3] building frames for ArMBW1dYIVM
 [12:53:57] lane 2: start ApcE3Rcq4_Y
 [12:53:57] [L2] download start
+[12:54:08] [L1] note: 429 on subtitles only; video kept
+[12:54:08] [L1] building frames for ApkL97PRY7s
+[12:54:09] [L3] release: upload failed for ArMBW1dYIVM.zip
+[12:54:09] [L3] frames: release upload failed for ArMBW1dYIVM; pack kept in packs_pending/
+[12:54:09] [L3] done ArMBW1dYIVM (frames=940 fps=10, cuts=0, release=no, audio=yes)
+[12:54:11] lane 4: start AlsEkgDpVGA
+[12:54:11] [L4] download start
+[12:54:14] clean; gap->10s
+[12:54:14] [L1] release: upload failed for ApkL97PRY7s.zip
+[12:54:14] [L1] frames: release upload failed for ApkL97PRY7s; pack kept in packs_pending/
+[12:54:15] [L1] done ApkL97PRY7s (frames=160 fps=10, cuts=0, release=no, audio=yes)

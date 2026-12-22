@@ -1,0 +1,40 @@
+{
+  "id": "ApkL97PRY7s",
+  "title": "RACING DRONE DIVES THROUGH TINY GAP",
+  "uploader": "ItsJackFPV",
+  "uploader_id": "@itsjackfpv",
+  "channel": "ItsJackFPV",
+  "channel_id": "UCpjUH1fu11g5qh6y6lR8Z_A",
+  "duration": 16,
+  "view_count": 23623,
+  "like_count": 589,
+  "comment_count": 3,
+  "upload_date": "20221202",
+  "webpage_url": "https://www.youtube.com/watch?v=ApkL97PRY7s",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 160,
+  "n_cuts": 0,
+  "frames_asset": "ApkL97PRY7s.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 24,
+    "render_s": 3,
+    "video_bytes": 4378468,
+    "dl_mbps": 1.46
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 309000
+}
