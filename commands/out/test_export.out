@@ -1,0 +1,8 @@
+# 2026-12-22T00:35:37Z  test_export
+[debug] [youtube] Found YouTube account cookies
+WARNING: [youtube] The provided YouTube account cookies are no longer valid. They have likely been rotated in the browser as a security measure. For t
+[youtube] jNQXAC9IVRw: Downloading visionos player API JSON
+WARNING: [youtube] The provided YouTube account cookies are no longer valid. They have likely been rotated in the browser as a security measure. For t
+ERROR: [youtube] jNQXAC9IVRw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the a
+RESULT=BOTCHECK
+# exit=0
