@@ -1,9 +1,3 @@
-[11:35:43] [L2] frames: release upload failed for 3bnjopz5Ui8; pack kept in packs_pending/
-[11:35:43] [L2] done 3bnjopz5Ui8 (frames=1366 fps=10, cuts=0, release=no, audio=yes)
-[11:35:49] clean; gap->10s
-[11:35:51] lane 1: start 3XZ3W4-y79o
-[11:35:51] [L1] download start
-[11:35:54] [L3] building frames for 3_9Mijv2QQI
 [11:36:03] lane 2: start 3VvPI_zSmRk
 [11:36:03] [L2] download start
 [11:36:05] [L4] building frames for 3Z5MS7oNhFc
@@ -58,3 +52,9 @@
 [11:37:53] [L2] done 3NZm7KkdWzc (frames=623 fps=10, cuts=0, release=no, audio=yes)
 [11:37:59] clean; gap->10s
 [11:38:01] lane 1: start 3EjLPW8yc48
+[11:38:01] [L1] download start
+[11:38:08] [L3] note: 429 on subtitles only; video kept
+[11:38:09] [L3] building frames for 3I5A0_9UxHM
+[11:38:12] lane 2: start 3DIvvPr0HOY
+[11:38:13] [L2] download start
+[11:38:16] [L4] building frames for 3FOcY9v81Jo
