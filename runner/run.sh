@@ -345,6 +345,8 @@ done
 
 while true; do
   set -a; [ -f "$RUNNER/config.env" ] && . "$RUNNER/config.env" 2>/dev/null; set +a
+  MIN_GAP="${MIN_GAP_SECONDS:-12}"   # re-read live, so pacing changes need no restart
+  [ "$CUR_GAP" -lt "$MIN_GAP" ] && CUR_GAP="$MIN_GAP"
   reap_lanes
   NOW=$(date +%s)
   if [ $((NOW - LAST_SYNC)) -ge "${SYNC_SECONDS:-20}" ] || { [ "$REAPED" = 1 ] && [ $((NOW - LAST_SYNC)) -ge 5 ]; }; then
