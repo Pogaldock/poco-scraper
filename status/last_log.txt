@@ -1,15 +1,3 @@
-[10:48:54] [L5] building frames for -evuAUsB0mo
-[10:48:54] [L1] release: upload failed for -hjxlfkxpF0.zip
-[10:48:54] [L1] frames: release upload failed for -hjxlfkxpF0; pack kept in packs_pending/
-[10:48:55] [L1] done -hjxlfkxpF0 (frames=783 fps=10, cuts=0, release=no, audio=yes)
-[10:48:57] clean; gap->10s
-[10:49:01] [L5] release: upload failed for -evuAUsB0mo.zip
-[10:49:01] [L5] frames: release upload failed for -evuAUsB0mo; pack kept in packs_pending/
-[10:49:01] [L5] done -evuAUsB0mo (frames=253 fps=10, cuts=0, release=no, audio=yes)
-[10:49:01] lane 1: start -bWamsA6PCc
-[10:49:01] [L1] download start
-[10:49:04] clean; gap->10s
-[10:49:10] [L2] building frames for -e7cElfljow
 [10:49:15] lane 3: start -_t5Xps9g6E
 [10:49:15] [L3] download start
 [10:49:16] [L2] release: upload failed for -e7cElfljow.zip
@@ -58,3 +46,15 @@
 [10:50:38] [L2] building frames for -Tlx9JQTjgs
 [10:50:47] [L1] building frames for -TB8qtjSayk
 [10:50:55] lane 4: start -NuO5tOHHsw
+[10:50:55] [L4] download start
+[10:51:03] [L2] release: upload failed for -Tlx9JQTjgs.zip
+[10:51:03] [L2] frames: release upload failed for -Tlx9JQTjgs; pack kept in packs_pending/
+[10:51:03] [L2] done -Tlx9JQTjgs (frames=1594 fps=10, cuts=0, release=no, audio=yes)
+[10:51:04] [L1] release: upload failed for -TB8qtjSayk.zip
+[10:51:04] [L1] frames: release upload failed for -TB8qtjSayk; pack kept in packs_pending/
+[10:51:04] [L1] done -TB8qtjSayk (frames=372 fps=10, cuts=0, release=no, audio=yes)
+[10:51:06] clean; gap->10s
+[10:51:07] clean; gap->10s
+[10:51:12] lane 1: start -NcrPojgWKk
+[10:51:12] [L3] building frames for -RmCZhGRTE0
+[10:51:12] [L1] download start
