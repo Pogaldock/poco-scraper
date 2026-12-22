@@ -1,0 +1,40 @@
+{
+  "id": "FWIVjMYYLv4",
+  "title": "Dead cat FPV Frame Story",
+  "uploader": "HighRyder FPV",
+  "uploader_id": "@HighRyderFPV",
+  "channel": "HighRyder FPV",
+  "channel_id": "UC35jIsLYr6HXYbfWjD6znfg",
+  "duration": 64,
+  "view_count": 18836,
+  "like_count": null,
+  "comment_count": 15,
+  "upload_date": "20260322",
+  "webpage_url": "https://www.youtube.com/watch?v=FWIVjMYYLv4",
+  "tags": [],
+  "categories": [
+    "Education"
+  ],
+  "description": "Where did the Deadcat frame name actually come from? 🤔\nIs it related to the viral cat drone or something else? In this reel, understand the real story behind Deadcat vs True-X frames, FPV drone design, and cinematic flying.\n\nDeadcat frame का नाम असल में कहाँ से आया? 🤔\nक्या इसका connection उस viral cat drone से है या कुछ और कहानी है? इस reel में जानो Deadcat vs True-X frame का असली सच, FPV drone design और cinematic flying के पीछे की reasoning।",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 637,
+  "n_cuts": 0,
+  "frames_asset": "FWIVjMYYLv4.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 32,
+    "render_s": 7,
+    "video_bytes": 9379693,
+    "dl_mbps": 2.34
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 82200
+}
