@@ -1,8 +1,3 @@
-[01:07:58] [L3] done H3GBM1kWubI (frames=540 fps=10, cuts=0, release=yes, audio=yes)
-[01:08:01] clean; gap->12s
-[01:08:04] [L4] done GzCkfmVwfhU (frames=572 fps=10, cuts=0, release=yes, audio=yes)
-[01:08:05] lane 3: start cand_Gm66SqxrgZw
-[01:08:05] [L3] download start
 [01:08:08] clean; gap->12s
 [01:08:10] [L1] note: 429 on subtitles only; video kept
 [01:08:11] [L1] building frames for GvdA3Be8-jo
@@ -58,3 +53,8 @@
 [01:10:44] clean; gap->12s
 [01:10:44] runner code updated; reloading
 [01:10:45] runner starting (v1, single-instance)
+[01:10:46] selftest: deps_ok=1 youtube=skipped cookies=yes
+[01:10:53] lane 1: start cand_GBu2ZK8CN-I
+[01:10:53] [L1] download start
+[01:11:07] lane 2: start cand_G9g_nrgT-SY
+[01:11:07] [L2] download start
