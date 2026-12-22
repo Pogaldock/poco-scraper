@@ -1,0 +1,50 @@
+{
+  "id": "4qXoKrNxL_4",
+  "title": "“MEPS-FPV”5inch freestyle motors",
+  "uploader": "MEPS-FPV",
+  "uploader_id": "@mepsking",
+  "channel": "MEPS-FPV",
+  "channel_id": "UCXREyBIlQuGYv8C4WMhsfVg",
+  "duration": 30,
+  "view_count": 29,
+  "like_count": null,
+  "comment_count": 1,
+  "upload_date": "20250627",
+  "webpage_url": "https://www.youtube.com/watch?v=4qXoKrNxL_4",
+  "tags": [
+    "fpv",
+    "fpvdrone",
+    "fpvfreestyle",
+    "freestyledrone",
+    "fpvracing",
+    "mepsking",
+    "dronelife",
+    "dronevideo",
+    "drone"
+  ],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 204,
+  "n_cuts": 0,
+  "frames_asset": "4qXoKrNxL_4.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 4,
+    "video_bytes": 2555031,
+    "dl_mbps": 0.79
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 40700
+}
