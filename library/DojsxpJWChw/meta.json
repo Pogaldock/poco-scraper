@@ -1,0 +1,74 @@
+{
+  "id": "DojsxpJWChw",
+  "title": "How to Fix PROP SHADOWS in Your Drone Footage | Drone Tip of the Week",
+  "uploader": "Flying Filmmaker",
+  "uploader_id": "@flyingfilmmaker",
+  "channel": "Flying Filmmaker",
+  "channel_id": "UC0h_KX-PqXYfFDy6Fe_UiCA",
+  "duration": 153,
+  "view_count": 1427,
+  "like_count": 38,
+  "comment_count": 2,
+  "upload_date": "20240821",
+  "webpage_url": "https://www.youtube.com/watch?v=DojsxpJWChw",
+  "tags": [
+    "prop shadows",
+    "davinci resolve"
+  ],
+  "categories": [
+    "Howto & Style"
+  ],
+  "description": "Watch my FREE Drone Filmmaking Training here  ➡️ https://flyingfilmmakerpro.com/freetrainingyto/?utm_source=youtube&utm_medium=youtube&utm_campaign=Gridlines+DTOTW3\nJoin Flying Filmmaker to get over 10 hours of cinematic drone filmmaking training ➡️ https://flyingfilmmakerpro.com/?utm_source=youtube&utm_medium=youtube&utm_campaign=Gridlines+DTOTW3\n\nGet the Flying Filmmaker Drone LUT Pack » https://flyingfilmmakerpro.com/flying-filmmaker-luts?utm_source=youtube&utm_medium=youtube&utm_campaign=DTOTW3\n\nLearn how to color grade you shots like a PRO » https://flyingfilmmakerpro.com/dronecolorpro/?utm_source=youtube&utm_medium=youtube&utm_campaign=DTOTW3\n\nIn this video I show how fix prop shadows on drone footage in Davinci Resolve.",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1387,
+  "n_cuts": 0,
+  "frames_asset": "DojsxpJWChw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 33,
+    "render_s": 11,
+    "video_bytes": 20853681,
+    "dl_mbps": 5.06
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Intro",
+      "end_time": 32
+    },
+    {
+      "start_time": 32,
+      "title": "Shutter Speed",
+      "end_time": 52
+    },
+    {
+      "start_time": 52,
+      "title": "Resolve",
+      "end_time": 74
+    },
+    {
+      "start_time": 74,
+      "title": "Def Flicker",
+      "end_time": 111
+    },
+    {
+      "start_time": 111,
+      "title": "Additional Tips",
+      "end_time": 146
+    },
+    {
+      "start_time": 146,
+      "title": "Outro",
+      "end_time": 153
+    }
+  ],
+  "channel_follower_count": 99400
+}
