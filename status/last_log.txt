@@ -1,27 +1,3 @@
-[01:31:20] clean; gap->3s
-[01:31:21] [L5] done LLsD_xYCufk (frames=398 fps=10, cuts=0, release=yes, audio=yes)
-[01:31:24] [L3] done L936S_AryBA (frames=123 fps=10, cuts=0, release=yes, audio=yes)
-[01:31:24] lane 1: start cand_KlwUL3YUkmk
-[01:31:25] [L1] download start
-[01:31:27] clean; gap->3s
-[01:31:28] clean; gap->3s
-[01:31:32] lane 3: start cand_KaWpRN0_ox0
-[01:31:32] [L3] download start
-[01:31:35] lane 4: start cand_KYgfMvbSWHQ
-[01:31:35] [L4] download start
-[01:31:39] lane 5: start cand_KWQXnF6IoKs
-[01:31:39] [L5] download start
-[01:31:42] lane 6: start cand_WDdlUHBxEgQ
-[01:31:42] [L6] download start
-[01:31:42] [L2] note: 429 on subtitles only; video kept
-[01:31:43] [L2] building frames for L-a8SK8cIIs
-[01:31:51] [L1] building frames for KlwUL3YUkmk
-[01:32:15] [L4] building frames for KYgfMvbSWHQ
-[01:32:18] [L6] building frames for WDdlUHBxEgQ
-[01:32:19] [L1] done KlwUL3YUkmk (frames=478 fps=10, cuts=0, release=yes, audio=yes)
-[01:32:19] [L2] done L-a8SK8cIIs (frames=582 fps=10, cuts=0, release=yes, audio=yes)
-[01:32:20] [L3] note: 429 on subtitles only; video kept
-[01:32:21] [L3] building frames for KaWpRN0_ox0
 [01:32:27] clean; gap->3s
 [01:32:28] clean; gap->3s
 [01:32:28] [L5] building frames for KWQXnF6IoKs
@@ -58,3 +34,27 @@
 [01:33:35] [L3] building frames for VhBQGj6airk
 [01:33:36] lane 4: start cand_VZPvu7orhho
 [01:33:36] [L4] download start
+[01:33:43] [L2] done Voq3OJboG0c (frames=680 fps=10, cuts=0, release=yes, audio=yes)
+[01:33:44] [L6] done VcD6awHe33I (frames=102 fps=10, cuts=0, release=yes, audio=yes)
+[01:33:47] clean; gap->3s
+[01:33:48] clean; gap->3s
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [rejected]          main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[01:33:52] [L5] building frames for VcAsIzmR3ho
+To https://github.com/Pogaldock/poco-scraper.git
+ ! [rejected]          main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Pogaldock/poco-scraper.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[01:33:56] push failed (will retry next cycle)
+[01:33:57] [L1] building frames for V_5xF9gaHCE
+[01:33:58] lane 2: start cand_VTiPs7jABEk
