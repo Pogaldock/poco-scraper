@@ -1,0 +1,40 @@
+{
+  "id": "VhBQGj6airk",
+  "title": "Strive – FPV Drone Freestyle",
+  "uploader": "Le Drib",
+  "uploader_id": "@LeDribFPV",
+  "channel": "Le Drib",
+  "channel_id": "UCHxiKnzTyzE9Qez8ZGpQbPQ",
+  "duration": 164,
+  "view_count": 39748,
+  "like_count": 2259,
+  "comment_count": 299,
+  "upload_date": "20200826",
+  "webpage_url": "https://www.youtube.com/watch?v=VhBQGj6airk",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Strive for your passion!\n\nMusic\" \"Not Even\" by ye.\nhttps://soundcloud.com/pronouncedyea\n\nSkyeliner HD Built and Tuned: https://rotorriot.com/collections/built-and-tuned-fpv-drones?aff=7 \n\nSkyeliner HD Parts Breakdown:\nSkyeliner HD frame: https://rotorriot.com/products/skyeliner-hd?aff=7\nHypetrain Le Drib 2305 2650kV: https://rotorriot.com/products/hypetrain-ledrib-version-freestyle-motor-v2-ezo-by-rotor-riot-2306-2650kv?aff=7\nHobbywing FC: https://rotorriot.com/collections/flight-controllers/products/hobbywing-xrotor-micro-f4-g2-flight-controller?aff=7\nMatek PDB: https://rotorriot.com/collections/flight-controllers/products/fchub-6s-30x30-pdb-184a-current-sensor-5v-10v-bec?aff=7\nT-Motor F35A ESC: https://rotorriot.com/products/f35a-6s-32bit-esc?aff=7\nDJI Air Unit: https://rotorriot.com/products/dji-fpv-air-unit?aff=7\nCrossfire RX w/ Immortal-T: https://rotorriot.com/products/tbs-crossfire-nano-rx-se-fpv-long-range-drone-receiver?aff=7\n\nTransmitter & Goggles:\nDJI Digital FPV Goggles: https://rotorriot.com/products/dji-fpv-goggles?aff=7\nSpektrum Radio: https://amzn.to/2U5atNp\nTBS Crossfire: https://rotorriot.com/products/tbs-crossfire-tx-long-range-r-c-transmitter?aff=7\n\nTools & Other Gear:\nTorvol Backpack: https://amzn.to/3832sy9\nTS100 Soldering Iron: http://amzn.to/2qy34cw\nElectric Screwdriver: https://amzn.to/2jLLjkp\nToolset: https://rotorriot.com/products/rotor-riot-kwad-toolset?aff=7",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1514,
+  "n_cuts": 0,
+  "frames_asset": "VhBQGj6airk.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/VhBQGj6airk.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 37,
+    "render_s": 30,
+    "video_bytes": 41285956,
+    "dl_mbps": 8.93
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 102000
+}

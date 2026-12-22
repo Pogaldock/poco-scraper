@@ -1,0 +1,30 @@
+# 2026-12-22T01:34:19Z  qjs_test
+Unpacking quickjs-ng (0.18.0) ...
+Setting up quickjs-ng (0.18.0) ...
+qjs: /data/data/com.termux/files/usr/bin/qjs QuickJS-ng version 0.18.0
+== node run 1
+11.378 s wall, 13.039+1.272 s CPU
+[debug] Command-line config: ['-v', '--simulate', '--js-runtimes', 'node', '--cookies', '/data/data/com.termux/files/home/poco-scraper/work/
+[youtube] [jsc:node] Solving JS challenges using node
+FORMAT 18
+== quickjs run 1
+16.872 s wall, 14.938+0.938 s CPU
+[debug] Command-line config: ['-v', '--simulate', '--js-runtimes', 'quickjs', '--cookies', '/data/data/com.termux/files/home/poco-scraper/wo
+[youtube] [jsc:quickjs] Solving JS challenges using quickjs
+FORMAT 18
+== node run 2
+8.524 s wall, 8.411+0.960 s CPU
+[debug] Command-line config: ['-v', '--simulate', '--js-runtimes', 'node', '--cookies', '/data/data/com.termux/files/home/poco-scraper/work/
+[youtube] [jsc:node] Solving JS challenges using node
+FORMAT 18
+== quickjs run 2
+14.819 s wall, 13.184+0.834 s CPU
+[debug] Command-line config: ['-v', '--simulate', '--js-runtimes', 'quickjs', '--cookies', '/data/data/com.termux/files/home/poco-scraper/wo
+[youtube] [jsc:quickjs] Solving JS challenges using quickjs
+FORMAT 18
+== both enabled (which one wins?)
+8.381 s wall, 8.288+0.910 s CPU
+[debug] Command-line config: ['-v', '--simulate', '--js-runtimes', 'quickjs', '--js-runtimes', 'node', '--cookies', '/data/data/com.termux/f
+[youtube] [jsc:node] Solving JS challenges using node
+FORMAT 18
+# exit=0
