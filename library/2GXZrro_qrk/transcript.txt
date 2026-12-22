@@ -1,0 +1,19 @@
+[   0.00] I'm making a custom PCB for the world's smallest ESP32 drone.
+[   4.28] This tiny beast flight controller is the size of your thumb and to bring it to life, I'll
+[   7.96] upload the drone board's Gerber file to JLCPCB to get an instant quote.
+[  12.36] For board specs set the layers to 4, choose your desired board's quantity, set 1.2mm as
+[  17.64] the thickness, and pick a board color.
+[  20.04] Green is the fastest and most cost effective option.
+[  22.68] Don't forget to select remove mark down here and that's it.
+[  25.80] Add it to your card, choose shipping and payment options and place your order.
+[  29.00] It's as easy as online shopping.
+[  31.36] While the factory gets to work, you can track your order in real time from the 24 hour
+[  35.32] lightning fast production to the shipping.
+[  37.64] And just like that, the PCBs have arrived.
+[  40.04] JLCPCB delivers high quality 1-8 layer PCBs at unveable prices as low as $2.
+[  46.68] Their strict quality control brings you picture perfect reliable PCBs just like these from
+[  51.56] my drone.
+[  52.56] From my experience, JLCPCB truly makes getting PCBs easy, affordable, and reliable.
+[  58.64] It works!
+[  59.88] Want to build this drone yourself?
+[  61.20] Tap the link in my bio or description to order your own custom boards from JLCPCB.
