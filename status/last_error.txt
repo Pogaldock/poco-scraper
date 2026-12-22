@@ -1,14 +1,15 @@
-# https://www.youtube.com/watch?v=JjaddQeNehY @ 2026-12-22T00:47:11Z  [2026.12.18.232715]
-[youtube] Extracting URL: https://www.youtube.com/watch?v=JjaddQeNehY
-[youtube] JjaddQeNehY: Downloading webpage
+# https://www.youtube.com/watch?v=Jcfnf5plZDY @ 2026-12-22T00:47:30Z  [2026.12.18.232715]
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Jcfnf5plZDY
+[youtube] Jcfnf5plZDY: Downloading webpage
 [youtube] Sleeping 2.0 seconds ...
-[youtube] JjaddQeNehY: Downloading tv downgraded client config
+[youtube] Jcfnf5plZDY: Downloading tv downgraded client config
 [youtube] Sleeping 2.0 seconds ...
-[youtube] JjaddQeNehY: Downloading player e03ac44d-tcl
+[youtube] Jcfnf5plZDY: Downloading player e03ac44d-tcl
 [youtube] Sleeping 2.0 seconds ...
-[youtube] JjaddQeNehY: Downloading tv downgraded player API JSON
-WARNING: [youtube] JjaddQeNehY: n challenge solving failed: Some (or all) formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] Jcfnf5plZDY: Downloading tv downgraded player API JSON
+WARNING: [youtube] Jcfnf5plZDY: Signature solving failed: Some (or all) formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+WARNING: [youtube] Jcfnf5plZDY: n challenge solving failed: Some (or all) formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
 [youtube] [pot:bgutil:http] Generating a gvs PO Token for web client via bgutil HTTP server
-[info] JjaddQeNehY: Downloading subtitles: en
+[info] Jcfnf5plZDY: Downloading subtitles: en, en-orig
 WARNING: Only images are available for download. use --list-formats to see them
-ERROR: [youtube] JjaddQeNehY: Requested format is not available. Use --list-formats for a list of available formats
+ERROR: [youtube] Jcfnf5plZDY: Requested format is not available. Use --list-formats for a list of available formats
