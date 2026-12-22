@@ -1,22 +1,3 @@
-[13:02:52] [L4] done DiS1hw75DG0 (frames=702 fps=10, cuts=0, release=no, audio=yes)
-[13:02:54] clean; gap->10s
-[13:03:02] [L1] building frames for DhFyQq-wMzU
-[13:03:04] lane 3: start D_fd7wUL3AM
-[13:03:04] [L3] download start
-[13:03:14] [L2] building frames for Dd7qDiQca00
-[13:03:21] [L2] release: upload failed for Dd7qDiQca00.zip
-[13:03:21] [L2] frames: release upload failed for Dd7qDiQca00; pack kept in packs_pending/
-[13:03:22] [L2] done Dd7qDiQca00 (frames=129 fps=10, cuts=0, release=no, audio=yes)
-[13:03:22] lane 4: start DXzcQDg6wb8
-[13:03:22] [L4] download start
-[13:03:25] clean; gap->10s
-[13:03:34] [L3] building frames for D_fd7wUL3AM
-[13:03:35] [L1] release: upload failed for DhFyQq-wMzU.zip
-[13:03:35] [L1] frames: release upload failed for DhFyQq-wMzU; pack kept in packs_pending/
-[13:03:35] [L1] done DhFyQq-wMzU (frames=1765 fps=10, cuts=0, release=no, audio=yes)
-[13:03:37] lane 2: start DWXGB7QM1NU
-[13:03:37] [L2] download start
-[13:03:39] clean; gap->10s
 [13:03:49] [L3] release: upload failed for D_fd7wUL3AM.zip
 [13:03:49] [L3] frames: release upload failed for D_fd7wUL3AM; pack kept in packs_pending/
 [13:03:49] [L3] done D_fd7wUL3AM (frames=801 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +39,22 @@
 [13:04:52] [L2] done DUmVEz0zx5w (frames=150 fps=10, cuts=0, release=no, audio=yes)
 [13:04:55] clean; gap->10s
 [13:05:01] [L1] building frames for DUJ0E8wzQHw
+[13:05:07] lane 2: start DS9ThmQGQY8
+[13:05:07] [L2] download start
+[13:05:12] [L1] release: upload failed for DUJ0E8wzQHw.zip
+[13:05:12] [L1] frames: release upload failed for DUJ0E8wzQHw; pack kept in packs_pending/
+[13:05:12] [L1] done DUJ0E8wzQHw (frames=406 fps=10, cuts=0, release=no, audio=yes)
+[13:05:14] clean; gap->10s
+[13:05:20] [L3] note: 429 on subtitles only; video kept
+[13:05:20] [L3] building frames for DSB7eEZLJXM
+[13:05:24] lane 1: start DQseVzG3jV8
+[13:05:24] [L1] download start
+[13:05:31] [L2] building frames for DS9ThmQGQY8
+[13:05:34] [L3] release: upload failed for DSB7eEZLJXM.zip
+[13:05:34] [L3] frames: release upload failed for DSB7eEZLJXM; pack kept in packs_pending/
+[13:05:35] [L3] done DSB7eEZLJXM (frames=976 fps=10, cuts=0, release=no, audio=yes)
+[13:05:37] [L2] release: upload failed for DS9ThmQGQY8.zip
+[13:05:37] [L2] frames: release upload failed for DS9ThmQGQY8; pack kept in packs_pending/
+[13:05:37] [L2] done DS9ThmQGQY8 (frames=161 fps=10, cuts=0, release=no, audio=yes)
+[13:05:37] lane 4: start DPJ4HUnTz_8
+[13:05:37] [L4] download start
