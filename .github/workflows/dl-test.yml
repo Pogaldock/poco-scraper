@@ -1,0 +1,29 @@
+name: dl-test
+# One runner, 10 videos: does a GitHub runner get metadata / subtitles / audio / 720p video? (22 Dec 2026)
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: stats
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install yt-dlp (current) + ffmpeg
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          pip install -q -U --pre "yt-dlp[default]"
+          yt-dlp --version
+      - name: Try the four modes on 10 videos
+        run: bash stats/dl_test.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dl-test
+          path: |
+            dl_results.jsonl
+            dl/*.log
+            dl/ip.txt
