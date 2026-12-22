@@ -1,12 +1,3 @@
-[01:10:19] clean; gap->12s
-[01:10:25] [L3] building frames for GFyGpRSPlSg
-[01:10:39] [L3] done GFyGpRSPlSg (frames=399 fps=10, cuts=0, release=yes, audio=yes)
-[01:10:44] clean; gap->12s
-[01:10:44] runner code updated; reloading
-[01:10:45] runner starting (v1, single-instance)
-[01:10:46] selftest: deps_ok=1 youtube=skipped cookies=yes
-[01:10:53] lane 1: start cand_GBu2ZK8CN-I
-[01:10:53] [L1] download start
 [01:11:07] lane 2: start cand_G9g_nrgT-SY
 [01:11:07] [L2] download start
 [01:11:17] [L1] building frames for GBu2ZK8CN-I
@@ -58,3 +49,12 @@
 [01:13:21] clean; gap->3s
 [01:13:23] clean; gap->3s
 [01:13:34] lane 1: start cand_Pwm3gGwY9wA
+[01:13:35] [L1] download start
+[01:13:39] [L7] done FZZvu5p9d8M (frames=344 fps=10, cuts=0, release=yes, audio=yes)
+[01:13:40] lane 6: start cand_PlEqnO08mUE
+[01:13:41] [L6] download start
+[01:13:43] [L4] building frames for QBXzA3w-mbY
+[01:13:43] clean; gap->3s
+[01:13:45] [L3] done FqwGdHmMyRQ (frames=477 fps=10, cuts=0, release=yes, audio=yes)
+[01:13:50] lane 7: start cand_PggBEXq6RME
+[01:13:50] [L7] download start
