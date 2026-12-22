@@ -1,0 +1,40 @@
+{
+  "id": "2yJUzTBHcLs",
+  "title": "“Competition” is irrelevant",
+  "uploader": "Dan Koe",
+  "uploader_id": "@DanKoeTalks",
+  "channel": "Dan Koe",
+  "channel_id": "UCWXYDYv5STLk-zoxMP2I1Lw",
+  "duration": 43,
+  "view_count": 41342,
+  "like_count": 2184,
+  "comment_count": 35,
+  "upload_date": "20260519",
+  "webpage_url": "https://www.youtube.com/watch?v=2yJUzTBHcLs",
+  "tags": [],
+  "categories": [
+    "Sports"
+  ],
+  "description": "",
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 426,
+  "n_cuts": 0,
+  "frames_asset": "2yJUzTBHcLs.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 26,
+    "render_s": 7,
+    "video_bytes": 4774573,
+    "dl_mbps": 1.47
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1460000
+}
