@@ -1,0 +1,6 @@
+# 2026-12-22T08:31:19Z  bb_check
+2026-12-22T08:30:54Z mem_free=2600MB swap_used=1433MB lanes=2 other=7x38MB node=2x245MB ytdlp=2x141MB bash=9x30MB 
+2026-12-22T08:31:02Z mem_free=2535MB swap_used=1451MB lanes=3 other=10x47MB node=1x120MB ytdlp=2x127MB bash=12x40MB 
+2026-12-22T08:31:06Z mem_free=2448MB swap_used=1443MB lanes=3 other=11x75MB node=1x120MB ytdlp=3x147MB bash=14x45MB 
+2026-12-22T08:31:15Z mem_free=2412MB swap_used=1471MB lanes=3 other=13x56MB node=1x120MB ytdlp=2x138MB bash=13x45MB ffmpeg=1x119MB 
+# exit=0
