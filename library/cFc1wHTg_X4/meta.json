@@ -1,0 +1,48 @@
+{
+  "id": "cFc1wHTg_X4",
+  "title": "Petite astuce anti-crash drone 🙏",
+  "uploader": "Nicorama",
+  "uploader_id": "@Nicorama_",
+  "channel": "Nicorama",
+  "channel_id": "UCHRVeW3Z0ttSFk6xIfGW4lA",
+  "duration": 39,
+  "view_count": 52139,
+  "like_count": 2097,
+  "comment_count": 20,
+  "upload_date": "20221007",
+  "webpage_url": "https://www.youtube.com/watch?v=cFc1wHTg_X4",
+  "tags": [
+    "nicorama",
+    "short",
+    "drone",
+    "drone crash",
+    "crash",
+    "dji",
+    "dji crash"
+  ],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "#shorts",
+  "fps": 25,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 352,
+  "n_cuts": 0,
+  "frames_asset": "cFc1wHTg_X4.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/cFc1wHTg_X4.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 4,
+    "video_bytes": 10427098,
+    "dl_mbps": 3.34
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 184000
+}
