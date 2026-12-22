@@ -1,0 +1,40 @@
+{
+  "id": "mCmm8_bJSZM",
+  "title": "So many things happening at Washington sq park #fpv #drone",
+  "uploader": "Fpv Vegan",
+  "uploader_id": "@fpvvegan",
+  "channel": "Fpv Vegan",
+  "channel_id": "UCGPy3U3wMvXuFPxQUEW7utw",
+  "duration": 51,
+  "view_count": 53765,
+  "like_count": 1615,
+  "comment_count": 54,
+  "upload_date": "20250506",
+  "webpage_url": "https://www.youtube.com/watch?v=mCmm8_bJSZM",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 512,
+  "n_cuts": 0,
+  "frames_asset": "mCmm8_bJSZM.zip",
+  "frames_url": "https://github.com/Pogaldock/poco-scraper/releases/download/frames/mCmm8_bJSZM.zip",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 6,
+    "video_bytes": 15425695,
+    "dl_mbps": 4.41
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 49200
+}
