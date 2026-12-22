@@ -1,0 +1,643 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{titlesec}
+\usepackage{caption}
+
+\definecolor{accent}{HTML}{1C6E8C}
+\definecolor{accent2}{HTML}{C44536}
+\definecolor{inkgray}{HTML}{3A3A3A}
+\definecolor{softgray}{HTML}{8A8A8A}
+\definecolor{panel}{HTML}{F2F3F4}
+
+\hypersetup{colorlinks=true,linkcolor=accent!80!black,urlcolor=accent,citecolor=accent!70!black}
+
+\definecolor{codebg}{gray}{0.965}
+\definecolor{codekw}{rgb}{0.11,0.43,0.55}
+\definecolor{codecm}{rgb}{0.42,0.47,0.42}
+
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  backgroundcolor=\color{codebg},
+  keywordstyle=\color{codekw}\bfseries,
+  commentstyle=\color{codecm}\itshape,
+  breaklines=true,
+  breakatwhitespace=false,
+  columns=fullflexible,
+  frame=single,
+  framesep=4pt,
+  rulecolor=\color{gray!40},
+  xleftmargin=4pt,
+  showstringspaces=false,
+  literate={~}{{\textasciitilde}}1 {_}{{\_}}1
+}
+\lstdefinestyle{sh}{language=bash}
+
+\titleformat{\section}{\large\bfseries\color{inkgray}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{accent!75!black}}{\thesubsection}{0.6em}{}
+\setlist{itemsep=2pt,topsep=3pt,parsep=0pt}
+\captionsetup{font=small,labelfont={bf,color=accent!70!black},labelsep=period}
+
+% consistent chart style
+\pgfplotsset{
+  cleanbar/.style={
+    ybar, width=\linewidth, height=5.4cm, bar width=14pt,
+    ymajorgrids, major grid style={gray!18},
+    axis lines=left, axis line style={softgray}, tick align=outside,
+    tick style={softgray}, label style={font=\small}, tick label style={font=\footnotesize},
+    enlarge x limits=0.12, ymin=0,
+    nodes near coords, nodes near coords style={font=\scriptsize\bfseries,color=inkgray},
+  },
+  cleanbarh/.style={
+    xbar, width=\linewidth, height=6cm, bar width=10pt,
+    xmajorgrids, major grid style={gray!18},
+    axis lines=left, axis line style={softgray}, tick align=outside,
+    tick style={softgray}, label style={font=\small}, tick label style={font=\footnotesize},
+    enlarge y limits=0.08, xmin=0,
+    nodes near coords, nodes near coords style={font=\scriptsize\bfseries,color=inkgray},
+  }
+}
+
+\newcommand{\keyfig}[2]{{\color{accent}\textbf{#1}}\;{\footnotesize #2}}
+
+\title{\vspace{-6mm}\textbf{A Zero-Cost, Always-On Short-Form Video Scraping and
+Analysis Node on a Retired Android Phone}\\[3pt]
+\large\color{softgray} Architecture, measured performance, and the failure that
+nearly killed it}
+\author{\textbf{SYMBIOZE}}
+\date{21 December 2026, updated 22 December 2026}
+
+\begin{document}
+\maketitle
+\vspace{-4mm}
+
+\begin{abstract}
+\noindent
+A retired, unrooted \textbf{Xiaomi Poco X4 Pro 5G} (Android~13, HyperOS~1.0) runs
+an unattended pipeline that pulls short-form creator videos and turns each one into
+machine-readable data: dense frame packs, shot cuts, audio transcripts, and the
+public signals that decay over time. It costs nothing to run. A public GitHub
+repository is the whole control surface --- jobs go in as committed JSON, results
+come back as committed metadata and off-tree frame archives. Most of the work was
+not building the pipeline but keeping it alive: a ``rate limit'' that was really a
+subtitle side-request, a class of silent stalls, and the actual cause of the node
+dying nine minutes after every launch --- Android's phantom process killer, which
+no amount of in-process hardening can survive. This report covers the design, the
+fixes, and the numbers the node now reports about itself: \textbf{446 videos across
+56 channels} processed to date, a single decode pass that is \textbf{1.56$\times$}
+faster than the original three, download time dominated by Wi-Fi while render time
+stays flat, and a scraped corpus whose cut-rates and \textbf{13 spoken languages}
+drove two concrete pipeline changes.
+\end{abstract}
+
+\section{What it is for}
+The target is a hands-off engine that converts a large pool of other creators'
+short-form videos into dense, inspectable data. Per video that means the frames
+(sampled densely, deduplicated), the shot boundaries, an audio transcript, and the
+perishable public numbers --- view and like counts, the retention heatmap, chapters
+--- that are gone or wrong if you fetch them a month late. Three constraints shaped
+every decision. It must cost nothing. It must never touch the author's production
+infrastructure, which runs on a metered free tier. And it must be drivable from a
+phone, with no laptop in the loop during normal use. A retired phone supplies the
+compute: free, low-power, on a residential IP that the platform tolerates where it
+blacklists datacenter ranges, and able to sit in a drawer running for weeks.
+
+\section{Architecture}
+There is no server. A \textbf{public GitHub repository}
+(\texttt{Pogaldock/poco-scraper}) is at once the queue, the result store, the log,
+and the remote control. The phone runs one Bash loop that, every poll, reconciles
+its local state against the repository. Three things come for free: the queue is
+durable and readable by anyone, every result is versioned, and any client --- a
+chat session, a laptop, a second phone --- participates only by committing files.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+  node distance=9mm,
+  box/.style={draw=accent!60,fill=accent!5,rounded corners,align=center,inner sep=6pt,font=\small,thick},
+  cloud/.style={draw=softgray,fill=panel,ellipse,align=center,inner sep=3pt,font=\footnotesize},
+  arr/.style={-{Stealth[length=2.2mm]},thick,accent!80!black}
+]
+\node[box] (chat) {Any session\\\footnotesize queue a URL};
+\node[box,right=16mm of chat,fill=accent!12] (repo) {\textbf{GitHub repo}\\\footnotesize the control plane\\\footnotesize queue / status / library};
+\node[box,right=17mm of repo] (phone) {Poco runner\\\footnotesize download $\to$ 1-pass\\\footnotesize render $\to$ upload};
+\node[cloud,below=11mm of repo] (actions) {GitHub Actions\\faster-whisper};
+\node[cloud,below=11mm of phone] (rel) {GitHub Release\\frame zips};
+
+\draw[arr] (chat) -- node[above,font=\scriptsize]{push JSON} (repo);
+\draw[arr] ([yshift=2mm]repo.east) -- node[above,font=\scriptsize]{pull jobs} ([yshift=2mm]phone.west);
+\draw[arr] ([yshift=-2mm]phone.west) -- node[below,font=\scriptsize]{meta + heartbeat} ([yshift=-2mm]repo.east);
+\draw[arr] (phone) -- node[right,font=\scriptsize]{assets} (rel);
+\draw[arr] (repo) -- node[left,font=\scriptsize]{\texttt{audio.opus}} (actions);
+\draw[arr] (actions) -- node[below,font=\scriptsize]{transcript} (repo);
+\end{tikzpicture}
+\caption{The repository is the only shared surface. The phone exposes no port and
+no client ever talks to it directly.}
+\end{figure}
+
+\subsection{The repository as control plane}
+The runtime contract is a few directories.
+\begin{itemize}
+  \item \texttt{queue/<id>.json} --- a job: either \texttt{\{"url": "..."\}} or
+  \texttt{\{"channel": "<handle>", "limit": N\}}, which fans a channel out into its
+  latest $N$ videos. Finished jobs move to \texttt{queue/done/}.
+  \item \texttt{library/<id>/} --- committed, non-personal results per video:
+  \texttt{meta.json}, \texttt{audio.opus}, and later the transcript. Frame data
+  lives off-tree in a Release asset, not here.
+  \item \texttt{status/} --- \texttt{heartbeat.json} (liveness and vitals) and
+  \texttt{last\_error.txt}, the single record of the most recent failing download.
+  \item \texttt{commands/<name>.sh} --- a script the phone runs once, under a
+  timeout, writing sanitized output back. This is how the node is operated remotely.
+  \item \texttt{runner/*.sh} --- the code. The loop checksums its own source each
+  cycle and \texttt{exec}s into any pushed change, so a commit updates the node with
+  no manual restart.
+\end{itemize}
+Secrets --- the account cookies, tokens, configuration --- live only in git-ignored
+files, and every commit uses an explicit path whitelist rather than
+\texttt{git add -A}, so the public repository cannot receive personal data even by
+accident.
+
+\section{The pipeline}
+One script takes a job end to end. The first lesson is an ordering one: yt-dlp
+writes subtitles before the video file, so a subtitle request that tripped a soft
+rate-limit used to abort the whole job before the video was ever saved. The fix is
+to make subtitles non-fatal and to define success as a file on disk, never as an
+exit code.
+
+\begin{lstlisting}[style=sh,caption={Download under a hard wall-clock cap; subtitles are a bonus, not a requirement.}]
+T_DL0=$(date +%s)
+timeout "${DL_TIMEOUT:-1200}" yt-dlp \
+  --no-playlist --js-runtimes node --ignore-errors \
+  --retries 10 --fragment-retries 10 --extractor-retries 3 --socket-timeout 30 \
+  $(cookies_arg) \
+  --sleep-requests 2 --min-sleep-interval 2 --max-sleep-interval 6 \
+  --write-info-json --write-auto-subs --write-subs --sub-langs 'en,en-orig' \
+  -f 'bv*[height<=1080]+ba/b[height<=1080]/bv*+ba/b' \
+  --merge-output-format mp4 -o 'v.%(ext)s' "$URL"
+DLRC=$?; T_DL=$(( $(date +%s) - T_DL0 ))
+\end{lstlisting}
+
+If no file appears, the real sanitized error is written to \texttt{last\_error.txt}
+and classified. A wall-clock timeout (exit~124) is transient, so the job is
+requeued. An explicit bot-check or 429 counts as the \emph{video's} problem unless a
+genuine rate-limit is independently plausible (\S\ref{sec:rate}). An
+extraction or format miss is retried, and a periodic yt-dlp self-update usually
+clears it. On YouTube the download also needs a proof-of-origin token to avoid the
+``sign in to confirm you're not a bot'' wall; a local provider mints one per video,
+bound to the video id~\cite{ytdlp-pot,bgutil}.
+
+\subsection{One decode, three products}
+The phone's CPU is the bottleneck, not its network. The first pipeline decoded each
+video three times --- once for dense frames, once for shot-cut frames, once for
+audio. Those three passes are now a single decode with a \texttt{split} filtergraph,
+with frame density unchanged.
+
+\begin{lstlisting}[style=sh,caption={Single decode: dense frames, scene-cut frames, and audio from one read.}]
+timeout "${RENDER_TIMEOUT:-600}" ffmpeg -nostdin -y -loglevel error -i "$VID_FILE" \
+  -filter_complex "[0:v]split=2[d0][c0];\
+    [d0]fps=${FPS},mpdecimate,${DRAW},scale=${PACK_W}:-1[d];\
+    [c0]select='gt(scene,${SCENE_THRESH:-0.15})',${DRAW},scale=${PACK_W}:-1[c]" \
+  -map "[d]" -fps_mode vfr -q:v 3 "$PACK/frames/f%05d.jpg" \
+  -map "[c]" -fps_mode vfr -q:v 3 "$PACK/cuts/c%05d.jpg" \
+  -map 0:a:0? -ac 1 -ar 16000 -c:a libopus -b:a 24k "$LIBDIR/audio.opus"
+\end{lstlisting}
+
+Two details carry weight. \texttt{mpdecimate} must run before the timestamp
+\texttt{drawtext}: otherwise the changing timestamp makes every frame unique and
+nothing deduplicates. And \texttt{-nostdin -y} is load-bearing, not tidy --- on a
+re-scrape where \texttt{audio.opus} already exists, ffmpeg would otherwise block
+forever on an interactive ``overwrite?'' prompt no one is there to answer
+(\S\ref{sec:nonint}).
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[cleanbar,symbolic x coords={three decodes,single decode},
+  xtick={three decodes,single decode},
+  ylabel={render wall time (s)},ymax=8.2,bar width=46pt,enlarge x limits=0.55,
+  xticklabel style={font=\small,color=inkgray},
+  nodes near coords={\pgfmathprintnumber[fixed,precision=2]{\pgfplotspointmeta}\,s}]
+\addplot[fill=accent2!75,draw=accent2!90,bar shift=0pt] coordinates {(three decodes,6.96)};
+\addplot[fill=accent!75,draw=accent!90,bar shift=0pt] coordinates {(single decode,4.46)};
+\end{axis}
+\end{tikzpicture}
+\caption{Render time, three-decode baseline versus the single-decode pass, median
+of two trials on a 36\,s 1080-tall clip (the corpus median duration). Reference
+environment: a 2-core x86 sandbox, not the phone --- absolute times differ, the
+\textbf{1.56$\times$} ratio is the structural win from reading the file once.}
+\label{fig:decode}
+\end{figure}
+
+\subsection{Outputs}
+The dense frame directory (10~fps, deduplicated, 640~px wide) is zipped and pushed
+as an asset on a GitHub \emph{Release}, which keeps the binaries off the git tree so
+clones stay fast. The same Release pack holds the scene-cut frames, so the committed
+library carries neither --- only \texttt{meta.json}, \texttt{audio.opus} and the
+transcript. (An earlier in-tree montage of the cut frames duplicated what the
+Release already held and was the single largest driver of git growth on the phone;
+an audit removed it, \S\ref{sec:audit}.) The source video stays on the phone as the
+master, so any sampling density can be re-rendered later without re-downloading.
+\texttt{meta.json} records the frame and cut counts, the Release URL, the per-stage
+timings (\S\ref{sec:timing}), and the perishable public signals that the video file
+itself does not carry. Release uploads succeed on \textbf{443 of 446} videos to date
+(99.3\%); the three misses keep their zip on the phone for a later retry.
+
+\subsection{Transcription on free compute}
+Audio is transcribed by faster-whisper~\cite{fasterwhisper} running
+\texttt{large-v3-turbo}~\cite{whisperturbo} on GitHub Actions, which is free and
+unmetered on standard runners for public repositories~\cite{ghactions}. A push of
+\texttt{library/**/audio.opus} triggers the workflow; it commits
+\texttt{transcript.txt} back under a rebase-and-retry loop so it never loses the race
+against the phone's constant commits. The push is the only live trigger: a backup
+\texttt{*/15} cron was removed because, alongside the push, it produced concurrent
+runs writing the same \texttt{meta.json}. The model choice is driven by the data, not
+taste --- the corpus is multilingual (Figure~\ref{fig:lang}), and
+\texttt{large-v3-turbo} keeps large-v3's multilingual coverage while pruning the
+decoder from 32 layers to 4 for speed~\cite{whisperturbo}. This is the one
+GPU-friendly step, and it runs on infrastructure that costs nothing and never
+competes with the phone for CPU.
+
+\section{Rate limiting, measured not assumed}
+\label{sec:rate}
+A long detour went into defending against an IP block that never came. The guest
+ceiling is roughly 300 videos/hour per residential IP; datacenter IPs are
+pre-blacklisted, residential and mobile IPs are fine. The node counts its own
+attempts over the trailing hour and only reads a no-video bot-check as a real
+rate-limit when attempts also clear a high bar ($\approx$250/hr). Below that, the
+default reading is that the specific video is gone --- private, deleted, age-gated,
+geo-blocked --- and the queue keeps moving. A per-job attempt cap, now persisted
+across restarts, sends a failing job to the back of the queue and shelves it after a
+few tries, so one bad video can neither stall the queue nor retry forever. The
+earlier escalating cooldown and ``IP changed'' alarm were deleted outright: they
+fought a non-event and slowed the real work while doing it.
+
+\section{Keeping it alive}
+The node earns its keep only by staying up untouched. Four layers of failure had to
+go, each stricter than the last.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[font=\footnotesize]
+\foreach \y/\c/\lbl/\d in {%
+  0/accent!8/Layer 1 $\cdot$ timeouts/{every external call under a hard wall-clock cap},%
+  1/accent!15/Layer 2 $\cdot$ self-supervision/{parent relaunches the loop; watchdog kills a stale child},%
+  2/accent!22/Layer 3 $\cdot$ nothing waits for a human/{git, ffmpeg, pushed commands can never block on a prompt},%
+  3/accent2!22/Layer 4 $\cdot$ phantom process killer/{the OS SIGKILLs the whole app; lifted via on-device ADB}}{%
+  \node[draw=accent!45,fill=\c,rounded corners,thick,anchor=south west,
+        text width=11.3cm,minimum height=9.5mm,inner sep=5pt,align=left]
+        at (0,\y*1.14) {\textbf{\lbl} — \d};%
+}
+\node[softgray,font=\scriptsize,anchor=south west] at (0,4.72)
+  {in-process hardening (catchable)\,$\uparrow$\qquad OS-level (uncatchable)\,$\downarrow$};
+\end{tikzpicture}
+\caption{Reliability as stacked defenses. Layers 1--3 are things the process does to
+itself; Layer 4 is a kill the process cannot catch or recover, and needed a fix one
+level down, in the operating system.}
+\label{fig:layers}
+\end{figure}
+
+\subsection{Silent stalls}
+Any external call can hang forever: a half-open socket mid \texttt{git pull}, a
+wedged ffmpeg, a slow-drip download that \texttt{--socket-timeout} does not catch.
+One stalled call freezes the loop, the heartbeat goes stale, and nothing recovers.
+Every external call is now wrapped in a hard \texttt{timeout} --- downloads, each
+render pass, \texttt{ffprobe}, the archive step, and every network \texttt{git} and
+\texttt{curl}. A timed-out download requeues; a timed-out render is non-fatal.
+
+\subsection{Self-supervision}
+\label{sec:sup}
+A timeout handles a stuck call, not a dead loop. Launched bare, the runner promotes
+itself to a supervisor: it runs the real loop as a child, relaunches it on any exit,
+and --- in case a hang slips past the per-call timeouts --- force-kills the child
+when the heartbeat goes stale past a watchdog window, then relaunches. A self-update
+\texttt{exec} keeps the same process id and an exported marker, so a code reload does
+not look like a crash. The heartbeat is refreshed between the download and the render
+so the longest quiet window is one stage, not a whole job, and the watchdog never
+shoots a legitimately slow video.
+
+\subsection{Nothing may wait for a human}
+\label{sec:nonint}
+With no one at the device, one interactive prompt is a permanent deadlock. Three
+sources were closed. git is forced to fail rather than prompt for credentials or
+open an editor (\texttt{GIT\_TERMINAL\_PROMPT=0}, \texttt{GIT\_EDITOR=true}). ffmpeg
+gets \texttt{-nostdin -y} so it never asks to overwrite. Every pushed command runs
+with stdin tied to \texttt{/dev/null} so it cannot block on a read. None of this was
+hypothetical --- an ffmpeg overwrite prompt and a Termux ``press Enter'' after a kill
+both showed up in testing.
+
+\subsection{Hardening from a code audit}
+\label{sec:audit}
+A multi-reviewer audit, cross-checked against current practice, found reliability
+gaps that no single test had hit. The per-job attempt counter lived in memory, so
+every supervisor relaunch reset it and a poison job could retry without end; it is
+now written to disk and reloaded on start. A download or render error now re-enters
+the same back-of-queue-then-shelve path as any other failure instead of being
+retired on the first error. Channel fan-out deduplicates against both the library and
+the pending queue, runs under its own timeout, survives the subshell that counts its
+output, and counts as a failure --- not a silent success --- when it yields zero
+jobs, so a transient listing error can no longer drop the request. Each job renders
+in a work directory wiped on entry, so a crashed predecessor cannot contaminate the
+next. Dead code and unused dependencies were removed, shrinking what the startup
+self-test must satisfy.
+
+\section{The real cause: Android's phantom process killer}
+All of that hardening was necessary and, it turned out, not enough. The node kept
+dying about nine minutes after it was backgrounded, with the terminal showing
+\texttt{[Process completed (signal 9) - press Enter]}. Signal~9 is \texttt{SIGKILL},
+which a process cannot catch --- so this was never a crash or a hang the supervisor
+could recover, because the supervisor was being killed with it. The operating system
+was terminating the whole process group.
+
+\subsection{Diagnosis}
+The evidence separated cleanly. An earlier outage had logged a DNS error and
+self-recovered: a transient Wi-Fi drop. This one left no error, froze the externally
+visible heartbeat, and happened with battery optimization already off, a wake-lock
+held, and the app pinned in recents --- every piece of standard advice in place and
+none of it enough. That signature, with those mitigations ruled out, points to one
+mechanism: the Android~12+ phantom process killer, which trims a backgrounded app's
+child processes once they pass a system-wide default of 32, or when one burns heavy
+CPU~\cite{phantomdocs}. The scraper is the exact profile it hunts: every video spawns
+yt-dlp, ffmpeg (CPU-pinned), git, python, and a persistent token provider. Rather
+than guess, the heartbeat was extended into a flight recorder logging free memory,
+load, and the live child-process count. It showed memory never under pressure
+($\approx$2~GB free) and the child count climbing straight through the old kill line
+while the node now stayed up.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=\linewidth,height=5.8cm,
+  axis lines=left,axis line style={softgray},tick style={softgray},
+  xlabel={minutes since backgrounding},ylabel={live child processes},
+  label style={font=\small},tick label style={font=\footnotesize},
+  xmin=0,xmax=22,ymin=0,ymax=60,ymajorgrids,major grid style={gray!18},
+  legend style={font=\scriptsize,at={(0.98,0.04)},anchor=south east,draw=softgray},
+  legend cell align=left]
+% kill line + its label (top-left, clear of the death marker)
+\draw[dashed,softgray,thick] (axis cs:0,32) -- (axis cs:22,32);
+\node[softgray,font=\scriptsize,anchor=west,fill=white,inner sep=1.5pt]
+  at (axis cs:0.4,36){kill line $=$ 32 (system-wide)};
+% before fix: rises then dies at ~9 min
+\addplot[accent2,thick,mark=*,mark size=1.6pt] coordinates {(0,4)(2,14)(5,26)(8,31)(9,32)};
+\addplot[accent2,only marks,mark=x,mark size=5.5pt,line width=1.2pt,forget plot] coordinates {(9,32)};
+\node[accent2,font=\scriptsize,anchor=west] at (axis cs:9.9,21){$\times$ killed $\approx$9 min};
+% after fix: observed counts, keeps going
+\addplot[accent,thick,mark=*,mark size=1.6pt] coordinates {(0,5)(3,27)(5,30)(7,37)(14,43)(18,55)};
+\legend{before fix, after fix}
+\end{axis}
+\end{tikzpicture}
+\caption{Observed child-process counts. Before the fix the group hit the 32-process
+ceiling and was killed around nine minutes. After the fix the same workload runs
+continuously with the count well above the old line --- 43, then 55 and climbing ---
+with no kill.}
+\label{fig:phantom}
+\end{figure}
+
+\subsection{The fix}
+On Android~14+ this is one Developer-Options toggle. The Poco is Android~13, with no
+such toggle, so the limit has to be lifted with a privileged command --- and with no
+computer in the loop, that was done on the device, over ADB on the phone's own
+wireless-debugging port.
+
+\begin{lstlisting}[style=sh,caption={On-device, no root: pair, connect, lift the cap.}]
+# in Termux
+pkg install android-tools -y
+adb pair    <IP>:<pair-port>  <6-digit code>   # "Pair device with pairing code"
+adb connect <IP>:<connect-port>                # main Wireless-debugging screen
+adb shell "device_config set_sync_disabled_for_tests persistent"
+adb shell "device_config put activity_manager max_phantom_processes 2147483647"
+adb shell "device_config get activity_manager max_phantom_processes"   # -> 2147483647
+\end{lstlisting}
+
+One subtlety is worth the record. The usual advice --- setting the global
+\texttt{settings\_\allowbreak enable\_\allowbreak monitor\_\allowbreak phantom\_\allowbreak procs}
+flag to \texttt{false} --- failed here with a
+\texttt{WRITE\_SECURE\_SETTINGS} denial: MIUI withholds that
+permission even from the ADB shell. The \texttt{device\_config} route takes a
+different permission path and went through. The fix was then confirmed the only way
+that counts --- by watching the node run past its old nine-minute death with the
+child count sitting where it used to die (Figure~\ref{fig:phantom}).
+
+\subsection{What is not solved}
+The setting resets on reboot, and there is no non-root way to re-apply it
+automatically: granting Termux \texttt{WRITE\_SECURE\_SETTINGS} via \texttt{pm grant}
+is also blocked on MIUI. For a mains-powered node that never reboots this costs
+nothing; a reboot costs one rerun of two lines. The only true set-and-forget is to
+root the phone, which also suits its longer life as a hardware-hacking tool.
+
+\section{What the node measures about itself}
+\label{sec:timing}
+Every video now records its own stage timings in \texttt{meta.json}: download
+seconds, render seconds, file size, and an effective throughput. The split matters
+because the two stages answer to different things. Download is network-bound and
+moves with the Wi-Fi; render is CPU-bound and barely moves at all. The first fully
+instrumented video makes the point on its own: a 24-second clip took \textbf{16~s to
+download but only 3~s to render}, an effective 1.15~Mbps --- and that rate is a
+floor, since the download clock includes yt-dlp's deliberate 2--6\,s pauses between
+requests, so the real link is faster. The render figure is the honest cost of the
+work; the download figure is mostly the network and the politeness delay. Timings
+keep accruing as the queue drains, so the distribution fills in over time rather than
+resting on one point.
+
+\section{The scraped corpus}
+To date the node has processed \textbf{446 videos across 56 channels}, with
+\textbf{99.3\%} carrying a full off-tree frame pack and \textbf{84\%} a retention
+heatmap. Two distributions drove pipeline changes rather than just describing the
+data.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[cleanbar,symbolic x coords={0-2,3-5,6-10,11-20,21-40,41+},xtick=data,
+  ylabel={videos},ymax=170,xlabel={detected cuts per video}]
+\addplot[fill=accent2!70,draw=accent2!90] coordinates {(0-2,145)(3-5,61)(6-10,64)(11-20,73)(21-40,84)(41+,18)};
+\end{axis}
+\end{tikzpicture}
+\caption{Cuts per video at the fixed scene threshold. \textbf{32.6\%} (145/445) read
+two cuts or fewer --- implausible for edited shorts, and the reason the default was
+lowered and an adaptive detector~\cite{pyscenedetect} is the planned durable fix.
+Because cut-rate recomputes from the retained masters, this is a feature-quality
+issue, not lost data.}
+\label{fig:cuts}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[cleanbarh,symbolic y coords={other,ko,de,pt,hi,none,en},ytick=data,
+  xlabel={videos},xmax=330,
+  nodes near coords style={font=\scriptsize\bfseries,color=inkgray}]
+\addplot[fill=accent!72,draw=accent!90] coordinates {(293,en)(101,none)(17,hi)(11,pt)(8,de)(4,ko)(9,other)};
+\end{axis}
+\end{tikzpicture}
+\caption{Transcript language of the 446 videos (\texttt{none} = silent or music-only;
+\texttt{other} pools es, ja, zh, ms, tr, bn). Thirteen languages appear --- English
+is a majority but not the whole story, which is why transcription moved to a
+multilingual model~\cite{whisperturbo}.}
+\label{fig:lang}
+\end{figure}
+
+The corpus also spans the full performance range on purpose. View counts run from a
+median of 2.9~million to a maximum of 1.85~billion, because the sampling design pulls
+each creator's winners, outlier losers, and a random middle band --- not a pile of
+hits. That design is the subject of the next section.
+
+\section{Data design for the downstream study}
+The scraper feeds a study of what makes short-form videos perform. An adversarial
+review of the naive plan --- ``collect viral videos, find what they share'' --- found
+it broken four ways. Training on winners only measures what is \emph{common}, not
+what \emph{works}. Large-creator habits confound audience size with technique.
+Optimizing views, the easy signal, can move the real goal --- followers, then sales
+--- backwards. And a vision model asked to find patterns across thin frame evidence
+will invent confident, unfalsifiable ones.
+
+The sampling fixes this at the source. For each creator the queue carries three
+strata drawn from that creator's own catalogue, scored by a within-creator
+performance multiple --- views over that creator's recent median: the top-multiple
+\emph{winners}, the bottom-multiple \emph{outlier losers}, and a random sample of the
+\emph{middle}. The extremes give the cleanest win-versus-loss contrast; the middle
+guards against the inflated effect sizes a pure extremes split would show. Because
+the contrast is \emph{within} a creator, audience size, topic, and baseline trust
+difference out. The modelling then rests on within-creator contrasts with
+goal-aligned labels, a pre-registered blind feature codebook, and held-out testing,
+not on correlations mined from winners.
+
+\section{Monitoring}
+The one failure that survives everything above --- the OS killing the whole app, for
+instance after a reboot wiped the fix --- is invisible from the phone. So a
+cloud-side monitor watches the published heartbeat. An hourly scheduled task fetches
+\texttt{status/heartbeat.json}, compares its timestamp to now, and pushes a phone
+notification only if the node has been silent for more than twenty-five minutes:
+quiet when healthy, loud only on real death, with the two recovery commands in the
+alert itself.
+
+
+\section{Incident, 22 December 2026: the login that was burned}
+\label{sec:login}
+The node ran cleanly for a day, then every download began failing with
+``Sign in to confirm you're not a bot''. Attempts were under 100 an hour, far below
+any rate limit, and the cause turned out to be four separate faults stacked on top
+of each other. Each looked like the one before it.
+
+\subsection{What happened}
+\begin{itemize}
+  \item \textbf{The login was revoked.} yt-dlp rewrites the cookie file it is given
+  after every run. Earlier that night, a process leak and a duplicate runner left
+  dozens of yt-dlp processes sharing one cookie file at the same time. The file
+  shrank from 31 lines to 20 as the login cookies (\texttt{LOGIN\_INFO},
+  \texttt{SID}, \texttt{SAPISID} and the rest) were stripped. YouTube treats a
+  session used out of order from many places as compromised and rotates it.
+  yt-dlp's own verbose output said so directly: ``The provided YouTube account
+  cookies are no longer valid.'' The original export in the Download folder was
+  rejected for the same reason, because the session itself was dead.
+  \item \textbf{The evidence was hidden.} The download command ran with
+  \texttt{--no-warnings}. The one line that named the cause is a warning, so the
+  runner only ever saw the generic bot-check error. It then counted each failure as
+  ``this video's problem'' and moved on, burning a request every 15~s.
+  \item \textbf{No JavaScript runtime was ever active.} Node was installed during
+  setup, but current yt-dlp enables only Deno by default; Node has to be switched on
+  with \texttt{--js-runtimes node}. The old session's clients happened not to need
+  it. The fresh login used a client that does need it to solve YouTube's
+  n-challenge, so the first downloads after re-login failed with ``n challenge
+  solving failed'' and ``Only images are available''. One test with Node enabled
+  resolved formats on the same video.
+  \item \textbf{A restart could not work.} A single-instance lock added the same
+  night let the \emph{old} loop win. A manual restart killed the old supervisor, the
+  new runner saw the stuck loop's lock, decided it was itself the duplicate, and
+  exited.
+\end{itemize}
+
+\subsection{Fixes}
+\begin{itemize}
+  \item \textbf{The cookie export is read-only.} The newest file in the phone's
+  Download folder that holds YouTube cookies is the master, whatever it is named.
+  It is never passed to yt-dlp. Each run gets its own throwaway copy, so no run can
+  strip or rotate the master, and parallel lanes cannot share a writable file.
+  \item \textbf{A dead login stops the queue.} The runner looks for yt-dlp's ``no
+  longer valid'' warning, exits with its own code (12), stops downloading, keeps
+  every job in place without counting a failed try, and sends one alert. A newer
+  export in Download resumes it with no command.
+  \item \textbf{Node is enabled} with \texttt{--js-runtimes node} on every yt-dlp
+  call. Verify with \texttt{-v}: the log must show \texttt{JS runtimes: node-...}
+  and ``Solving JS challenges using node''.
+  \item \textbf{A new start always replaces an old one.} A fresh supervisor kills
+  any orphaned loop and its children before it starts. The whole restart is one
+  word on the phone, \texttt{poco} (\texttt{poco status} to look without touching).
+\end{itemize}
+
+\subsection{Getting new cookies with only a phone}
+On the Poco itself: install Firefox, add the \emph{cookies.txt} extension (Lennon
+Hill, supports Firefox for Android, allowed in private tabs), open a private tab,
+sign in to the throwaway account on youtube.com, export, then close the private tab
+at once so the browser cannot rotate the cookies. The file lands in Download and the
+runner picks it up within one poll. Email and password cannot be used instead:
+yt-dlp no longer supports YouTube password login.
+
+\subsection{Rules that came out of it}
+\begin{itemize}
+  \item Never hand the master cookie file to yt-dlp. One copy per run.
+  \item Never run yt-dlp with \texttt{--no-warnings} in the pipeline. Warnings carry
+  the diagnosis.
+  \item A run of identical bot-checks across different videos is a session fault,
+  not a video fault. Stop and read \texttt{-v} output; do not keep retrying.
+  \item ``JS runtime installed'' is not ``JS runtime enabled''. Check the
+  \texttt{-v} line.
+  \item Before any change to how the runner starts, stops or locks, simulate every
+  path: boot, manual restart, supervisor relaunch, self-update, watchdog kill,
+  crash. Newest start wins.
+\end{itemize}
+
+\section{Limits and next steps}
+\begin{itemize}
+  \item \textbf{Reboot persistence.} The phantom-killer fix does not survive a reboot
+  without root. Rooting the phone is the planned permanent fix and suits its second
+  life as a hacking tool.
+  \item \textbf{Scene detection.} The fixed threshold was lowered as a stopgap; the
+  durable fix is an adaptive detector~\cite{pyscenedetect}, applied retroactively
+  from the masters with no re-scrape.
+  \item \textbf{One IP, git as queue.} Both are comfortable for one node. Past one
+  phone, scaling needs queue partitioning and a second residential IP.
+\end{itemize}
+
+\section{Conclusion}
+A retired phone, a public git repository, and free CI are enough to run a durable,
+zero-cost video-analysis node --- but only once the operating system's
+background-process management is met head-on. The lesson that generalizes is
+diagnostic, not clever: read the actual error instead of inferring from a narrow
+symptom, tell a hang (recoverable) apart from a \texttt{SIGKILL} (an OS policy no
+in-process code can survive), and confirm a fix by watching the system pass the exact
+point where it used to fail. The second incident added one more: keep the warnings, because the line that names the cause is usually one of them.
+
+\begin{thebibliography}{9}
+\footnotesize
+\bibitem{phantomdocs} agnostic-apollo, \emph{Phantom, Cached and Empty Processes},
+Android-Docs. \url{https://github.com/agnostic-apollo/Android-Docs/blob/master/en/docs/apps/processes/phantom-cached-and-empty-processes.md}
+\bibitem{ytdlp-pot} yt-dlp, \emph{PO Token Guide} (project wiki).
+\url{https://github.com/yt-dlp/yt-dlp/wiki/PO-Token-Guide}
+\bibitem{bgutil} Brainicism, \emph{bgutil-ytdlp-pot-provider}.
+\url{https://github.com/Brainicism/bgutil-ytdlp-pot-provider}
+\bibitem{fasterwhisper} SYSTRAN, \emph{faster-whisper} (CTranslate2 Whisper).
+\url{https://github.com/SYSTRAN/faster-whisper}
+\bibitem{whisperturbo} OpenAI, \emph{whisper-large-v3-turbo} model card.
+\url{https://huggingface.co/openai/whisper-large-v3-turbo}
+\bibitem{ghactions} GitHub, \emph{Supported runners and hardware resources} ---
+standard runners are free and unlimited on public repositories.
+\url{https://docs.github.com/en/actions/reference/runners/github-hosted-runners}
+\bibitem{pyscenedetect} Breakthrough, \emph{PySceneDetect} --- \texttt{detect-adaptive}
+rolling-average content detection. \url{https://www.scenedetect.com}
+\end{thebibliography}
+
+\end{document}

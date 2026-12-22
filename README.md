@@ -1,5 +1,12 @@
 # poco-scraper
 
+> **READ FIRST, before touching yt-dlp or this runner:** [`docs/poco-scraper-paper.pdf`](docs/poco-scraper-paper.pdf)
+> (source: `docs/poco-scraper-paper.tex`). It records every failure we already solved and how:
+> subtitle 429s, the phantom process killer, the burned login (22 Dec 2026), the JS runtime
+> (`--js-runtimes node`), read-only cookies with one copy per run, never `--no-warnings`,
+> and the one-word restart `poco`. Add each new incident to it.
+
+
 An always-on phone node that downloads videos, archives them to Drive, and
 produces lightweight, analysable artifacts (contact sheets + transcripts +
 public metadata) into this repo. The repo doubles as the remote-control plane.
