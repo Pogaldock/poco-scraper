@@ -638,6 +638,26 @@ Every 5~s the runner appends one line to \texttt{logs/blackbox.log} on the phone
   \item Changes to settings are proposed and agreed first, including fixes after an incident.
 \end{itemize}
 
+\section{Cloud workers: what they can and cannot read (22--23 December 2026)}
+\label{sec:cloud}
+The survey's census moved off the phone onto GitHub's free cloud workers, on a separate machine account (\texttt{dontvotemaketrouble/yt-survey}) so that a terms-of-service action on the scraping could not reach this repository or the website. Everything below was measured from those workers, with no cookies and no login.
+
+\paragraph{Readable (page level).} Search, channel pages (the header label ``21.8 thousand subscribers, 47 videos''), the Videos, Shorts and Live tabs, uploads playlists, RSS feeds and a Short's own page. Listing ran at about 812{,}000 videos an hour per worker with no refusals; some worker addresses were throttled (``too many requests'') and recovered on a new address.
+
+\paragraph{Not readable (video level).} The player request behind any download returns ``Sign in to confirm you're not a bot'' on the first video, for every client tried (default, mweb, tv, android\_vr, web\_embedded, tv\_simply), with and without proof-of-origin tokens from the bgutil provider (15/15, 0/30, 0/15). A Short's plain page does list the 360p file (format 18) with a direct link; downloading it returned 403 for 10/10 Shorts as is, with the \texttt{n} challenge solved by YouTube.js (9/10 on the matching player version) and with a proof-of-origin token added. The refusal follows the address: Microsoft and Amazon datacenter ranges are treated strictly. Video therefore stays on home connections like this phone.
+
+\paragraph{The Shorts-grid uploads playlist.} For channels that post mostly Shorts, the website serves the uploads playlist (\texttt{UU}\ldots) as a grid of \texttt{shortsLockupViewModel} items: titles and views only, no dates, no durations, and no continuation after 100 items (a known YouTube behaviour, noted in \texttt{yt-dlp}'s own tests). The Shorts-only playlist (\texttt{UUSH}\ldots) and the API-only web route return the same grid. The Android and iPhone app layouts return a normal list (\texttt{playlistVideoRenderer} with \texttt{lengthSeconds} and ``5.4K views $\cdot$ 12 hours ago'', 20 per page, with \texttt{nextContinuationData}). The census falls back to the Android layout whenever the web listing has no dates; that raised dated Shorts from 93.7\% to 99.96\% on a 200-channel test.
+
+\paragraph{Rules added.}
+\begin{itemize}
+  \item Before proposing a test or asking whether something holds, check the outputs already in hand (two questions tonight were answerable from saved output).
+  \item Every job, tests included, saves as it goes and shows on the survey page; never results only at the end.
+  \item Parse counts with their words and letters: ``1.3K'', ``4 thousand'', ``No views''. A count that silently fails to parse is the most expensive bug (the 1{,}000+ video-count bug cost a re-read of 21{,}449 channels).
+  \item Treat any error line during a listing as ``redo'', never save a list that may be cut short; write a unit's rows only when the unit is complete.
+  \item Validate a test field by field before scaling: fill rates, duplicates, ranges, order, and agreement with an independent source (RSS exact dates, the second view count).
+  \item GitHub release assets: 1{,}000 per release, so roll to a new release; deleting releases is not possible from the Claude session, so test runs get their own name prefix.
+\end{itemize}
+
 \section{Limits and next steps}
 \begin{itemize}
   \item \textbf{Reboot persistence.} The phantom-killer fix does not survive a reboot
