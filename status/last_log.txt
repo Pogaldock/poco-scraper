@@ -45,3 +45,8 @@
 [10:20:43] [L1] frames: release upload failed for JKNHi89aC-A; pack kept in packs_pending/
 [10:20:43] [L1] done JKNHi89aC-A (frames=284 fps=10, cuts=0, release=no, audio=yes)
 [10:20:48] lane 4: start JFfHxVLxxj4
+[10:20:48] [L4] download start
+[10:20:51] clean; gap->10s
+[10:20:52] [L2] release: upload failed for JHZOEgdYJaY.zip
+[10:20:52] [L2] frames: release upload failed for JHZOEgdYJaY; pack kept in packs_pending/
+[10:20:52] [L2] done JHZOEgdYJaY (frames=396 fps=10, cuts=0, release=no, audio=yes)
