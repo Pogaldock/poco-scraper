@@ -33,7 +33,7 @@
   "frames_asset": "J66Rl20cRuo.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "empty",
   "timings": {
     "download_s": 64,
     "render_s": 30,
@@ -43,5 +43,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 35800
+  "channel_follower_count": 35800,
+  "transcript_lang": ""
 }
