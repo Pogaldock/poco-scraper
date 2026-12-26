@@ -1,0 +1,40 @@
+{
+  "id": "IJp08lBFDHU",
+  "title": "Practicing FPV Flips | 5 Hours In",
+  "uploader": "Alec Searle",
+  "uploader_id": "@alec_searle",
+  "channel": "Alec Searle",
+  "channel_id": "UCiMs_UjXQ49N9G-Sa7bOBqQ",
+  "duration": 19,
+  "view_count": 880,
+  "like_count": 20,
+  "comment_count": 1,
+  "upload_date": "20260319",
+  "webpage_url": "https://www.youtube.com/watch?v=IJp08lBFDHU",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "Working on backflips and front flips in the simulator. Starting to get more control with each session 🚁 #fpv #fpvdrone #liftoff #microdrone",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 194,
+  "n_cuts": 0,
+  "frames_asset": "IJp08lBFDHU.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 3,
+    "video_bytes": 4690024,
+    "dl_mbps": 1.5
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 15800
+}
