@@ -1,0 +1,40 @@
+{
+  "id": "IhARpgIchdg",
+  "title": "Зламав, склеїв і полетів. Рама від @Joystick_FPV #єдрон",
+  "uploader": "Є-Дрон",
+  "uploader_id": "@E-Drone",
+  "channel": "Є-Дрон",
+  "channel_id": "UCdSbt-VGxi9NrvyF3RLv4Tg",
+  "duration": 26,
+  "view_count": 10102,
+  "like_count": 240,
+  "comment_count": 8,
+  "upload_date": "20260822",
+  "webpage_url": "https://www.youtube.com/watch?v=IhARpgIchdg",
+  "tags": [],
+  "categories": [
+    "Science & Technology"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 260,
+  "n_cuts": 0,
+  "frames_asset": "IhARpgIchdg.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 7,
+    "video_bytes": 9174796,
+    "dl_mbps": 2.62
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 131000
+}
