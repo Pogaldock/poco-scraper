@@ -1,5 +1,3 @@
-[10:25:32] [L3] release: upload failed for IvK5WdkO31M.zip
-[10:25:32] [L3] frames: release upload failed for IvK5WdkO31M; pack kept in packs_pending/
 [10:25:33] [L3] done IvK5WdkO31M (frames=1576 fps=10, cuts=0, release=no, audio=yes)
 [10:25:33] [L4] release: upload failed for IqgezlxUddI.zip
 [10:25:33] [L4] frames: release upload failed for IqgezlxUddI; pack kept in packs_pending/
@@ -58,3 +56,5 @@
 [10:27:31] [L3] done Ij8Vn-Zj0ts (frames=83 fps=10, cuts=0, release=no, audio=yes)
 [10:27:34] lane 4: start IhARpgIchdg
 [10:27:34] [L4] download start
+[10:27:37] [L1] building frames for IiH55UVn9PE
+[10:27:37] clean; gap->10s
