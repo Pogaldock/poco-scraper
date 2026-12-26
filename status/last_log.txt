@@ -1,11 +1,3 @@
-[10:21:15] [L3] release: upload failed for JFq1BGkTDn8.zip
-[10:21:16] [L3] frames: release upload failed for JFq1BGkTDn8; pack kept in packs_pending/
-[10:21:16] [L3] done JFq1BGkTDn8 (frames=753 fps=10, cuts=0, release=no, audio=yes)
-[10:21:18] clean; gap->10s
-[10:21:19] [L4] note: 429 on subtitles only; video kept
-[10:21:19] [L4] building frames for JFfHxVLxxj4
-[10:21:25] lane 2: start JB7sfmqTtMg
-[10:21:25] [L2] download start
 [10:21:31] [L4] release: upload failed for JFfHxVLxxj4.zip
 [10:21:31] [L4] frames: release upload failed for JFfHxVLxxj4; pack kept in packs_pending/
 [10:21:31] [L4] done JFfHxVLxxj4 (frames=329 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +50,11 @@
 [10:23:37] [L1] release: upload failed for J2HCCLbBJ5g.zip
 [10:23:38] [L1] frames: release upload failed for J2HCCLbBJ5g; pack kept in packs_pending/
 [10:23:38] [L1] done J2HCCLbBJ5g (frames=329 fps=10, cuts=0, release=no, audio=yes)
+[10:23:41] [L2] note: 429 on subtitles only; video kept
+[10:23:41] [L2] building frames for J0_FwhSWMuQ
+[10:23:41] clean; gap->10s
+[10:23:52] [L2] release: upload failed for J0_FwhSWMuQ.zip
+[10:23:52] [L2] frames: release upload failed for J0_FwhSWMuQ; pack kept in packs_pending/
+[10:23:52] [L2] done J0_FwhSWMuQ (frames=199 fps=10, cuts=0, release=no, audio=yes)
+[10:23:52] lane 1: start IvSg9F4pAYs
+[10:23:52] [L1] download start
