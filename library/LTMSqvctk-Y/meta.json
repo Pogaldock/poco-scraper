@@ -1,0 +1,40 @@
+{
+  "id": "LTMSqvctk-Y",
+  "title": "If you gave 20% on a day where you only had 20%, you gave 100%.",
+  "uploader": "Jun Yuh",
+  "uploader_id": "@jun_yuh",
+  "channel": "Jun Yuh",
+  "channel_id": "UClDcKhHgT3x88I0q7BOT0ow",
+  "duration": 29,
+  "view_count": 20389,
+  "like_count": 1898,
+  "comment_count": 11,
+  "upload_date": "20241219",
+  "webpage_url": "https://www.youtube.com/watch?v=LTMSqvctk-Y",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "If you gave 20% on a day where you only had 20%, you gave 100%.",
+  "fps": 25,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 290,
+  "n_cuts": 0,
+  "frames_asset": "LTMSqvctk-Y.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 28,
+    "render_s": 4,
+    "video_bytes": 4046220,
+    "dl_mbps": 1.16
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 765000
+}
