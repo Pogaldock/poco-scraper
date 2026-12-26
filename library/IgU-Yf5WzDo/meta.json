@@ -1,0 +1,40 @@
+{
+  "id": "IgU-Yf5WzDo",
+  "title": "Short Chilling flight",
+  "uploader": "NordFPV",
+  "uploader_id": "@NordFPV",
+  "channel": "NordFPV",
+  "channel_id": "UC1ESy39HRAfOrTbr4BSmR8A",
+  "duration": 16,
+  "view_count": 88,
+  "like_count": 8,
+  "comment_count": null,
+  "upload_date": "20210512",
+  "webpage_url": "https://www.youtube.com/watch?v=IgU-Yf5WzDo",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "I love the feeling of flying FPV. It's a mixture between freedom and relaxing. \nOne of the reasons why I opened www.nordfpv.com was to help people find this hobby which brings so much peace to my soul.\n\nCheck the shop, and start flying today!",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 149,
+  "n_cuts": 0,
+  "frames_asset": "IgU-Yf5WzDo.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 2,
+    "video_bytes": 3730584,
+    "dl_mbps": 0.96
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10100
+}
