@@ -1,0 +1,53 @@
+{
+  "id": "IvK5WdkO31M",
+  "title": "Coasting Northside",
+  "uploader": "headmazta",
+  "uploader_id": "@headmazta",
+  "channel": "headmazta",
+  "channel_id": "UCFedUk5j_EidYV4P-EnYJYg",
+  "duration": 161,
+  "view_count": 160,
+  "like_count": 12,
+  "comment_count": 5,
+  "upload_date": "20180927",
+  "webpage_url": "https://www.youtube.com/watch?v=IvK5WdkO31M",
+  "tags": [
+    "freestyle",
+    "fpv freestyle",
+    "drone",
+    "fpv racing",
+    "beach",
+    "coast",
+    "coasting",
+    "sea",
+    "seaside",
+    "ocean",
+    "bay",
+    "cruising"
+  ],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "While driving our way to Pagudpud, we saw this huge and nicely textured coastline and I was like, why not rip this place - smoothly? Located in Dilavo, Pasuquin, Ilocos Norte, Philippines.",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1576,
+  "n_cuts": 0,
+  "frames_asset": "IvK5WdkO31M.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 34,
+    "render_s": 23,
+    "video_bytes": 37655790,
+    "dl_mbps": 8.86
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 40400
+}
