@@ -1,0 +1,40 @@
+{
+  "id": "IWRify5CQaM",
+  "title": "2016 Gwacheon Drone Day_Final Round - MinChan Kim",
+  "uploader": "MCK FPV",
+  "uploader_id": "@MCKFPV",
+  "channel": "MCK FPV",
+  "channel_id": "UCFJdwOewIZBv3dDJmhtVn1g",
+  "duration": 115,
+  "view_count": 1480,
+  "like_count": 11,
+  "comment_count": 1,
+  "upload_date": "20160612",
+  "webpage_url": "https://www.youtube.com/watch?v=IWRify5CQaM",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1146,
+  "n_cuts": 0,
+  "frames_asset": "IWRify5CQaM.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 38,
+    "render_s": 16,
+    "video_bytes": 32096772,
+    "dl_mbps": 6.76
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 84000
+}
