@@ -1,0 +1,40 @@
+{
+  "id": "InXjWf_rpx4",
+  "title": "Je filme en FPV en bougeant la tête au rythme de la musique…",
+  "uploader": "fpv morocco",
+  "uploader_id": "@fpvmorocco",
+  "channel": "fpv morocco",
+  "channel_id": "UC6YWxgthek8MdiJYiRyrczA",
+  "duration": 22,
+  "view_count": 14264,
+  "like_count": 69,
+  "comment_count": 2,
+  "upload_date": "20260626",
+  "webpage_url": "https://www.youtube.com/watch?v=InXjWf_rpx4",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "Moi et mon pote Hassan, en plein délire 😂🔥\nJe filme en FPV en bougeant la tête au rythme de la musique…\nEt d’un coup, le drone percute mon bras ! \nUne scène totalement imprévue",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 215,
+  "n_cuts": 0,
+  "frames_asset": "InXjWf_rpx4.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 25,
+    "render_s": 3,
+    "video_bytes": 5531258,
+    "dl_mbps": 1.77
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 18500
+}
