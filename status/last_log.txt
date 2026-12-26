@@ -1,6 +1,3 @@
-[10:24:00] [L4] done J2ak6zutc70 (frames=1690 fps=10, cuts=0, release=no, audio=yes)
-[10:24:06] clean; gap->10s
-[10:24:08] [L5] release: upload failed for IzCx2bWyU-M.zip
 [10:24:08] [L5] frames: release upload failed for IzCx2bWyU-M; pack kept in packs_pending/
 [10:24:08] [L3] release: upload failed for J66Rl20cRuo.zip
 [10:24:08] [L5] done IzCx2bWyU-M (frames=437 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +55,6 @@
 [10:26:02] [L1] frames: release upload failed for IoQ4HvKtgc4; pack kept in packs_pending/
 [10:26:02] [L1] done IoQ4HvKtgc4 (frames=246 fps=10, cuts=0, release=no, audio=yes)
 [10:26:03] lane 3: start InXjWf_rpx4
+[10:26:03] [L3] download start
+[10:26:05] clean; gap->10s
+[10:26:11] [L2] building frames for InpN0m_6EUU
