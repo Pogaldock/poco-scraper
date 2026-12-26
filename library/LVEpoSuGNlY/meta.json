@@ -47,7 +47,7 @@
   "frames_asset": "LVEpoSuGNlY.zip",
   "frames_url": "",
   "video_kept_on_phone": true,
-  "transcript_status": "pending",
+  "transcript_status": "done",
   "timings": {
     "download_s": 27,
     "render_s": 6,
@@ -57,5 +57,6 @@
   "most_replayed": null,
   "has_heatmap": false,
   "chapters": null,
-  "channel_follower_count": 82500
+  "channel_follower_count": 82500,
+  "transcript_lang": "hi"
 }

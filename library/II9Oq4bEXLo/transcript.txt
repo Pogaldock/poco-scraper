@@ -1,0 +1,19 @@
+[   0.00] Alright, so I can type it around 156 words per minute, which I thought was pretty fast until I actually timed myself speaking instead.
+[   6.32] I'm going to give Claude a prompt that would normally take me a couple of minutes to type out.
+[   9.68] I want you to help me plan my team offsite.
+[  12.32] So we've got about 20 of us.
+[  13.68] We're going to Thailand, maybe Bangkok, maybe Costa Mooie.
+[  17.76] I wanted to be about five days while we're there.
+[  20.08] I want you to help me figure out ABNBs or places that we can stay at for all 20 of us and also some cool activities that we can do.
+[  28.08] Maybe like three days of work stuff and then maybe two days of activities.
+[  31.68] Help me out with all of the stuff.
+[  33.36] Alright, so this took about 20 seconds to speak out loud, but it would have taken a lot longer to type out.
+[  37.36] And if we look at the output as well, all of my UMS and R's have been taken care of.
+[  40.88] Bangkok, Costa Mooie, Thailand, ABNBs, like the sensible things have been capitalized.
+[  45.68] And this is all thanks to a lovely voice to text tool called Whisperflow that I've been using for the last few months and absolutely loving.
+[  50.96] And Whisperflow works in literally every app, Claude, ChatGPT, Gemini, Slack, emails like wherever you are trying to type anything.
+[  57.36] You can just speak instead.
+[  58.64] And you might be thinking that there's built-in dictation on like a Mac or Windows and stuff,
+[  62.08] but honestly, like the built-in dictation, like with Siri and stuff like that is just generally really bad and makes loads of mistakes.
+[  67.60] Whereas Whisperflow is blazing fast and it almost never actually makes mistakes with the dictation.
+[  71.44] Out on top of that, Whisperflow cleans up how you speak and turns it into text that's literally ready to send.
