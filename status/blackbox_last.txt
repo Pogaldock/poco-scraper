@@ -1,0 +1,201 @@
+# last 200 black-box lines before start at 2026-12-26T10:19:02Z
+2026-12-22T13:30:24Z mem_free=3087MB swap_used=1669MB lanes=3 other=9x39MB node=1x43MB ytdlp=1x68MB bash=14x42MB 
+2026-12-22T13:30:29Z mem_free=2957MB swap_used=1667MB lanes=2 other=11x52MB node=2x248MB ytdlp=2x88MB bash=13x40MB 
+2026-12-22T13:30:38Z mem_free=3093MB swap_used=1645MB lanes=2 other=9x38MB node=1x43MB ytdlp=2x124MB bash=10x32MB 
+2026-12-22T13:30:46Z mem_free=2906MB swap_used=1644MB lanes=2 other=7x32MB node=2x248MB ytdlp=2x135MB bash=9x28MB 
+2026-12-22T13:30:54Z mem_free=3006MB swap_used=1643MB lanes=3 other=11x48MB node=1x43MB ytdlp=2x129MB bash=12x38MB ffmpeg=1x110MB 
+2026-12-22T13:31:04Z mem_free=2770MB swap_used=1635MB lanes=4 other=13x57MB node=2x248MB ytdlp=3x206MB bash=14x44MB ffmpeg=1x119MB 
+2026-12-22T13:31:13Z mem_free=2830MB swap_used=1642MB lanes=4 other=12x52MB node=2x248MB ytdlp=2x139MB bash=15x47MB ffmpeg=1x118MB 
+2026-12-22T13:31:21Z mem_free=2972MB swap_used=1653MB lanes=4 other=13x57MB node=1x43MB ytdlp=3x189MB bash=14x44MB ffmpeg=1x136MB 
+2026-12-22T13:31:33Z mem_free=2804MB swap_used=1653MB lanes=4 other=12x58MB node=2x247MB ytdlp=2x84MB bash=16x49MB ffmpeg=1x157MB 
+2026-12-22T13:31:41Z mem_free=3042MB swap_used=1655MB lanes=4 other=14x60MB node=1x43MB ytdlp=2x124MB bash=16x50MB ffmpeg=1x124MB 
+2026-12-22T13:31:52Z mem_free=2922MB swap_used=1655MB lanes=2 other=10x41MB node=1x43MB ytdlp=1x67MB bash=11x36MB 
+2026-12-22T13:32:01Z mem_free=3101MB swap_used=1645MB lanes=2 other=9x39MB node=1x43MB ytdlp=2x129MB bash=10x32MB 
+2026-12-22T13:32:10Z mem_free=2957MB swap_used=1645MB lanes=2 other=8x34MB node=2x248MB ytdlp=1x77MB bash=11x34MB 
+2026-12-22T13:32:15Z mem_free=3101MB swap_used=1645MB lanes=2 other=9x38MB node=1x43MB ytdlp=2x129MB bash=10x32MB 
+2026-12-22T13:32:24Z mem_free=2924MB swap_used=1645MB lanes=2 other=8x35MB node=2x248MB ytdlp=1x76MB bash=10x32MB 
+2026-12-22T13:32:30Z mem_free=2975MB swap_used=1645MB lanes=3 other=11x48MB node=1x43MB ytdlp=2x144MB bash=12x38MB ffmpeg=1x136MB 
+2026-12-22T13:32:33Z mem_free=3068MB swap_used=1645MB lanes=3 other=11x47MB node=1x43MB ytdlp=3x161MB bash=12x38MB 
+2026-12-22T13:32:42Z mem_free=2989MB swap_used=1647MB lanes=3 other=11x47MB node=1x43MB ytdlp=3x190MB bash=12x38MB 
+2026-12-22T13:32:49Z mem_free=2910MB swap_used=1647MB lanes=2 other=9x38MB node=2x249MB ytdlp=2x139MB bash=10x32MB 
+2026-12-22T13:32:58Z mem_free=3043MB swap_used=1647MB lanes=3 other=11x47MB node=1x43MB ytdlp=3x192MB bash=12x38MB 
+2026-12-22T13:33:07Z mem_free=2866MB swap_used=1647MB lanes=3 other=12x50MB node=2x248MB ytdlp=1x77MB bash=14x44MB ffmpeg=1x148MB 
+2026-12-22T13:33:13Z mem_free=3040MB swap_used=1650MB lanes=3 other=12x51MB node=1x43MB ytdlp=2x128MB bash=15x46MB 
+2026-12-22T13:33:22Z mem_free=2908MB swap_used=1650MB lanes=2 other=9x38MB node=2x248MB ytdlp=2x139MB bash=10x32MB 
+2026-12-22T13:33:31Z mem_free=3084MB swap_used=1651MB lanes=3 other=10x44MB node=1x43MB ytdlp=2x127MB bash=13x40MB 
+2026-12-22T13:33:36Z mem_free=3097MB swap_used=1653MB lanes=2 other=9x38MB node=1x43MB ytdlp=2x131MB bash=10x32MB 
+2026-12-22T13:33:45Z mem_free=3103MB swap_used=1654MB lanes=2 other=9x39MB node=1x43MB ytdlp=2x128MB bash=10x32MB 
+2026-12-22T13:33:54Z mem_free=2928MB swap_used=1654MB lanes=2 other=11x47MB node=2x248MB ytdlp=1x75MB bash=11x36MB ffmpeg=1x127MB 
+2026-12-22T13:33:59Z mem_free=3098MB swap_used=1654MB lanes=3 other=10x44MB node=1x43MB ytdlp=2x127MB bash=13x40MB 
+2026-12-22T13:34:12Z mem_free=2832MB swap_used=1652MB lanes=2 other=11x47MB node=1x43MB ytdlp=1x94MB bash=11x36MB ffmpeg=1x108MB 
+2026-12-22T13:34:17Z mem_free=3070MB swap_used=1652MB lanes=3 other=11x77MB node=1x43MB ytdlp=3x138MB bash=14x43MB 
+2026-12-22T13:34:22Z mem_free=3105MB swap_used=1653MB lanes=2 other=9x38MB node=1x43MB ytdlp=2x130MB bash=10x32MB 
+2026-12-22T13:34:30Z mem_free=3104MB swap_used=1653MB lanes=2 other=9x39MB node=1x43MB ytdlp=1x62MB bash=10x32MB ffmpeg=1x74MB 
+2026-12-22T13:34:35Z mem_free=3101MB swap_used=1653MB lanes=3 other=10x43MB node=1x43MB ytdlp=3x133MB bash=12x38MB 
+2026-12-22T13:34:43Z mem_free=3044MB swap_used=1656MB lanes=2 other=11x46MB node=1x43MB ytdlp=1x76MB bash=11x36MB ffmpeg=1x125MB 
+2026-12-22T13:34:52Z mem_free=3104MB swap_used=1658MB lanes=2 other=9x38MB node=1x43MB ytdlp=2x128MB bash=10x32MB 
+2026-12-22T13:35:00Z mem_free=2920MB swap_used=1658MB lanes=2 other=7x31MB node=2x249MB ytdlp=2x139MB bash=9x28MB 
+2026-12-22T13:35:08Z mem_free=3082MB swap_used=1658MB lanes=3 other=10x43MB node=1x43MB ytdlp=2x128MB bash=12x38MB 
+2026-12-22T13:35:13Z mem_free=2989MB swap_used=1658MB lanes=2 other=9x39MB node=2x249MB ytdlp=2x139MB bash=10x32MB 
+2026-12-22T13:35:22Z mem_free=2978MB swap_used=1658MB lanes=3 other=11x48MB node=1x43MB ytdlp=2x129MB bash=12x38MB ffmpeg=1x141MB 
+2026-12-22T13:35:30Z mem_free=2941MB swap_used=1658MB lanes=3 other=11x46MB node=2x249MB ytdlp=1x76MB bash=13x42MB 
+2026-12-22T13:35:36Z mem_free=3121MB swap_used=1658MB lanes=3 other=10x43MB node=1x43MB ytdlp=2x125MB bash=12x38MB 
+2026-12-22T13:35:47Z mem_free=2880MB swap_used=1658MB lanes=2 other=11x46MB node=2x323MB ytdlp=1x72MB bash=11x35MB ffmpeg=1x125MB 
+2026-12-22T13:35:56Z mem_free=3116MB swap_used=1659MB lanes=2 other=9x38MB node=1x43MB ytdlp=2x126MB bash=10x32MB 
+2026-12-22T13:36:05Z mem_free=2895MB swap_used=1659MB lanes=2 other=11x46MB node=2x248MB ytdlp=1x76MB bash=11x36MB ffmpeg=1x100MB 
+2026-12-22T13:36:11Z mem_free=3035MB swap_used=1659MB lanes=3 other=11x47MB node=1x43MB ytdlp=2x127MB bash=12x38MB ffmpeg=1x111MB 
+2026-12-22T13:36:15Z mem_free=3016MB swap_used=1659MB lanes=3 other=10x43MB node=1x43MB ytdlp=2x130MB bash=12x38MB 
+2026-12-22T13:36:23Z mem_free=2810MB swap_used=1659MB lanes=3 other=8x36MB node=2x333MB ytdlp=2x140MB bash=11x34MB 
+2026-12-22T13:36:32Z mem_free=2822MB swap_used=1659MB lanes=3 other=11x48MB node=2x249MB ytdlp=2x138MB bash=12x38MB ffmpeg=1x115MB 
+2026-12-22T13:36:40Z mem_free=2870MB swap_used=1659MB lanes=4 other=15x64MB node=1x43MB ytdlp=2x128MB bash=15x48MB ffmpeg=2x258MB 
+2026-12-22T13:36:45Z mem_free=3084MB swap_used=1659MB lanes=4 other=12x58MB node=1x43MB ytdlp=3x150MB bash=16x49MB 
+2026-12-22T13:36:52Z mem_free=2790MB swap_used=1658MB lanes=3 other=12x50MB node=2x303MB ytdlp=2x140MB bash=13x42MB 
+2026-12-22T13:37:01Z mem_free=2924MB swap_used=1658MB lanes=2 other=9x39MB node=2x279MB ytdlp=2x138MB bash=10x32MB 
+2026-12-22T13:37:07Z mem_free=3058MB swap_used=1658MB lanes=3 other=11x47MB node=1x43MB ytdlp=3x190MB bash=12x38MB 
+2026-12-22T13:37:15Z mem_free=2929MB swap_used=1658MB lanes=3 other=11x48MB node=2x249MB ytdlp=2x138MB bash=12x38MB ffmpeg=1x120MB 
+2026-12-22T13:37:20Z mem_free=2646MB swap_used=1658MB lanes=4 other=12x52MB node=1x43MB ytdlp=3x186MB bash=14x44MB 
+2026-12-22T13:37:31Z mem_free=2826MB swap_used=1658MB lanes=3 other=10x44MB node=2x249MB ytdlp=2x138MB bash=12x38MB 
+2026-12-22T13:37:41Z mem_free=2988MB swap_used=1657MB lanes=3 other=13x55MB node=1x43MB ytdlp=2x128MB bash=13x42MB ffmpeg=1x102MB 
+2026-12-22T13:37:50Z mem_free=2810MB swap_used=1657MB lanes=3 other=12x51MB node=2x249MB ytdlp=1x75MB bash=13x42MB ffmpeg=1x126MB 
+2026-12-22T13:37:56Z mem_free=3106MB swap_used=1660MB lanes=3 other=10x44MB node=1x44MB ytdlp=2x129MB bash=13x40MB 
+2026-12-22T13:38:04Z mem_free=2922MB swap_used=1659MB lanes=2 other=9x39MB node=2x248MB ytdlp=2x141MB bash=10x32MB 
+2026-12-22T13:38:10Z mem_free=2974MB swap_used=1658MB lanes=3 other=10x43MB node=1x43MB ytdlp=2x131MB bash=12x38MB 
+2026-12-22T13:38:14Z mem_free=3087MB swap_used=1658MB lanes=3 other=10x43MB node=1x43MB ytdlp=2x135MB bash=13x40MB 
+2026-12-22T13:38:25Z mem_free=3050MB swap_used=1658MB lanes=3 other=9x41MB node=1x43MB ytdlp=3x207MB bash=11x34MB 
+2026-12-22T13:38:33Z mem_free=2997MB swap_used=1658MB lanes=3 other=11x47MB node=2x126MB ytdlp=2x154MB bash=12x38MB ffmpeg=1x107MB 
+2026-12-22T13:38:41Z mem_free=2807MB swap_used=1658MB lanes=4 other=12x52MB node=2x301MB ytdlp=2x140MB bash=14x44MB ffmpeg=1x111MB 
+2026-12-22T13:38:50Z mem_free=2898MB swap_used=1656MB lanes=4 other=11x54MB node=2x248MB ytdlp=4x164MB bash=16x47MB 
+2026-12-22T13:38:56Z mem_free=3130MB swap_used=1656MB lanes=3 other=10x44MB node=1x43MB ytdlp=2x125MB bash=12x38MB 
+2026-12-22T13:39:05Z mem_free=2971MB swap_used=1656MB lanes=3 other=11x54MB node=2x248MB ytdlp=3x148MB bash=14x42MB 
+2026-12-22T13:39:11Z mem_free=3011MB swap_used=1656MB lanes=3 other=13x55MB node=1x43MB ytdlp=2x127MB bash=13x42MB ffmpeg=1x132MB 
+2026-12-22T13:39:20Z mem_free=2886MB swap_used=1656MB lanes=3 other=9x39MB node=2x248MB ytdlp=2x89MB bash=14x43MB 
+2026-12-22T13:39:26Z mem_free=3011MB swap_used=1656MB lanes=3 other=13x55MB node=1x43MB ytdlp=2x124MB bash=13x42MB ffmpeg=1x134MB 
+2026-12-22T13:39:34Z mem_free=2939MB swap_used=1656MB lanes=2 other=9x39MB node=2x248MB ytdlp=2x135MB bash=10x32MB 
+2026-12-22T13:39:43Z mem_free=3126MB swap_used=1656MB lanes=2 other=9x39MB node=1x43MB ytdlp=2x124MB bash=10x32MB 
+2026-12-22T13:39:52Z mem_free=2912MB swap_used=1656MB lanes=2 other=11x46MB node=2x249MB ytdlp=1x73MB bash=11x36MB ffmpeg=1x135MB 
+2026-12-22T13:39:57Z mem_free=3092MB swap_used=1656MB lanes=3 other=10x44MB node=1x43MB ytdlp=2x135MB bash=12x38MB 
+2026-12-22T13:40:07Z mem_free=2905MB swap_used=1656MB lanes=2 other=9x39MB node=2x295MB ytdlp=2x155MB bash=10x32MB 
+2026-12-22T13:40:15Z mem_free=3011MB swap_used=1656MB lanes=3 other=11x47MB node=1x43MB ytdlp=2x128MB bash=12x38MB ffmpeg=1x125MB 
+2026-12-22T13:40:19Z mem_free=2977MB swap_used=1656MB lanes=3 other=11x54MB node=2x248MB ytdlp=3x150MB bash=14x43MB 
+2026-12-22T13:40:26Z mem_free=2994MB swap_used=1657MB lanes=4 other=14x59MB node=1x43MB ytdlp=2x137MB bash=15x48MB ffmpeg=1x107MB 
+2026-12-22T13:40:34Z mem_free=2900MB swap_used=1656MB lanes=3 other=10x44MB node=2x249MB ytdlp=2x155MB bash=13x40MB 
+2026-12-22T13:40:42Z mem_free=3033MB swap_used=1657MB lanes=3 other=9x40MB node=1x43MB ytdlp=3x222MB bash=11x34MB 
+2026-12-22T13:40:49Z mem_free=2962MB swap_used=1657MB lanes=3 other=10x44MB node=2x249MB ytdlp=2x154MB bash=12x38MB 
+2026-12-22T13:40:55Z mem_free=2996MB swap_used=1657MB lanes=3 other=12x50MB node=1x43MB ytdlp=2x129MB bash=13x42MB 
+2026-12-22T13:41:03Z mem_free=2920MB swap_used=1657MB lanes=2 other=11x45MB node=2x249MB ytdlp=2x140MB bash=11x36MB 
+2026-12-22T13:41:09Z mem_free=3004MB swap_used=1657MB lanes=3 other=12x51MB node=1x43MB ytdlp=2x128MB bash=13x42MB 
+2026-12-22T13:41:13Z mem_free=3096MB swap_used=1657MB lanes=3 other=10x44MB node=1x43MB ytdlp=2x131MB bash=13x40MB 
+2026-12-22T13:41:26Z mem_free=3056MB swap_used=1657MB lanes=3 other=11x47MB node=1x43MB ytdlp=3x191MB bash=12x38MB 
+2026-12-22T13:41:29Z mem_free=3058MB swap_used=1657MB lanes=3 other=8x36MB node=1x43MB ytdlp=2x131MB bash=11x34MB 
+2026-12-22T13:41:41Z mem_free=2694MB swap_used=1666MB lanes=4 other=14x59MB node=2x248MB ytdlp=2x143MB bash=15x48MB ffmpeg=1x126MB 
+2026-12-22T13:41:49Z mem_free=2945MB swap_used=1666MB lanes=3 other=10x43MB node=2x248MB ytdlp=2x146MB bash=11x36MB 
+2026-12-22T13:41:58Z mem_free=3094MB swap_used=1666MB lanes=3 other=9x40MB node=1x43MB ytdlp=3x188MB bash=11x34MB 
+2026-12-22T13:42:08Z mem_free=2845MB swap_used=1665MB lanes=3 other=11x48MB node=2x248MB ytdlp=2x137MB bash=12x38MB ffmpeg=1x105MB 
+2026-12-22T13:42:18Z mem_free=2771MB swap_used=1664MB lanes=4 other=15x64MB node=2x312MB ytdlp=2x139MB bash=15x48MB ffmpeg=2x217MB 
+2026-12-22T13:42:24Z mem_free=3133MB swap_used=1671MB lanes=4 other=11x48MB node=1x43MB ytdlp=2x147MB bash=15x47MB 
+2026-12-22T13:42:34Z mem_free=3100MB swap_used=1673MB lanes=3 other=9x41MB node=1x43MB ytdlp=3x206MB bash=11x34MB 
+2026-12-22T13:42:45Z mem_free=2899MB swap_used=1673MB lanes=3 other=12x50MB node=2x248MB ytdlp=1x75MB bash=13x42MB ffmpeg=1x132MB 
+2026-12-22T13:42:52Z mem_free=3150MB swap_used=1675MB lanes=3 other=12x50MB node=1x43MB ytdlp=2x126MB bash=13x42MB 
+2026-12-22T13:43:00Z mem_free=2972MB swap_used=1676MB lanes=2 other=9x38MB node=2x248MB ytdlp=2x137MB bash=10x32MB 
+2026-12-22T13:43:09Z mem_free=3106MB swap_used=1676MB lanes=3 other=9x40MB node=1x43MB ytdlp=3x190MB bash=11x34MB 
+2026-12-22T13:43:17Z mem_free=2960MB swap_used=1676MB lanes=3 other=11x47MB node=2x248MB ytdlp=2x139MB bash=12x38MB ffmpeg=1x98MB 
+2026-12-22T13:43:26Z mem_free=2727MB swap_used=1676MB lanes=4 other=15x64MB node=2x256MB ytdlp=2x141MB bash=15x48MB ffmpeg=2x244MB 
+2026-12-22T13:43:41Z mem_free=3202MB swap_used=1686MB lanes=2 other=8x34MB node=1x43MB ytdlp=1x62MB bash=11x34MB 
+2026-12-22T13:43:51Z mem_free=3151MB swap_used=1686MB lanes=2 other=9x38MB node=1x43MB ytdlp=2x132MB bash=10x32MB 
+2026-12-22T13:44:00Z mem_free=3027MB swap_used=1686MB lanes=2 other=8x34MB node=2x248MB ytdlp=1x81MB bash=10x32MB 
+2026-12-22T13:44:08Z mem_free=3180MB swap_used=1685MB lanes=2 other=9x39MB node=1x43MB ytdlp=2x130MB bash=10x32MB 
+2026-12-22T13:44:16Z mem_free=3019MB swap_used=1685MB lanes=2 other=9x39MB node=2x321MB ytdlp=1x75MB bash=10x32MB 
+2026-12-22T13:44:22Z mem_free=3094MB swap_used=1684MB lanes=3 other=11x48MB node=1x43MB ytdlp=2x126MB bash=12x38MB ffmpeg=1x111MB 
+2026-12-22T13:44:26Z mem_free=3163MB swap_used=1684MB lanes=3 other=11x48MB node=1x43MB ytdlp=3x143MB bash=12x38MB 
+2026-12-22T13:44:34Z mem_free=2934MB swap_used=1686MB lanes=3 other=12x50MB node=2x322MB ytdlp=2x135MB bash=13x42MB 
+2026-12-22T13:44:43Z mem_free=2990MB swap_used=1686MB lanes=2 other=9x39MB node=2x248MB ytdlp=2x136MB bash=10x32MB 
+2026-12-22T13:44:50Z mem_free=3058MB swap_used=1686MB lanes=3 other=10x44MB node=1x43MB ytdlp=2x133MB bash=12x38MB 
+2026-12-22T13:44:58Z mem_free=2930MB swap_used=1688MB lanes=2 other=11x46MB node=2x249MB ytdlp=1x77MB bash=11x36MB ffmpeg=1x127MB 
+2026-12-22T13:45:08Z mem_free=3166MB swap_used=1688MB lanes=2 other=11x46MB node=1x43MB ytdlp=2x128MB bash=11x36MB 
+2026-12-22T13:45:16Z mem_free=2963MB swap_used=1688MB lanes=2 other=9x39MB node=2x249MB ytdlp=1x73MB bash=10x32MB ffmpeg=1x101MB 
+2026-12-22T13:45:22Z mem_free=3079MB swap_used=1688MB lanes=3 other=11x48MB node=1x43MB ytdlp=2x128MB bash=12x38MB ffmpeg=1x115MB 
+2026-12-22T13:45:27Z mem_free=3156MB swap_used=1688MB lanes=3 other=10x44MB node=1x43MB ytdlp=2x132MB bash=14x42MB 
+2026-12-22T13:45:34Z mem_free=2870MB swap_used=1688MB lanes=3 other=13x55MB node=2x301MB ytdlp=2x140MB bash=13x42MB ffmpeg=1x120MB 
+2026-12-22T13:45:43Z mem_free=2965MB swap_used=1688MB lanes=3 other=11x47MB node=2x248MB ytdlp=3x157MB bash=12x38MB 
+2026-12-22T13:45:49Z mem_free=3026MB swap_used=1688MB lanes=4 other=13x137MB node=1x43MB ytdlp=4x203MB bash=16x48MB 
+2026-12-22T13:45:54Z mem_free=3057MB swap_used=1689MB lanes=3 other=10x44MB node=1x43MB ytdlp=2x132MB bash=12x38MB ffmpeg=1x121MB 
+2026-12-22T13:46:04Z mem_free=3103MB swap_used=1689MB lanes=4 other=12x52MB node=1x43MB ytdlp=3x190MB bash=15x46MB 
+2026-12-22T13:46:09Z mem_free=3110MB swap_used=1689MB lanes=3 other=11x47MB node=1x43MB ytdlp=3x193MB bash=12x38MB 
+2026-12-22T13:46:19Z mem_free=3061MB swap_used=1687MB lanes=4 other=14x59MB node=1x44MB ytdlp=2x127MB bash=15x48MB ffmpeg=1x110MB 
+2026-12-22T13:46:24Z mem_free=3020MB swap_used=1687MB lanes=4 other=14x60MB node=1x44MB ytdlp=3x143MB bash=17x53MB ffmpeg=1x116MB 
+2026-12-22T13:46:31Z mem_free=2823MB swap_used=1686MB lanes=4 other=15x63MB node=2x249MB ytdlp=3x203MB bash=15x48MB ffmpeg=1x116MB 
+2026-12-22T13:46:43Z mem_free=2787MB swap_used=1684MB lanes=4 other=13x56MB node=2x249MB ytdlp=2x137MB bash=14x44MB ffmpeg=2x248MB 
+2026-12-22T13:46:51Z mem_free=2819MB swap_used=1684MB lanes=5 other=13x57MB node=1x44MB ytdlp=2x127MB bash=16x50MB ffmpeg=1x118MB 
+2026-12-22T13:46:56Z mem_free=3166MB swap_used=1681MB lanes=4 other=11x48MB node=1x44MB ytdlp=2x131MB bash=15x46MB 
+2026-12-22T13:47:05Z mem_free=3069MB swap_used=1678MB lanes=3 other=12x51MB node=1x44MB ytdlp=2x129MB bash=13x42MB 
+2026-12-22T13:47:13Z mem_free=3007MB swap_used=1675MB lanes=2 other=9x39MB node=2x249MB ytdlp=2x141MB bash=10x32MB 
+2026-12-22T13:47:22Z mem_free=3183MB swap_used=1675MB lanes=3 other=10x43MB node=1x44MB ytdlp=2x128MB bash=13x40MB 
+2026-12-22T13:47:26Z mem_free=3065MB swap_used=1676MB lanes=2 other=9x38MB node=2x249MB ytdlp=2x139MB bash=10x32MB 
+2026-12-22T13:47:35Z mem_free=3111MB swap_used=1676MB lanes=3 other=13x55MB node=1x44MB ytdlp=2x128MB bash=13x42MB ffmpeg=1x102MB 
+2026-12-22T13:47:39Z mem_free=3179MB swap_used=1676MB lanes=3 other=9x39MB node=1x44MB ytdlp=1x68MB bash=12x38MB 
+2026-12-22T13:47:46Z mem_free=2935MB swap_used=1676MB lanes=2 other=11x46MB node=2x234MB ytdlp=2x140MB bash=11x35MB 
+2026-12-22T13:47:57Z mem_free=3050MB swap_used=1676MB lanes=2 other=8x35MB node=2x304MB ytdlp=1x75MB bash=10x32MB 
+2026-12-22T13:48:02Z mem_free=3175MB swap_used=1675MB lanes=3 other=11x54MB node=1x44MB ytdlp=3x139MB bash=14x42MB 
+2026-12-22T13:48:07Z mem_free=3183MB swap_used=1675MB lanes=2 other=9x39MB node=1x44MB ytdlp=2x131MB bash=10x32MB 
+2026-12-22T13:48:18Z mem_free=3065MB swap_used=1675MB lanes=3 other=11x47MB node=1x44MB ytdlp=2x127MB bash=12x38MB ffmpeg=1x137MB 
+2026-12-22T13:48:24Z mem_free=3054MB swap_used=1674MB lanes=3 other=11x47MB node=1x44MB ytdlp=2x131MB bash=12x38MB ffmpeg=1x141MB 
+2026-12-22T13:48:29Z mem_free=2979MB swap_used=1674MB lanes=4 other=15x64MB node=2x249MB ytdlp=3x155MB bash=15x48MB 
+2026-12-22T13:48:35Z mem_free=3181MB swap_used=1674MB lanes=2 other=8x35MB node=1x44MB ytdlp=2x131MB bash=10x32MB 
+2026-12-22T13:48:45Z mem_free=3130MB swap_used=1674MB lanes=3 other=11x48MB node=1x44MB ytdlp=3x190MB bash=12x38MB 
+2026-12-22T13:48:53Z mem_free=3140MB swap_used=1674MB lanes=3 other=11x46MB node=2x234MB ytdlp=1x75MB bash=13x42MB 
+2026-12-22T13:48:59Z mem_free=2802MB swap_used=1674MB lanes=3 other=12x51MB node=1x44MB ytdlp=2x132MB bash=13x42MB 
+2026-12-22T13:49:07Z mem_free=2993MB swap_used=1675MB lanes=2 other=9x40MB node=2x249MB ytdlp=2x137MB bash=10x32MB 
+2026-12-22T13:49:15Z mem_free=3168MB swap_used=1675MB lanes=3 other=10x44MB node=1x44MB ytdlp=2x127MB bash=13x40MB 
+2026-12-22T13:49:28Z mem_free=3096MB swap_used=1675MB lanes=3 other=13x56MB node=1x44MB ytdlp=2x125MB bash=13x42MB ffmpeg=1x103MB 
+2026-12-22T13:49:33Z mem_free=3080MB swap_used=1675MB lanes=3 other=11x48MB node=1x44MB ytdlp=2x128MB bash=12x38MB ffmpeg=1x111MB 
+2026-12-22T13:49:41Z mem_free=2874MB swap_used=1675MB lanes=4 other=15x64MB node=2x248MB ytdlp=3x151MB bash=15x48MB ffmpeg=1x131MB 
+2026-12-22T13:49:46Z mem_free=3084MB swap_used=1675MB lanes=4 other=11x48MB node=1x44MB ytdlp=2x138MB bash=16x49MB 
+2026-12-22T13:49:58Z mem_free=3075MB swap_used=1676MB lanes=3 other=11x48MB node=1x44MB ytdlp=2x124MB bash=12x38MB ffmpeg=1x140MB 
+2026-12-22T13:50:07Z mem_free=2993MB swap_used=1676MB lanes=2 other=9x39MB node=2x299MB ytdlp=2x133MB bash=10x32MB 
+2026-12-22T13:50:16Z mem_free=3097MB swap_used=1676MB lanes=3 other=11x48MB node=1x44MB ytdlp=2x127MB bash=12x38MB ffmpeg=1x111MB 
+2026-12-22T13:50:21Z mem_free=3123MB swap_used=1676MB lanes=3 other=12x50MB node=1x44MB ytdlp=1x68MB bash=14x44MB ffmpeg=1x122MB 
+2026-12-22T13:50:27Z mem_free=2891MB swap_used=1676MB lanes=3 other=12x51MB node=2x249MB ytdlp=2x141MB bash=13x42MB 
+2026-12-22T13:50:43Z mem_free=3130MB swap_used=1674MB lanes=2 other=9x39MB node=1x44MB ytdlp=1x62MB bash=10x32MB ffmpeg=1x126MB 
+2026-12-22T13:50:53Z mem_free=3213MB swap_used=1674MB lanes=1 other=9x37MB node=1x44MB ytdlp=1x64MB bash=9x29MB 
+2026-12-22T13:51:00Z mem_free=3025MB swap_used=1674MB lanes=1 other=9x37MB node=2x248MB ytdlp=1x75MB bash=9x29MB 
+2026-12-22T13:51:08Z mem_free=3163MB swap_used=1674MB lanes=2 other=7x31MB node=1x44MB ytdlp=2x129MB bash=9x28MB 
+2026-12-22T13:51:16Z mem_free=2905MB swap_used=1674MB lanes=3 other=9x40MB node=2x248MB ytdlp=3x200MB bash=11x34MB 
+2026-12-22T13:51:21Z mem_free=3046MB swap_used=1674MB lanes=3 other=11x48MB node=1x44MB ytdlp=2x148MB bash=12x38MB ffmpeg=1x113MB 
+2026-12-22T13:51:30Z mem_free=2801MB swap_used=1676MB lanes=3 other=11x48MB node=1x44MB ytdlp=2x152MB bash=12x38MB ffmpeg=1x117MB 
+2026-12-22T13:51:35Z mem_free=3092MB swap_used=1681MB lanes=4 other=12x53MB node=1x44MB ytdlp=3x205MB bash=14x44MB 
+2026-12-22T13:51:43Z mem_free=3078MB swap_used=1682MB lanes=3 other=10x44MB node=2x249MB ytdlp=2x138MB bash=13x40MB 
+2026-12-22T13:51:54Z mem_free=3113MB swap_used=1682MB lanes=3 other=12x50MB node=1x44MB ytdlp=2x127MB bash=13x42MB 
+2026-12-22T13:52:03Z mem_free=3005MB swap_used=1682MB lanes=2 other=11x57MB node=2x249MB ytdlp=2x87MB bash=13x40MB 
+2026-12-22T13:52:09Z mem_free=3164MB swap_used=1682MB lanes=2 other=9x39MB node=1x44MB ytdlp=2x127MB bash=10x32MB 
+2026-12-22T13:52:17Z mem_free=2974MB swap_used=1682MB lanes=2 other=9x39MB node=2x249MB ytdlp=2x132MB bash=10x32MB 
+2026-12-22T13:52:23Z mem_free=3105MB swap_used=1693MB lanes=3 other=11x48MB node=1x44MB ytdlp=2x128MB bash=12x38MB ffmpeg=1x112MB 
+2026-12-22T13:52:27Z mem_free=3082MB swap_used=1693MB lanes=3 other=10x43MB node=1x44MB ytdlp=2x138MB bash=12x38MB 
+2026-12-22T13:52:34Z mem_free=2873MB swap_used=1693MB lanes=3 other=11x48MB node=1x44MB ytdlp=3x197MB bash=12x38MB 
+2026-12-22T13:52:44Z mem_free=2908MB swap_used=1693MB lanes=3 other=11x48MB node=2x249MB ytdlp=2x138MB bash=12x38MB ffmpeg=1x113MB 
+2026-12-22T13:52:52Z mem_free=3098MB swap_used=1701MB lanes=4 other=15x63MB node=1x43MB ytdlp=2x127MB bash=15x48MB ffmpeg=2x230MB 
+2026-12-22T13:53:00Z mem_free=2957MB swap_used=1699MB lanes=4 other=15x64MB node=1x43MB ytdlp=2x138MB bash=15x48MB ffmpeg=2x244MB 
+2026-12-22T13:53:15Z mem_free=2876MB swap_used=1702MB lanes=5 other=13x57MB node=2x301MB ytdlp=2x139MB bash=17x53MB ffmpeg=1x117MB 
+2026-12-22T13:53:20Z mem_free=3060MB swap_used=1703MB lanes=4 other=10x43MB node=2x174MB ytdlp=2x137MB bash=12x38MB 
+2026-12-22T13:53:31Z mem_free=3167MB swap_used=1703MB lanes=3 other=10x43MB node=1x43MB ytdlp=2x127MB bash=12x38MB 
+2026-12-22T13:53:40Z mem_free=2983MB swap_used=1703MB lanes=2 other=9x39MB node=2x248MB ytdlp=2x138MB bash=10x32MB 
+2026-12-22T13:53:49Z mem_free=3083MB swap_used=1703MB lanes=3 other=11x48MB node=1x43MB ytdlp=2x130MB bash=12x38MB ffmpeg=1x107MB 
+2026-12-22T13:53:59Z mem_free=3079MB swap_used=1702MB lanes=3 other=13x55MB node=2x211MB ytdlp=1x76MB bash=13x42MB ffmpeg=2x237MB 
+2026-12-22T13:54:05Z mem_free=2916MB swap_used=1702MB lanes=4 other=12x53MB node=2x318MB ytdlp=3x152MB bash=15x47MB 
+2026-12-22T13:54:14Z mem_free=2980MB swap_used=1702MB lanes=2 other=9x38MB node=2x249MB ytdlp=2x136MB bash=10x32MB 
+2026-12-22T13:54:24Z mem_free=3043MB swap_used=1700MB lanes=3 other=11x47MB node=1x43MB ytdlp=2x124MB bash=12x38MB ffmpeg=1x148MB 
+2026-12-22T13:54:29Z mem_free=3161MB swap_used=1700MB lanes=3 other=10x43MB node=1x43MB ytdlp=2x127MB bash=12x38MB 
+2026-12-22T13:54:35Z mem_free=2874MB swap_used=1700MB lanes=4 other=13x55MB node=2x249MB ytdlp=2x135MB bash=13x42MB ffmpeg=1x130MB 
+2026-12-22T13:54:41Z mem_free=3045MB swap_used=1700MB lanes=3 other=11x48MB node=1x43MB ytdlp=2x136MB bash=12x38MB ffmpeg=1x134MB 
+2026-12-22T13:54:51Z mem_free=3114MB swap_used=1700MB lanes=3 other=9x41MB node=1x44MB ytdlp=3x189MB bash=11x34MB 
+2026-12-22T13:55:00Z mem_free=2969MB swap_used=1699MB lanes=3 other=10x44MB node=2x249MB ytdlp=2x137MB bash=13x40MB 
+2026-12-22T13:55:05Z mem_free=3159MB swap_used=1699MB lanes=3 other=13x54MB node=1x44MB ytdlp=3x133MB bash=13x42MB 
+2026-12-22T13:55:14Z mem_free=3108MB swap_used=1700MB lanes=2 other=9x38MB node=2x245MB ytdlp=2x142MB bash=10x32MB 
+2026-12-22T13:55:23Z mem_free=3141MB swap_used=1699MB lanes=3 other=10x43MB node=1x44MB ytdlp=3x142MB bash=13x40MB 
+2026-12-22T13:55:28Z mem_free=3154MB swap_used=1699MB lanes=2 other=9x39MB node=1x44MB ytdlp=2x132MB bash=10x32MB 
+2026-12-22T13:55:43Z mem_free=3147MB swap_used=1699MB lanes=2 other=9x38MB node=1x44MB ytdlp=2x137MB bash=10x32MB 
+2026-12-22T13:55:54Z mem_free=2837MB swap_used=1699MB lanes=2 other=9x39MB node=2x320MB ytdlp=1x82MB bash=10x32MB ffmpeg=1x35MB 
+2026-12-22T13:56:02Z mem_free=3153MB swap_used=1699MB lanes=2 other=9x39MB node=1x44MB ytdlp=2x132MB bash=10x32MB 
+2026-12-22T13:56:12Z mem_free=2869MB swap_used=1697MB lanes=2 other=7x31MB node=1x44MB ytdlp=1x68MB bash=10x32MB 
+2026-12-22T13:56:17Z mem_free=3121MB swap_used=1696MB lanes=3 other=10x44MB node=1x44MB ytdlp=2x124MB bash=12x38MB 
+2026-12-22T13:56:29Z mem_free=2854MB swap_used=1681MB lanes=2 other=9x39MB node=2x316MB ytdlp=1x72MB bash=10x32MB ffmpeg=1x134MB 
+2026-12-22T13:56:34Z mem_free=3080MB swap_used=1680MB lanes=3 other=10x43MB node=1x44MB ytdlp=2x130MB bash=12x38MB 
