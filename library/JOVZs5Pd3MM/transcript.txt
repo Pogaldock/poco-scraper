@@ -1,0 +1,19 @@
+[   0.00] Last month, I learned how to do a war ride, but it turns out there's an even more advanced
+[   3.68] version of this trick.
+[   5.20] Everything about it is the same, but you fly backwards.
+[   8.44] And it looks pretty sick, so let's try it out.
+[  11.08] Now to do this trick, you need to orientate in the opposite direction, and this is done
+[  14.24] by rotating on the side, then flipping back.
+[  16.88] On my first attempt, I got the motion pretty decent, but it wasn't nearly close enough
+[  20.36] to the wall.
+[  21.36] A few more attempts in, and I started to close this distance, but there was another issue.
+[  25.32] I kept losing momentum super fast, which didn't make sense because I was going pretty fast
+[  29.32] on the entry, and that's when I realised something.
+[  31.92] The way the drone faces any thrusts from the motors was actually stopping their momentum.
+[  35.84] In a normal war ride, the propeller is pasted the direction you're going, so you can control
+[  39.54] the distance from the wall.
+[  41.18] But not with the reversal, so all I had to do was focus on lining it up correctly, and
+[  45.62] cut the throttle completely.
+[  46.66] I try again, and…
+[  49.92] Noooo!
+[  51.92] That was pretty solid!
