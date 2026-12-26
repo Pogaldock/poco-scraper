@@ -10,3 +10,13 @@
 [10:19:21] [L2] download start
 [10:19:40] lane 3: start JN1tGwXRMl0
 [10:19:40] [L3] download start
+[10:19:44] [L1] building frames for JOVZs5Pd3MM
+[10:19:52] lane 4: start JMLWSbO4vAA
+[10:19:52] [L4] download start
+[10:19:54] [L2] building frames for JNGw8bfwjqM
+[10:19:57] [L1] release: upload failed for JOVZs5Pd3MM.zip
+[10:19:57] [L1] frames: release upload failed for JOVZs5Pd3MM; pack kept in packs_pending/
+[10:19:57] [L1] done JOVZs5Pd3MM (frames=536 fps=10, cuts=0, release=no, audio=yes)
+[10:20:05] clean; gap->10s
+[10:20:07] lane 1: start JKNHi89aC-A
+[10:20:07] [L1] download start
