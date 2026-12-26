@@ -1,9 +1,3 @@
-[10:27:12] clean; gap->10s
-[10:27:24] lane 2: start Ihb8gOYXxL8
-[10:27:24] [L2] download start
-[10:27:24] [L3] building frames for Ij8Vn-Zj0ts
-[10:27:30] [L3] release: upload failed for Ij8Vn-Zj0ts.zip
-[10:27:31] [L3] frames: release upload failed for Ij8Vn-Zj0ts; pack kept in packs_pending/
 [10:27:31] [L3] done Ij8Vn-Zj0ts (frames=83 fps=10, cuts=0, release=no, audio=yes)
 [10:27:34] lane 4: start IhARpgIchdg
 [10:27:34] [L4] download start
@@ -58,3 +52,9 @@
 [10:29:26] [L1] release: upload failed for IdigNnELEBU.zip
 [10:29:26] [L1] frames: release upload failed for IdigNnELEBU; pack kept in packs_pending/
 [10:29:27] [L1] done IdigNnELEBU (frames=598 fps=10, cuts=0, release=no, audio=yes)
+[10:29:28] [L3] building frames for Id7hrtvjqgc
+[10:29:31] clean; gap->10s
+[10:29:35] [L3] release: upload failed for Id7hrtvjqgc.zip
+[10:29:35] [L3] frames: release upload failed for Id7hrtvjqgc; pack kept in packs_pending/
+[10:29:35] [L3] done Id7hrtvjqgc (frames=203 fps=10, cuts=0, release=no, audio=yes)
+[10:29:37] lane 1: start IaH6-GMdZDU
