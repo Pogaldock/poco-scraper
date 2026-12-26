@@ -1,25 +1,3 @@
-[10:29:41] clean; gap->10s
-[10:29:43] [L2] release: upload failed for IcTNozVuunE.zip
-[10:29:43] [L2] frames: release upload failed for IcTNozVuunE; pack kept in packs_pending/
-[10:29:43] [L2] done IcTNozVuunE (frames=62 fps=10, cuts=0, release=no, audio=yes)
-[10:29:46] [L4] building frames for IayacS9bYNA
-[10:29:50] clean; gap->10s
-[10:29:51] [L4] release: upload failed for IayacS9bYNA.zip
-[10:29:52] [L4] frames: release upload failed for IayacS9bYNA; pack kept in packs_pending/
-[10:29:52] [L4] done IayacS9bYNA (frames=118 fps=10, cuts=0, release=no, audio=yes)
-[10:29:57] lane 2: start IZfr_Zzkzjo
-[10:29:57] [L2] download start
-[10:30:00] clean; gap->10s
-[10:30:10] [L1] building frames for IaH6-GMdZDU
-[10:30:12] lane 3: start IWy5iM7wIKo
-[10:30:12] [L3] download start
-[10:30:24] lane 4: start IWvaxUNUSjI
-[10:30:24] [L1] release: upload failed for IaH6-GMdZDU.zip
-[10:30:24] [L4] download start
-[10:30:24] [L1] frames: release upload failed for IaH6-GMdZDU; pack kept in packs_pending/
-[10:30:24] [L1] done IaH6-GMdZDU (frames=1109 fps=10, cuts=0, release=no, audio=yes)
-[10:30:26] [L2] note: 429 on subtitles only; video kept
-[10:30:27] [L2] building frames for IZfr_Zzkzjo
 [10:30:27] clean; gap->10s
 [10:30:36] [L3] building frames for IWy5iM7wIKo
 [10:30:39] [L2] release: upload failed for IZfr_Zzkzjo.zip
@@ -58,3 +36,25 @@
 [10:31:55] [L4] building frames for IV_cYUtgeVo
 [10:31:56] lane 5: start IMCGbXj86d0
 [10:31:56] [L5] download start
+[10:32:02] [L2] release: upload failed for IWRify5CQaM.zip
+[10:32:02] [L2] frames: release upload failed for IWRify5CQaM; pack kept in packs_pending/
+[10:32:02] [L2] done IWRify5CQaM (frames=1146 fps=10, cuts=0, release=no, audio=yes)
+[10:32:02] [L3] release: upload failed for IWDUPZuktK4.zip
+[10:32:02] [L3] frames: release upload failed for IWDUPZuktK4; pack kept in packs_pending/
+[10:32:03] [L3] done IWDUPZuktK4 (frames=553 fps=10, cuts=0, release=no, audio=yes)
+[10:32:06] [L4] release: upload failed for IV_cYUtgeVo.zip
+[10:32:06] [L4] frames: release upload failed for IV_cYUtgeVo; pack kept in packs_pending/
+[10:32:06] [L4] done IV_cYUtgeVo (frames=285 fps=10, cuts=0, release=no, audio=yes)
+[10:32:09] clean; gap->10s
+[10:32:09] clean; gap->10s
+[10:32:09] clean; gap->10s
+[10:32:17] lane 2: start ILRrt36fslM
+[10:32:17] [L2] download start
+[10:32:22] [L1] note: 429 on subtitles only; video kept
+[10:32:22] [L1] building frames for IUMNY4jYOYE
+[10:32:24] [L5] building frames for IMCGbXj86d0
+[10:32:31] [L5] release: upload failed for IMCGbXj86d0.zip
+[10:32:31] [L5] frames: release upload failed for IMCGbXj86d0; pack kept in packs_pending/
+[10:32:31] [L5] done IMCGbXj86d0 (frames=76 fps=10, cuts=0, release=no, audio=yes)
+[10:32:32] lane 3: start IJqHYjzSzH0
+[10:32:32] [L3] download start
