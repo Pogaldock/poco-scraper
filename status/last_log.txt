@@ -31,3 +31,11 @@
 [10:20:17] clean; gap->10s
 [10:20:18] lane 2: start JHZOEgdYJaY
 [10:20:18] [L2] download start
+[10:20:24] [L4] note: 429 on subtitles only; video kept
+[10:20:24] [L4] building frames for JMLWSbO4vAA
+[10:20:31] lane 3: start JFq1BGkTDn8
+[10:20:31] [L3] download start
+[10:20:34] [L4] release: upload failed for JMLWSbO4vAA.zip
+[10:20:34] [L4] frames: release upload failed for JMLWSbO4vAA; pack kept in packs_pending/
+[10:20:34] [L4] done JMLWSbO4vAA (frames=423 fps=10, cuts=0, release=no, audio=yes)
+[10:20:34] [L1] building frames for JKNHi89aC-A

@@ -1,0 +1,40 @@
+{
+  "id": "JMLWSbO4vAA",
+  "title": "How I create more content for Instagram without burning out!",
+  "uploader": "Vanessa Lau",
+  "uploader_id": "@VanessaLau",
+  "channel": "Vanessa Lau",
+  "channel_id": "UCdOPzgbosSnbfwd9-iXP2NA",
+  "duration": 44,
+  "view_count": 4010,
+  "like_count": 223,
+  "comment_count": 1,
+  "upload_date": "20220921",
+  "webpage_url": "https://www.youtube.com/watch?v=JMLWSbO4vAA",
+  "tags": [],
+  "categories": [
+    "Education"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 423,
+  "n_cuts": 0,
+  "frames_asset": "JMLWSbO4vAA.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 32,
+    "render_s": 5,
+    "video_bytes": 6490328,
+    "dl_mbps": 1.62
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 1010000
+}
