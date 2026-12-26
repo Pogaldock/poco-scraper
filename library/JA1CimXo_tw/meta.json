@@ -1,0 +1,40 @@
+{
+  "id": "JA1CimXo_tw",
+  "title": "This has been the adventure of a lifetime #motoadventure #motorcycle #peru",
+  "uploader": "Danny Mcgee",
+  "uploader_id": "@Mcgeee",
+  "channel": "Danny Mcgee",
+  "channel_id": "UCLZp42Abveb9AjO2uiQ9Ecg",
+  "duration": 55,
+  "view_count": 1365,
+  "like_count": 35,
+  "comment_count": 1,
+  "upload_date": "20260916",
+  "webpage_url": "https://www.youtube.com/watch?v=JA1CimXo_tw",
+  "tags": [],
+  "categories": [
+    "Travel & Events"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 547,
+  "n_cuts": 0,
+  "frames_asset": "JA1CimXo_tw.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 6,
+    "video_bytes": 9117216,
+    "dl_mbps": 2.7
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 333000
+}
