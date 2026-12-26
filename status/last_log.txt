@@ -1,10 +1,3 @@
-[10:27:31] [L3] done Ij8Vn-Zj0ts (frames=83 fps=10, cuts=0, release=no, audio=yes)
-[10:27:34] lane 4: start IhARpgIchdg
-[10:27:34] [L4] download start
-[10:27:37] [L1] building frames for IiH55UVn9PE
-[10:27:37] clean; gap->10s
-[10:27:46] [L1] release: upload failed for IiH55UVn9PE.zip
-[10:27:46] [L1] frames: release upload failed for IiH55UVn9PE; pack kept in packs_pending/
 [10:27:46] [L1] done IiH55UVn9PE (frames=350 fps=10, cuts=0, release=no, audio=yes)
 [10:27:47] job IiH55UVn9PE.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
 [10:27:53] lane 1: start IiH55UVn9PE
@@ -58,3 +51,10 @@
 [10:29:35] [L3] frames: release upload failed for Id7hrtvjqgc; pack kept in packs_pending/
 [10:29:35] [L3] done Id7hrtvjqgc (frames=203 fps=10, cuts=0, release=no, audio=yes)
 [10:29:37] lane 1: start IaH6-GMdZDU
+[10:29:38] [L1] download start
+[10:29:38] [L2] building frames for IcTNozVuunE
+[10:29:41] clean; gap->10s
+[10:29:43] [L2] release: upload failed for IcTNozVuunE.zip
+[10:29:43] [L2] frames: release upload failed for IcTNozVuunE; pack kept in packs_pending/
+[10:29:43] [L2] done IcTNozVuunE (frames=62 fps=10, cuts=0, release=no, audio=yes)
+[10:29:46] [L4] building frames for IayacS9bYNA
