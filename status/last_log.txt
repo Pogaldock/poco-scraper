@@ -50,3 +50,6 @@
 [10:20:52] [L2] release: upload failed for JHZOEgdYJaY.zip
 [10:20:52] [L2] frames: release upload failed for JHZOEgdYJaY; pack kept in packs_pending/
 [10:20:52] [L2] done JHZOEgdYJaY (frames=396 fps=10, cuts=0, release=no, audio=yes)
+[10:21:00] [L3] building frames for JFq1BGkTDn8
+[10:21:01] clean; gap->10s
+[10:21:08] lane 1: start JBuq1KcdV20
