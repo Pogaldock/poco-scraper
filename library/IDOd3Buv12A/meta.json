@@ -1,0 +1,40 @@
+{
+  "id": "IDOd3Buv12A",
+  "title": "Still pondering if I should release this song?",
+  "uploader": "Chase Momo",
+  "uploader_id": "@chasemomo",
+  "channel": "Chase Momo",
+  "channel_id": "UCfAsccWBSJ29Qrl0jBmON9w",
+  "duration": 20,
+  "view_count": 229,
+  "like_count": 6,
+  "comment_count": null,
+  "upload_date": "20240506",
+  "webpage_url": "https://www.youtube.com/watch?v=IDOd3Buv12A",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 195,
+  "n_cuts": 0,
+  "frames_asset": "IDOd3Buv12A.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 4,
+    "video_bytes": 3404183,
+    "dl_mbps": 1.01
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 34800
+}
