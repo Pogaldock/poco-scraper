@@ -1,0 +1,47 @@
+{
+  "id": "J66Rl20cRuo",
+  "title": "Evening Flight with O3 and Goggles Integra",
+  "uploader": "RikFPV",
+  "uploader_id": "@RikFPV",
+  "channel": "RikFPV",
+  "channel_id": "UCSYuml3rNhUgkCH4BkBFszQ",
+  "duration": 108,
+  "view_count": 260,
+  "like_count": 6,
+  "comment_count": 4,
+  "upload_date": "20240428",
+  "webpage_url": "https://www.youtube.com/watch?v=J66Rl20cRuo",
+  "tags": [
+    "DJI",
+    "Integra",
+    "O3",
+    "FPV",
+    "FPVDrone",
+    "Drone"
+  ],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 1080,
+  "n_cuts": 0,
+  "frames_asset": "J66Rl20cRuo.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 64,
+    "render_s": 30,
+    "video_bytes": 49493351,
+    "dl_mbps": 6.19
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 35800
+}
