@@ -1,12 +1,3 @@
-[10:25:21] [L2] done IvQWwKR4Hek (frames=1542 fps=10, cuts=0, release=no, audio=yes)
-[10:25:21] [L1] release: upload failed for IrooE46C9wc.zip
-[10:25:21] [L1] frames: release upload failed for IrooE46C9wc; pack kept in packs_pending/
-[10:25:22] [L1] done IrooE46C9wc (frames=279 fps=10, cuts=0, release=no, audio=yes)
-[10:25:23] clean; gap->10s
-[10:25:23] clean; gap->10s
-[10:25:27] [L4] building frames for IqgezlxUddI
-[10:25:31] lane 1: start IoQ4HvKtgc4
-[10:25:31] [L1] download start
 [10:25:32] [L3] release: upload failed for IvK5WdkO31M.zip
 [10:25:32] [L3] frames: release upload failed for IvK5WdkO31M; pack kept in packs_pending/
 [10:25:33] [L3] done IvK5WdkO31M (frames=1576 fps=10, cuts=0, release=no, audio=yes)
@@ -58,3 +49,12 @@
 [10:27:08] [L2] done Ij9RfYWzzBk (frames=328 fps=10, cuts=0, release=no, audio=yes)
 [10:27:09] lane 1: start IiH55UVn9PE
 [10:27:09] [L1] download start
+[10:27:12] clean; gap->10s
+[10:27:24] lane 2: start Ihb8gOYXxL8
+[10:27:24] [L2] download start
+[10:27:24] [L3] building frames for Ij8Vn-Zj0ts
+[10:27:30] [L3] release: upload failed for Ij8Vn-Zj0ts.zip
+[10:27:31] [L3] frames: release upload failed for Ij8Vn-Zj0ts; pack kept in packs_pending/
+[10:27:31] [L3] done Ij8Vn-Zj0ts (frames=83 fps=10, cuts=0, release=no, audio=yes)
+[10:27:34] lane 4: start IhARpgIchdg
+[10:27:34] [L4] download start

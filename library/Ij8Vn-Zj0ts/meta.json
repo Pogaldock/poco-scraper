@@ -1,0 +1,40 @@
+{
+  "id": "Ij8Vn-Zj0ts",
+  "title": "did u watch our sleepover? 👀",
+  "uploader": "Jenny Hoyos",
+  "uploader_id": "@JennyHoyos",
+  "channel": "Jenny Hoyos",
+  "channel_id": "UC6YjT1TJaANveVGQ4vl1CIg",
+  "duration": 8,
+  "view_count": 98090,
+  "like_count": 1429,
+  "comment_count": 84,
+  "upload_date": "20261218",
+  "webpage_url": "https://www.youtube.com/watch?v=Ij8Vn-Zj0ts",
+  "tags": [],
+  "categories": [
+    "Entertainment"
+  ],
+  "description": "",
+  "fps": 60,
+  "width": 720,
+  "height": 1280,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 83,
+  "n_cuts": 0,
+  "frames_asset": "Ij8Vn-Zj0ts.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 31,
+    "render_s": 2,
+    "video_bytes": 3742892,
+    "dl_mbps": 0.97
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 12400000
+}
