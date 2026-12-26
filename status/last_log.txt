@@ -20,3 +20,14 @@
 [10:20:05] clean; gap->10s
 [10:20:07] lane 1: start JKNHi89aC-A
 [10:20:07] [L1] download start
+[10:20:07] [L3] building frames for JN1tGwXRMl0
+[10:20:08] [L2] release: upload failed for JNGw8bfwjqM.zip
+[10:20:09] [L2] frames: release upload failed for JNGw8bfwjqM; pack kept in packs_pending/
+[10:20:09] [L2] done JNGw8bfwjqM (frames=600 fps=10, cuts=0, release=no, audio=yes)
+[10:20:10] clean; gap->10s
+[10:20:13] [L3] release: upload failed for JN1tGwXRMl0.zip
+[10:20:13] [L3] frames: release upload failed for JN1tGwXRMl0; pack kept in packs_pending/
+[10:20:13] [L3] done JN1tGwXRMl0 (frames=109 fps=10, cuts=0, release=no, audio=yes)
+[10:20:17] clean; gap->10s
+[10:20:18] lane 2: start JHZOEgdYJaY
+[10:20:18] [L2] download start

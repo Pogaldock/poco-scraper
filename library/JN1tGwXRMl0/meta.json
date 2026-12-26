@@ -1,0 +1,40 @@
+{
+  "id": "JN1tGwXRMl0",
+  "title": "Dusk in the country side",
+  "uploader": "NordFPV",
+  "uploader_id": "@NordFPV",
+  "channel": "NordFPV",
+  "channel_id": "UC1ESy39HRAfOrTbr4BSmR8A",
+  "duration": 13,
+  "view_count": 112,
+  "like_count": 8,
+  "comment_count": 2,
+  "upload_date": "20210624",
+  "webpage_url": "https://www.youtube.com/watch?v=JN1tGwXRMl0",
+  "tags": [],
+  "categories": [
+    "People & Blogs"
+  ],
+  "description": "",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "extractor": "youtube",
+  "frames_fps": 10,
+  "n_frames": 109,
+  "n_cuts": 0,
+  "frames_asset": "JN1tGwXRMl0.zip",
+  "frames_url": "",
+  "video_kept_on_phone": true,
+  "transcript_status": "pending",
+  "timings": {
+    "download_s": 27,
+    "render_s": 2,
+    "video_bytes": 2497152,
+    "dl_mbps": 0.74
+  },
+  "most_replayed": null,
+  "has_heatmap": false,
+  "chapters": null,
+  "channel_follower_count": 10100
+}
