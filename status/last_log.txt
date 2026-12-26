@@ -1,14 +1,3 @@
-[10:35:23] [L4] download start
-[10:35:23] [L5] done IEOtjYY02ss (frames=1063 fps=10, cuts=0, release=no, audio=yes)
-[10:35:26] clean; gap->10s
-[10:35:28] [L3] release: upload failed for IDOd3Buv12A.zip
-[10:35:28] [L3] frames: release upload failed for IDOd3Buv12A; pack kept in packs_pending/
-[10:35:28] [L3] done IDOd3Buv12A (frames=195 fps=10, cuts=0, release=no, audio=yes)
-[10:35:35] [L1] building frames for IBk3Ssexs1w
-[10:35:37] clean; gap->10s
-[10:35:40] [L2] note: 429 on subtitles only; video kept
-[10:35:40] [L2] building frames for IDuew5jQ8yA
-[10:35:41] [L1] release: upload failed for IBk3Ssexs1w.zip
 [10:35:42] [L1] frames: release upload failed for IBk3Ssexs1w; pack kept in packs_pending/
 [10:35:42] [L1] done IBk3Ssexs1w (frames=173 fps=10, cuts=0, release=no, audio=yes)
 [10:35:44] lane 3: start I6ecc1mYMH8
@@ -58,3 +47,14 @@
 [10:37:15] [L3] done LVEpoSuGNlY (frames=489 fps=10, cuts=0, release=no, audio=yes)
 [10:37:17] clean; gap->10s
 [10:37:17] [L1] building frames for LTMSqvctk-Y
+[10:37:25] [L1] release: upload failed for LTMSqvctk-Y.zip
+[10:37:25] [L1] frames: release upload failed for LTMSqvctk-Y; pack kept in packs_pending/
+[10:37:25] [L1] done LTMSqvctk-Y (frames=290 fps=10, cuts=0, release=no, audio=yes)
+[10:37:28] lane 3: start LQ3uLu-FyIc
+[10:37:28] [L3] download start
+[10:37:30] clean; gap->10s
+[10:37:39] [L4] building frames for LSL4e8_oTe8
+[10:37:43] lane 1: start LPQ69A-hDo4
+[10:37:44] [L1] download start
+[10:37:54] lane 5: start LOe3CmoqtX8
+[10:37:55] [L5] download start
