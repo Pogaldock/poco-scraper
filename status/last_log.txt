@@ -1,1 +1,10 @@
 [10:18:41] runner starting (v1, single-instance)
+[10:18:43] POT server down; starting it
+[10:18:47] POT server failed to start
+[10:18:48] selftest: deps_ok=1 youtube=skipped cookies=yes
+[10:19:02] job JQNoagmDAdM.json: error rc=1 (try 1/5); moved to back of queue
+[10:19:02] job JOVZs5Pd3MM.json: lane ended without an exit code (killed/crash); back in the queue, no try counted
+[10:19:09] lane 1: start JOVZs5Pd3MM
+[10:19:09] [L1] download start
+[10:19:21] lane 2: start JNGw8bfwjqM
+[10:19:21] [L2] download start
